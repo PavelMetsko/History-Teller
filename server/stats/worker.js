@@ -13,11 +13,11 @@ const DAY = 86_400_000;
 const ID = /^[A-Za-z0-9_\-.]{1,64}$/;
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     try {
       if (request.method === "POST" && url.pathname === "/e") return await ingest(request, env);
-      if (request.method === "GET" && url.pathname === "/admin/stats") return await stats(request, env);
+      if (request.method === "GET" && url.pathname === "/admin/stats") return await stats(request, env, ctx);
       return new Response("not found", { status: 404 });
     } catch (e) {
       return json({ error: String(e && e.message || e) }, 500);
@@ -71,8 +71,26 @@ async function authorized(request, env) {
   return diff === 0;
 }
 
-async function stats(request, env) {
+// Сводка пересчитывается не чаще раза в CACHE_SEC: каждый пересчёт — ~14 полных проходов по
+// events, и без кэша несколько открытий админки в день съедали бесплатный лимит D1 (5 млн
+// прочитанных строк). Кэш — Cache API на нашем домене, ключ синтетический, отдаём только после
+// проверки пароля.
+const CACHE_SEC = 900;
+const CACHE_KEY = "https://stats.historyteller.app/__cache/admin-stats-v1";
+
+async function stats(request, env, ctx) {
   if (!(await authorized(request, env))) return json({ error: "unauthorized" }, 401);
+  const cache = caches.default;
+  const hit = await cache.match(CACHE_KEY);
+  if (hit) return json(await hit.json());
+  const body = await computeStats(env);
+  ctx.waitUntil(cache.put(CACHE_KEY, new Response(JSON.stringify(body), {
+    headers: { "content-type": "application/json", "cache-control": `public, max-age=${CACHE_SEC}` },
+  })));
+  return json(body);
+}
+
+async function computeStats(env) {
   const now = Date.now();
   const q = (sql, ...args) => env.DB.prepare(sql).bind(...args);
   const [players, chapters, levels, countries, langs, versions, recent,
@@ -133,7 +151,7 @@ async function stats(request, env) {
        FROM events WHERE type NOT IN ('session', 'level_start', 'level_complete')
        GROUP BY type ORDER BY n DESC`, now - 7 * DAY),
   ]);
-  return json({
+  return {
     generatedAt: now,
     players: players.results[0],
     chapters: chapters.results,
@@ -149,5 +167,5 @@ async function stats(request, env) {
     cohorts: cohorts.results,
     activeDays: activeDays.results,
     eventTypes: eventTypes.results,
-  });
+  };
 }
