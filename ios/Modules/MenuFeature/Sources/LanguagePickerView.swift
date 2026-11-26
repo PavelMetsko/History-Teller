@@ -13,11 +13,11 @@ public struct LanguagePickerView: View {
         ("en", "English"), ("ru", "Русский"), ("es", "Español"),
         ("de", "Deutsch"), ("fr", "Français"), ("it", "Italiano"),
         ("pt", "Português"), ("pl", "Polski"), ("nl", "Nederlands"),
+        ("vi", "Tiếng Việt"),
     ]
 
-    private let columns = [GridItem(.flexible(), spacing: 14),
-                           GridItem(.flexible(), spacing: 14),
-                           GridItem(.flexible(), spacing: 14)]
+    /// Десять языков в три ряда: четвёртый ряд не помещается по высоте в альбомной ориентации.
+    private let columns = Array(repeating: GridItem(.flexible(), spacing: 14), count: 4)
 
     public var body: some View {
         ZStack {
@@ -33,7 +33,8 @@ public struct LanguagePickerView: View {
                     ForEach(languages, id: \.code) { lang in
                         Button { onSelect(lang.code) } label: {
                             Text(lang.name)
-                                .font(.dsBody(17)).foregroundStyle(DS.Palette.ink)
+                                .font(.dsBody(16)).foregroundStyle(DS.Palette.ink)
+                                .lineLimit(1).minimumScaleFactor(0.7)
                                 .frame(maxWidth: .infinity)
                                 .padding(.vertical, 14)
                                 .background(

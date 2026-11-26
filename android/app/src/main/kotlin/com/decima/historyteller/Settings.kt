@@ -90,7 +90,8 @@ object Haptics {
 
 private val langNames = linkedMapOf(
     "ru" to "Русский", "en" to "English", "es" to "Español", "de" to "Deutsch",
-    "fr" to "Français", "it" to "Italiano", "pt" to "Português", "pl" to "Polski", "nl" to "Nederlands"
+    "fr" to "Français", "it" to "Italiano", "pt" to "Português", "pl" to "Polski", "nl" to "Nederlands",
+    "vi" to "Tiếng Việt"
 )
 
 /** Экран настроек — затемнение + книжная карточка (порт SettingsView). onLangChange перезагружает контент. */

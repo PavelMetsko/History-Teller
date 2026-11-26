@@ -5,7 +5,7 @@ MODEL="gemini-2.5-flash"
 URL=f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent?key={KEY}"
 I18N="/Users/volhametsko/Developer/History Teller/Content/i18n"
 LANGS={"en":"English","es":"Spanish","de":"German","fr":"French","it":"Italian",
-       "pt":"Portuguese","pl":"Polish","nl":"Dutch"}
+       "pt":"Portuguese","pl":"Polish","nl":"Dutch","vi":"Vietnamese"}
 
 ru=json.load(open(f"{I18N}/ru.json",encoding="utf-8"))
 keys=sorted(ru.keys())

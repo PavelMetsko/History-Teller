@@ -543,14 +543,36 @@ struct RootView: View {
     }
 
     private func rescheduleNotifications() {
-        let tomorrow = dailyPick(day: meta.today + 1).map { L10n.opt("level.\($0.level).title") ?? $0.level }
-        var last: String?
-        if let id = meta.lastLevel {
-            let next = pack.flatMap { p in p.levels.first { $0.id == id }.flatMap { nextLevel(after: id, epoch: $0.epoch, p) } }
-            let target = progress.isCompleted(id) ? (next ?? id) : id
-            last = L10n.opt("level.\(target).title") ?? pack?.levels.first { $0.id == target }?.title
+        var plan = Notifications.Plan()
+        func title(_ id: String) -> String {
+            L10n.opt("level.\(id).title") ?? pack?.levels.first { $0.id == id }?.title ?? id
         }
-        Notifications.reschedule(tomorrowDaily: tomorrow, lastTitle: last)
+        for day in [1, 4, 6] {
+            if let pick = dailyPick(day: meta.today + day) { plan.daily[day] = title(pick.level) }
+        }
+        let lastEpoch = meta.lastLevel.flatMap { id in pack?.levels.first { $0.id == id }?.epoch }
+        if let id = meta.lastLevel {
+            let next = pack.flatMap { p in lastEpoch.flatMap { nextLevel(after: id, epoch: $0, p) } }
+            let target = progress.isCompleted(id) ? (next ?? id) : id
+            plan.targetTitle = title(target)
+            plan.targetGoal = L10n.opt("level.\(target).goal")
+        }
+        // Глава для «пройдено N из M»: купленная недопройденная важнее (та, где играл, — первой),
+        // иначе глава последнего эпизода.
+        func chapter(_ epoch: String, owned: Bool) -> Notifications.Plan.Chapter? {
+            guard let ids = sync.availableChapters.first(where: { $0.id == epoch })?.levels, !ids.isEmpty,
+                  let next = ids.first(where: { !progress.isCompleted($0) && !sync.isLevelDisabled($0) })
+            else { return nil }
+            return .init(title: L10n.s("chapter.\(epoch).title"),
+                         done: ids.filter { progress.isCompleted($0) }.count,
+                         total: ids.count, next: title(next), owned: owned)
+        }
+        let owned = sync.availableChapters.map(\.id).filter { store.unlockedEpochs.contains($0) }
+        let ordered = owned.filter { $0 == lastEpoch } + owned.filter { $0 != lastEpoch }
+        plan.chapter = ordered.lazy.compactMap { chapter($0, owned: true) }.first
+            ?? lastEpoch.flatMap { chapter($0, owned: false) }
+        if plan.targetTitle == nil, let c = plan.chapter { plan.targetTitle = c.next }
+        Notifications.reschedule(plan)
     }
 
     /// Открыть уровень. Фоновая докачка обычно успевает раньше игрока, и экран загрузки

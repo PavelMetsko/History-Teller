@@ -7,7 +7,7 @@ import java.util.Locale
 
 /** Локализация: каталог i18n/<lang>.json в assets. Порт iOS L10n. */
 object L10n {
-    val available = listOf("ru", "en", "es", "de", "fr", "it", "pt", "pl", "nl")
+    val available = listOf("ru", "en", "es", "de", "fr", "it", "pt", "pl", "nl", "vi")
     private var base: Map<String, String> = emptyMap()
     /** Английский слой между выбранным языком и русской базой: непереведённый ключ читается
      *  по-английски, а не кириллицей (каталог перевода может отставать от контента). */
@@ -127,6 +127,54 @@ object L10n {
             "ru" to "Повторить", "en" to "Retry", "es" to "Reintentar", "de" to "Erneut versuchen",
             "fr" to "Réessayer", "it" to "Riprova", "pt" to "Tentar novamente",
             "pl" to "Ponów", "nl" to "Opnieuw",
+        ),
+        "ui.push.chapter" to mapOf(
+            "ru" to "«%s»: пройдено %d из %d. Дальше — «%s»",
+            "en" to "“%s”: %d of %d done. Next up: “%s”",
+            "es" to "«%s»: %d de %d completados. Sigue: «%s»",
+            "de" to "„%s“: %d von %d geschafft. Weiter mit: „%s“",
+            "fr" to "« %s » : %d sur %d terminés. À suivre : « %s »",
+            "it" to "«%s»: %d su %d completati. Prossimo: «%s»",
+            "pt" to "“%s”: %d de %d concluídos. A seguir: “%s”",
+            "pl" to "„%s”: ukończono %d z %d. Dalej: „%s”",
+            "nl" to "‘%s’: %d van %d voltooid. Hierna: ‘%s’",
+            "vi" to "“%s”: đã xong %d trên %d tập. Tiếp theo: “%s”",
+        ),
+        "ui.push.owned" to mapOf(
+            "ru" to "Твоя глава «%s» ждёт: пройдено %d из %d. Дальше — «%s»",
+            "en" to "Your chapter “%s” is waiting: %d of %d done. Next up: “%s”",
+            "es" to "Tu capítulo «%s» te espera: %d de %d completados. Sigue: «%s»",
+            "de" to "Dein Kapitel „%s“ wartet: %d von %d geschafft. Weiter mit: „%s“",
+            "fr" to "Ton chapitre « %s » t'attend : %d sur %d terminés. À suivre : « %s »",
+            "it" to "Il tuo capitolo «%s» ti aspetta: %d su %d completati. Prossimo: «%s»",
+            "pt" to "Seu capítulo “%s” está esperando: %d de %d concluídos. A seguir: “%s”",
+            "pl" to "Twój rozdział „%s” czeka: ukończono %d z %d. Dalej: „%s”",
+            "nl" to "Je hoofdstuk ‘%s’ wacht: %d van %d voltooid. Hierna: ‘%s’",
+            "vi" to "Chương “%s” của bạn đang chờ: đã xong %d trên %d tập. Tiếp theo: “%s”",
+        ),
+        "ui.push.back" to mapOf(
+            "ru" to "Один эпизод — пара минут. Продолжим? «%s»",
+            "en" to "One episode takes a couple of minutes. Shall we continue? “%s”",
+            "es" to "Un episodio son un par de minutos. ¿Seguimos? «%s»",
+            "de" to "Eine Episode dauert nur ein paar Minuten. Weiter geht's? „%s“",
+            "fr" to "Un épisode, c'est deux minutes. On continue ? « %s »",
+            "it" to "Un episodio dura un paio di minuti. Continuiamo? «%s»",
+            "pt" to "Um episódio leva só uns minutos. Vamos continuar? “%s”",
+            "pl" to "Jeden epizod to parę minut. Gramy dalej? „%s”",
+            "nl" to "Eén aflevering duurt een paar minuten. Verder spelen? ‘%s’",
+            "vi" to "Mỗi tập chỉ mất vài phút. Chơi tiếp nhé? “%s”",
+        ),
+        "ui.push.month" to mapOf(
+            "ru" to "Давно не виделись! «%s» всё ещё ждёт — и подарок тоже 🎁",
+            "en" to "Long time no see! “%s” is still waiting — and so is your gift 🎁",
+            "es" to "¡Cuánto tiempo! «%s» sigue esperando, y tu regalo también 🎁",
+            "de" to "Lange nicht gesehen! „%s“ wartet noch — und dein Geschenk auch 🎁",
+            "fr" to "Ça faisait longtemps ! « %s » t'attend toujours — ton cadeau aussi 🎁",
+            "it" to "Quanto tempo! «%s» ti aspetta ancora, e anche il tuo regalo 🎁",
+            "pt" to "Quanto tempo! “%s” ainda está esperando — e seu presente também 🎁",
+            "pl" to "Dawno cię nie było! „%s” wciąż czeka — i prezent też 🎁",
+            "nl" to "Lang niet gezien! ‘%s’ wacht nog steeds — en je cadeau ook 🎁",
+            "vi" to "Lâu rồi không gặp! “%s” vẫn đang chờ — và cả quà của bạn nữa 🎁",
         ),
     )
 

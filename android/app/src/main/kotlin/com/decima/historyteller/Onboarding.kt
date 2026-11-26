@@ -49,7 +49,10 @@ fun LanguagePickerScreen(onSelect: (String) -> Unit) {
         "en" to "English", "ru" to "Русский", "es" to "Español",
         "de" to "Deutsch", "fr" to "Français", "it" to "Italiano",
         "pt" to "Português", "pl" to "Polski", "nl" to "Nederlands",
+        "vi" to "Tiếng Việt",
     )
+    // Десять языков в три ряда: четвёртый ряд не помещается по высоте в альбомной ориентации.
+    val perRow = 4
     Box(Modifier.fillMaxSize().background(Palette.backdrop), contentAlignment = Alignment.Center) {
         Column(
             Modifier.widthIn(max = 660.dp).padding(horizontal = 54.dp, vertical = 26.dp),
@@ -58,7 +61,7 @@ fun LanguagePickerScreen(onSelect: (String) -> Unit) {
             Text("History Teller", color = Palette.paper, fontSize = 24.sp, fontWeight = FontWeight.Bold, fontFamily = Fonts.serif)
             Text("Language · Язык · Sprache", color = Palette.paper.copy(alpha = 0.5f), fontSize = 11.sp,
                 letterSpacing = 1.sp, fontFamily = Fonts.rounded, modifier = Modifier.padding(top = 4.dp, bottom = 16.dp))
-            for (row in languages.chunked(3)) {
+            for (row in languages.chunked(perRow)) {
                 Row(Modifier.fillMaxWidth().padding(vertical = 7.dp),
                     horizontalArrangement = Arrangement.spacedBy(14.dp)) {
                     for ((code, name) in row) {
@@ -67,8 +70,10 @@ fun LanguagePickerScreen(onSelect: (String) -> Unit) {
                                 .border(3.dp, Palette.ink, RoundedCornerShape(14.dp))
                                 .clickable { onSelect(code) }.padding(vertical = 14.dp),
                             contentAlignment = Alignment.Center
-                        ) { Text(name, color = Palette.ink, fontSize = 17.sp, fontWeight = FontWeight.SemiBold, fontFamily = Fonts.rounded) }
+                        ) { Text(name, color = Palette.ink, fontSize = 16.sp, maxLines = 1, fontWeight = FontWeight.SemiBold, fontFamily = Fonts.rounded) }
                     }
+                    // Неполный ряд: пустые ячейки, чтобы кнопки не растягивались.
+                    repeat(perRow - row.size) { Spacer(Modifier.weight(1f)) }
                 }
             }
         }

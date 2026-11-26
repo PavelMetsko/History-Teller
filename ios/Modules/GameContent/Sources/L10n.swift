@@ -4,7 +4,7 @@ import Foundation
 /// Активный язык = оверрайд из настроек (`ht.lang`) → язык устройства → EN → RU-база.
 /// UI-строки берутся через `L10n.s(...)`, контент локализуется на загрузке пака.
 public enum L10n {
-    public static let available = ["ru", "en", "es", "de", "fr", "it", "pt", "pl", "nl"]
+    public static let available = ["ru", "en", "es", "de", "fr", "it", "pt", "pl", "nl", "vi"]
 
     private static var base: [String: String] = read("ru")   // последний фолбэк
     /// Английский слой между выбранным языком и русской базой: если ключ ещё не переведён,
@@ -168,6 +168,54 @@ public enum L10n {
             "pt": "Grátis com vídeo",
             "pl": "Za darmo z filmem",
             "nl": "Gratis met video",
+        ],
+        "ui.push.chapter": [
+            "ru": "«%@»: пройдено %d из %d. Дальше — «%@»",
+            "en": "“%@”: %d of %d done. Next up: “%@”",
+            "es": "«%@»: %d de %d completados. Sigue: «%@»",
+            "de": "„%@“: %d von %d geschafft. Weiter mit: „%@“",
+            "fr": "« %@ » : %d sur %d terminés. À suivre : « %@ »",
+            "it": "«%@»: %d su %d completati. Prossimo: «%@»",
+            "pt": "“%@”: %d de %d concluídos. A seguir: “%@”",
+            "pl": "„%@”: ukończono %d z %d. Dalej: „%@”",
+            "nl": "‘%@’: %d van %d voltooid. Hierna: ‘%@’",
+            "vi": "“%@”: đã xong %d trên %d tập. Tiếp theo: “%@”",
+        ],
+        "ui.push.owned": [
+            "ru": "Твоя глава «%@» ждёт: пройдено %d из %d. Дальше — «%@»",
+            "en": "Your chapter “%@” is waiting: %d of %d done. Next up: “%@”",
+            "es": "Tu capítulo «%@» te espera: %d de %d completados. Sigue: «%@»",
+            "de": "Dein Kapitel „%@“ wartet: %d von %d geschafft. Weiter mit: „%@“",
+            "fr": "Ton chapitre « %@ » t'attend : %d sur %d terminés. À suivre : « %@ »",
+            "it": "Il tuo capitolo «%@» ti aspetta: %d su %d completati. Prossimo: «%@»",
+            "pt": "Seu capítulo “%@” está esperando: %d de %d concluídos. A seguir: “%@”",
+            "pl": "Twój rozdział „%@” czeka: ukończono %d z %d. Dalej: „%@”",
+            "nl": "Je hoofdstuk ‘%@’ wacht: %d van %d voltooid. Hierna: ‘%@’",
+            "vi": "Chương “%@” của bạn đang chờ: đã xong %d trên %d tập. Tiếp theo: “%@”",
+        ],
+        "ui.push.back": [
+            "ru": "Один эпизод — пара минут. Продолжим? «%@»",
+            "en": "One episode takes a couple of minutes. Shall we continue? “%@”",
+            "es": "Un episodio son un par de minutos. ¿Seguimos? «%@»",
+            "de": "Eine Episode dauert nur ein paar Minuten. Weiter geht's? „%@“",
+            "fr": "Un épisode, c'est deux minutes. On continue ? « %@ »",
+            "it": "Un episodio dura un paio di minuti. Continuiamo? «%@»",
+            "pt": "Um episódio leva só uns minutos. Vamos continuar? “%@”",
+            "pl": "Jeden epizod to parę minut. Gramy dalej? „%@”",
+            "nl": "Eén aflevering duurt een paar minuten. Verder spelen? ‘%@’",
+            "vi": "Mỗi tập chỉ mất vài phút. Chơi tiếp nhé? “%@”",
+        ],
+        "ui.push.month": [
+            "ru": "Давно не виделись! «%@» всё ещё ждёт — и подарок тоже 🎁",
+            "en": "Long time no see! “%@” is still waiting — and so is your gift 🎁",
+            "es": "¡Cuánto tiempo! «%@» sigue esperando, y tu regalo también 🎁",
+            "de": "Lange nicht gesehen! „%@“ wartet noch — und dein Geschenk auch 🎁",
+            "fr": "Ça faisait longtemps ! « %@ » t'attend toujours — ton cadeau aussi 🎁",
+            "it": "Quanto tempo! «%@» ti aspetta ancora, e anche il tuo regalo 🎁",
+            "pt": "Quanto tempo! “%@” ainda está esperando — e seu presente também 🎁",
+            "pl": "Dawno cię nie było! „%@” wciąż czeka — i prezent też 🎁",
+            "nl": "Lang niet gezien! ‘%@’ wacht nog steeds — en je cadeau ook 🎁",
+            "vi": "Lâu rồi không gặp! “%@” vẫn đang chờ — và cả quà của bạn nữa 🎁",
         ],
     ]
 

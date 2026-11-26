@@ -16,16 +16,27 @@ import java.util.Calendar
 
 /**
  * Локальные напоминания (`docs/f2p-patch-4.0.md` §3). Перепланируются при уходе в фон и после
- * каждого решения: снимаем все наши и ставим заново — серия, эпизод дня, подарок, неделя.
+ * каждого решения: снимаем все наши и ставим заново.
+ *
+ * Лестница возврата (как на iOS): первую неделю — по одному в день, дальше реже (10, 14, 21,
+ * 30-й день). Каждое зовёт к конкретному: серия, эпизод дня, подарок, прогресс главы (купленной —
+ * в первую очередь), следующий эпизод с его завязкой.
  *
  * AlarmManager с неточным `setAndAllowWhileIdle`: точное время не нужно, а точные будильники
  * требуют отдельного разрешения. Текст считаем при планировании — в момент срабатывания
- * процесс может быть холодным, и каталога переводов в памяти нет.
+ * процесс может быть холодным, и каталога переводов в памяти нет. По той же причине план
+ * сохраняется в настройках: система стирает будильники при перезагрузке телефона и обновлении
+ * приложения, и `BootReceiver` взводит их заново из сохранённого, не загружая контент.
  */
 object Notifications {
     const val CHANNEL = "ht.reminders"
     private const val REQUEST_PERMISSION = 4001
-    private val KINDS = listOf("streak", "daily", "comeback", "week")
+    private const val PREFS = "ht.push"
+    private const val PLAN = "plan"
+    /** Слоты лестницы: день от момента планирования. Код будильника = 10 + индекс. */
+    private val DAYS = listOf(0, 1, 2, 3, 4, 5, 6, 7, 10, 14, 21, 30)
+    /** Слоты версий до 4.0.2 — снимаем, чтобы не дублировались после обновления. */
+    private val OLD_KINDS = listOf("streak", "daily", "comeback", "week")
 
     /** Канал — на старте приложения (без него Android 8+ уведомление не покажет). */
     fun createChannel(ctx: Context) {
@@ -45,42 +56,108 @@ object Notifications {
         reschedule(activity ?: return)
     }
 
+    private class Item(val slot: Int, val time: Long, val title: String, val body: String)
+
     /**
      * Снять наши и поставить заново. До вопроса о разрешении не планируем ничего — как на iOS,
      * где без разрешения напоминаний нет. Без загруженного контента (холодный старт) — тоже.
      */
     fun reschedule(ctx: Context) {
         if (!Meta.pushAsked || GameContent.levels.isEmpty() && ContentSync.availableChapters().isEmpty()) return
-        val am = ctx.getSystemService(AlarmManager::class.java) ?: return
-        KINDS.forEachIndexed { i, k -> am.cancel(pending(ctx, i, k, null)) }
-
         val progress = Progress(ctx)
         val now = System.currentTimeMillis()
+        val items = mutableListOf<Item>()
         fun at(daysAhead: Int, hour: Int): Long = Calendar.getInstance().apply {
             add(Calendar.DAY_OF_YEAR, daysAhead)
             set(Calendar.HOUR_OF_DAY, hour); set(Calendar.MINUTE, 0)
             set(Calendar.SECOND, 0); set(Calendar.MILLISECOND, 0)
         }.timeInMillis
-        fun schedule(kind: String, time: Long, body: String) {
-            if (time <= now) return
-            val pi = pending(ctx, KINDS.indexOf(kind), kind, body)
-            runCatching { am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, time, pi) }
+        fun add(day: Int, hour: Int, body: String?, title: String = "History Teller") {
+            val time = at(day, hour)
+            if (body.isNullOrEmpty() || time <= now) return
+            items += Item(DAYS.indexOf(day), time, title, body)
         }
         fun title(id: String) = L10n.opt("level.$id.title") ?: GameContent.level(id)?.title
 
+        val chapters = ContentSync.availableChapters()
+        val last = Meta.lastLevel
+        val lastEpoch = last?.let { GameContent.level(it)?.epoch }
+        // Эпизод, к которому звать: последний открытый, а если он пройден — следующий в главе.
+        val target = targetLevel(progress)
+        val targetTitle = target?.let { title(it) }
+        val targetGoal = target?.let { L10n.opt("level.$it.goal") }
+
+        // Глава для «пройдено N из M»: купленная недопройденная важнее (та, где играл, — первой).
+        fun chapterText(epoch: String, owned: Boolean): String? {
+            val ids = chapters.firstOrNull { it.id == epoch }?.levels?.takeIf { it.isNotEmpty() } ?: return null
+            val next = ids.firstOrNull { !progress.isCompleted(it) && !ContentSync.isLevelDisabled(it) } ?: return null
+            return L10n.s(if (owned) "ui.push.owned" else "ui.push.chapter",
+                L10n.s("chapter.$epoch.title"), ids.count { progress.isCompleted(it) }, ids.size, title(next) ?: return null)
+        }
+        val owned = chapters.map { it.id }.filter { it in Billing.unlockedEpochs }.sortedByDescending { it == lastEpoch }
+        val ownedText = owned.firstNotNullOfOrNull { chapterText(it, true) }
+        val chapter = ownedText ?: lastEpoch?.let { chapterText(it, false) }
+
+        val week = targetTitle?.let { L10n.s("ui.push.week", it) }
+        val gift = L10n.s("ui.push.gift")
+        fun daily(day: Int): String? = Daily.pick(progress, Meta.today + day)?.let { (_, id) -> title(id) }
+            ?.let { L10n.s("ui.push.daily", it) }
+        // Завязка следующего эпизода: заголовок — его название, текст — цель уровня.
+        fun teaser(day: Int, hour: Int) {
+            if (targetTitle != null && !targetGoal.isNullOrEmpty()) add(day, hour, targetGoal, targetTitle)
+            else add(day, hour, chapter ?: week)
+        }
+
         // Серия сгорает сегодня в полночь — напоминаем вечером, если сегодня ещё не решал.
         val streak = Meta.currentStreak
-        if (streak >= 1 && !Meta.solvedToday) schedule("streak", at(0, 20), L10n.s("ui.push.streak", streak))
-        // Эпизод дня — завтрашний.
-        Daily.pick(progress, Meta.today + 1)?.let { (_, id) ->
-            title(id)?.let { schedule("daily", at(1, 19), L10n.s("ui.push.daily", it)) }
-        }
-        schedule("comeback", at(3, 18), L10n.s("ui.push.gift"))
-        // Неделя: последний открытый эпизод, а если он пройден — следующий за ним в главе.
-        weekLevel(progress)?.let { id -> title(id)?.let { schedule("week", at(7, 18), L10n.s("ui.push.week", it)) } }
+        if (streak >= 1 && !Meta.solvedToday) add(0, 20, L10n.s("ui.push.streak", streak))
+        add(1, 19, daily(1) ?: week)
+        add(2, 19, chapter ?: week)
+        add(3, 18, gift)
+        add(4, 19, daily(4) ?: week)
+        teaser(5, 19)
+        add(6, 19, if (ownedText != null) ownedText else daily(6) ?: chapter)
+        add(7, 18, week ?: gift)
+        add(10, 19, targetTitle?.let { L10n.s("ui.push.back", it) } ?: chapter)
+        add(14, 18, gift)
+        teaser(21, 19)
+        add(30, 18, targetTitle?.let { L10n.s("ui.push.month", it) } ?: gift)
+
+        save(ctx, items)
+        arm(ctx, items)
     }
 
-    private fun weekLevel(progress: Progress): String? {
+    /** Взвести сохранённый план заново: после перезагрузки телефона или обновления приложения. */
+    fun rearm(ctx: Context) = arm(ctx, load(ctx))
+
+    private fun arm(ctx: Context, items: List<Item>) {
+        val am = ctx.getSystemService(AlarmManager::class.java) ?: return
+        OLD_KINDS.forEachIndexed { i, k ->
+            am.cancel(PendingIntent.getBroadcast(ctx, i, Intent(ctx, ReminderReceiver::class.java).setAction("ht.reminder.$k"),
+                PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE))
+        }
+        DAYS.indices.forEach { am.cancel(pending(ctx, it, null)) }
+        val now = System.currentTimeMillis()
+        items.filter { it.time > now && it.slot in DAYS.indices }.forEach {
+            runCatching { am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, it.time, pending(ctx, it.slot, it)) }
+        }
+    }
+
+    private fun save(ctx: Context, items: List<Item>) {
+        val arr = org.json.JSONArray()
+        items.forEach {
+            arr.put(org.json.JSONObject().put("s", it.slot).put("t", it.time).put("h", it.title).put("b", it.body))
+        }
+        ctx.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putString(PLAN, arr.toString()).apply()
+    }
+
+    private fun load(ctx: Context): List<Item> = runCatching {
+        val arr = org.json.JSONArray(ctx.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getString(PLAN, "[]"))
+        (0 until arr.length()).map { arr.getJSONObject(it) }
+            .map { Item(it.getInt("s"), it.getLong("t"), it.getString("h"), it.getString("b")) }
+    }.getOrDefault(emptyList())
+
+    private fun targetLevel(progress: Progress): String? {
         val last = Meta.lastLevel ?: return GameContent.levels.firstOrNull { !progress.isCompleted(it.id) }?.id
         if (!progress.isCompleted(last)) return last
         val epoch = GameContent.level(last)?.epoch
@@ -90,11 +167,21 @@ object Notifications {
         return ids.getOrNull(i + 1)?.takeUnless { ContentSync.isLevelDisabled(it) } ?: last
     }
 
-    private fun pending(ctx: Context, code: Int, kind: String, body: String?): PendingIntent {
-        val intent = Intent(ctx, ReminderReceiver::class.java).setAction("ht.reminder.$kind")
-        if (body != null) intent.putExtra("body", body).putExtra("id", code)
+    private fun pending(ctx: Context, slot: Int, item: Item?): PendingIntent {
+        val code = 10 + slot
+        val intent = Intent(ctx, ReminderReceiver::class.java).setAction("ht.reminder.slot")
+        if (item != null) intent.putExtra("body", item.body).putExtra("title", item.title).putExtra("id", code)
         return PendingIntent.getBroadcast(ctx, code, intent,
             PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
+    }
+}
+
+/** Телефон перезагрузился или приложение обновилось — система стёрла будильники, взводим заново. */
+class BootReceiver : BroadcastReceiver() {
+    override fun onReceive(ctx: Context, intent: Intent) {
+        if (intent.action == Intent.ACTION_BOOT_COMPLETED || intent.action == Intent.ACTION_MY_PACKAGE_REPLACED) {
+            runCatching { Notifications.rearm(ctx) }
+        }
     }
 }
 
@@ -110,7 +197,7 @@ class ReminderReceiver : BroadcastReceiver() {
             PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
         val n = Notification.Builder(ctx, Notifications.CHANNEL)
             .setSmallIcon(R.drawable.ic_notification)
-            .setContentTitle("History Teller")
+            .setContentTitle(intent.getStringExtra("title") ?: "History Teller")
             .setContentText(body)
             .setStyle(Notification.BigTextStyle().bigText(body))
             .setContentIntent(open)

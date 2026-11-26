@@ -24,7 +24,8 @@ public struct SettingsView: View {
 
     private let langNames: [String: String] = [
         "ru": "Русский", "en": "English", "es": "Español", "de": "Deutsch",
-        "fr": "Français", "it": "Italiano", "pt": "Português", "pl": "Polski", "nl": "Nederlands"
+        "fr": "Français", "it": "Italiano", "pt": "Português", "pl": "Polski", "nl": "Nederlands",
+        "vi": "Tiếng Việt"
     ]
 
     public var body: some View {
