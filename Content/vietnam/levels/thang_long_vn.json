@@ -1,0 +1,76 @@
+{
+ "id": "thang_long_vn",
+ "order": 410,
+ "epoch": "vietnam",
+ "act": "Акт IV · Династия Ли",
+ "music": "vietnam_ceremony",
+ "cover": "rising_dragon_vn",
+ "panels": 3,
+ "scenes": [
+  "co_phap_homecoming_vn",
+  "capital_edict_vn",
+  "rising_dragon_vn",
+  "hoa_lu_walls_vn",
+  "village_capital_vn"
+ ],
+ "characters": [
+  "ly_cong_uan_vn",
+  "van_hanh_vn",
+  "dao_cam_moc_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "ly_cong_uan_vn",
+     "is": "thang_long_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "ly_cong_uan_vn",
+      "is": "stayed_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "ly_cong_uan_vn",
+      "is": "village_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "co_phap_homecoming_vn",
+   "characters": [
+    "ly_cong_uan_vn",
+    "van_hanh_vn"
+   ]
+  },
+  {
+   "scene": "capital_edict_vn",
+   "characters": [
+    "ly_cong_uan_vn",
+    "dao_cam_moc_vn"
+   ]
+  },
+  {
+   "scene": "rising_dragon_vn",
+   "characters": [
+    "ly_cong_uan_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

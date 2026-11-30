@@ -1,0 +1,79 @@
+{
+ "id": "doumer_bridge_vn",
+ "order": 1210,
+ "epoch": "vietnam",
+ "act": "Акт XII · Новый век",
+ "music": "vietnam_ceremony",
+ "cover": "red_river_bridge_vn",
+ "panels": 3,
+ "scenes": [
+  "court_treasury_vn",
+  "three_monopolies_vn",
+  "red_river_bridge_vn",
+  "paris_subsidy_vn",
+  "emperor_refuses_vn"
+ ],
+ "characters": [
+  "doumer_vn",
+  "thanh_thai_vn",
+  "bridge_engineer_vn",
+  "coolie_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "doumer_vn",
+     "is": "bridge_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "doumer_vn",
+      "is": "subsidy_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "thanh_thai_vn",
+      "is": "resisted_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "court_treasury_vn",
+   "characters": [
+    "doumer_vn",
+    "thanh_thai_vn"
+   ]
+  },
+  {
+   "scene": "three_monopolies_vn",
+   "characters": [
+    "doumer_vn",
+    "coolie_vn"
+   ]
+  },
+  {
+   "scene": "red_river_bridge_vn",
+   "characters": [
+    "doumer_vn",
+    "bridge_engineer_vn",
+    "coolie_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

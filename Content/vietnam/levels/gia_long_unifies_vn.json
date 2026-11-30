@@ -1,0 +1,79 @@
+{
+ "id": "gia_long_unifies_vn",
+ "order": 980,
+ "epoch": "vietnam",
+ "act": "Акт IX · Тэйшоны",
+ "music": "vietnam_battle",
+ "cover": "phu_xuan_1801_vn",
+ "panels": 3,
+ "scenes": [
+  "thi_nai_fire_vn",
+  "phu_xuan_1801_vn",
+  "tran_ninh_wall_vn",
+  "relieve_quy_nhon_vn",
+  "recall_dieu_vn"
+ ],
+ "characters": [
+  "nguyen_anh_vn",
+  "bui_thi_xuan_vn",
+  "tran_quang_dieu_vn",
+  "canh_thinh_vn",
+  "le_van_duyet_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "nguyen_anh_vn",
+     "is": "united_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "nguyen_anh_vn",
+      "is": "stuck_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "canh_thinh_vn",
+      "is": "guarded_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "thi_nai_fire_vn",
+   "characters": [
+    "le_van_duyet_vn",
+    "nguyen_anh_vn"
+   ]
+  },
+  {
+   "scene": "phu_xuan_1801_vn",
+   "characters": [
+    "nguyen_anh_vn",
+    "canh_thinh_vn"
+   ]
+  },
+  {
+   "scene": "tran_ninh_wall_vn",
+   "characters": [
+    "bui_thi_xuan_vn",
+    "nguyen_anh_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

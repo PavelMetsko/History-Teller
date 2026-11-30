@@ -1,0 +1,77 @@
+{
+ "id": "lung_nhai_vn",
+ "order": 630,
+ "epoch": "vietnam",
+ "act": "Акт VI · Мин и Лам Сон",
+ "music": "vietnam_battle",
+ "cover": "robe_swap_vn",
+ "panels": 3,
+ "scenes": [
+  "lung_nhai_oath_vn",
+  "chi_linh_trap_vn",
+  "robe_swap_vn",
+  "lone_breakout_vn",
+  "ming_office_vn"
+ ],
+ "characters": [
+  "le_loi_vn",
+  "le_lai_vn",
+  "ma_ky_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "le_loi_vn",
+     "is": "escaped_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "le_loi_vn",
+      "is": "caught_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "le_loi_vn",
+      "is": "served_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "lung_nhai_oath_vn",
+   "characters": [
+    "le_loi_vn",
+    "le_lai_vn"
+   ]
+  },
+  {
+   "scene": "chi_linh_trap_vn",
+   "characters": [
+    "ma_ky_vn",
+    "le_loi_vn"
+   ]
+  },
+  {
+   "scene": "robe_swap_vn",
+   "characters": [
+    "le_lai_vn",
+    "le_loi_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

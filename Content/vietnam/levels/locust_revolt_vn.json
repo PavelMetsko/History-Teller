@@ -1,0 +1,76 @@
+{
+ "id": "locust_revolt_vn",
+ "order": 1060,
+ "epoch": "vietnam",
+ "act": "Акт X · Империя Нгуен",
+ "music": "vietnam_tension",
+ "cover": "locust_year_vn",
+ "panels": 3,
+ "scenes": [
+  "quoc_oai_post_vn",
+  "locust_year_vn",
+  "my_luong_rising_vn",
+  "famine_petition_vn",
+  "rise_without_banner_vn"
+ ],
+ "characters": [
+  "cao_ba_quat_vn",
+  "tu_duc_vn",
+  "le_duy_cu_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "cao_ba_quat_vn",
+     "is": "rebel_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "cao_ba_quat_vn",
+      "is": "petition_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "cao_ba_quat_vn",
+      "is": "solo_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "quoc_oai_post_vn",
+   "characters": [
+    "tu_duc_vn",
+    "cao_ba_quat_vn"
+   ]
+  },
+  {
+   "scene": "locust_year_vn",
+   "characters": [
+    "cao_ba_quat_vn"
+   ]
+  },
+  {
+   "scene": "my_luong_rising_vn",
+   "characters": [
+    "le_duy_cu_vn",
+    "cao_ba_quat_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

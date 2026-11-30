@@ -1,0 +1,62 @@
+{
+  "id": "tran_luu_vn",
+  "name": "Trần Lựu",
+  "skin": "#f0c39a",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "young"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#1e1a1a",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "topknot",
+      "col": "#1e1a1a"
+    },
+    "beard": {
+      "type": "goatee",
+      "col": "#1e1a1a"
+    },
+    "hat": {
+      "type": "non_la",
+      "col": "#e6cf94",
+      "strap": "#2f6a4a"
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "spear",
+      "hand": "hand_r"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "ao_nau",
+      "col": "#6a5a3a",
+      "belt": "#2f6a4a"
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#6a5a3a",
+      "cuff": ""
+    },
+    "legs": {
+      "type": "trousers",
+      "col": "#3a2e28"
+    },
+    "boots": {
+      "type": "barefoot"
+    }
+  }
+}

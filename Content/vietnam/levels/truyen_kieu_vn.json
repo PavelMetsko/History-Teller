@@ -1,0 +1,69 @@
+{
+ "id": "truyen_kieu_vn",
+ "order": 1020,
+ "epoch": "vietnam",
+ "act": "Акт X · Империя Нгуен",
+ "music": "vietnam_romance",
+ "cover": "kieu_nom_vn",
+ "panels": 3,
+ "scenes": [
+  "du_summoned_vn",
+  "kieu_nom_vn",
+  "thich_woodblocks_vn",
+  "han_verse_only_vn",
+  "second_embassy_1820_vn"
+ ],
+ "characters": [
+  "nguyen_du_vn",
+  "nguyen_anh_vn",
+  "pham_quy_thich_vn",
+  "minh_mang_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "nguyen_du_vn",
+     "is": "famous_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "nguyen_du_vn",
+      "is": "han_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "du_summoned_vn",
+   "characters": [
+    "nguyen_anh_vn",
+    "nguyen_du_vn"
+   ]
+  },
+  {
+   "scene": "kieu_nom_vn",
+   "characters": [
+    "nguyen_du_vn"
+   ]
+  },
+  {
+   "scene": "thich_woodblocks_vn",
+   "characters": [
+    "pham_quy_thich_vn",
+    "nguyen_du_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

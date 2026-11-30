@@ -1,0 +1,63 @@
+{
+  "id": "nguyen_thiep_vn",
+  "name": "Учитель Nguyễn Thiếp",
+  "skin": "#f0c39a",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "old"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#ece8e2",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "none"
+    },
+    "beard": {
+      "type": "long",
+      "col": "#ece8e2"
+    },
+    "hat": {
+      "type": "khan",
+      "col": "#3a2a20",
+      "knot": false
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "staff",
+      "hand": "hand_r"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "ao_dai",
+      "col": "#6b5a4a",
+      "trim": "#1e1e22",
+      "long": true
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#6b5a4a",
+      "cuff": ""
+    },
+    "legs": {
+      "type": "trousers",
+      "col": "#ece8e2"
+    },
+    "boots": {
+      "type": "sandals",
+      "strap": "#8a5a2a"
+    }
+  }
+}

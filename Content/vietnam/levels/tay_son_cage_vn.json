@@ -1,0 +1,80 @@
+{
+ "id": "tay_son_cage_vn",
+ "order": 910,
+ "epoch": "vietnam",
+ "act": "Акт IX · Тэйшоны",
+ "music": "vietnam_tension",
+ "cover": "quy_nhon_cage_vn",
+ "panels": 3,
+ "scenes": [
+  "hien_prophecy_vn",
+  "tay_son_banner_vn",
+  "quy_nhon_cage_vn",
+  "quy_nhon_storm_vn",
+  "van_don_clerk_vn"
+ ],
+ "characters": [
+  "nguyen_nhac_vn",
+  "nguyen_hue_vn",
+  "nguyen_lu_vn",
+  "truong_van_hien_vn",
+  "nguyen_khac_tuyen_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "nguyen_nhac_vn",
+     "is": "city_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "nguyen_nhac_vn",
+      "is": "repulsed_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "nguyen_nhac_vn",
+      "is": "clerk_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "hien_prophecy_vn",
+   "characters": [
+    "truong_van_hien_vn",
+    "nguyen_nhac_vn"
+   ]
+  },
+  {
+   "scene": "tay_son_banner_vn",
+   "characters": [
+    "nguyen_nhac_vn",
+    "nguyen_hue_vn",
+    "nguyen_lu_vn"
+   ]
+  },
+  {
+   "scene": "quy_nhon_cage_vn",
+   "characters": [
+    "nguyen_nhac_vn",
+    "nguyen_khac_tuyen_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

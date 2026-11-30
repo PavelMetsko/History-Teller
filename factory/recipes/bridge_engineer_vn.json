@@ -1,0 +1,66 @@
+{
+  "id": "bridge_engineer_vn",
+  "name": "Инженер-мостостроитель",
+  "skin": "#f7c9aa",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "young"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#c9a45a",
+      "iris": "#3a6a9a",
+      "bushy": false
+    },
+    "hair": {
+      "type": "short",
+      "col": "#c9a45a"
+    },
+    "beard": {
+      "type": "handlebar",
+      "col": "#c9a45a"
+    },
+    "hat": {
+      "type": "pith",
+      "col": "#f1ece2"
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "scroll",
+      "hand": "hand_r"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "round",
+      "col": "#3a2a20"
+    },
+    "outfit": {
+      "type": "suit",
+      "col": "#b9a878",
+      "shirt": "#f4f1ea",
+      "tie": "#5a3a22",
+      "long": true
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#b9a878",
+      "cuff": ""
+    },
+    "legs": {
+      "type": "trousers",
+      "col": "#b9a878"
+    },
+    "boots": {
+      "type": "boots",
+      "col": "#1e1e22",
+      "top": ""
+    }
+  }
+}

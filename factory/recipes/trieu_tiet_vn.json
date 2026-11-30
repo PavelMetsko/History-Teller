@@ -1,0 +1,63 @@
+{
+  "id": "trieu_tiet_vn",
+  "name": "Triệu Tiết",
+  "skin": "#f6d3b4",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "young"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#1e1a1a",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "none"
+    },
+    "beard": {
+      "type": "wispy",
+      "col": "#1e1a1a"
+    },
+    "hat": {
+      "type": "nasal",
+      "col": "#a9b0b8",
+      "trim": "#8a6a2a"
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "spear",
+      "hand": "hand_r"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "armor_vn",
+      "steel": "#8a8f96",
+      "cloth": "#2f6a4a",
+      "trim": "#d4a63c"
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#2f6a4a",
+      "cuff": "#d4a63c"
+    },
+    "legs": {
+      "type": "none"
+    },
+    "boots": {
+      "type": "boots",
+      "col": "#1e1e22",
+      "top": ""
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+ "id": "mongols_1258_vn",
+ "order": 518,
+ "epoch": "vietnam",
+ "act": "Акт V · Династия Чан",
+ "music": "vietnam_battle",
+ "cover": "elephants_shot_vn",
+ "panels": 3,
+ "scenes": [
+  "elephants_shot_vn",
+  "head_not_fallen_vn",
+  "dong_bo_dau_vn",
+  "flee_to_song_vn",
+  "meet_with_gifts_vn"
+ ],
+ "characters": [
+  "tran_canh_vn",
+  "tran_thu_do_vn",
+  "le_phu_tran_vn",
+  "ngot_luong_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "tran_canh_vn",
+     "is": "won_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "tran_canh_vn",
+      "is": "exile_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "tran_canh_vn",
+      "is": "vassal_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "elephants_shot_vn",
+   "characters": [
+    "ngot_luong_vn",
+    "tran_canh_vn",
+    "le_phu_tran_vn"
+   ]
+  },
+  {
+   "scene": "head_not_fallen_vn",
+   "characters": [
+    "tran_canh_vn",
+    "tran_thu_do_vn"
+   ]
+  },
+  {
+   "scene": "dong_bo_dau_vn",
+   "characters": [
+    "tran_canh_vn",
+    "ngot_luong_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

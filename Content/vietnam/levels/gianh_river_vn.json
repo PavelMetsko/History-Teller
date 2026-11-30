@@ -1,0 +1,78 @@
+{
+ "id": "gianh_river_vn",
+ "order": 850,
+ "epoch": "vietnam",
+ "act": "Акт VIII · Чинь и Нгуен",
+ "music": "vietnam_battle",
+ "cover": "tran_ninh_night_vn",
+ "panels": 3,
+ "scenes": [
+  "hiep_command_vn",
+  "tran_ninh_night_vn",
+  "gianh_withdraw_vn",
+  "abandon_tran_ninh_vn",
+  "cross_gianh_vn"
+ ],
+ "characters": [
+  "trinh_tac_vn",
+  "nguyen_phuc_tan_vn",
+  "nguyen_phuc_hiep_vn",
+  "nguyen_huu_dat_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "trinh_tac_vn",
+     "is": "withdrew_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "nguyen_phuc_tan_vn",
+      "is": "overreach_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "nguyen_huu_dat_vn",
+      "is": "gave_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "hiep_command_vn",
+   "characters": [
+    "nguyen_phuc_tan_vn",
+    "nguyen_phuc_hiep_vn"
+   ]
+  },
+  {
+   "scene": "tran_ninh_night_vn",
+   "characters": [
+    "nguyen_phuc_hiep_vn",
+    "nguyen_huu_dat_vn"
+   ]
+  },
+  {
+   "scene": "gianh_withdraw_vn",
+   "characters": [
+    "nguyen_huu_dat_vn",
+    "trinh_tac_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "trinh_tac_vn",
+  "name": "Trịnh Tạc",
+  "skin": "#f0c39a",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "old"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#b8b4b0",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "none"
+    },
+    "beard": {
+      "type": "long",
+      "col": "#b8b4b0"
+    },
+    "hat": {
+      "type": "dau_mau",
+      "col": "#d8ad3c",
+      "trim": "#d4a63c",
+      "plume": "#1e1e22"
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "sword",
+      "hand": "hand_r"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "armor_vn",
+      "steel": "#3a3d42",
+      "cloth": "#1e1e22",
+      "trim": "#d4a63c"
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#1e1e22",
+      "cuff": "#d4a63c"
+    },
+    "legs": {
+      "type": "none"
+    },
+    "boots": {
+      "type": "boots",
+      "col": "#1e1e22",
+      "top": ""
+    }
+  }
+}

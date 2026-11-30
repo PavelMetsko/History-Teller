@@ -18,8 +18,8 @@ import java.util.Calendar
  * Локальные напоминания (`docs/f2p-patch-4.0.md` §3). Перепланируются при уходе в фон и после
  * каждого решения: снимаем все наши и ставим заново.
  *
- * Лестница возврата (как на iOS): первую неделю — по одному в день, дальше реже (10, 14, 21,
- * 30-й день). Каждое зовёт к конкретному: серия, эпизод дня, подарок, прогресс главы (купленной —
+ * Лестница возврата (как на iOS, с 4.0.3): первые три дня — два в день, до 14-го дня — каждый
+ * день, дальше раз в три дня до 59-го. Каждое зовёт к конкретному: серия, эпизод дня, подарок, прогресс главы (купленной —
  * в первую очередь), следующий эпизод с его завязкой.
  *
  * AlarmManager с неточным `setAndAllowWhileIdle`: точное время не нужно, а точные будильники
@@ -33,8 +33,10 @@ object Notifications {
     private const val REQUEST_PERMISSION = 4001
     private const val PREFS = "ht.push"
     private const val PLAN = "plan"
-    /** Слоты лестницы: день от момента планирования. Код будильника = 10 + индекс. */
-    private val DAYS = listOf(0, 1, 2, 3, 4, 5, 6, 7, 10, 14, 21, 30)
+    /** Слоты лестницы: день от момента планирования * 100 + час. Код будильника = 10 + индекс. */
+    private val SLOTS = listOf(20, 113, 119, 213, 219, 313, 319) +
+        listOf(419, 519, 619, 718, 819, 919, 1019, 1118, 1219, 1319, 1418) +
+        listOf(1719, 2019, 2319, 2618, 2919, 3219, 3519, 3819, 4118, 4419, 4719, 5019, 5318, 5619, 5919)
     /** Слоты версий до 4.0.2 — снимаем, чтобы не дублировались после обновления. */
     private val OLD_KINDS = listOf("streak", "daily", "comeback", "week")
 
@@ -75,7 +77,7 @@ object Notifications {
         fun add(day: Int, hour: Int, body: String?, title: String = "History Teller") {
             val time = at(day, hour)
             if (body.isNullOrEmpty() || time <= now) return
-            items += Item(DAYS.indexOf(day), time, title, body)
+            items += Item(SLOTS.indexOf(day * 100 + hour), time, title, body)
         }
         fun title(id: String) = L10n.opt("level.$id.title") ?: GameContent.level(id)?.title
 
@@ -111,17 +113,43 @@ object Notifications {
         // Серия сгорает сегодня в полночь — напоминаем вечером, если сегодня ещё не решал.
         val streak = Meta.currentStreak
         if (streak >= 1 && !Meta.solvedToday) add(0, 20, L10n.s("ui.push.streak", streak))
+        /** Текст с названием эпизода, к которому зовём; нет эпизода — прогресс главы или подарок. */
+        fun named(key: String): String = targetTitle?.let { L10n.s(key, it) } ?: chapter ?: gift
+        // Первые три дня — дважды в день: днём и вечером.
+        add(1, 13, named("ui.push.noon"))
         add(1, 19, daily(1) ?: week)
+        teaser(2, 13)
         add(2, 19, chapter ?: week)
-        add(3, 18, gift)
+        add(3, 13, gift)
+        add(3, 19, named("ui.push.cliff"))
+        // До конца второй недели — каждый день.
         add(4, 19, daily(4) ?: week)
         teaser(5, 19)
-        add(6, 19, if (ownedText != null) ownedText else daily(6) ?: chapter)
-        add(7, 18, week ?: gift)
-        add(10, 19, targetTitle?.let { L10n.s("ui.push.back", it) } ?: chapter)
+        add(6, 19, chapter ?: week)
+        add(7, 18, gift)
+        add(8, 19, named("ui.push.back"))
+        add(9, 19, daily(9) ?: week)
+        add(10, 19, named("ui.push.cliff"))
+        add(11, 18, chapter ?: week)
+        add(12, 19, named("ui.push.noon"))
+        teaser(13, 19)
         add(14, 18, gift)
-        teaser(21, 19)
-        add(30, 18, targetTitle?.let { L10n.s("ui.push.month", it) } ?: gift)
+        // Дальше — раз в три дня до конца второго месяца.
+        add(17, 19, named("ui.push.miss"))
+        teaser(20, 19)
+        add(23, 19, chapter ?: week)
+        add(26, 18, gift)
+        add(29, 19, named("ui.push.month"))
+        add(32, 19, named("ui.push.cliff"))
+        add(35, 19, named("ui.push.back"))
+        teaser(38, 19)
+        add(41, 18, gift)
+        add(44, 19, named("ui.push.miss"))
+        add(47, 19, chapter ?: week)
+        add(50, 19, named("ui.push.cliff"))
+        add(53, 18, gift)
+        teaser(56, 19)
+        add(59, 19, named("ui.push.month"))
 
         save(ctx, items)
         arm(ctx, items)
@@ -136,9 +164,9 @@ object Notifications {
             am.cancel(PendingIntent.getBroadcast(ctx, i, Intent(ctx, ReminderReceiver::class.java).setAction("ht.reminder.$k"),
                 PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE))
         }
-        DAYS.indices.forEach { am.cancel(pending(ctx, it, null)) }
+        SLOTS.indices.forEach { am.cancel(pending(ctx, it, null)) }
         val now = System.currentTimeMillis()
-        items.filter { it.time > now && it.slot in DAYS.indices }.forEach {
+        items.filter { it.time > now && it.slot in SLOTS.indices }.forEach {
             runCatching { am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, it.time, pending(ctx, it.slot, it)) }
         }
     }

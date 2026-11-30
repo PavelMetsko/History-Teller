@@ -1,0 +1,78 @@
+{
+ "id": "van_ba_vn",
+ "order": 1250,
+ "epoch": "vietnam",
+ "act": "Акт XII · Новый век",
+ "music": "vietnam_ceremony",
+ "cover": "latouche_sails_vn",
+ "panels": 3,
+ "scenes": [
+  "saigon_quay_vn",
+  "galley_hire_vn",
+  "latouche_sails_vn",
+  "duc_thanh_school_vn",
+  "eastern_road_vn"
+ ],
+ "characters": [
+  "nguyen_tat_thanh_vn",
+  "saigon_friend_vn",
+  "ship_recruiter_vn",
+  "ship_captain_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "nguyen_tat_thanh_vn",
+     "is": "sailed_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "nguyen_tat_thanh_vn",
+      "is": "teacher_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "nguyen_tat_thanh_vn",
+      "is": "east_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "saigon_quay_vn",
+   "characters": [
+    "nguyen_tat_thanh_vn",
+    "saigon_friend_vn"
+   ]
+  },
+  {
+   "scene": "galley_hire_vn",
+   "characters": [
+    "ship_recruiter_vn",
+    "nguyen_tat_thanh_vn"
+   ]
+  },
+  {
+   "scene": "latouche_sails_vn",
+   "characters": [
+    "ship_captain_vn",
+    "nguyen_tat_thanh_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

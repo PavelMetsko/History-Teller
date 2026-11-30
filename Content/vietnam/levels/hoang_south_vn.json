@@ -1,0 +1,78 @@
+{
+ "id": "hoang_south_vn",
+ "order": 780,
+ "epoch": "vietnam",
+ "act": "Акт VII · Поздние Ле и раскол",
+ "music": "vietnam_tension",
+ "cover": "ask_thuan_hoa_vn",
+ "panels": 3,
+ "scenes": [
+  "bach_van_advice_vn",
+  "ask_thuan_hoa_vn",
+  "hoang_deathbed_vn",
+  "court_rivalry_vn",
+  "stay_at_court_vn"
+ ],
+ "characters": [
+  "nguyen_hoang_vn",
+  "nguyen_binh_khiem_vn",
+  "trinh_kiem_vn",
+  "nguyen_phuc_nguyen_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "nguyen_phuc_nguyen_vn",
+     "is": "heir_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "nguyen_hoang_vn",
+      "is": "rival_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "nguyen_hoang_vn",
+      "is": "court_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "bach_van_advice_vn",
+   "characters": [
+    "nguyen_hoang_vn",
+    "nguyen_binh_khiem_vn"
+   ]
+  },
+  {
+   "scene": "ask_thuan_hoa_vn",
+   "characters": [
+    "nguyen_hoang_vn",
+    "trinh_kiem_vn"
+   ]
+  },
+  {
+   "scene": "hoang_deathbed_vn",
+   "characters": [
+    "nguyen_hoang_vn",
+    "nguyen_phuc_nguyen_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

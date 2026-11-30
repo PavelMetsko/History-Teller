@@ -1,0 +1,85 @@
+{
+ "id": "champa_1069_vn",
+ "order": 430,
+ "epoch": "vietnam",
+ "act": "Акт IV · Династия Ли",
+ "music": "vietnam_tension",
+ "cover": "y_lan_regent_vn",
+ "panels": 3,
+ "scenes": [
+  "y_lan_regent_vn",
+  "che_cu_taken_vn",
+  "three_districts_vn",
+  "y_lan_to_camp_vn",
+  "captive_for_life_vn"
+ ],
+ "characters": [
+  "ly_thanh_tong_vn",
+  "y_lan_vn",
+  "che_cu_vn",
+  "ly_thuong_kiet_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "che_cu_vn",
+     "is": "freed_vn"
+    }
+   },
+   {
+    "flag": {
+     "char": "y_lan_vn",
+     "is": "regent_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "y_lan_vn",
+      "is": "camp_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "che_cu_vn",
+      "is": "kept_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "y_lan_regent_vn",
+   "characters": [
+    "ly_thanh_tong_vn",
+    "y_lan_vn"
+   ]
+  },
+  {
+   "scene": "che_cu_taken_vn",
+   "characters": [
+    "ly_thanh_tong_vn",
+    "ly_thuong_kiet_vn",
+    "che_cu_vn"
+   ]
+  },
+  {
+   "scene": "three_districts_vn",
+   "characters": [
+    "che_cu_vn",
+    "ly_thanh_tong_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

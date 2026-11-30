@@ -1,0 +1,70 @@
+{
+ "id": "ho_fall_vn",
+ "order": 610,
+ "epoch": "vietnam",
+ "act": "Акт VI · Мин и Лам Сон",
+ "music": "vietnam_battle",
+ "cover": "da_bang_falls_vn",
+ "panels": 3,
+ "scenes": [
+  "ming_border_1406_vn",
+  "da_bang_falls_vn",
+  "cao_vong_capture_vn",
+  "ho_win_hearts_vn",
+  "ho_field_battle_vn"
+ ],
+ "characters": [
+  "ho_quy_ly_old_vn",
+  "ho_nguyen_trung_vn",
+  "truong_phu_vn",
+  "moc_thanh_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "ho_quy_ly_old_vn",
+     "is": "captured_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "ho_quy_ly_old_vn",
+      "is": "backed_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "ming_border_1406_vn",
+   "characters": [
+    "truong_phu_vn",
+    "moc_thanh_vn"
+   ]
+  },
+  {
+   "scene": "da_bang_falls_vn",
+   "characters": [
+    "truong_phu_vn",
+    "ho_nguyen_trung_vn"
+   ]
+  },
+  {
+   "scene": "cao_vong_capture_vn",
+   "characters": [
+    "truong_phu_vn",
+    "ho_quy_ly_old_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

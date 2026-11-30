@@ -1,0 +1,70 @@
+{
+ "id": "regent_loan_vn",
+ "order": 880,
+ "epoch": "vietnam",
+ "act": "Акт VIII · Чинь и Нгуен",
+ "music": "vietnam_tension",
+ "cover": "forged_will_vn",
+ "panels": 3,
+ "scenes": [
+  "khoat_names_heir_vn",
+  "forged_will_vn",
+  "boy_on_throne_vn",
+  "will_read_aloud_vn",
+  "loan_own_throne_vn"
+ ],
+ "characters": [
+  "truong_phuc_loan_vn",
+  "nguyen_phuc_khoat_vn",
+  "nguyen_phuc_luan_vn",
+  "phuc_thuan_boy_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "phuc_thuan_boy_vn",
+     "is": "puppet_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "truong_phuc_loan_vn",
+      "is": "usurper_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "khoat_names_heir_vn",
+   "characters": [
+    "nguyen_phuc_khoat_vn",
+    "nguyen_phuc_luan_vn"
+   ]
+  },
+  {
+   "scene": "forged_will_vn",
+   "characters": [
+    "truong_phuc_loan_vn",
+    "nguyen_phuc_khoat_vn"
+   ]
+  },
+  {
+   "scene": "boy_on_throne_vn",
+   "characters": [
+    "truong_phuc_loan_vn",
+    "phuc_thuan_boy_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

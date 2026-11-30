@@ -1,0 +1,79 @@
+{
+ "id": "ho_quy_ly_reforms_vn",
+ "order": 590,
+ "epoch": "vietnam",
+ "act": "Акт V · Династия Чан",
+ "music": "vietnam_tension",
+ "cover": "stone_capital_vn",
+ "panels": 3,
+ "scenes": [
+  "paper_money_vn",
+  "stone_capital_vn",
+  "grandfather_throne_vn",
+  "don_son_oath_vn",
+  "regent_forever_vn"
+ ],
+ "characters": [
+  "ho_quy_ly_vn",
+  "tran_thuan_tong_vn",
+  "tran_thieu_de_vn",
+  "tran_khat_chan_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "ho_quy_ly_vn",
+     "is": "emperor_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "ho_quy_ly_vn",
+      "is": "dead"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "ho_quy_ly_vn",
+      "is": "regent_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "paper_money_vn",
+   "characters": [
+    "ho_quy_ly_vn",
+    "tran_thuan_tong_vn"
+   ]
+  },
+  {
+   "scene": "stone_capital_vn",
+   "characters": [
+    "ho_quy_ly_vn",
+    "tran_thuan_tong_vn",
+    "tran_thieu_de_vn"
+   ]
+  },
+  {
+   "scene": "grandfather_throne_vn",
+   "characters": [
+    "ho_quy_ly_vn",
+    "tran_thieu_de_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

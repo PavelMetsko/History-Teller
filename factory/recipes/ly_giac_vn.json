@@ -1,0 +1,64 @@
+{
+  "id": "ly_giac_vn",
+  "name": "Lý Giác",
+  "skin": "#f6d3b4",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "young"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#1e1a1a",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "none"
+    },
+    "beard": {
+      "type": "goatee",
+      "col": "#1e1a1a"
+    },
+    "hat": {
+      "type": "canh_chuon",
+      "col": "#1e1e22",
+      "trim": "#d4a63c"
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "scroll",
+      "hand": "hand_l"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "bao",
+      "col": "#2f4a7a",
+      "gold": "#d4a63c",
+      "badge": "square",
+      "belt": "#1e1e22"
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#2f4a7a",
+      "cuff": ""
+    },
+    "legs": {
+      "type": "none"
+    },
+    "boots": {
+      "type": "boots",
+      "col": "#1e1e22",
+      "top": ""
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "luu_hoang_thao_vn",
+  "name": "Lưu Hoằng Tháo",
+  "skin": "#f6d3b4",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "young"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#1e1a1a",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "none"
+    },
+    "beard": {
+      "type": "none"
+    },
+    "hat": {
+      "type": "dau_mau",
+      "col": "#d8ad3c",
+      "trim": "#a8312f",
+      "plume": "#e2b93b"
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "sword",
+      "hand": "hand_r"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "armor_vn",
+      "steel": "#8a8f96",
+      "cloth": "#e2b93b",
+      "trim": "#d4a63c"
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#e2b93b",
+      "cuff": "#d4a63c"
+    },
+    "legs": {
+      "type": "none"
+    },
+    "boots": {
+      "type": "boots",
+      "col": "#1e1e22",
+      "top": ""
+    }
+  }
+}

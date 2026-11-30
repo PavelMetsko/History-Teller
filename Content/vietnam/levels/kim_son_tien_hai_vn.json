@@ -1,0 +1,78 @@
+{
+ "id": "kim_son_tien_hai_vn",
+ "order": 1030,
+ "epoch": "vietnam",
+ "act": "Акт X · Империя Нгуен",
+ "music": "vietnam_ceremony",
+ "cover": "settle_coast_vn",
+ "panels": 3,
+ "scenes": [
+  "wasteland_memorial_vn",
+  "survey_mudflats_vn",
+  "settle_coast_vn",
+  "punitive_coast_vn",
+  "sow_salt_flat_vn"
+ ],
+ "characters": [
+  "nguyen_cong_tru_vn",
+  "minh_mang_vn",
+  "coast_peasant_vn",
+  "land_surveyor_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "coast_peasant_vn",
+     "is": "settled_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "nguyen_cong_tru_vn",
+      "is": "punitive_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "coast_peasant_vn",
+      "is": "flooded_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "wasteland_memorial_vn",
+   "characters": [
+    "nguyen_cong_tru_vn",
+    "minh_mang_vn"
+   ]
+  },
+  {
+   "scene": "survey_mudflats_vn",
+   "characters": [
+    "nguyen_cong_tru_vn",
+    "land_surveyor_vn"
+   ]
+  },
+  {
+   "scene": "settle_coast_vn",
+   "characters": [
+    "land_surveyor_vn",
+    "coast_peasant_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

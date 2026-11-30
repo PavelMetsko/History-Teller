@@ -1,0 +1,61 @@
+{
+  "id": "thuy_tinh_vn",
+  "name": "Thủy Tinh",
+  "skin": "#f6d3b4",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "young"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#1e1a1a",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "long",
+      "col": "#1e3a4a"
+    },
+    "beard": {
+      "type": "long",
+      "col": "#1e3a4a"
+    },
+    "hat": {
+      "type": "circlet",
+      "gold": "#7fd0e0"
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "none"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "giao_linh",
+      "col": "#2f6a9a",
+      "trim": "#d4a63c",
+      "sash": "#7fd0e0"
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#2f6a9a",
+      "cuff": "#d4a63c"
+    },
+    "legs": {
+      "type": "none"
+    },
+    "boots": {
+      "type": "sandals",
+      "strap": "#8a5a2a"
+    }
+  }
+}

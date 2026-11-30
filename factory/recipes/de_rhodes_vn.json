@@ -1,0 +1,63 @@
+{
+  "id": "de_rhodes_vn",
+  "name": "Александр де Род",
+  "skin": "#f7c9aa",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "old"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#3a2a20",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "receding",
+      "col": "#3a2a20"
+    },
+    "beard": {
+      "type": "long",
+      "col": "#3a2a20"
+    },
+    "hat": {
+      "type": "wide",
+      "col": "#1e1e22",
+      "feather": "#1e1e22"
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "cross",
+      "hand": "hand_r"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "robe",
+      "col": "#1e1e22",
+      "rope": "#3a3a3e"
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#1e1e22",
+      "cuff": ""
+    },
+    "legs": {
+      "type": "none"
+    },
+    "boots": {
+      "type": "boots",
+      "col": "#1e1e22",
+      "top": ""
+    }
+  }
+}

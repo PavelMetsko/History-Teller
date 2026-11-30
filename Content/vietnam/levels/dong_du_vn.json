@@ -1,0 +1,79 @@
+{
+ "id": "dong_du_vn",
+ "order": 1230,
+ "epoch": "vietnam",
+ "act": "Акт XII · Новый век",
+ "music": "vietnam_tension",
+ "cover": "brush_talk_vn",
+ "panels": 3,
+ "scenes": [
+  "secret_passage_vn",
+  "brush_talk_vn",
+  "canton_1912_vn",
+  "wait_rifles_vn",
+  "prince_throne_vn"
+ ],
+ "characters": [
+  "phan_boi_chau_vn",
+  "cuong_de_vn",
+  "liang_qichao_vn",
+  "tang_bat_ho_vn",
+  "nguyen_thuong_hien_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "phan_boi_chau_vn",
+     "is": "republic_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "phan_boi_chau_vn",
+      "is": "arms_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "phan_boi_chau_vn",
+      "is": "monarchist_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "secret_passage_vn",
+   "characters": [
+    "tang_bat_ho_vn",
+    "phan_boi_chau_vn"
+   ]
+  },
+  {
+   "scene": "brush_talk_vn",
+   "characters": [
+    "liang_qichao_vn",
+    "phan_boi_chau_vn"
+   ]
+  },
+  {
+   "scene": "canton_1912_vn",
+   "characters": [
+    "phan_boi_chau_vn",
+    "nguyen_thuong_hien_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

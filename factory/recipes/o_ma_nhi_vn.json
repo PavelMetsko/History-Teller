@@ -1,0 +1,63 @@
+{
+  "id": "o_ma_nhi_vn",
+  "name": "Ô Mã Nhi",
+  "skin": "#b97c52",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "young"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#1e1a1a",
+      "iris": "#3a2418",
+      "bushy": true
+    },
+    "hair": {
+      "type": "none"
+    },
+    "beard": {
+      "type": "full",
+      "col": "#1e1a1a"
+    },
+    "hat": {
+      "type": "turban",
+      "col": "#f4f1ea",
+      "jewel": "#a8312f"
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "saber",
+      "hand": "hand_r"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "armor_vn",
+      "steel": "#6b6f76",
+      "cloth": "#5a2a6b",
+      "trim": "#d4a63c"
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#5a2a6b",
+      "cuff": "#d4a63c"
+    },
+    "legs": {
+      "type": "none"
+    },
+    "boots": {
+      "type": "boots",
+      "col": "#3a2a20",
+      "top": ""
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "ton_that_ba_vn",
+  "name": "Tôn Thất Bá",
+  "skin": "#f0c39a",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "young"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#1e1a1a",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "none"
+    },
+    "beard": {
+      "type": "none"
+    },
+    "hat": {
+      "type": "canh_chuon",
+      "col": "#1e1e22",
+      "trim": "#d4a63c"
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "none"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "bao",
+      "col": "#2f8a8a",
+      "gold": "#d4a63c",
+      "badge": "square",
+      "belt": "#1e1e22"
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#2f8a8a",
+      "cuff": ""
+    },
+    "legs": {
+      "type": "none"
+    },
+    "boots": {
+      "type": "boots",
+      "col": "#1e1e22",
+      "top": ""
+    }
+  }
+}

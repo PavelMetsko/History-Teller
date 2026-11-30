@@ -1,0 +1,78 @@
+{
+ "id": "doctor_stelae_vn",
+ "order": 750,
+ "epoch": "vietnam",
+ "act": "Акт VII · Поздние Ле и раскол",
+ "music": "vietnam_ceremony",
+ "cover": "stone_stelae_vn",
+ "panels": 3,
+ "scenes": [
+  "palace_exam_1463_vn",
+  "chronicle_1479_vn",
+  "stone_stelae_vn",
+  "paper_lists_vn",
+  "degree_for_sale_vn"
+ ],
+ "characters": [
+  "le_thanh_tong_vn",
+  "than_nhan_trung_vn",
+  "ngo_si_lien_vn",
+  "luong_the_vinh_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "le_thanh_tong_vn",
+     "is": "stone_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "le_thanh_tong_vn",
+      "is": "paper_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "luong_the_vinh_vn",
+      "is": "bought"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "palace_exam_1463_vn",
+   "characters": [
+    "luong_the_vinh_vn",
+    "le_thanh_tong_vn"
+   ]
+  },
+  {
+   "scene": "chronicle_1479_vn",
+   "characters": [
+    "ngo_si_lien_vn",
+    "le_thanh_tong_vn"
+   ]
+  },
+  {
+   "scene": "stone_stelae_vn",
+   "characters": [
+    "than_nhan_trung_vn",
+    "le_thanh_tong_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

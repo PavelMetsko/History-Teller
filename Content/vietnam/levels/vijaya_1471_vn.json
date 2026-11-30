@@ -1,0 +1,74 @@
+{
+ "id": "vijaya_1471_vn",
+ "order": 730,
+ "epoch": "vietnam",
+ "act": "Акт VII · Поздние Ле и раскол",
+ "music": "vietnam_battle",
+ "cover": "vijaya_falls_vn",
+ "panels": 3,
+ "scenes": [
+  "hoa_chau_raid_vn",
+  "vijaya_falls_vn",
+  "panduranga_tribute_vn",
+  "ming_arbitration_vn",
+  "march_to_panduranga_vn"
+ ],
+ "characters": [
+  "le_thanh_tong_vn",
+  "tra_toan_vn",
+  "bo_tri_tri_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "tra_toan_vn",
+     "is": "captured_vn"
+    }
+   },
+   {
+    "flag": {
+     "char": "bo_tri_tri_vn",
+     "is": "prince_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "le_thanh_tong_vn",
+      "is": "overreach_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "hoa_chau_raid_vn",
+   "characters": [
+    "tra_toan_vn"
+   ]
+  },
+  {
+   "scene": "vijaya_falls_vn",
+   "characters": [
+    "le_thanh_tong_vn",
+    "tra_toan_vn"
+   ]
+  },
+  {
+   "scene": "panduranga_tribute_vn",
+   "characters": [
+    "bo_tri_tri_vn",
+    "le_thanh_tong_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

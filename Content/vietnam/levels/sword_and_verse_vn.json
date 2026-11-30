@@ -1,0 +1,84 @@
+{
+ "id": "sword_and_verse_vn",
+ "order": 330,
+ "epoch": "vietnam",
+ "act": "Акт III · Первые династии",
+ "music": "vietnam_tension",
+ "cover": "goose_verse_vn",
+ "panels": 3,
+ "scenes": [
+  "feigned_surrender_vn",
+  "song_recognition_vn",
+  "goose_verse_vn",
+  "open_field_song_vn",
+  "march_north_vn"
+ ],
+ "characters": [
+  "le_hoan_vn",
+  "hau_nhan_bao_vn",
+  "phap_thuan_vn",
+  "ly_giac_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "le_hoan_vn",
+     "is": "recognized_vn"
+    }
+   },
+   {
+    "flag": {
+     "char": "ly_giac_vn",
+     "is": "impressed_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "le_hoan_vn",
+      "is": "beaten_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "le_hoan_vn",
+      "is": "marching_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "feigned_surrender_vn",
+   "characters": [
+    "le_hoan_vn",
+    "hau_nhan_bao_vn"
+   ]
+  },
+  {
+   "scene": "song_recognition_vn",
+   "characters": [
+    "ly_giac_vn",
+    "le_hoan_vn"
+   ]
+  },
+  {
+   "scene": "goose_verse_vn",
+   "characters": [
+    "phap_thuan_vn",
+    "ly_giac_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

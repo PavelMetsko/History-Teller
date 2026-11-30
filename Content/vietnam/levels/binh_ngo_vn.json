@@ -1,0 +1,78 @@
+{
+ "id": "binh_ngo_vn",
+ "order": 660,
+ "epoch": "vietnam",
+ "act": "Акт VI · Мин и Лам Сон",
+ "music": "vietnam_ceremony",
+ "cover": "dong_quan_oath_vn",
+ "panels": 3,
+ "scenes": [
+  "trai_letters_vn",
+  "dong_quan_oath_vn",
+  "binh_ngo_proclaim_vn",
+  "slay_surrendered_vn",
+  "tran_cao_regent_vn"
+ ],
+ "characters": [
+  "le_loi_vn",
+  "nguyen_trai_vn",
+  "vuong_thong_vn",
+  "tran_cao_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "le_loi_vn",
+     "is": "king_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "le_loi_vn",
+      "is": "avenged_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "le_loi_vn",
+      "is": "regent_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "trai_letters_vn",
+   "characters": [
+    "nguyen_trai_vn",
+    "vuong_thong_vn"
+   ]
+  },
+  {
+   "scene": "dong_quan_oath_vn",
+   "characters": [
+    "le_loi_vn",
+    "vuong_thong_vn"
+   ]
+  },
+  {
+   "scene": "binh_ngo_proclaim_vn",
+   "characters": [
+    "nguyen_trai_vn",
+    "le_loi_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

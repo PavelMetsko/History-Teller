@@ -1,0 +1,64 @@
+{
+  "id": "tran_cao_van_vn",
+  "name": "Trần Cao Vân",
+  "skin": "#f0c39a",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "old"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#b8b4b0",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "none"
+    },
+    "beard": {
+      "type": "long",
+      "col": "#b8b4b0"
+    },
+    "hat": {
+      "type": "khan",
+      "col": "#1e1e22",
+      "knot": false
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "staff",
+      "hand": "hand_r"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "ao_dai",
+      "col": "#3a3a4a",
+      "trim": "#1e1e22",
+      "long": true
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#3a3a4a",
+      "cuff": ""
+    },
+    "legs": {
+      "type": "trousers",
+      "col": "#f1ece2"
+    },
+    "boots": {
+      "type": "boots",
+      "col": "#1e1e22",
+      "top": ""
+    }
+  }
+}

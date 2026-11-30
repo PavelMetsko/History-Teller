@@ -1,0 +1,64 @@
+{
+  "id": "le_lai_vn",
+  "name": "Lê Lai",
+  "skin": "#f0c39a",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "young"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#1e1a1a",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "topknot",
+      "col": "#1e1a1a"
+    },
+    "beard": {
+      "type": "handlebar",
+      "col": "#1e1a1a"
+    },
+    "hat": {
+      "type": "khan",
+      "col": "#2f4a7a",
+      "knot": false
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "saber",
+      "hand": "hand_r"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "ao_nau",
+      "col": "#2f4a7a",
+      "belt": "#e2b93b"
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#2f4a7a",
+      "cuff": ""
+    },
+    "legs": {
+      "type": "trousers",
+      "col": "#3a2e28"
+    },
+    "boots": {
+      "type": "boots",
+      "col": "#1e1e22",
+      "top": ""
+    }
+  }
+}

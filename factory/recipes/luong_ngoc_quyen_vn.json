@@ -1,0 +1,59 @@
+{
+  "id": "luong_ngoc_quyen_vn",
+  "name": "Lương Ngọc Quyến",
+  "skin": "#f0c39a",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "young"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#1e1a1a",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "short",
+      "col": "#1e1a1a"
+    },
+    "beard": {
+      "type": "none"
+    },
+    "hat": {
+      "type": "none"
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "none"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "round",
+      "col": "#1e1e22"
+    },
+    "outfit": {
+      "type": "ao_nau",
+      "col": "#8a8f96",
+      "belt": "#5a5a5e"
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#8a8f96",
+      "cuff": ""
+    },
+    "legs": {
+      "type": "trousers",
+      "col": "#5a5a5e"
+    },
+    "boots": {
+      "type": "barefoot"
+    }
+  }
+}

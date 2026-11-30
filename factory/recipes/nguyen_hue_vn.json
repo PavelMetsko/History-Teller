@@ -1,0 +1,63 @@
+{
+  "id": "nguyen_hue_vn",
+  "name": "Nguyễn Huệ (Quang Trung)",
+  "skin": "#f0c39a",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "young"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#1e1a1a",
+      "iris": "#3a2418",
+      "bushy": true
+    },
+    "hair": {
+      "type": "short",
+      "col": "#1e1a1a"
+    },
+    "beard": {
+      "type": "none"
+    },
+    "hat": {
+      "type": "khan",
+      "col": "#e2b93b",
+      "knot": true
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "saber",
+      "hand": "hand_r"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "armor_vn",
+      "steel": "#8a8f96",
+      "cloth": "#a8312f",
+      "trim": "#d4a63c"
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#a8312f",
+      "cuff": "#d4a63c"
+    },
+    "legs": {
+      "type": "none"
+    },
+    "boots": {
+      "type": "boots",
+      "col": "#1e1e22",
+      "top": ""
+    }
+  }
+}

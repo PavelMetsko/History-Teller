@@ -1,0 +1,60 @@
+{
+  "id": "araki_sotaro_vn",
+  "name": "Араки Сотаро",
+  "skin": "#f6d3b4",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "young"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#1e1a1a",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "topknot",
+      "col": "#1e1a1a"
+    },
+    "beard": {
+      "type": "none"
+    },
+    "hat": {
+      "type": "none"
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "saber",
+      "hand": "hand_l"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "giao_linh",
+      "col": "#2a3a5a",
+      "trim": "#f1ece2",
+      "sash": "#f1ece2"
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#2a3a5a",
+      "cuff": ""
+    },
+    "legs": {
+      "type": "none"
+    },
+    "boots": {
+      "type": "sandals",
+      "strap": "#8a5a2a"
+    }
+  }
+}

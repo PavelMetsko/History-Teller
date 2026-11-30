@@ -1,0 +1,71 @@
+{
+ "id": "lychee_garden_vn",
+ "order": 710,
+ "epoch": "vietnam",
+ "act": "Акт VII · Поздние Ле и раскол",
+ "music": "vietnam_tension",
+ "cover": "lychee_night_vn",
+ "panels": 3,
+ "scenes": [
+  "con_son_visit_vn",
+  "lychee_night_vn",
+  "hasty_verdict_vn",
+  "straight_road_vn",
+  "open_inquiry_vn"
+ ],
+ "characters": [
+  "le_thai_tong_vn",
+  "nguyen_trai_vn",
+  "nguyen_thi_lo_vn",
+  "nguyen_thi_anh_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "nguyen_trai_vn",
+     "is": "condemned_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "nguyen_thi_anh_vn",
+      "is": "inquiry_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "con_son_visit_vn",
+   "characters": [
+    "le_thai_tong_vn",
+    "nguyen_trai_vn"
+   ]
+  },
+  {
+   "scene": "lychee_night_vn",
+   "characters": [
+    "le_thai_tong_vn",
+    "nguyen_thi_lo_vn"
+   ]
+  },
+  {
+   "scene": "hasty_verdict_vn",
+   "characters": [
+    "nguyen_thi_anh_vn",
+    "nguyen_thi_lo_vn",
+    "nguyen_trai_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

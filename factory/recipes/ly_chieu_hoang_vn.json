@@ -1,0 +1,60 @@
+{
+  "id": "ly_chieu_hoang_vn",
+  "name": "Lý Chiêu Hoàng",
+  "skin": "#f0c39a",
+  "slots": {
+    "body": {
+      "type": "female"
+    },
+    "age": {
+      "type": "young"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#1e1a1a",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "parted",
+      "col": "#1e1a1a"
+    },
+    "beard": {
+      "type": "none"
+    },
+    "hat": {
+      "type": "xung_thien",
+      "col": "#d8ad3c",
+      "jewel": "#b3263a"
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "none"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "giao_linh",
+      "col": "#e2b93b",
+      "trim": "#d4a63c",
+      "sash": "#a8312f"
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#e2b93b",
+      "cuff": "#d4a63c"
+    },
+    "legs": {
+      "type": "none"
+    },
+    "boots": {
+      "type": "none"
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+ "id": "ba_trieu_vn",
+ "order": 160,
+ "epoch": "vietnam",
+ "act": "Акт II · Древность и северное владычество",
+ "music": "vietnam_battle",
+ "cover": "mount_nua_vn",
+ "panels": 3,
+ "scenes": [
+  "no_concubine_vn",
+  "mount_nua_vn",
+  "six_months_vn",
+  "marry_off_vn",
+  "chiefs_bribe_vn"
+ ],
+ "characters": [
+  "ba_trieu_vn",
+  "trieu_quoc_dat_vn",
+  "luc_dan_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "ba_trieu_vn",
+     "is": "leader_vn"
+    }
+   },
+   {
+    "flag": {
+     "char": "ba_trieu_vn",
+     "is": "fallen_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "ba_trieu_vn",
+      "is": "married_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "no_concubine_vn",
+   "characters": [
+    "trieu_quoc_dat_vn",
+    "ba_trieu_vn"
+   ]
+  },
+  {
+   "scene": "mount_nua_vn",
+   "characters": [
+    "ba_trieu_vn",
+    "trieu_quoc_dat_vn"
+   ]
+  },
+  {
+   "scene": "six_months_vn",
+   "characters": [
+    "luc_dan_vn",
+    "ba_trieu_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

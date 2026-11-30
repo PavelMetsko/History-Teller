@@ -1,0 +1,61 @@
+{
+  "id": "nihon_headman_vn",
+  "name": "Староста японского квартала",
+  "skin": "#f6d3b4",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "old"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#b8b4b0",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "topknot",
+      "col": "#b8b4b0"
+    },
+    "beard": {
+      "type": "wispy",
+      "col": "#b8b4b0"
+    },
+    "hat": {
+      "type": "none"
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "fan",
+      "hand": "hand_r"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "giao_linh",
+      "col": "#6a5a4a",
+      "trim": "#1e1e22",
+      "sash": "#1e1e22"
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#6a5a4a",
+      "cuff": ""
+    },
+    "legs": {
+      "type": "none"
+    },
+    "boots": {
+      "type": "sandals",
+      "strap": "#8a5a2a"
+    }
+  }
+}

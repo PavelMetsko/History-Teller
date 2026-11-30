@@ -1,0 +1,84 @@
+{
+ "id": "hoang_dieu_riviere_vn",
+ "order": 1170,
+ "epoch": "vietnam",
+ "act": "Акт XI · Французское завоевание",
+ "music": "vietnam_battle",
+ "cover": "riviere_ultimatum_vn",
+ "panels": 3,
+ "scenes": [
+  "citadel_readied_vn",
+  "riviere_ultimatum_vn",
+  "cau_giay_1883_vn",
+  "obey_ultimatum_vn",
+  "ignore_challenge_vn"
+ ],
+ "characters": [
+  "hoang_dieu_vn",
+  "riviere_vn",
+  "ton_that_ba_vn",
+  "luu_vinh_phuc_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "hoang_dieu_vn",
+     "is": "loyal_vn"
+    }
+   },
+   {
+    "flag": {
+     "char": "luu_vinh_phuc_vn",
+     "is": "won_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "hoang_dieu_vn",
+      "is": "opened_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "riviere_vn",
+      "is": "ignored_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "citadel_readied_vn",
+   "characters": [
+    "hoang_dieu_vn",
+    "ton_that_ba_vn"
+   ]
+  },
+  {
+   "scene": "riviere_ultimatum_vn",
+   "characters": [
+    "riviere_vn",
+    "hoang_dieu_vn"
+   ]
+  },
+  {
+   "scene": "cau_giay_1883_vn",
+   "characters": [
+    "luu_vinh_phuc_vn",
+    "riviere_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

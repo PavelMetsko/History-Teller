@@ -1,0 +1,66 @@
+{
+  "id": "de_courcy_vn",
+  "name": "Генерал de Courcy",
+  "skin": "#f7c9aa",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "old"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#ece8e2",
+      "iris": "#3a6a9a",
+      "bushy": false
+    },
+    "hair": {
+      "type": "short",
+      "col": "#ece8e2"
+    },
+    "beard": {
+      "type": "walrus",
+      "col": "#ece8e2"
+    },
+    "hat": {
+      "type": "kepi",
+      "col": "#a8312f",
+      "band": "#a8312f"
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "none"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "uniform",
+      "col": "#1e1e22",
+      "facing": "#a8312f",
+      "trim": "#d4a63c",
+      "sash": "#d4a63c",
+      "epaulettes": true
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#1e1e22",
+      "cuff": "#d4a63c"
+    },
+    "legs": {
+      "type": "trousers",
+      "col": "#a8312f"
+    },
+    "boots": {
+      "type": "boots",
+      "col": "#1e1e22",
+      "top": ""
+    }
+  }
+}

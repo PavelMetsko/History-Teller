@@ -24,8 +24,8 @@ android {
         applicationId = "com.decima.historyteller"
         minSdk = 26
         targetSdk = 36
-        versionCode = 15
-        versionName = "4.0.2"
+        versionCode = 16
+        versionName = "4.0.3"
     }
     buildFeatures { compose = true; buildConfig = true }
     compileOptions {

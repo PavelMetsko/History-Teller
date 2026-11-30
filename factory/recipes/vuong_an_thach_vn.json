@@ -1,0 +1,64 @@
+{
+  "id": "vuong_an_thach_vn",
+  "name": "Ван Аньши",
+  "skin": "#f6d3b4",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "young"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#1e1a1a",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "none"
+    },
+    "beard": {
+      "type": "full",
+      "col": "#1e1a1a"
+    },
+    "hat": {
+      "type": "canh_chuon",
+      "col": "#1e1e22",
+      "trim": "#b8b4b0"
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "scroll",
+      "hand": "hand_l"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "bao",
+      "col": "#1e1e22",
+      "gold": "#d4a63c",
+      "badge": "square",
+      "belt": "#1e1e22"
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#1e1e22",
+      "cuff": ""
+    },
+    "legs": {
+      "type": "none"
+    },
+    "boots": {
+      "type": "boots",
+      "col": "#1e1e22",
+      "top": ""
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "doumer_vn",
+  "name": "Paul Doumer",
+  "skin": "#f7c9aa",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "young"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#7a4a2a",
+      "iris": "#3a6a9a",
+      "bushy": false
+    },
+    "hair": {
+      "type": "short",
+      "col": "#7a4a2a"
+    },
+    "beard": {
+      "type": "full",
+      "col": "#7a4a2a"
+    },
+    "hat": {
+      "type": "top",
+      "col": "#1e1e22"
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "none"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "suit",
+      "col": "#1e1e22",
+      "shirt": "#f4f1ea",
+      "tie": "#1e1e22",
+      "long": true
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#1e1e22",
+      "cuff": ""
+    },
+    "legs": {
+      "type": "trousers",
+      "col": "#1e1e22"
+    },
+    "boots": {
+      "type": "boots",
+      "col": "#1e1e22",
+      "top": ""
+    }
+  }
+}

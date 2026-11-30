@@ -1,0 +1,64 @@
+{
+  "id": "pham_quy_thich_vn",
+  "name": "Phạm Quý Thích",
+  "skin": "#f0c39a",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "old"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#b8b4b0",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "none"
+    },
+    "beard": {
+      "type": "goatee",
+      "col": "#b8b4b0"
+    },
+    "hat": {
+      "type": "khan",
+      "col": "#5a3a22",
+      "knot": false
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "fan",
+      "hand": "hand_r"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "ao_dai",
+      "col": "#4a6a5a",
+      "trim": "#1e1e22",
+      "long": true
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#4a6a5a",
+      "cuff": ""
+    },
+    "legs": {
+      "type": "trousers",
+      "col": "#ece8e2"
+    },
+    "boots": {
+      "type": "boots",
+      "col": "#1e1e22",
+      "top": ""
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "hong_duc_kinsman_vn",
+  "name": "Племянник покойного",
+  "skin": "#f0c39a",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "young"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#1e1a1a",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "topknot",
+      "col": "#1e1a1a"
+    },
+    "beard": {
+      "type": "handlebar",
+      "col": "#1e1a1a"
+    },
+    "hat": {
+      "type": "khan",
+      "col": "#1e1e22",
+      "knot": false
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "fan",
+      "hand": "hand_r"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "giao_linh",
+      "col": "#6a4a2a",
+      "trim": "#e9d8a8",
+      "sash": "#2f6a4a"
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#6a4a2a",
+      "cuff": ""
+    },
+    "legs": {
+      "type": "none"
+    },
+    "boots": {
+      "type": "boots",
+      "col": "#1e1e22",
+      "top": ""
+    }
+  }
+}

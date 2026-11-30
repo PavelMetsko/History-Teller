@@ -1,0 +1,70 @@
+{
+ "id": "teacher_wall_vn",
+ "order": 830,
+ "epoch": "vietnam",
+ "act": "Акт VIII · Чинь и Нгуен",
+ "music": "vietnam_tension",
+ "cover": "luy_thay_wall_vn",
+ "panels": 3,
+ "scenes": [
+  "herdsman_presented_vn",
+  "false_bottom_tray_vn",
+  "luy_thay_wall_vn",
+  "pay_trinh_tribute_vn",
+  "north_march_1627_vn"
+ ],
+ "characters": [
+  "dao_duy_tu_vn",
+  "nguyen_phuc_nguyen_vn",
+  "trinh_trang_vn",
+  "nguyen_huu_dat_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "dao_duy_tu_vn",
+     "is": "walled_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "trinh_trang_vn",
+      "is": "paid_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "herdsman_presented_vn",
+   "characters": [
+    "dao_duy_tu_vn",
+    "nguyen_phuc_nguyen_vn"
+   ]
+  },
+  {
+   "scene": "false_bottom_tray_vn",
+   "characters": [
+    "dao_duy_tu_vn",
+    "trinh_trang_vn"
+   ]
+  },
+  {
+   "scene": "luy_thay_wall_vn",
+   "characters": [
+    "dao_duy_tu_vn",
+    "nguyen_huu_dat_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

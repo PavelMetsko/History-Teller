@@ -1,0 +1,80 @@
+{
+ "id": "versailles_treaty_vn",
+ "order": 950,
+ "epoch": "vietnam",
+ "act": "Акт IX · Тэйшоны",
+ "music": "vietnam_ceremony",
+ "cover": "versailles_audience_vn",
+ "panels": 3,
+ "scenes": [
+  "entrust_prince_vn",
+  "versailles_audience_vn",
+  "treaty_1787_vn",
+  "bishop_alone_vn",
+  "empty_coffers_vn"
+ ],
+ "characters": [
+  "nguyen_anh_vn",
+  "pigneau_vn",
+  "prince_canh_vn",
+  "louis_xvi_vn",
+  "montmorin_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "pigneau_vn",
+     "is": "treaty_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "pigneau_vn",
+      "is": "solo_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "montmorin_vn",
+      "is": "refused_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "entrust_prince_vn",
+   "characters": [
+    "nguyen_anh_vn",
+    "pigneau_vn",
+    "prince_canh_vn"
+   ]
+  },
+  {
+   "scene": "versailles_audience_vn",
+   "characters": [
+    "louis_xvi_vn",
+    "pigneau_vn"
+   ]
+  },
+  {
+   "scene": "treaty_1787_vn",
+   "characters": [
+    "montmorin_vn",
+    "pigneau_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "id": "nguyen_anh_escape_vn",
+ "order": 920,
+ "epoch": "vietnam",
+ "act": "Акт IX · Тэйшоны",
+ "music": "vietnam_tension",
+ "cover": "anh_returns_vn",
+ "panels": 3,
+ "scenes": [
+  "two_lords_gia_dinh_vn",
+  "gia_dinh_1777_vn",
+  "anh_returns_vn",
+  "stay_with_uncle_vn",
+  "anh_siam_flight_vn"
+ ],
+ "characters": [
+  "nguyen_anh_vn",
+  "nguyen_hue_vn",
+  "dinh_vuong_thuan_vn",
+  "nguyen_phuc_duong_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "nguyen_anh_vn",
+     "is": "commander_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "nguyen_anh_vn",
+      "is": "caught_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "nguyen_anh_vn",
+      "is": "away"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "two_lords_gia_dinh_vn",
+   "characters": [
+    "dinh_vuong_thuan_vn",
+    "nguyen_phuc_duong_vn"
+   ]
+  },
+  {
+   "scene": "gia_dinh_1777_vn",
+   "characters": [
+    "nguyen_hue_vn",
+    "dinh_vuong_thuan_vn",
+    "nguyen_phuc_duong_vn"
+   ]
+  },
+  {
+   "scene": "anh_returns_vn",
+   "characters": [
+    "nguyen_hue_vn",
+    "nguyen_anh_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

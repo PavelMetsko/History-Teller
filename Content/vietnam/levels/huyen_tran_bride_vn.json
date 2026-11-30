@@ -1,0 +1,78 @@
+{
+ "id": "huyen_tran_bride_vn",
+ "order": 566,
+ "epoch": "vietnam",
+ "act": "Акт V · Династия Чан",
+ "music": "vietnam_romance",
+ "cover": "cham_queen_vn",
+ "panels": 3,
+ "scenes": [
+  "two_districts_gift_vn",
+  "cham_queen_vn",
+  "sea_return_vn",
+  "court_says_no_vn",
+  "districts_by_war_vn"
+ ],
+ "characters": [
+  "huyen_tran_vn",
+  "che_man_vn",
+  "tran_anh_tong_vn",
+  "tran_khac_chung_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "huyen_tran_vn",
+     "is": "home_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "tran_anh_tong_vn",
+      "is": "refused_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "che_man_vn",
+      "is": "at_war_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "two_districts_gift_vn",
+   "characters": [
+    "che_man_vn",
+    "tran_anh_tong_vn"
+   ]
+  },
+  {
+   "scene": "cham_queen_vn",
+   "characters": [
+    "che_man_vn",
+    "huyen_tran_vn"
+   ]
+  },
+  {
+   "scene": "sea_return_vn",
+   "characters": [
+    "tran_khac_chung_vn",
+    "huyen_tran_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

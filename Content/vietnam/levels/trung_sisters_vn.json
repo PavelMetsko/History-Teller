@@ -1,0 +1,78 @@
+{
+ "id": "trung_sisters_vn",
+ "order": 140,
+ "epoch": "vietnam",
+ "act": "Акт II · Древность и северное владычество",
+ "music": "vietnam_battle",
+ "cover": "me_linh_rising_vn",
+ "panels": 3,
+ "scenes": [
+  "governor_cruelty_vn",
+  "me_linh_rising_vn",
+  "ma_vien_march_vn",
+  "sister_submits_vn",
+  "trung_parley_vn"
+ ],
+ "characters": [
+  "trung_trac_vn",
+  "trung_nhi_vn",
+  "thi_sach_vn",
+  "to_dinh_vn",
+  "ma_vien_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "trung_trac_vn",
+     "is": "queen_vn"
+    }
+   },
+   {
+    "flag": {
+     "char": "trung_trac_vn",
+     "is": "fallen_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "trung_nhi_vn",
+      "is": "submitted_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "governor_cruelty_vn",
+   "characters": [
+    "to_dinh_vn",
+    "thi_sach_vn"
+   ]
+  },
+  {
+   "scene": "me_linh_rising_vn",
+   "characters": [
+    "trung_trac_vn",
+    "trung_nhi_vn",
+    "to_dinh_vn"
+   ]
+  },
+  {
+   "scene": "ma_vien_march_vn",
+   "characters": [
+    "ma_vien_vn",
+    "trung_trac_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

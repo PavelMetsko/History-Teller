@@ -1,0 +1,75 @@
+{
+ "id": "duong_dinh_nghe_vn",
+ "order": 210,
+ "epoch": "vietnam",
+ "act": "Акт II · Древность и северное владычество",
+ "music": "vietnam_tension",
+ "cover": "three_thousand_sons_vn",
+ "panels": 3,
+ "scenes": [
+  "southern_han_takes_vn",
+  "three_thousand_sons_vn",
+  "adopted_son_knife_vn",
+  "serve_han_vn"
+ ],
+ "characters": [
+  "duong_dinh_nghe_vn",
+  "khuc_thua_my_vn",
+  "ly_tien_vn",
+  "kieu_cong_tien_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "duong_dinh_nghe_vn",
+     "is": "lord_vn"
+    }
+   },
+   {
+    "flag": {
+     "char": "kieu_cong_tien_vn",
+     "is": "usurper_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "duong_dinh_nghe_vn",
+      "is": "vassal_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "southern_han_takes_vn",
+   "characters": [
+    "ly_tien_vn",
+    "khuc_thua_my_vn"
+   ]
+  },
+  {
+   "scene": "three_thousand_sons_vn",
+   "characters": [
+    "duong_dinh_nghe_vn",
+    "ly_tien_vn"
+   ]
+  },
+  {
+   "scene": "adopted_son_knife_vn",
+   "characters": [
+    "kieu_cong_tien_vn",
+    "duong_dinh_nghe_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

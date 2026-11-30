@@ -1,0 +1,78 @@
+{
+ "id": "thang_long_1592_vn",
+ "order": 790,
+ "epoch": "vietnam",
+ "act": "Акт VII · Поздние Ле и раскол",
+ "music": "vietnam_battle",
+ "cover": "le_enters_capital_vn",
+ "panels": 3,
+ "scenes": [
+  "thang_long_rout_vn",
+  "pagoda_capture_vn",
+  "le_enters_capital_vn",
+  "tung_own_throne_vn",
+  "cao_bang_chase_vn"
+ ],
+ "characters": [
+  "trinh_tung_vn",
+  "mac_mau_hop_vn",
+  "le_the_tong_vn",
+  "mac_kinh_cung_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "le_the_tong_vn",
+     "is": "restored_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "trinh_tung_vn",
+      "is": "usurper_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "trinh_tung_vn",
+      "is": "bogged_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "thang_long_rout_vn",
+   "characters": [
+    "trinh_tung_vn",
+    "mac_mau_hop_vn"
+   ]
+  },
+  {
+   "scene": "pagoda_capture_vn",
+   "characters": [
+    "trinh_tung_vn",
+    "mac_mau_hop_vn"
+   ]
+  },
+  {
+   "scene": "le_enters_capital_vn",
+   "characters": [
+    "le_the_tong_vn",
+    "trinh_tung_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "one_pillar_vn",
+ "order": 420,
+ "epoch": "vietnam",
+ "act": "Акт IV · Династия Ли",
+ "music": "vietnam_ceremony",
+ "cover": "pillar_in_pond_vn",
+ "panels": 3,
+ "scenes": [
+  "lotus_dream_told_vn",
+  "monk_reads_dream_vn",
+  "pillar_in_pond_vn",
+  "ill_omen_vn",
+  "plain_temple_vn"
+ ],
+ "characters": [
+  "ly_thai_tong_vn",
+  "thien_tue_vn",
+  "omen_courtier_vn",
+  "pillar_builder_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "ly_thai_tong_vn",
+     "is": "pagoda_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "ly_thai_tong_vn",
+      "is": "afraid_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "ly_thai_tong_vn",
+      "is": "plain_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "lotus_dream_told_vn",
+   "characters": [
+    "ly_thai_tong_vn",
+    "omen_courtier_vn"
+   ]
+  },
+  {
+   "scene": "monk_reads_dream_vn",
+   "characters": [
+    "thien_tue_vn",
+    "ly_thai_tong_vn"
+   ]
+  },
+  {
+   "scene": "pillar_in_pond_vn",
+   "characters": [
+    "ly_thai_tong_vn",
+    "pillar_builder_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

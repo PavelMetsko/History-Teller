@@ -1,0 +1,78 @@
+{
+ "id": "bach_dang_1288_vn",
+ "order": 550,
+ "epoch": "vietnam",
+ "act": "Акт V · Династия Чан",
+ "music": "vietnam_battle",
+ "cover": "ebb_and_fire_vn",
+ "panels": 3,
+ "scenes": [
+  "ironwood_stakes_vn",
+  "high_tide_lure_vn",
+  "ebb_and_fire_vn",
+  "deep_water_fight_vn",
+  "all_to_the_passes_vn"
+ ],
+ "characters": [
+  "tran_hung_dao_vn",
+  "o_ma_nhi_vn",
+  "phan_tiep_vn",
+  "pham_ngu_lao_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "tran_hung_dao_vn",
+     "is": "won_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "tran_hung_dao_vn",
+      "is": "sunk_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "tran_hung_dao_vn",
+      "is": "left_river_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "ironwood_stakes_vn",
+   "characters": [
+    "tran_hung_dao_vn"
+   ]
+  },
+  {
+   "scene": "high_tide_lure_vn",
+   "characters": [
+    "tran_hung_dao_vn",
+    "o_ma_nhi_vn"
+   ]
+  },
+  {
+   "scene": "ebb_and_fire_vn",
+   "characters": [
+    "tran_hung_dao_vn",
+    "o_ma_nhi_vn",
+    "phan_tiep_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

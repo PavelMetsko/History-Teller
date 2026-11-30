@@ -1,0 +1,61 @@
+{
+  "id": "phap_thuan_vn",
+  "name": "Pháp Thuận",
+  "skin": "#f0c39a",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "old"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#b8b4b0",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "none"
+    },
+    "beard": {
+      "type": "wispy",
+      "col": "#b8b4b0"
+    },
+    "hat": {
+      "type": "non_la",
+      "col": "#e6cf94",
+      "strap": "#8a5a2a"
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "staff",
+      "hand": "hand_r"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "kasaya",
+      "col": "#8a5a2a",
+      "sash": "#8a4a1a"
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#8a5a2a",
+      "cuff": ""
+    },
+    "legs": {
+      "type": "none"
+    },
+    "boots": {
+      "type": "sandals",
+      "strap": "#8a5a2a"
+    }
+  }
+}

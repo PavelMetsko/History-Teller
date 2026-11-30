@@ -1,0 +1,65 @@
+{
+  "id": "philastre_vn",
+  "name": "Paul Philastre",
+  "skin": "#f7c9aa",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "young"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#5a3a22",
+      "iris": "#3a6a9a",
+      "bushy": false
+    },
+    "hair": {
+      "type": "short",
+      "col": "#5a3a22"
+    },
+    "beard": {
+      "type": "goatee",
+      "col": "#5a3a22"
+    },
+    "hat": {
+      "type": "none"
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "book",
+      "hand": "hand_l"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "pince",
+      "col": "#1e1e22"
+    },
+    "outfit": {
+      "type": "suit",
+      "col": "#3a3a4a",
+      "shirt": "#f4f1ea",
+      "tie": "#1e1e22",
+      "long": true
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#3a3a4a",
+      "cuff": ""
+    },
+    "legs": {
+      "type": "trousers",
+      "col": "#3a3a4a"
+    },
+    "boots": {
+      "type": "boots",
+      "col": "#1e1e22",
+      "top": ""
+    }
+  }
+}

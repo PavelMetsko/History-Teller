@@ -1,0 +1,80 @@
+{
+ "id": "quach_boc_revolt_vn",
+ "order": 480,
+ "epoch": "vietnam",
+ "act": "Акт IV · Династия Ли",
+ "music": "vietnam_battle",
+ "cover": "gates_broken_vn",
+ "panels": 3,
+ "scenes": [
+  "general_slain_vn",
+  "gates_broken_vn",
+  "fisher_bride_vn",
+  "general_heard_vn",
+  "prince_to_hills_vn"
+ ],
+ "characters": [
+  "ly_cao_tong_vn",
+  "pham_binh_di_vn",
+  "quach_boc_vn",
+  "ly_hue_tong_vn",
+  "tran_thi_dung_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "ly_hue_tong_vn",
+     "is": "tran_backed_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "ly_cao_tong_vn",
+      "is": "heard_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "ly_hue_tong_vn",
+      "is": "hills_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "general_slain_vn",
+   "characters": [
+    "ly_cao_tong_vn",
+    "pham_binh_di_vn"
+   ]
+  },
+  {
+   "scene": "gates_broken_vn",
+   "characters": [
+    "quach_boc_vn",
+    "ly_cao_tong_vn",
+    "ly_hue_tong_vn"
+   ]
+  },
+  {
+   "scene": "fisher_bride_vn",
+   "characters": [
+    "ly_hue_tong_vn",
+    "tran_thi_dung_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

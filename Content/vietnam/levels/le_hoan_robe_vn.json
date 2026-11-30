@@ -1,0 +1,79 @@
+{
+ "id": "le_hoan_robe_vn",
+ "order": 320,
+ "epoch": "vietnam",
+ "act": "Акт III · Первые династии",
+ "music": "vietnam_ceremony",
+ "cover": "dragon_robe_vn",
+ "panels": 3,
+ "scenes": [
+  "child_on_throne_vn",
+  "army_acclaims_vn",
+  "dragon_robe_vn",
+  "child_banner_vn",
+  "mother_rules_vn"
+ ],
+ "characters": [
+  "duong_van_nga_vn",
+  "dinh_toan_vn",
+  "le_hoan_vn",
+  "pham_cu_lang_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "le_hoan_vn",
+     "is": "emperor_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "dinh_toan_vn",
+      "is": "marched_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "duong_van_nga_vn",
+      "is": "rules_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "child_on_throne_vn",
+   "characters": [
+    "duong_van_nga_vn",
+    "dinh_toan_vn",
+    "le_hoan_vn"
+   ]
+  },
+  {
+   "scene": "army_acclaims_vn",
+   "characters": [
+    "pham_cu_lang_vn",
+    "le_hoan_vn"
+   ]
+  },
+  {
+   "scene": "dragon_robe_vn",
+   "characters": [
+    "duong_van_nga_vn",
+    "le_hoan_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

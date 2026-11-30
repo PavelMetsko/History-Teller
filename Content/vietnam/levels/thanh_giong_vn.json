@@ -1,0 +1,69 @@
+{
+ "id": "thanh_giong_vn",
+ "order": 30,
+ "epoch": "vietnam",
+ "act": "Акт I · Легенды",
+ "music": "vietnam_battle",
+ "cover": "iron_horse_vn",
+ "panels": 3,
+ "scenes": [
+  "herald_call_vn",
+  "village_feeds_vn",
+  "iron_horse_vn",
+  "child_battle_vn"
+ ],
+ "characters": [
+  "giong_vn",
+  "giong_mother_vn",
+  "royal_herald_vn",
+  "an_chief_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "giong_vn",
+     "is": "ascended_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "giong_vn",
+      "is": "crushed_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "herald_call_vn",
+   "characters": [
+    "royal_herald_vn",
+    "giong_vn"
+   ]
+  },
+  {
+   "scene": "village_feeds_vn",
+   "characters": [
+    "giong_mother_vn",
+    "giong_vn"
+   ]
+  },
+  {
+   "scene": "iron_horse_vn",
+   "characters": [
+    "giong_vn",
+    "an_chief_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "legend"
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "la_son_teacher_vn",
+ "order": 970,
+ "epoch": "vietnam",
+ "act": "Акт IX · Тэйшоны",
+ "music": "vietnam_ceremony",
+ "cover": "hermit_invited_vn",
+ "panels": 3,
+ "scenes": [
+  "qing_peace_letters_vn",
+  "hermit_invited_vn",
+  "ai_tu_van_vn",
+  "summon_by_force_vn",
+  "demand_guangs_vn"
+ ],
+ "characters": [
+  "nguyen_hue_vn",
+  "nguyen_thiep_vn",
+  "ngo_thi_nham_vn",
+  "le_ngoc_han_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "le_ngoc_han_vn",
+     "is": "lament_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "nguyen_thiep_vn",
+      "is": "forced_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "nguyen_hue_vn",
+      "is": "demand_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "qing_peace_letters_vn",
+   "characters": [
+    "ngo_thi_nham_vn",
+    "nguyen_hue_vn"
+   ]
+  },
+  {
+   "scene": "hermit_invited_vn",
+   "characters": [
+    "nguyen_hue_vn",
+    "nguyen_thiep_vn"
+   ]
+  },
+  {
+   "scene": "ai_tu_van_vn",
+   "characters": [
+    "le_ngoc_han_vn",
+    "nguyen_hue_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "nguyen_trung_truc_vn",
+  "name": "Nguyễn Trung Trực",
+  "skin": "#f0c39a",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "young"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#1e1a1a",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "topknot",
+      "col": "#1e1a1a"
+    },
+    "beard": {
+      "type": "none"
+    },
+    "hat": {
+      "type": "khan",
+      "col": "#a8312f",
+      "knot": true
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "flag",
+      "hand": "hand_r"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "ao_nau",
+      "col": "#5a6b7a",
+      "belt": "#d8c7a0"
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#5a6b7a",
+      "cuff": ""
+    },
+    "legs": {
+      "type": "trousers",
+      "col": "#4a3a30"
+    },
+    "boots": {
+      "type": "barefoot"
+    }
+  }
+}

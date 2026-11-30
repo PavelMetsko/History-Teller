@@ -1,0 +1,95 @@
+{
+ "id": "yen_the_tiger_vn",
+ "order": 1220,
+ "epoch": "vietnam",
+ "act": "Акт XII · Новый век",
+ "music": "vietnam_battle",
+ "cover": "phon_xuong_truce_vn",
+ "panels": 3,
+ "scenes": [
+  "gallieni_columns_vn",
+  "phon_xuong_truce_vn",
+  "yen_the_1909_vn",
+  "take_rank_vn",
+  "yen_the_field_vn"
+ ],
+ "characters": [
+  "hoang_hoa_tham_vn",
+  "ba_ba_can_vn",
+  "gallieni_vn",
+  "le_hoan_1909_vn"
+ ],
+ "initialState": {
+  "flags": {
+   "gallieni_vn": [
+    "strong",
+    "standing"
+   ]
+  },
+  "relations": [
+   [
+    "enemy_of",
+    "hoang_hoa_tham_vn",
+    "gallieni_vn"
+   ]
+  ]
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "hoang_hoa_tham_vn",
+     "is": "farmer_vn"
+    }
+   },
+   {
+    "flag": {
+     "char": "hoang_hoa_tham_vn",
+     "is": "hunted_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "hoang_hoa_tham_vn",
+      "is": "official_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "hoang_hoa_tham_vn",
+      "is": "defeated"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "gallieni_columns_vn",
+   "characters": [
+    "gallieni_vn",
+    "hoang_hoa_tham_vn"
+   ]
+  },
+  {
+   "scene": "phon_xuong_truce_vn",
+   "characters": [
+    "hoang_hoa_tham_vn",
+    "ba_ba_can_vn"
+   ]
+  },
+  {
+   "scene": "yen_the_1909_vn",
+   "characters": [
+    "le_hoan_1909_vn",
+    "hoang_hoa_tham_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

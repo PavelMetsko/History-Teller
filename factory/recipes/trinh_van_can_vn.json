@@ -1,0 +1,63 @@
+{
+  "id": "trinh_van_can_vn",
+  "name": "Сержант Trịnh Văn Cấn",
+  "skin": "#f0c39a",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "young"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#1e1a1a",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "short",
+      "col": "#1e1a1a"
+    },
+    "beard": {
+      "type": "handlebar",
+      "col": "#1e1a1a"
+    },
+    "hat": {
+      "type": "non_la",
+      "col": "#e6cf94",
+      "strap": "#a8312f"
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "saber",
+      "hand": "hand_r"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "legion_tunic",
+      "col": "#b9a878",
+      "belt": "#5a3a22",
+      "button": "#c9a24a"
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#b9a878",
+      "cuff": ""
+    },
+    "legs": {
+      "type": "trousers",
+      "col": "#b9a878"
+    },
+    "boots": {
+      "type": "barefoot"
+    }
+  }
+}

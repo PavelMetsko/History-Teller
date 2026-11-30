@@ -1,0 +1,69 @@
+{
+ "id": "son_tinh_vn",
+ "order": 40,
+ "epoch": "vietnam",
+ "act": "Акт I · Легенды",
+ "music": "vietnam_battle",
+ "cover": "flood_war_vn",
+ "panels": 3,
+ "scenes": [
+  "dawn_gifts_vn",
+  "mountain_wedding_vn",
+  "flood_war_vn",
+  "water_gifts_vn"
+ ],
+ "characters": [
+  "son_tinh_vn",
+  "thuy_tinh_vn",
+  "my_nuong_vn",
+  "hung_last_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "son_tinh_vn",
+     "is": "held_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "thuy_tinh_vn",
+      "is": "won_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "dawn_gifts_vn",
+   "characters": [
+    "son_tinh_vn",
+    "hung_last_vn"
+   ]
+  },
+  {
+   "scene": "mountain_wedding_vn",
+   "characters": [
+    "son_tinh_vn",
+    "my_nuong_vn"
+   ]
+  },
+  {
+   "scene": "flood_war_vn",
+   "characters": [
+    "thuy_tinh_vn",
+    "son_tinh_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "legend"
+ }
+}

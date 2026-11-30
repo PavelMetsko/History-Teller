@@ -1,0 +1,75 @@
+{
+ "id": "black_emperor_vn",
+ "order": 180,
+ "epoch": "vietnam",
+ "act": "Акт II · Древность и северное владычество",
+ "music": "vietnam_battle",
+ "cover": "hoan_rising_vn",
+ "panels": 3,
+ "scenes": [
+  "hoan_rising_vn",
+  "southern_allies_vn",
+  "old_road_vn",
+  "carry_on_vn"
+ ],
+ "characters": [
+  "mai_thuc_loan_vn",
+  "quang_so_khach_vn",
+  "cham_ally_vn",
+  "duong_tu_huc_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "mai_thuc_loan_vn",
+     "is": "emperor_vn"
+    }
+   },
+   {
+    "flag": {
+     "char": "mai_thuc_loan_vn",
+     "is": "fallen_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "mai_thuc_loan_vn",
+      "is": "carried_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "hoan_rising_vn",
+   "characters": [
+    "mai_thuc_loan_vn",
+    "quang_so_khach_vn"
+   ]
+  },
+  {
+   "scene": "southern_allies_vn",
+   "characters": [
+    "mai_thuc_loan_vn",
+    "cham_ally_vn"
+   ]
+  },
+  {
+   "scene": "old_road_vn",
+   "characters": [
+    "duong_tu_huc_vn",
+    "mai_thuc_loan_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

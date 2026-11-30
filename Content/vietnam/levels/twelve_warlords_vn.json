@@ -1,0 +1,78 @@
+{
+ "id": "twelve_warlords_vn",
+ "order": 310,
+ "epoch": "vietnam",
+ "act": "Акт III · Первые династии",
+ "music": "vietnam_battle",
+ "cover": "hoa_lu_throne_vn",
+ "panels": 3,
+ "scenes": [
+  "bo_hai_patron_vn",
+  "warlord_yields_vn",
+  "hoa_lu_throne_vn",
+  "lone_march_vn",
+  "co_loa_seat_vn"
+ ],
+ "characters": [
+  "dinh_bo_linh_vn",
+  "tran_lam_vn",
+  "ngo_xuong_xi_vn",
+  "dinh_lien_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "dinh_bo_linh_vn",
+     "is": "emperor_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "dinh_bo_linh_vn",
+      "is": "alone_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "dinh_bo_linh_vn",
+      "is": "old_capital_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "bo_hai_patron_vn",
+   "characters": [
+    "tran_lam_vn",
+    "dinh_bo_linh_vn"
+   ]
+  },
+  {
+   "scene": "warlord_yields_vn",
+   "characters": [
+    "dinh_bo_linh_vn",
+    "ngo_xuong_xi_vn"
+   ]
+  },
+  {
+   "scene": "hoa_lu_throne_vn",
+   "characters": [
+    "dinh_bo_linh_vn",
+    "dinh_lien_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

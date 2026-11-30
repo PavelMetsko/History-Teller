@@ -1,0 +1,69 @@
+{
+ "id": "banh_chung_vn",
+ "order": 20,
+ "epoch": "vietnam",
+ "act": "Акт I · Легенды",
+ "music": "vietnam_ceremony",
+ "cover": "square_round_vn",
+ "panels": 3,
+ "scenes": [
+  "heir_contest_vn",
+  "rice_dream_vn",
+  "square_round_vn",
+  "rare_gifts_vn"
+ ],
+ "characters": [
+  "lang_lieu_vn",
+  "hung_sixth_vn",
+  "dream_spirit_vn",
+  "elder_prince_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "lang_lieu_vn",
+     "is": "heir_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "lang_lieu_vn",
+      "is": "hunting_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "heir_contest_vn",
+   "characters": [
+    "hung_sixth_vn",
+    "lang_lieu_vn"
+   ]
+  },
+  {
+   "scene": "rice_dream_vn",
+   "characters": [
+    "dream_spirit_vn",
+    "lang_lieu_vn"
+   ]
+  },
+  {
+   "scene": "square_round_vn",
+   "characters": [
+    "lang_lieu_vn",
+    "hung_sixth_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "legend"
+ }
+}

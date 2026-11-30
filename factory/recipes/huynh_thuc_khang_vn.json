@@ -1,0 +1,63 @@
+{
+  "id": "huynh_thuc_khang_vn",
+  "name": "Huỳnh Thúc Kháng",
+  "skin": "#f0c39a",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "young"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#1e1a1a",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "none"
+    },
+    "beard": {
+      "type": "goatee",
+      "col": "#1e1a1a"
+    },
+    "hat": {
+      "type": "khan",
+      "col": "#1e1e22",
+      "knot": false
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "none"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "ao_dai",
+      "col": "#a8312f",
+      "trim": "#1e1e22",
+      "long": true
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#a8312f",
+      "cuff": ""
+    },
+    "legs": {
+      "type": "trousers",
+      "col": "#f1ece2"
+    },
+    "boots": {
+      "type": "boots",
+      "col": "#1e1e22",
+      "top": ""
+    }
+  }
+}

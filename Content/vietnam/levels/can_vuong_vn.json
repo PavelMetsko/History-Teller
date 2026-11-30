@@ -1,0 +1,79 @@
+{
+ "id": "can_vuong_vn",
+ "order": 1190,
+ "epoch": "vietnam",
+ "act": "Акт XI · Французское завоевание",
+ "music": "vietnam_tension",
+ "cover": "can_vuong_edict_vn",
+ "panels": 3,
+ "scenes": [
+  "hue_night_attack_vn",
+  "can_vuong_edict_vn",
+  "mountain_betrayal_vn",
+  "return_to_hue_vn",
+  "deeper_mountains_vn"
+ ],
+ "characters": [
+  "ham_nghi_vn",
+  "ton_that_thuyet_vn",
+  "de_courcy_vn",
+  "truong_quang_ngoc_vn",
+  "ton_that_dam_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "ham_nghi_vn",
+     "is": "captive_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "ham_nghi_vn",
+      "is": "returned_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "ham_nghi_vn",
+      "is": "hidden_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "hue_night_attack_vn",
+   "characters": [
+    "ton_that_thuyet_vn",
+    "de_courcy_vn"
+   ]
+  },
+  {
+   "scene": "can_vuong_edict_vn",
+   "characters": [
+    "ham_nghi_vn",
+    "ton_that_thuyet_vn"
+   ]
+  },
+  {
+   "scene": "mountain_betrayal_vn",
+   "characters": [
+    "truong_quang_ngoc_vn",
+    "ham_nghi_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

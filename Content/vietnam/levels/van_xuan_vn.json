@@ -1,0 +1,89 @@
+{
+ "id": "van_xuan_vn",
+ "order": 170,
+ "epoch": "vietnam",
+ "act": "Акт II · Древность и северное владычество",
+ "music": "vietnam_battle",
+ "cover": "ten_thousand_springs_vn",
+ "panels": 3,
+ "scenes": [
+  "ten_thousand_springs_vn",
+  "lake_defeat_vn",
+  "pass_command_vn",
+  "yield_to_liang_vn",
+  "liang_field_vn"
+ ],
+ "characters": [
+  "ly_bi_vn",
+  "tinh_thieu_vn",
+  "trieu_quang_phuc_vn",
+  "tran_ba_tien_vn"
+ ],
+ "initialState": {
+  "flags": {
+   "tran_ba_tien_vn": [
+    "strong",
+    "standing"
+   ]
+  },
+  "relations": [
+   [
+    "enemy_of",
+    "ly_bi_vn",
+    "tran_ba_tien_vn"
+   ]
+  ]
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "trieu_quang_phuc_vn",
+     "is": "heir_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "ly_bi_vn",
+      "is": "surrendered_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "ly_bi_vn",
+      "is": "defeated"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "ten_thousand_springs_vn",
+   "characters": [
+    "ly_bi_vn",
+    "tinh_thieu_vn"
+   ]
+  },
+  {
+   "scene": "lake_defeat_vn",
+   "characters": [
+    "tran_ba_tien_vn",
+    "ly_bi_vn"
+   ]
+  },
+  {
+   "scene": "pass_command_vn",
+   "characters": [
+    "ly_bi_vn",
+    "trieu_quang_phuc_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

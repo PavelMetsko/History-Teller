@@ -1,0 +1,61 @@
+{
+  "id": "duong_tam_kha_vn",
+  "name": "Dương Tam Kha",
+  "skin": "#f0c39a",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "young"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#1e1a1a",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "topknot",
+      "col": "#1e1a1a"
+    },
+    "beard": {
+      "type": "none"
+    },
+    "hat": {
+      "type": "qing",
+      "col": "#e6cf94",
+      "tassel": "#a8312f"
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "spear",
+      "hand": "hand_r"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "ao_nau",
+      "col": "#2f4a7a",
+      "belt": "#a8312f"
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#2f4a7a",
+      "cuff": ""
+    },
+    "legs": {
+      "type": "trousers",
+      "col": "#3a2e28"
+    },
+    "boots": {
+      "type": "barefoot"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+ "id": "prey_nokor_vn",
+ "order": 820,
+ "epoch": "vietnam",
+ "act": "Акт VIII · Чинь и Нгуен",
+ "music": "vietnam_tension",
+ "cover": "prey_nokor_customs_vn",
+ "panels": 3,
+ "scenes": [
+  "oudong_ally_vn",
+  "khmer_wedding_vn",
+  "prey_nokor_customs_vn",
+  "siam_vassal_vn",
+  "prey_nokor_seize_vn"
+ ],
+ "characters": [
+  "nguyen_phuc_nguyen_vn",
+  "ngoc_van_vn",
+  "chey_chettha_vn",
+  "siam_envoy_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "nguyen_phuc_nguyen_vn",
+     "is": "customs_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "nguyen_phuc_nguyen_vn",
+      "is": "seized_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "chey_chettha_vn",
+      "is": "vassal_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "oudong_ally_vn",
+   "characters": [
+    "chey_chettha_vn",
+    "nguyen_phuc_nguyen_vn"
+   ]
+  },
+  {
+   "scene": "khmer_wedding_vn",
+   "characters": [
+    "chey_chettha_vn",
+    "ngoc_van_vn"
+   ]
+  },
+  {
+   "scene": "prey_nokor_customs_vn",
+   "characters": [
+    "nguyen_phuc_nguyen_vn",
+    "ngoc_van_vn",
+    "chey_chettha_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

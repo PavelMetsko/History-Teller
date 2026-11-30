@@ -1,0 +1,80 @@
+{
+ "id": "mongols_1285_vn",
+ "order": 534,
+ "epoch": "vietnam",
+ "act": "Акт V · Династия Чан",
+ "music": "vietnam_battle",
+ "cover": "ghost_of_the_south_vn",
+ "panels": 3,
+ "scenes": [
+  "ghost_of_the_south_vn",
+  "tay_ket_vn",
+  "copper_tube_vn",
+  "northern_title_vn",
+  "yield_counsel_vn"
+ ],
+ "characters": [
+  "tran_hung_dao_vn",
+  "thoat_hoan_vn",
+  "toa_do_vn",
+  "tran_binh_trong_vn",
+  "tran_ich_tac_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "tran_hung_dao_vn",
+     "is": "won_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "tran_binh_trong_vn",
+      "is": "turncoat_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "tran_hung_dao_vn",
+      "is": "yielded_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "ghost_of_the_south_vn",
+   "characters": [
+    "thoat_hoan_vn",
+    "tran_binh_trong_vn",
+    "tran_hung_dao_vn"
+   ]
+  },
+  {
+   "scene": "tay_ket_vn",
+   "characters": [
+    "tran_hung_dao_vn",
+    "toa_do_vn"
+   ]
+  },
+  {
+   "scene": "copper_tube_vn",
+   "characters": [
+    "tran_hung_dao_vn",
+    "thoat_hoan_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

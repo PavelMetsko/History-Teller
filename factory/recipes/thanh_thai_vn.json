@@ -1,0 +1,62 @@
+{
+  "id": "thanh_thai_vn",
+  "name": "Император Thành Thái",
+  "skin": "#f0c39a",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "young"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#1e1a1a",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "none"
+    },
+    "beard": {
+      "type": "none"
+    },
+    "hat": {
+      "type": "xung_thien",
+      "col": "#d8ad3c",
+      "jewel": "#b3263a"
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "none"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "bao",
+      "col": "#e8cf6a",
+      "gold": "#5a2a6b",
+      "badge": "round",
+      "belt": "#7a2a2a"
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#e8cf6a",
+      "cuff": "#5a2a6b"
+    },
+    "legs": {
+      "type": "none"
+    },
+    "boots": {
+      "type": "boots",
+      "col": "#1e1e22",
+      "top": ""
+    }
+  }
+}

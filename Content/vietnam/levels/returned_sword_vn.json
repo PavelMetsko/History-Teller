@@ -1,0 +1,68 @@
+{
+ "id": "returned_sword_vn",
+ "order": 60,
+ "epoch": "vietnam",
+ "act": "Акт I · Легенды",
+ "music": "vietnam_ceremony",
+ "cover": "turtle_asks_vn",
+ "panels": 3,
+ "scenes": [
+  "net_blade_vn",
+  "blade_glows_vn",
+  "turtle_asks_vn",
+  "keep_sword_vn",
+  "sell_iron_vn"
+ ],
+ "characters": [
+  "le_loi_vn",
+  "le_than_vn",
+  "kim_quy_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "le_loi_vn",
+     "is": "returned_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "le_loi_vn",
+      "is": "kept_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "net_blade_vn",
+   "characters": [
+    "le_than_vn"
+   ]
+  },
+  {
+   "scene": "blade_glows_vn",
+   "characters": [
+    "le_than_vn",
+    "le_loi_vn"
+   ]
+  },
+  {
+   "scene": "turtle_asks_vn",
+   "characters": [
+    "kim_quy_vn",
+    "le_loi_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "legend"
+ }
+}

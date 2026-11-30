@@ -1,0 +1,80 @@
+{
+ "id": "dong_da_vn",
+ "order": 960,
+ "epoch": "vietnam",
+ "act": "Акт IX · Тэйшоны",
+ "music": "vietnam_battle",
+ "cover": "tet_strike_dong_da_vn",
+ "panels": 3,
+ "scenes": [
+  "tam_diep_withdraw_vn",
+  "tam_diep_meeting_vn",
+  "tet_strike_dong_da_vn",
+  "hold_thang_long_vn",
+  "wait_after_tet_vn"
+ ],
+ "characters": [
+  "nguyen_hue_vn",
+  "ton_si_nghi_vn",
+  "le_chieu_thong_vn",
+  "ngo_van_so_vn",
+  "ngo_thi_nham_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "nguyen_hue_vn",
+     "is": "won_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "ngo_van_so_vn",
+      "is": "crushed_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "nguyen_hue_vn",
+      "is": "waited_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "tam_diep_withdraw_vn",
+   "characters": [
+    "ngo_thi_nham_vn",
+    "ngo_van_so_vn"
+   ]
+  },
+  {
+   "scene": "tam_diep_meeting_vn",
+   "characters": [
+    "nguyen_hue_vn",
+    "ngo_van_so_vn"
+   ]
+  },
+  {
+   "scene": "tet_strike_dong_da_vn",
+   "characters": [
+    "nguyen_hue_vn",
+    "ton_si_nghi_vn",
+    "le_chieu_thong_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

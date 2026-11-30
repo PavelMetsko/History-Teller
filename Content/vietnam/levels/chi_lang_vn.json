@@ -1,0 +1,76 @@
+{
+ "id": "chi_lang_vn",
+ "order": 650,
+ "epoch": "vietnam",
+ "act": "Акт VI · Мин и Лам Сон",
+ "music": "vietnam_battle",
+ "cover": "chi_lang_pass_vn",
+ "panels": 3,
+ "scenes": [
+  "pha_luy_retreat_vn",
+  "chi_lang_pass_vn",
+  "seal_to_moc_vn",
+  "border_stand_vn",
+  "le_hoa_attack_vn"
+ ],
+ "characters": [
+  "le_sat_vn",
+  "tran_luu_vn",
+  "lieu_thang_vn",
+  "moc_thanh_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "moc_thanh_vn",
+     "is": "retreated_vn"
+    }
+   },
+   {
+    "flag": {
+     "char": "lieu_thang_vn",
+     "is": "dead"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "le_sat_vn",
+      "is": "bogged_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "pha_luy_retreat_vn",
+   "characters": [
+    "tran_luu_vn",
+    "lieu_thang_vn"
+   ]
+  },
+  {
+   "scene": "chi_lang_pass_vn",
+   "characters": [
+    "le_sat_vn",
+    "lieu_thang_vn"
+   ]
+  },
+  {
+   "scene": "seal_to_moc_vn",
+   "characters": [
+    "le_sat_vn",
+    "moc_thanh_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "au_co_vn",
+  "name": "Âu Cơ",
+  "skin": "#f0c39a",
+  "slots": {
+    "body": {
+      "type": "female"
+    },
+    "age": {
+      "type": "young"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#1e1a1a",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "parted",
+      "col": "#1e1a1a"
+    },
+    "beard": {
+      "type": "none"
+    },
+    "hat": {
+      "type": "circlet",
+      "gold": "#e9d8a8"
+    },
+    "cape": {
+      "type": "cape",
+      "col": "#e58fa5"
+    },
+    "held": {
+      "type": "none"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "giao_linh",
+      "col": "#f1ece2",
+      "trim": "#d4a63c",
+      "sash": "#e58fa5"
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#f1ece2",
+      "cuff": "#d4a63c"
+    },
+    "legs": {
+      "type": "none"
+    },
+    "boots": {
+      "type": "none"
+    }
+  }
+}

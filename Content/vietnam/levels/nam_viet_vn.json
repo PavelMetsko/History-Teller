@@ -1,0 +1,70 @@
+{
+ "id": "nam_viet_vn",
+ "order": 120,
+ "epoch": "vietnam",
+ "act": "Акт II · Древность и северное владычество",
+ "music": "vietnam_tension",
+ "cover": "han_seal_vn",
+ "panels": 3,
+ "scenes": [
+  "han_seal_vn",
+  "iron_ban_vn",
+  "take_au_lac_vn",
+  "go_to_changan_vn",
+  "han_parley_vn"
+ ],
+ "characters": [
+  "trieu_da_vn",
+  "an_duong_vn",
+  "empress_lu_vn",
+  "luc_gia_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "trieu_da_vn",
+     "is": "whole_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "trieu_da_vn",
+      "is": "hostage_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "han_seal_vn",
+   "characters": [
+    "luc_gia_vn",
+    "trieu_da_vn"
+   ]
+  },
+  {
+   "scene": "iron_ban_vn",
+   "characters": [
+    "empress_lu_vn",
+    "trieu_da_vn"
+   ]
+  },
+  {
+   "scene": "take_au_lac_vn",
+   "characters": [
+    "trieu_da_vn",
+    "an_duong_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

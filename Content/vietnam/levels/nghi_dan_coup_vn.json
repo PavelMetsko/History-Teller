@@ -1,0 +1,70 @@
+{
+ "id": "nghi_dan_coup_vn",
+ "order": 720,
+ "epoch": "vietnam",
+ "act": "Акт VII · Поздние Ле и раскол",
+ "music": "vietnam_tension",
+ "cover": "night_ladders_vn",
+ "panels": 3,
+ "scenes": [
+  "night_ladders_vn",
+  "veterans_strike_vn",
+  "tu_thanh_throne_vn",
+  "xi_takes_throne_vn",
+  "capital_escape_1459_vn"
+ ],
+ "characters": [
+  "le_nghi_dan_vn",
+  "le_nhan_tong_vn",
+  "nguyen_xi_vn",
+  "le_thanh_tong_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "le_thanh_tong_vn",
+     "is": "king_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "nguyen_xi_vn",
+      "is": "grabbed_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "night_ladders_vn",
+   "characters": [
+    "le_nghi_dan_vn",
+    "le_nhan_tong_vn"
+   ]
+  },
+  {
+   "scene": "veterans_strike_vn",
+   "characters": [
+    "nguyen_xi_vn",
+    "le_nghi_dan_vn"
+   ]
+  },
+  {
+   "scene": "tu_thanh_throne_vn",
+   "characters": [
+    "nguyen_xi_vn",
+    "le_thanh_tong_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

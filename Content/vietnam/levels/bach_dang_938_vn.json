@@ -1,0 +1,78 @@
+{
+ "id": "bach_dang_938_vn",
+ "order": 220,
+ "epoch": "vietnam",
+ "act": "Акт II · Древность и северное владычество",
+ "music": "vietnam_battle",
+ "cover": "ebb_tide_vn",
+ "panels": 3,
+ "scenes": [
+  "avenge_lord_vn",
+  "river_stakes_vn",
+  "ebb_tide_vn",
+  "open_sea_vn",
+  "han_fleet_parley_vn"
+ ],
+ "characters": [
+  "ngo_quyen_vn",
+  "kieu_cong_tien_vn",
+  "luu_hoang_thao_vn",
+  "duong_tam_kha_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "ngo_quyen_vn",
+     "is": "won_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "ngo_quyen_vn",
+      "is": "sunk_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "luu_hoang_thao_vn",
+      "is": "bought"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "avenge_lord_vn",
+   "characters": [
+    "ngo_quyen_vn",
+    "kieu_cong_tien_vn"
+   ]
+  },
+  {
+   "scene": "river_stakes_vn",
+   "characters": [
+    "ngo_quyen_vn",
+    "duong_tam_kha_vn"
+   ]
+  },
+  {
+   "scene": "ebb_tide_vn",
+   "characters": [
+    "ngo_quyen_vn",
+    "luu_hoang_thao_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

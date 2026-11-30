@@ -1,0 +1,79 @@
+{
+ "id": "hong_duc_code_vn",
+ "order": 740,
+ "epoch": "vietnam",
+ "act": "Акт VII · Поздние Ле и раскол",
+ "music": "vietnam_ceremony",
+ "cover": "hong_duc_promulgate_vn",
+ "panels": 3,
+ "scenes": [
+  "hong_duc_promulgate_vn",
+  "widow_petition_vn",
+  "daughter_share_vn",
+  "clan_custom_vn",
+  "hong_duc_bribe_vn"
+ ],
+ "characters": [
+  "le_thanh_tong_vn",
+  "hong_duc_judge_vn",
+  "hong_duc_widow_vn",
+  "hong_duc_kinsman_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "hong_duc_widow_vn",
+     "is": "owner_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "hong_duc_judge_vn",
+      "is": "bought"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "hong_duc_kinsman_vn",
+      "is": "took_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "hong_duc_promulgate_vn",
+   "characters": [
+    "le_thanh_tong_vn",
+    "hong_duc_judge_vn"
+   ]
+  },
+  {
+   "scene": "widow_petition_vn",
+   "characters": [
+    "hong_duc_widow_vn",
+    "hong_duc_judge_vn"
+   ]
+  },
+  {
+   "scene": "daughter_share_vn",
+   "characters": [
+    "hong_duc_judge_vn",
+    "hong_duc_widow_vn",
+    "hong_duc_kinsman_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

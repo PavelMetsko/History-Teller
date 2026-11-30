@@ -1,0 +1,68 @@
+{
+ "id": "hundred_eggs_vn",
+ "order": 10,
+ "epoch": "vietnam",
+ "act": "Акт I · Легенды",
+ "music": "vietnam_romance",
+ "cover": "hundred_eggs_vn",
+ "panels": 3,
+ "scenes": [
+  "dragon_fairy_vn",
+  "hundred_eggs_vn",
+  "sea_mountain_vn",
+  "stay_mountain_vn"
+ ],
+ "characters": [
+  "lac_long_quan_vn",
+  "au_co_vn",
+  "hung_first_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "hung_first_vn",
+     "is": "king_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "au_co_vn",
+      "is": "stayed_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "dragon_fairy_vn",
+   "characters": [
+    "lac_long_quan_vn",
+    "au_co_vn"
+   ]
+  },
+  {
+   "scene": "hundred_eggs_vn",
+   "characters": [
+    "au_co_vn"
+   ]
+  },
+  {
+   "scene": "sea_mountain_vn",
+   "characters": [
+    "lac_long_quan_vn",
+    "au_co_vn",
+    "hung_first_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "legend"
+ }
+}

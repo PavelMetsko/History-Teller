@@ -1,0 +1,79 @@
+{
+ "id": "later_tran_vn",
+ "order": 620,
+ "epoch": "vietnam",
+ "act": "Акт VI · Мин и Лам Сон",
+ "music": "vietnam_tension",
+ "cover": "slander_execution_vn",
+ "panels": 3,
+ "scenes": [
+  "bo_co_victory_vn",
+  "slander_execution_vn",
+  "chi_la_throne_vn",
+  "march_dong_quan_1409_vn",
+  "son_revenge_vn"
+ ],
+ "characters": [
+  "gian_dinh_vn",
+  "trung_quang_vn",
+  "dang_tat_vn",
+  "dang_dung_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "trung_quang_vn",
+     "is": "king_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "dang_dung_vn",
+      "is": "regicide_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "gian_dinh_vn",
+      "is": "united_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "bo_co_victory_vn",
+   "characters": [
+    "dang_tat_vn",
+    "gian_dinh_vn"
+   ]
+  },
+  {
+   "scene": "slander_execution_vn",
+   "characters": [
+    "gian_dinh_vn",
+    "dang_tat_vn",
+    "dang_dung_vn"
+   ]
+  },
+  {
+   "scene": "chi_la_throne_vn",
+   "characters": [
+    "dang_dung_vn",
+    "trung_quang_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

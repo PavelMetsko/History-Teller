@@ -1,0 +1,69 @@
+{
+ "id": "khuc_vn",
+ "order": 200,
+ "epoch": "vietnam",
+ "act": "Акт II · Древность и северное владычество",
+ "music": "vietnam_tension",
+ "cover": "quiet_title_vn",
+ "panels": 3,
+ "scenes": [
+  "empty_seat_vn",
+  "quiet_title_vn",
+  "light_taxes_vn",
+  "loud_crown_vn"
+ ],
+ "characters": [
+  "khuc_thua_du_vn",
+  "khuc_hao_vn",
+  "doc_co_ton_vn",
+  "tang_envoy_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "khuc_hao_vn",
+     "is": "reformer_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "khuc_thua_du_vn",
+      "is": "king_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "empty_seat_vn",
+   "characters": [
+    "tang_envoy_vn",
+    "doc_co_ton_vn"
+   ]
+  },
+  {
+   "scene": "quiet_title_vn",
+   "characters": [
+    "khuc_thua_du_vn",
+    "tang_envoy_vn"
+   ]
+  },
+  {
+   "scene": "light_taxes_vn",
+   "characters": [
+    "khuc_hao_vn",
+    "khuc_thua_du_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

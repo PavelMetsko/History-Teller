@@ -1,0 +1,96 @@
+{
+ "id": "huong_khe_rifles_vn",
+ "order": 1200,
+ "epoch": "vietnam",
+ "act": "Акт XI · Французское завоевание",
+ "music": "vietnam_battle",
+ "cover": "mountain_forge_vn",
+ "panels": 3,
+ "scenes": [
+  "ba_dinh_siege_vn",
+  "trophy_rifles_vn",
+  "mountain_forge_vn",
+  "countryman_letter_vn",
+  "ba_dinh_sortie_vn"
+ ],
+ "characters": [
+  "dinh_cong_trang_vn",
+  "phan_dinh_phung_vn",
+  "cao_thang_vn",
+  "hoang_cao_khai_vn",
+  "french_colonel_vn"
+ ],
+ "initialState": {
+  "flags": {
+   "french_colonel_vn": [
+    "strong",
+    "standing"
+   ]
+  },
+  "relations": [
+   [
+    "enemy_of",
+    "dinh_cong_trang_vn",
+    "french_colonel_vn"
+   ]
+  ]
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "phan_dinh_phung_vn",
+     "is": "armed_vn"
+    }
+   },
+   {
+    "flag": {
+     "char": "dinh_cong_trang_vn",
+     "is": "fallen_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "phan_dinh_phung_vn",
+      "is": "surrendered_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "dinh_cong_trang_vn",
+      "is": "defeated"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "ba_dinh_siege_vn",
+   "characters": [
+    "french_colonel_vn",
+    "dinh_cong_trang_vn"
+   ]
+  },
+  {
+   "scene": "trophy_rifles_vn",
+   "characters": [
+    "cao_thang_vn",
+    "french_colonel_vn"
+   ]
+  },
+  {
+   "scene": "mountain_forge_vn",
+   "characters": [
+    "cao_thang_vn",
+    "phan_dinh_phung_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

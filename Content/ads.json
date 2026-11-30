@@ -1,0 +1,6 @@
+{
+ "interstitial": true,
+ "interAfter": 2,
+ "interEvery": 1,
+ "interGapSec": 45
+}

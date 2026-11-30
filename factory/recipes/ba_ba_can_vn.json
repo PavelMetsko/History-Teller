@@ -1,0 +1,62 @@
+{
+  "id": "ba_ba_can_vn",
+  "name": "Bà Ba Cẩn",
+  "skin": "#f0c39a",
+  "slots": {
+    "body": {
+      "type": "female"
+    },
+    "age": {
+      "type": "young"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#1e1a1a",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "parted",
+      "col": "#1e1a1a"
+    },
+    "beard": {
+      "type": "none"
+    },
+    "hat": {
+      "type": "khan",
+      "col": "#2a2a2e",
+      "knot": false
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "saber",
+      "hand": "hand_r"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "tu_than",
+      "yem": "#f1ece2",
+      "robe": "#4a5a3a",
+      "sash": "#a8312f",
+      "skirt": "#2a2a2e"
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#4a5a3a",
+      "cuff": ""
+    },
+    "legs": {
+      "type": "none"
+    },
+    "boots": {
+      "type": "none"
+    }
+  }
+}

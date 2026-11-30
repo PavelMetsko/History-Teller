@@ -1,0 +1,86 @@
+{
+ "id": "van_mieu_vn",
+ "order": 440,
+ "epoch": "vietnam",
+ "act": "Акт IV · Династия Ли",
+ "music": "vietnam_ceremony",
+ "cover": "first_exam_vn",
+ "panels": 3,
+ "scenes": [
+  "confucius_shrine_vn",
+  "first_exam_vn",
+  "laureate_tutor_vn",
+  "office_by_birth_vn",
+  "office_for_silver_vn"
+ ],
+ "characters": [
+  "ly_thanh_tong_vn",
+  "ly_nhan_tong_vn",
+  "le_van_thinh_vn",
+  "ly_dao_thanh_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "ly_nhan_tong_vn",
+     "is": "learned_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "ly_nhan_tong_vn",
+      "is": "kin_rule_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "ly_dao_thanh_vn",
+      "is": "bought"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "le_van_thinh_vn",
+      "is": "bought"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "confucius_shrine_vn",
+   "characters": [
+    "ly_thanh_tong_vn",
+    "ly_nhan_tong_vn"
+   ]
+  },
+  {
+   "scene": "first_exam_vn",
+   "characters": [
+    "ly_nhan_tong_vn",
+    "le_van_thinh_vn"
+   ]
+  },
+  {
+   "scene": "laureate_tutor_vn",
+   "characters": [
+    "le_van_thinh_vn",
+    "ly_nhan_tong_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

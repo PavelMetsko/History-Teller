@@ -1,0 +1,70 @@
+{
+ "id": "tot_dong_vn",
+ "order": 640,
+ "epoch": "vietnam",
+ "act": "Акт VI · Мин и Лам Сон",
+ "music": "vietnam_battle",
+ "cover": "tot_dong_ambush_vn",
+ "panels": 3,
+ "scenes": [
+  "nguyen_chich_council_vn",
+  "nghe_an_base_vn",
+  "tot_dong_ambush_vn",
+  "dong_quan_rush_vn",
+  "tot_dong_open_field_vn"
+ ],
+ "characters": [
+  "le_loi_vn",
+  "nguyen_chich_vn",
+  "dinh_le_vn",
+  "vuong_thong_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "dinh_le_vn",
+     "is": "won_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "le_loi_vn",
+      "is": "spent_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "nguyen_chich_council_vn",
+   "characters": [
+    "nguyen_chich_vn",
+    "le_loi_vn"
+   ]
+  },
+  {
+   "scene": "nghe_an_base_vn",
+   "characters": [
+    "le_loi_vn",
+    "dinh_le_vn"
+   ]
+  },
+  {
+   "scene": "tot_dong_ambush_vn",
+   "characters": [
+    "dinh_le_vn",
+    "vuong_thong_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

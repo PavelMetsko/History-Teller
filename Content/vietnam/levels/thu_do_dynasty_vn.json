@@ -1,0 +1,79 @@
+{
+ "id": "thu_do_dynasty_vn",
+ "order": 510,
+ "epoch": "vietnam",
+ "act": "Акт V · Династия Чан",
+ "music": "vietnam_tension",
+ "cover": "weeds_and_roots_vn",
+ "panels": 3,
+ "scenes": [
+  "weeds_and_roots_vn",
+  "brothers_wife_vn",
+  "king_shields_brother_vn",
+  "rebel_cut_down_vn",
+  "stay_on_yen_tu_vn"
+ ],
+ "characters": [
+  "tran_thu_do_vn",
+  "ly_hue_tong_vn",
+  "tran_canh_vn",
+  "tran_lieu_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "tran_lieu_vn",
+     "is": "forgiven_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "tran_lieu_vn",
+      "is": "dead"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "tran_canh_vn",
+      "is": "monk_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "weeds_and_roots_vn",
+   "characters": [
+    "tran_thu_do_vn",
+    "ly_hue_tong_vn"
+   ]
+  },
+  {
+   "scene": "brothers_wife_vn",
+   "characters": [
+    "tran_thu_do_vn",
+    "tran_canh_vn"
+   ]
+  },
+  {
+   "scene": "king_shields_brother_vn",
+   "characters": [
+    "tran_thu_do_vn",
+    "tran_canh_vn",
+    "tran_lieu_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

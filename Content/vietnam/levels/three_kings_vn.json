@@ -1,0 +1,79 @@
+{
+ "id": "three_kings_vn",
+ "order": 1180,
+ "epoch": "vietnam",
+ "act": "Акт XI · Французское завоевание",
+ "music": "vietnam_tension",
+ "cover": "poison_cup_vn",
+ "panels": 3,
+ "scenes": [
+  "three_days_king_vn",
+  "poison_cup_vn",
+  "kien_phuc_throne_vn",
+  "curb_regents_vn",
+  "honor_will_vn"
+ ],
+ "characters": [
+  "ton_that_thuyet_vn",
+  "nguyen_van_tuong_vn",
+  "duc_duc_vn",
+  "hiep_hoa_vn",
+  "kien_phuc_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "kien_phuc_vn",
+     "is": "king_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "duc_duc_vn",
+      "is": "crowned_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "ton_that_thuyet_vn",
+      "is": "sidelined_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "three_days_king_vn",
+   "characters": [
+    "ton_that_thuyet_vn",
+    "duc_duc_vn"
+   ]
+  },
+  {
+   "scene": "poison_cup_vn",
+   "characters": [
+    "ton_that_thuyet_vn",
+    "hiep_hoa_vn"
+   ]
+  },
+  {
+   "scene": "kien_phuc_throne_vn",
+   "characters": [
+    "ton_that_thuyet_vn",
+    "kien_phuc_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

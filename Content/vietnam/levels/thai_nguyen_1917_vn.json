@@ -1,0 +1,78 @@
+{
+ "id": "thai_nguyen_1917_vn",
+ "order": 1270,
+ "epoch": "vietnam",
+ "act": "Акт XII · Новый век",
+ "music": "vietnam_battle",
+ "cover": "thai_nguyen_night_vn",
+ "panels": 3,
+ "scenes": [
+  "garde_grievance_vn",
+  "chained_prisoner_vn",
+  "thai_nguyen_night_vn",
+  "sail_to_front_vn",
+  "wait_war_end_vn"
+ ],
+ "characters": [
+  "trinh_van_can_vn",
+  "luong_ngoc_quyen_vn",
+  "do_huu_vi_vn",
+  "darles_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "trinh_van_can_vn",
+     "is": "held_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "trinh_van_can_vn",
+      "is": "shipped_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "trinh_van_can_vn",
+      "is": "waited_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "garde_grievance_vn",
+   "characters": [
+    "darles_vn",
+    "trinh_van_can_vn"
+   ]
+  },
+  {
+   "scene": "chained_prisoner_vn",
+   "characters": [
+    "luong_ngoc_quyen_vn",
+    "trinh_van_can_vn"
+   ]
+  },
+  {
+   "scene": "thai_nguyen_night_vn",
+   "characters": [
+    "trinh_van_can_vn",
+    "luong_ngoc_quyen_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

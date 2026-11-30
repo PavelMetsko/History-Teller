@@ -1,0 +1,90 @@
+{
+ "id": "dien_hong_vn",
+ "order": 526,
+ "epoch": "vietnam",
+ "act": "Акт V · Династия Чан",
+ "music": "vietnam_tension",
+ "cover": "dien_hong_elders_vn",
+ "panels": 3,
+ "scenes": [
+  "binh_than_orange_vn",
+  "supreme_command_vn",
+  "dien_hong_elders_vn",
+  "go_to_khubilai_vn",
+  "princes_decide_vn"
+ ],
+ "characters": [
+  "tran_nhan_tong_vn",
+  "tran_quoc_toan_vn",
+  "tran_hung_dao_vn",
+  "tran_thanh_tong_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "tran_thanh_tong_vn",
+     "is": "fight_vn"
+    }
+   },
+   {
+    "flag": {
+     "char": "tran_quoc_toan_vn",
+     "is": "banner_vn"
+    }
+   },
+   {
+    "flag": {
+     "char": "tran_hung_dao_vn",
+     "is": "commander_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "tran_nhan_tong_vn",
+      "is": "hostage_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "tran_thanh_tong_vn",
+      "is": "narrow_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "binh_than_orange_vn",
+   "characters": [
+    "tran_nhan_tong_vn",
+    "tran_quoc_toan_vn"
+   ]
+  },
+  {
+   "scene": "supreme_command_vn",
+   "characters": [
+    "tran_nhan_tong_vn",
+    "tran_hung_dao_vn"
+   ]
+  },
+  {
+   "scene": "dien_hong_elders_vn",
+   "characters": [
+    "tran_thanh_tong_vn",
+    "tran_nhan_tong_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

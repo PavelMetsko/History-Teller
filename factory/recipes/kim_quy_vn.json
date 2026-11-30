@@ -1,0 +1,61 @@
+{
+  "id": "kim_quy_vn",
+  "name": "Kim Quy",
+  "skin": "#cfe0a8",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "old"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#ece8e2",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "none"
+    },
+    "beard": {
+      "type": "wispy",
+      "col": "#ece8e2"
+    },
+    "hat": {
+      "type": "none"
+    },
+    "cape": {
+      "type": "shell",
+      "col": "#5f8a4a",
+      "rim": "#d8ad3c"
+    },
+    "held": {
+      "type": "none"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "giao_linh",
+      "col": "#5f8a4a",
+      "trim": "#d4a63c",
+      "sash": "#d4a63c"
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#5f8a4a",
+      "cuff": "#d4a63c"
+    },
+    "legs": {
+      "type": "none"
+    },
+    "boots": {
+      "type": "sandals",
+      "strap": "#8a5a2a"
+    }
+  }
+}

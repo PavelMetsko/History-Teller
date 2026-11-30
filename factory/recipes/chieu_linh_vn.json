@@ -1,0 +1,60 @@
+{
+  "id": "chieu_linh_vn",
+  "name": "Chiêu Linh",
+  "skin": "#f0c39a",
+  "slots": {
+    "body": {
+      "type": "female"
+    },
+    "age": {
+      "type": "old"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#1e1a1a",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "parted",
+      "col": "#b8b4b0"
+    },
+    "beard": {
+      "type": "none"
+    },
+    "hat": {
+      "type": "xung_thien",
+      "col": "#d8ad3c",
+      "jewel": "#2f9a8a"
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "none"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "giao_linh",
+      "col": "#5a2a6b",
+      "trim": "#d4a63c",
+      "sash": "#d4a63c"
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#5a2a6b",
+      "cuff": "#d4a63c"
+    },
+    "legs": {
+      "type": "none"
+    },
+    "boots": {
+      "type": "none"
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "viet_nam_name_vn",
+ "order": 1010,
+ "epoch": "vietnam",
+ "act": "Акт X · Империя Нгуен",
+ "music": "vietnam_ceremony",
+ "cover": "name_swap_beijing_vn",
+ "panels": 3,
+ "scenes": [
+  "name_swap_beijing_vn",
+  "investiture_1804_vn",
+  "hoang_viet_code_vn",
+  "insist_nam_viet_vn",
+  "keep_le_code_vn"
+ ],
+ "characters": [
+  "nguyen_anh_vn",
+  "le_quang_dinh_vn",
+  "gia_khanh_vn",
+  "nguyen_van_thanh_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "nguyen_van_thanh_vn",
+     "is": "code_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "le_quang_dinh_vn",
+      "is": "stubborn_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "nguyen_van_thanh_vn",
+      "is": "old_code_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "name_swap_beijing_vn",
+   "characters": [
+    "gia_khanh_vn",
+    "le_quang_dinh_vn"
+   ]
+  },
+  {
+   "scene": "investiture_1804_vn",
+   "characters": [
+    "le_quang_dinh_vn",
+    "nguyen_anh_vn"
+   ]
+  },
+  {
+   "scene": "hoang_viet_code_vn",
+   "characters": [
+    "nguyen_anh_vn",
+    "nguyen_van_thanh_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

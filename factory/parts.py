@@ -1280,3 +1280,317 @@ def dragon(col="#5f9a4a", belly="#e9d8a0", wing="#a8312f"):
         s = wings + tail + legs + body + spikes + horns + head + eyes + mouth + smoke
         return [("torso", "root", s)]
     return part
+
+
+# ───────────────────────── Вьетнам ─────────────────────────
+
+def hair_topknot(col):
+    """Волосы зачёсаны назад, пучок на макушке (búi tó) — древность, простолюдины, воины без шлема."""
+    def part(ctx):
+        s = (f'<circle cx="0" cy="-326" r="40" fill="{col}" {st()}/>'
+             f'<path d="M-22,-338 C-8,-352 10,-352 24,-340" fill="none" {st(3, shade(col, 1.5))}/>'
+             f'<path d="M-162,-150 C-172,-262 -100,-306 0,-306 C100,-306 172,-262 162,-150 C150,-206 118,-240 60,-250 '
+             f'C20,-256 -20,-256 -60,-250 C-118,-240 -150,-206 -162,-150 Z" fill="{col}" {st()}/>'
+             f'<path d="M-90,-262 C-60,-282 -30,-292 0,-296 M90,-262 C60,-282 30,-292 0,-296 M-130,-226 C-110,-250 -90,-262 -70,-270" '
+             f'fill="none" {st(2.5, shade(col, .72))}/>'
+             f'<rect x="-30" y="-304" width="60" height="12" rx="6" fill="#a8312f" {st(2.5)}/>')
+        return [("hair_front", "head", s)]
+    return part
+
+
+def hair_parted(col):
+    """Женская причёска: прямой пробор, гладкие пряди по вискам, узел сзади."""
+    def part(ctx):
+        back = (f'<path d="M-170,-200 C-184,-150 -176,-110 -160,-84 L160,-84 C176,-110 184,-150 170,-200 '
+                f'C150,-300 -150,-300 -170,-200 Z" fill="{shade(col, .9)}" {st()}/>'
+                f'<ellipse cx="0" cy="-70" rx="96" ry="36" fill="{shade(col, .9)}" {st()}/>')
+        front = (f'<path d="M-162,-130 C-174,-252 -100,-306 0,-306 C100,-306 174,-252 162,-130 '
+                 f'C152,-190 120,-244 0,-262 C-120,-244 -152,-190 -162,-130 Z" fill="{col}" {st()}/>'
+                 f'<path d="M0,-304 L0,-262" fill="none" {st(2.5, shade(col, 1.6))}/>'
+                 + both(f'<path d="M-36,-288 C-80,-282 -118,-260 -138,-226 C-110,-246 -80,-262 -42,-272 Z" '
+                        f'fill="{shade(col, 1.5)}" opacity=".5"/>'))
+        return [("hair_back", "head", back), ("hair_front", "head", front)]
+    return part
+
+
+def beard_wispy(col):
+    """Тонкие висячие усы и узкая бородка клином — мандарин, учёный, старец."""
+    def part(ctx):
+        s = (both(f'<path d="M-6,-58 C-30,-60 -52,-50 -58,-26 C-60,-8 -56,10 -50,22 C-50,2 -46,-22 -34,-40 C-24,-48 -14,-50 -6,-50 Z" '
+                  f'fill="{col}" {_ink(3)}/>')
+             + f'<path d="M-12,-8 C-14,30 -8,70 0,96 C8,70 14,30 12,-8 C6,-2 -6,-2 -12,-8 Z" fill="{col}" {_ink(3)}/>'
+               f'<path d="M-2,4 C-4,34 -2,60 0,80" fill="none" stroke="{shade(col, 1.4)}" stroke-width="3" opacity=".6"/>')
+        return [("beard", "head", s)]
+    return part
+
+
+def hat_non_la(col="#e6cf94", strap="#a8312f"):
+    """Nón lá — коническая шляпа из пальмовых листьев, лента под подбородок."""
+    def part(ctx):
+        s = (f'<path d="M0,-420 C-70,-360 -180,-280 -232,-226 C-150,-204 150,-204 232,-226 C180,-280 70,-360 0,-420 Z" '
+             f'fill="{col}" {st()}/>'
+             + "".join(f'<path d="M0,-416 L{x},-216" fill="none" {st(2, shade(col, .8))}/>' for x in (-150, -76, 0, 76, 150))
+             + f'<path d="M-92,-330 C-40,-318 40,-318 92,-330 M-166,-268 C-80,-248 80,-248 166,-268" fill="none" {st(2, shade(col, .8))}/>'
+               f'<path d="M-60,-372 C-110,-330 -160,-290 -196,-252 C-140,-296 -90,-332 -44,-362 Z" fill="#fff" opacity=".3"/>')
+        band = both(f'<path d="M-150,-214 C-160,-150 -150,-80 -124,-40" fill="none" {st(6, strap)}/>')
+        return [("hair_back", "head", band), ("hat", "head", s)]
+    return part
+
+
+def hat_khan(col="#22283a", knot=False):
+    """Khăn vấn / khăn xếp — тканевый валик-тюрбан вокруг головы; у женщин светлее и с узлом."""
+    def part(ctx):
+        s = (f'<path d="M-170,-214 C-178,-292 -110,-340 0,-342 C110,-340 178,-292 170,-214 C120,-250 60,-262 0,-262 '
+             f'C-60,-262 -120,-250 -170,-214 Z" fill="{col}" {st()}/>'
+             f'<path d="M-150,-248 C-100,-286 -40,-298 0,-298 C40,-298 100,-286 150,-248 M-120,-296 C-70,-318 70,-318 120,-296" '
+             f'fill="none" {st(2.5, shade(col, 1.5))}/>'
+             f'<path d="M-20,-262 C-10,-290 10,-290 20,-262 Z" fill="{shade(col, .7)}" {st(2.5)}/>')
+        if knot:
+            s += f'<path d="M150,-250 C196,-262 206,-216 176,-196 C170,-214 162,-230 150,-250 Z" fill="{col}" {st(3)}/>'
+        return [("hat", "head", s)]
+    return part
+
+
+def hat_canh_chuon(col="#1e1e22", trim="#d4a63c"):
+    """Mũ cánh chuồn — шапка мандарина: чёрный колпак с высоким затылком и двумя «крыльями стрекозы»."""
+    def part(ctx):
+        wing = (f'<path d="M-150,-268 C-200,-282 -262,-280 -292,-262 C-262,-246 -200,-246 -150,-256 Z" fill="{col}" {st(3)}/>'
+                f'<path d="M-170,-264 C-210,-270 -250,-268 -274,-262" fill="none" {st(2.5, trim)}/>')
+        s = (both(wing)
+             + f'<path d="M-104,-300 C-104,-380 -50,-400 0,-400 C50,-400 104,-380 104,-300 Z" fill="{shade(col, 1.25)}" {st()}/>'
+               f'<path d="M-162,-214 C-170,-290 -110,-330 0,-332 C110,-330 170,-290 162,-214 C110,-240 -110,-240 -162,-214 Z" '
+               f'fill="{col}" {st()}/>'
+               f'<path d="M-150,-232 C-90,-256 90,-256 150,-232" fill="none" {st(5, trim)}/>'
+               f'<circle cx="0" cy="-290" r="11" fill="{trim}" {st(2.5)}/>'
+               f'<path d="M-90,-316 C-110,-300 -124,-280 -130,-258" fill="none" stroke="#ffffff" stroke-width="6" opacity=".2"/>')
+        return [("hat", "head", s)]
+    return part
+
+
+def hat_xung_thien(col="#d8ad3c", jewel="#b3263a"):
+    """Mũ xung thiên — парадная шапка государя: золотой колпак, высокий затылок, два крыла вверх."""
+    def part(ctx):
+        wing = (f'<path d="M-100,-372 C-140,-380 -176,-372 -196,-350 C-170,-340 -134,-340 -100,-348 Z" fill="{col}" {st(3)}/>'
+                f'<circle cx="-186" cy="-354" r="7" fill="{jewel}"/>')
+        s = (both(wing)
+             + f'<path d="M-110,-300 C-110,-390 -50,-412 0,-412 C50,-412 110,-390 110,-300 Z" fill="{shade(col, .9)}" {st()}/>'
+               f'<path d="M-164,-214 C-172,-296 -110,-338 0,-340 C110,-338 172,-296 164,-214 C110,-242 -110,-242 -164,-214 Z" '
+               f'fill="{col}" {st()}/>'
+               f'<path d="M-152,-234 C-90,-258 90,-258 152,-234" fill="none" {st(6, shade(col, .72))}/>'
+             + "".join(f'<circle cx="{x}" cy="{y}" r="8" fill="{c}" {st(2)}/>'
+                       for x, y, c in ((-70, -292, jewel), (0, -304, "#2f9a8a"), (70, -292, jewel), (0, -372, jewel)))
+             + f'<path d="M-90,-322 C-112,-304 -126,-282 -132,-258" fill="none" stroke="#ffffff" stroke-width="6" opacity=".35"/>')
+        return [("hat", "head", s)]
+    return part
+
+
+def hat_dau_mau(col="#a9b0b8", trim="#d4a63c", plume="#a8312f"):
+    """Mũ đâu mâu — боевой шлем: купол со шпилем и кистью, наушные лопасти."""
+    def part(ctx):
+        s = (f'<path d="M-8,-392 C-30,-430 -10,-456 0,-466 C10,-456 30,-430 8,-392 Z" fill="{plume}" {st(3)}/>'
+             f'<rect x="-9" y="-398" width="18" height="46" rx="6" fill="{trim}" {st(3)}/>'
+             + both(f'<path d="M-166,-206 C-186,-170 -184,-110 -160,-70 C-146,-96 -140,-150 -142,-200 Z" fill="{shade(col, .85)}" {st()}/>'
+                    f'<path d="M-170,-150 L-146,-150 M-166,-110 L-148,-110" fill="none" {st(2.5, trim)}/>')
+             + f'<path d="M-168,-200 C-178,-300 -100,-356 0,-358 C100,-356 178,-300 168,-200 C110,-226 -110,-226 -168,-200 Z" '
+               f'fill="{col}" {st()}/>'
+               f'<path d="M-160,-216 C-100,-242 100,-242 160,-216 L158,-196 C100,-222 -100,-222 -158,-196 Z" fill="{trim}" {st(3)}/>'
+               f'<path d="M0,-354 L0,-240 M-80,-336 C-90,-300 -92,-270 -88,-238 M80,-336 C90,-300 92,-270 88,-238" fill="none" {st(2.5, shade(col, .7))}/>'
+               f'<path d="M0,-262 L-22,-232 L0,-206 L22,-232 Z" fill="{trim}" {st(3)}/><circle cx="0" cy="-234" r="8" fill="{plume}"/>'
+               f'<ellipse cx="-70" cy="-300" rx="30" ry="14" fill="#fff" opacity=".35" transform="rotate(-28 -70 -300)"/>')
+        return [("hat", "head", s)]
+    return part
+
+
+def turtle_shell(col="#5f8a4a", rim="#d8ad3c"):
+    """Панцирь за спиной — дух-черепаха Kim Quy в человеческом облике."""
+    def part(ctx):
+        s = (f'<ellipse cx="0" cy="-70" rx="150" ry="132" fill="{col}" {st()}/>'
+             f'<ellipse cx="0" cy="-70" rx="150" ry="132" fill="none" {st(8, rim)}/>'
+             + "".join(f'<path d="M{x},{y} l22,-14 l22,14 l0,26 l-22,14 l-22,-14 Z" fill="none" {st(3, shade(col, .7))}/>'
+                       for x, y in ((-136, -110), (-136, -40), (92, -110), (92, -40), (-22, -190), (-22, 20))))
+        return [("cape_back", "torso", s)]
+    return part
+
+
+def hat_qing(col="#e6cf94", tassel="#a8312f"):
+    """Низкая коническая шапка с красной кистью — цинский чиновник, вьетнамский солдат (nón dấu)."""
+    def part(ctx):
+        s = (f'<path d="M0,-362 C-80,-330 -170,-270 -196,-228 C-130,-212 130,-212 196,-228 C170,-270 80,-330 0,-362 Z" '
+             f'fill="{col}" {st()}/>'
+             f'<path d="M0,-366 C-50,-340 -110,-300 -140,-262 C-90,-284 90,-284 140,-262 C110,-300 50,-340 0,-366 Z" fill="{tassel}" {st(3)}/>'
+             + "".join(f'<path d="M0,-362 L{x},-272" fill="none" {st(2, shade(tassel, .7))}/>' for x in (-96, -48, 0, 48, 96))
+             + f'<circle cx="0" cy="-370" r="13" fill="#d8ad3c" {st(3)}/>')
+        return [("hat", "head", s)]
+    return part
+
+
+def hat_kepi(col="#2f4a7a", band="#a8312f", trim="#d4a63c"):
+    """Кепи французского офицера."""
+    def part(ctx):
+        s = (f'<path d="M-140,-236 L-128,-346 C-60,-366 60,-366 128,-346 L140,-236 Z" fill="{band}" {st()}/>'
+             f'<path d="M-146,-232 L-140,-282 C-60,-300 60,-300 140,-282 L146,-232 C60,-250 -60,-250 -146,-232 Z" fill="{col}" {st(3)}/>'
+             f'<path d="M-150,-226 C-90,-250 90,-250 150,-226 C120,-196 -120,-196 -150,-226 Z" fill="#1e1e22" {st()}/>'
+             f'<path d="M-142,-276 C-60,-294 60,-294 142,-276" fill="none" {st(4, trim)}/>'
+             f'<circle cx="0" cy="-262" r="9" fill="{trim}" {st(2)}/>')
+        return [("hat", "head", s)]
+    return part
+
+
+def hat_pith(col="#f1ece2", band="#c9b08a"):
+    """Колониальный пробковый шлем."""
+    def part(ctx):
+        s = (f'<path d="M-150,-232 C-154,-320 -90,-372 0,-374 C90,-372 154,-320 150,-232 Z" fill="{col}" {st()}/>'
+             f'<path d="M-206,-214 C-170,-250 170,-250 206,-214 C150,-198 -150,-198 -206,-214 Z" fill="{col}" {st()}/>'
+             f'<path d="M-150,-246 C-90,-268 90,-268 150,-246 L150,-228 C90,-250 -90,-250 -150,-228 Z" fill="{band}" {st(3)}/>'
+             f'<circle cx="0" cy="-378" r="10" fill="{col}" {st(3)}/>'
+             f'<path d="M-90,-352 C-112,-330 -126,-300 -130,-270" fill="none" stroke="#ffffff" stroke-width="7" opacity=".4"/>')
+        return [("hat", "head", s)]
+    return part
+
+
+def _cross_collar(col, trim, w=11):
+    """Запашной ворот y-образный: правая пола поверх левой."""
+    return (f'<path d="M-46,-178 L20,-60 L34,-70 L-26,-178 Z" fill="{trim}" {st(3)}/>'
+            f'<path d="M46,-178 L-6,-94 L6,-80 L28,-178 Z" fill="{trim}" {st(3)}/>')
+
+
+def giao_linh(col="#7a2a2a", trim="#d4a63c", sash="#2f4a7a", folds=True):
+    """Áo giao lĩnh — длинный запашной халат до пола с широким поясом: знать, двор, учёные (до XVIII в.)."""
+    def part(ctx):
+        hem = 50 if ctx["pose"].get("sit") else 96
+        t = f'<path d="{TORSO_M}" fill="{col}" {st()}/>' + _cross_collar(col, trim)
+        over = (f'<path d="M-106,-38 C-40,-26 40,-26 106,-38 L106,-8 C40,4 -40,4 -106,-8 Z" fill="{sash}" {st(3)}/>'
+                f'<path d="M-30,-10 L-40,60 L-22,60 L-14,-8 Z" fill="{sash}" {st(3)}/>')
+        skirt = _hem_skirt(col, hem, trim, wide=1.08, folds=folds)
+        return [("torso", "torso", t), ("torso_over", "torso", over), ("skirt", "root", skirt)]
+    return part
+
+
+def bao(col="#e2b93b", gold="#a8312f", badge="round", belt="#7a2a2a"):
+    """Bào — парадный халат с круглым воротом и жёстким поясом: государь (круглый дракон) или мандарин (квадрат bổ tử)."""
+    def part(ctx):
+        hem = 50 if ctx["pose"].get("sit") else 96
+        t = (f'<path d="{TORSO_M}" fill="{col}" {st()}/>'
+             f'<path d="M-44,-178 C-30,-146 30,-146 44,-178" fill="none" {st(11, gold)}/>')
+        if badge == "round":
+            t += (f'<circle cx="0" cy="-96" r="40" fill="{gold}" {st(3)}/>'
+                  f'<path d="M-22,-84 C-26,-112 -6,-122 8,-110 C22,-98 8,-82 -4,-90 C2,-96 10,-96 12,-104 M-18,-78 C0,-66 20,-72 24,-90" '
+                  f'fill="none" {st(3.5, col)}/>')
+        elif badge == "square":
+            t += (f'<rect x="-36" y="-134" width="72" height="68" rx="6" fill="{gold}" {st(3)}/>'
+                  f'<path d="M-18,-84 C-22,-106 -4,-118 6,-106 C14,-96 4,-88 -4,-94 M-22,-78 L22,-78 M8,-110 L20,-122" '
+                  f'fill="none" {st(3.5, col)}/>')
+        over = (f'<path d="M-112,-34 C-40,-22 40,-22 112,-34 L112,-14 C40,-2 -40,-2 -112,-14 Z" fill="{belt}" {st(3)}/>'
+                + "".join(f'<rect x="{x}" y="-30" width="18" height="16" rx="3" fill="#d8ad3c" {st(2)}/>' for x in (-60, -9, 42)))
+        skirt = (_hem_skirt(col, hem, None, wide=1.1)
+                 + f'<path d="M-118,{hem - 22} q14,-16 28,0 q14,16 28,0 q14,-16 28,0 q14,16 28,0 q14,-16 28,0 q14,16 28,0 '
+                   f'q14,-16 28,0 q14,16 28,0" fill="none" {st(5, gold)}/>')
+        return [("torso", "torso", t), ("torso_over", "torso", over), ("skirt", "root", skirt)]
+    return part
+
+
+def ao_dai(col="#2a2a3a", trim="#1e1e22", long=True):
+    """Áo ngũ thân — пятиполый халат XIX в.: стоячий ворот, застёжка на правый бок, разрезы по бокам; под ним штаны."""
+    def part(ctx):
+        hem = (40 if ctx["pose"].get("sit") else 84) if long else 30
+        t = (f'<path d="{TORSO_M}" fill="{col}" {st()}/>'
+             f'<path d="M-34,-182 L34,-182 L30,-158 L-30,-158 Z" fill="{shade(col, 1.35)}" {st(3)}/>'
+             f'<path d="M-6,-158 C20,-150 56,-140 78,-112 L84,-20" fill="none" {st(3, trim)}/>'
+             + "".join(f'<circle cx="{x}" cy="{y}" r="5" fill="#d8ad3c" {st(2)}/>' for x, y in ((0, -156), (46, -140), (80, -96), (84, -46))))
+        w = 104
+        skirt = (f'<path d="M-92,-44 C-98,-6 -{w - 4},{hem - 22} -{w},{hem} L-30,{hem + 8} L-22,-10 L22,-10 L30,{hem + 8} '
+                 f'L{w},{hem} C{w - 4},{hem - 22} 98,-6 92,-44 Z" fill="{col}" {st()}/>'
+                 f'<path d="M-22,-10 L-30,{hem + 8} M22,-10 L30,{hem + 8}" fill="none" {st(3, trim)}/>'
+                 f'<path d="M-60,-20 C-64,10 -68,{hem - 30} -72,{hem - 12}" fill="none" {st(2.5, shade(col, .75))}/>')
+        return [("torso", "torso", t), ("skirt", "root", skirt)]
+    return part
+
+
+def tu_than(yem="#f1ece2", robe="#7a4a2a", sash="#6fae5a", skirt_col="#2a2a2e"):
+    """Áo tứ thân — северное женское платье: нагрудник yếm, распашной халат, яркий пояс, тёмная юбка."""
+    def part(ctx):
+        hem = 50 if ctx["pose"].get("sit") else 96
+        t = (f'<path d="{TORSO_F}" fill="{robe}" {st()}/>'
+             f'<path d="M-40,-172 L0,-132 L40,-172 L52,-40 L-52,-40 Z" fill="{yem}" {st(3)}/>'
+             f'<path d="M-40,-172 L0,-132 L40,-172" fill="none" {st(4, shade(yem, .8))}/>')
+        over = (f'<path d="M-90,-56 C-40,-46 40,-46 90,-56 L90,-32 C40,-22 -40,-22 -90,-32 Z" fill="{sash}" {st(3)}/>'
+                f'<path d="M18,-34 L10,50 L30,54 L34,-34 Z" fill="{sash}" {st(3)}/>'
+                f'<path d="M40,-34 L44,40 L60,36 L54,-36 Z" fill="{shade(sash, 1.3)}" {st(3)}/>')
+        skirt = (f'<path d="M-82,-48 C-100,0 -118,{hem - 30} -118,{hem} Q0,{hem + 16} 118,{hem} C118,{hem - 30} 100,0 82,-48 Z" '
+                 f'fill="{skirt_col}" {st()}/>'
+                 f'<path d="M-82,-48 C-104,0 -120,{hem - 40} -116,{hem - 6} L-64,{hem + 2} L-40,-44 Z" fill="{robe}" {st(3)}/>'
+                 f'<path d="M82,-48 C104,0 120,{hem - 40} 116,{hem - 6} L64,{hem + 2} L40,-44 Z" fill="{robe}" {st(3)}/>')
+        shoe = [("leg", f"leg_l_{n}", f'<ellipse cx="{s * 4}" cy="44" rx="26" ry="12" fill="{shade(skirt_col, 1.6)}" {st()}/>') for n, s in SIDES]
+        return [("skirt", "root", skirt), ("torso", "torso", t), ("torso_over", "torso", over)] + shoe
+    return part
+
+
+def armor_vn(steel="#b9a26a", cloth="#a8312f", trim="#d4a63c"):
+    """Пластинчатый доспех поверх халата: чешуя на груди, наплечники-львы, пластинчатая юбка — полководцы Đại Việt."""
+    def part(ctx):
+        hem = 40 if ctx["pose"].get("sit") else 70
+        scales = "".join(f'<path d="M{x},{y} q11,14 22,0" fill="none" {st(2.5, shade(steel, .68))}/>'
+                         for r, y in enumerate(range(-150, -40, 20)) for x in range(-78 + (r % 2) * 11, 70, 22))
+        t = (f'<path d="{TORSO_M}" fill="{steel}" {st()}/>' + scales
+             + f'<path d="M-40,-178 C-26,-150 26,-150 40,-178" fill="none" {st(10, cloth)}/>'
+               f'<circle cx="0" cy="-104" r="22" fill="{trim}" {st(3)}/><circle cx="0" cy="-104" r="9" fill="{shade(trim, .7)}"/>')
+        over = (f'<path d="M-108,-36 C-40,-24 40,-24 108,-36 L108,-10 C40,2 -40,2 -108,-10 Z" fill="{cloth}" {st(3)}/>'
+                f'<rect x="-16" y="-36" width="32" height="30" rx="6" fill="{trim}" {st(3)}/>'
+                + both(f'<path d="M-112,-176 C-140,-170 -146,-140 -130,-124 L-74,-140 L-72,-172 Z" fill="{steel}" {st(3)}/>'
+                       f'<path d="M-128,-150 L-84,-160" fill="none" {st(3, trim)}/>'))
+        plates = "".join(f'<path d="M{x},-30 L{x - 4},{hem - 8} Q{x + 14},{hem + 6} {x + 32},{hem - 8} L{x + 28},-30 Z" '
+                         f'fill="{steel}" {st(3)}/>' for x in (-96, -62, -28, 6, 40, 68))
+        skirt = _hem_skirt(cloth, hem + 18, trim, folds=False) + plates
+        return [("torso", "torso", t), ("torso_over", "torso", over), ("skirt", "root", skirt)]
+    return part
+
+
+def ao_nau(col="#7a5232", belt="#d8c7a0"):
+    """Áo nâu — короткая крестьянская рубаха с запахом, подпоясана верёвкой; носится со штанами."""
+    def part(ctx):
+        t = (f'<path d="{TORSO_M}" fill="{col}" {st()}/>' + _cross_collar(col, shade(col, .72))
+             + f'<path d="M-104,0 L-100,34 Q0,46 100,34 L104,0 Z" fill="{col}" {st()}/>')
+        over = (f'<path d="M-106,-30 C-40,-18 40,-18 106,-30" fill="none" {st(8, belt)}/>'
+                f'<path d="M-24,-22 L-30,24 M-14,-22 L-10,20" fill="none" {st(5, belt)}/>')
+        return [("torso", "torso", t), ("torso_over", "torso", over)]
+    return part
+
+
+def kasaya(col="#c9772a", sash="#8a4a1a"):
+    """Монашеское одеяние: ряса до пола и накидка через левое плечо."""
+    def part(ctx):
+        hem = 50 if ctx["pose"].get("sit") else 96
+        t = (f'<path d="{TORSO_M}" fill="{col}" {st()}/>'
+             f'<path d="M-40,-178 C-10,-150 30,-150 44,-178 L96,-150 L100,-40 L-100,10 L-102,-10 Z" fill="{sash}" {st(3)}/>'
+             f'<path d="M-70,-10 L60,-150 M-30,0 L88,-120" fill="none" {st(2.5, shade(sash, .75))}/>')
+        skirt = _hem_skirt(col, hem, None, wide=1.05)
+        return [("torso", "torso", t), ("skirt", "root", skirt)]
+    return part
+
+
+def barefoot():
+    def part(ctx):
+        skin = ctx["c"]["skin"]
+        return [("leg", f"leg_l_{n}", f'<rect x="-17" y="-8" width="34" height="50" rx="14" fill="{skin}"/>'
+                                      f'<ellipse cx="{s * 6}" cy="44" rx="27" ry="12" fill="{skin}" {st()}/>') for n, s in SIDES]
+    return part
+
+
+def fan(hand="hand_r", col="#f1e6c8", rib="#7a4a2a"):
+    """Складной веер."""
+    def part(ctx):
+        s = (f'<path d="M0,10 L-62,-70 C-30,-104 30,-104 62,-70 Z" fill="{col}" {st(3)}/>'
+             + "".join(f'<path d="M0,10 L{x},{y}" fill="none" {st(2.5, rib)}/>' for x, y in ((-44, -84), (-16, -96), (16, -96), (44, -84)))
+             + f'<circle cx="0" cy="10" r="6" fill="{rib}"/>')
+        return [("held", hand, s)]
+    return part
+
+
+def saber(hand="hand_r"):
+    """Изогнутая сабля-дао."""
+    def part(ctx):
+        s = (f'<path d="M-7,-14 C-12,-70 -6,-130 26,-176 C22,-124 16,-70 9,-14 Z" fill="#dfe3e8" {st(3)}/>'
+             f'<rect x="-20" y="-18" width="40" height="10" rx="4" fill="#c9a24a" {st(3)}/>'
+             f'<rect x="-6" y="-8" width="12" height="34" rx="5" fill="#7a2a2a" {st(3)}/>')
+        return [("held", hand, s)]
+    return part

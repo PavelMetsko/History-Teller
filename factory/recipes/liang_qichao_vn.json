@@ -1,0 +1,64 @@
+{
+  "id": "liang_qichao_vn",
+  "name": "Лян Цичао",
+  "skin": "#f6d3b4",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "young"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#1e1a1a",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "short",
+      "col": "#1e1a1a"
+    },
+    "beard": {
+      "type": "none"
+    },
+    "hat": {
+      "type": "none"
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "book",
+      "hand": "hand_l"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "round",
+      "col": "#1e1e22"
+    },
+    "outfit": {
+      "type": "suit",
+      "col": "#3a3a4a",
+      "shirt": "#f4f1ea",
+      "tie": "#2f4a7a",
+      "long": true
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#3a3a4a",
+      "cuff": ""
+    },
+    "legs": {
+      "type": "trousers",
+      "col": "#3a3a4a"
+    },
+    "boots": {
+      "type": "boots",
+      "col": "#1e1e22",
+      "top": ""
+    }
+  }
+}

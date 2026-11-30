@@ -5,8 +5,8 @@ import android.content.Context
 import com.google.android.play.core.review.ReviewManagerFactory
 
 /**
- * Когда просить оценку в Google Play. Порт iOS `ReviewPrompt`, правила те же и нарочно строгие:
- * просим только у того, кто втянулся (несколько уровней и не одна глава), не чаще раза в сутки
+ * Когда просить оценку в Google Play. Порт iOS `ReviewPrompt`, правила те же: просим у того,
+ * кто втянулся (несколько уровней — в любой главе, одной достаточно), не чаще раза в сутки
  * и не больше трёх раз за всё время. Момент — выход с пройденного уровня, сразу после награды.
  *
  * Диалог Play показывается только у сборок, установленных из магазина, и сам решает, показывать
@@ -16,8 +16,8 @@ object ReviewPrompt {
     private const val PREFS = "ht.review"
     private const val LAST = "lastAsked"
     private const val COUNT = "askCount"
-    const val MIN_SOLVED = 10
-    const val MIN_CHAPTERS = 2
+    const val MIN_SOLVED = 5
+    const val MIN_CHAPTERS = 1
     const val MAX_ASKS = 3
     private const val COOLDOWN_MS = 24L * 60 * 60 * 1000
 

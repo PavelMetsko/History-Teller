@@ -1,0 +1,69 @@
+{
+ "id": "han_conquest_vn",
+ "order": 130,
+ "epoch": "vietnam",
+ "act": "Акт II · Древность и северное владычество",
+ "music": "vietnam_tension",
+ "cover": "panyu_burns_vn",
+ "panels": 3,
+ "scenes": [
+  "chancellor_coup_vn",
+  "new_king_vn",
+  "panyu_burns_vn",
+  "quiet_annex_vn"
+ ],
+ "characters": [
+  "lu_gia_vn",
+  "cu_thi_vn",
+  "kien_duc_vn",
+  "lo_bac_duc_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "lo_bac_duc_vn",
+     "is": "conquered_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "cu_thi_vn",
+      "is": "annexed_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "chancellor_coup_vn",
+   "characters": [
+    "lu_gia_vn",
+    "cu_thi_vn"
+   ]
+  },
+  {
+   "scene": "new_king_vn",
+   "characters": [
+    "lu_gia_vn",
+    "kien_duc_vn"
+   ]
+  },
+  {
+   "scene": "panyu_burns_vn",
+   "characters": [
+    "lo_bac_duc_vn",
+    "kien_duc_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

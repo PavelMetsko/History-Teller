@@ -1,0 +1,102 @@
+{
+ "id": "ky_hoa_nhat_tao_vn",
+ "order": 1120,
+ "epoch": "vietnam",
+ "act": "Акт XI · Французское завоевание",
+ "music": "vietnam_battle",
+ "cover": "nhat_tao_fire_vn",
+ "panels": 3,
+ "scenes": [
+  "ky_hoa_lines_vn",
+  "go_cong_reeds_vn",
+  "nhat_tao_fire_vn",
+  "bien_hoa_retreat_vn",
+  "ky_hoa_retake_vn"
+ ],
+ "characters": [
+  "charner_vn",
+  "nguyen_tri_phuong_vn",
+  "truong_dinh_vn",
+  "nguyen_trung_truc_vn"
+ ],
+ "initialState": {
+  "flags": {
+   "charner_vn": [
+    "strong",
+    "standing"
+   ]
+  },
+  "relations": [
+   [
+    "enemy_of",
+    "nguyen_trung_truc_vn",
+    "charner_vn"
+   ],
+   [
+    "enemy_of",
+    "truong_dinh_vn",
+    "charner_vn"
+   ]
+  ]
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "nguyen_trung_truc_vn",
+     "is": "burned_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "truong_dinh_vn",
+      "is": "withdrew_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "nguyen_trung_truc_vn",
+      "is": "defeated"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "truong_dinh_vn",
+      "is": "defeated"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "ky_hoa_lines_vn",
+   "characters": [
+    "charner_vn",
+    "nguyen_tri_phuong_vn",
+    "truong_dinh_vn"
+   ]
+  },
+  {
+   "scene": "go_cong_reeds_vn",
+   "characters": [
+    "truong_dinh_vn",
+    "nguyen_trung_truc_vn"
+   ]
+  },
+  {
+   "scene": "nhat_tao_fire_vn",
+   "characters": [
+    "nguyen_trung_truc_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

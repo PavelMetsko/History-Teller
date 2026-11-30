@@ -1,0 +1,75 @@
+{
+ "id": "si_nhiep_vn",
+ "order": 150,
+ "epoch": "vietnam",
+ "act": "Акт II · Древность и северное владычество",
+ "music": "vietnam_ceremony",
+ "cover": "luy_lau_school_vn",
+ "panels": 3,
+ "scenes": [
+  "luy_lau_school_vn",
+  "pearl_tribute_vn",
+  "ninety_years_vn",
+  "own_kingdom_vn",
+  "wu_war_vn"
+ ],
+ "characters": [
+  "si_nhiep_vn",
+  "sun_quan_vn",
+  "luy_lau_monk_vn",
+  "si_huy_vn"
+ ],
+ "initialState": {
+  "flags": {
+   "sun_quan_vn": [
+    "strong",
+    "standing"
+   ]
+  },
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "si_nhiep_vn",
+     "is": "revered_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "si_nhiep_vn",
+      "is": "rebel_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "luy_lau_school_vn",
+   "characters": [
+    "si_nhiep_vn",
+    "luy_lau_monk_vn"
+   ]
+  },
+  {
+   "scene": "pearl_tribute_vn",
+   "characters": [
+    "si_nhiep_vn",
+    "sun_quan_vn"
+   ]
+  },
+  {
+   "scene": "ninety_years_vn",
+   "characters": [
+    "si_nhiep_vn",
+    "si_huy_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

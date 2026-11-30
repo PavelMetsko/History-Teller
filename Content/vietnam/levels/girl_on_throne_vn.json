@@ -1,0 +1,79 @@
+{
+ "id": "girl_on_throne_vn",
+ "order": 490,
+ "epoch": "vietnam",
+ "act": "Акт IV · Династия Ли",
+ "music": "vietnam_ceremony",
+ "cover": "betel_scarf_vn",
+ "panels": 3,
+ "scenes": [
+  "throne_to_daughter_vn",
+  "betel_scarf_vn",
+  "throne_to_husband_vn",
+  "guard_takes_throne_vn",
+  "father_returns_vn"
+ ],
+ "characters": [
+  "ly_chieu_hoang_vn",
+  "tran_canh_vn",
+  "tran_thu_do_vn",
+  "ly_hue_tong_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "tran_canh_vn",
+     "is": "king_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "tran_thu_do_vn",
+      "is": "usurper_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "ly_hue_tong_vn",
+      "is": "back_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "throne_to_daughter_vn",
+   "characters": [
+    "ly_hue_tong_vn",
+    "ly_chieu_hoang_vn"
+   ]
+  },
+  {
+   "scene": "betel_scarf_vn",
+   "characters": [
+    "ly_chieu_hoang_vn",
+    "tran_canh_vn"
+   ]
+  },
+  {
+   "scene": "throne_to_husband_vn",
+   "characters": [
+    "tran_thu_do_vn",
+    "tran_canh_vn",
+    "ly_chieu_hoang_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

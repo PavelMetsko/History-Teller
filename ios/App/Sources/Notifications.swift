@@ -6,9 +6,8 @@ import GameProgress
 /// Локальные напоминания (правила — `docs/f2p-patch-4.0.md` §3). Перепланируются целиком при уходе
 /// в фон и после каждого решения, поэтому всегда отражают свежее состояние.
 ///
-/// Лестница возврата: первую неделю — по одному напоминанию в день, дальше реже (10, 14, 21, 30-й
-/// день). Раньше после четырёх пушей за неделю игра замолкала навсегда, и даже купивший главу
-/// игрок о ней забывал. Каждое напоминание зовёт к конкретному: серия, эпизод дня, подарок,
+/// Лестница возврата (с 4.0.3): первые три дня — два напоминания в день, до 14-го дня — каждый
+/// день, дальше раз в три дня до 59-го. Всего 33 слота — в лимит iOS (64 отложенных) укладываемся. Каждое напоминание зовёт к конкретному: серия, эпизод дня, подарок,
 /// прогресс главы (купленной — в первую очередь), следующий эпизод с его завязкой.
 enum Notifications {
     /// Что известно об игроке на момент планирования (собирает `RootView`).
@@ -58,7 +57,7 @@ enum Notifications {
                 content.sound = .default
                 let comps = cal.dateComponents([.year, .month, .day, .hour, .minute], from: at)
                 let trigger = UNCalendarNotificationTrigger(dateMatching: comps, repeats: false)
-                center.add(UNNotificationRequest(identifier: "ht.d\(day)", content: content, trigger: trigger))
+                center.add(UNNotificationRequest(identifier: "ht.d\(day).\(hour)", content: content, trigger: trigger))
             }
 
             let week = plan.targetTitle.map { L10n.s("ui.push.week", $0) }
@@ -72,20 +71,48 @@ enum Notifications {
                 else { add(day, hour, chapter ?? week) }
             }
 
+            let gift = L10n.s("ui.push.gift")
+            /// Текст с названием эпизода, к которому зовём; нет эпизода — прогресс главы или подарок.
+            func named(_ key: String) -> String? { plan.targetTitle.map { L10n.s(key, $0) } ?? chapter ?? gift }
+
             if meta.currentStreak >= 1 && !meta.solvedToday {
                 add(0, 20, L10n.s("ui.push.streak", meta.currentStreak))
             }
+            // Первые три дня — дважды в день: днём и вечером.
+            add(1, 13, named("ui.push.noon"))
             add(1, 19, daily(1) ?? week)
+            teaser(2, 13)
             add(2, 19, chapter ?? week)
-            add(3, 18, L10n.s("ui.push.gift"))
+            add(3, 13, gift)
+            add(3, 19, named("ui.push.cliff"))
+            // До конца второй недели — каждый день.
             add(4, 19, daily(4) ?? week)
             teaser(5, 19)
-            add(6, 19, plan.chapter?.owned == true ? chapter : (daily(6) ?? chapter))
-            add(7, 18, week ?? L10n.s("ui.push.gift"))
-            add(10, 19, plan.targetTitle.map { L10n.s("ui.push.back", $0) } ?? chapter)
-            add(14, 18, L10n.s("ui.push.gift"))
-            teaser(21, 19)
-            add(30, 18, plan.targetTitle.map { L10n.s("ui.push.month", $0) } ?? L10n.s("ui.push.gift"))
+            add(6, 19, chapter ?? week)
+            add(7, 18, gift)
+            add(8, 19, named("ui.push.back"))
+            add(9, 19, daily(9) ?? week)
+            add(10, 19, named("ui.push.cliff"))
+            add(11, 18, chapter ?? week)
+            add(12, 19, named("ui.push.noon"))
+            teaser(13, 19)
+            add(14, 18, gift)
+            // Дальше — раз в три дня до конца второго месяца.
+            add(17, 19, named("ui.push.miss"))
+            teaser(20, 19)
+            add(23, 19, chapter ?? week)
+            add(26, 18, gift)
+            add(29, 19, named("ui.push.month"))
+            add(32, 19, named("ui.push.cliff"))
+            add(35, 19, named("ui.push.back"))
+            teaser(38, 19)
+            add(41, 18, gift)
+            add(44, 19, named("ui.push.miss"))
+            add(47, 19, chapter ?? week)
+            add(50, 19, named("ui.push.cliff"))
+            add(53, 18, gift)
+            teaser(56, 19)
+            add(59, 19, named("ui.push.month"))
         }
     }
 }

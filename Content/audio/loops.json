@@ -128,5 +128,25 @@
   "skip": 1719,
   "frames": 2265417,
   "sampleRate": 44100
+ },
+ "vietnam_battle": {
+  "skip": 1316,
+  "frames": 2227932,
+  "sampleRate": 44100
+ },
+ "vietnam_ceremony": {
+  "skip": 2000,
+  "frames": 1996848,
+  "sampleRate": 44100
+ },
+ "vietnam_romance": {
+  "skip": 1901,
+  "frames": 2107539,
+  "sampleRate": 44100
+ },
+ "vietnam_tension": {
+  "skip": 1166,
+  "frames": 2258802,
+  "sampleRate": 44100
  }
 }

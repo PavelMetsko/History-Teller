@@ -1,0 +1,61 @@
+{
+  "id": "giong_mother_vn",
+  "name": "Мать Gióng",
+  "skin": "#f0c39a",
+  "slots": {
+    "body": {
+      "type": "female"
+    },
+    "age": {
+      "type": "old"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#1e1a1a",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "parted",
+      "col": "#b8b4b0"
+    },
+    "beard": {
+      "type": "none"
+    },
+    "hat": {
+      "type": "khan",
+      "col": "#2a2a2e",
+      "knot": false
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "none"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "tu_than",
+      "yem": "#f1ece2",
+      "robe": "#7a4a2a",
+      "sash": "#6fae5a",
+      "skirt": "#2a2a2e"
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#7a4a2a",
+      "cuff": ""
+    },
+    "legs": {
+      "type": "none"
+    },
+    "boots": {
+      "type": "none"
+    }
+  }
+}

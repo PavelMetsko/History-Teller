@@ -1,0 +1,84 @@
+{
+ "id": "garnier_hanoi_vn",
+ "order": 1150,
+ "epoch": "vietnam",
+ "act": "Акт XI · Французское завоевание",
+ "music": "vietnam_battle",
+ "cover": "hanoi_citadel_1873_vn",
+ "panels": 3,
+ "scenes": [
+  "red_river_dispute_vn",
+  "hanoi_citadel_1873_vn",
+  "cau_giay_1873_vn",
+  "expel_dupuis_vn",
+  "wait_inside_1873_vn"
+ ],
+ "characters": [
+  "garnier_vn",
+  "nguyen_tri_phuong_vn",
+  "dupuis_vn",
+  "luu_vinh_phuc_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "luu_vinh_phuc_vn",
+     "is": "won_vn"
+    }
+   },
+   {
+    "flag": {
+     "char": "garnier_vn",
+     "is": "citadel_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "garnier_vn",
+      "is": "arbiter_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "garnier_vn",
+      "is": "waited_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "red_river_dispute_vn",
+   "characters": [
+    "dupuis_vn",
+    "nguyen_tri_phuong_vn"
+   ]
+  },
+  {
+   "scene": "hanoi_citadel_1873_vn",
+   "characters": [
+    "garnier_vn",
+    "nguyen_tri_phuong_vn"
+   ]
+  },
+  {
+   "scene": "cau_giay_1873_vn",
+   "characters": [
+    "luu_vinh_phuc_vn",
+    "garnier_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

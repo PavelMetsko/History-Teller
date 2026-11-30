@@ -1,0 +1,78 @@
+{
+ "id": "yen_tu_vn",
+ "order": 558,
+ "epoch": "vietnam",
+ "act": "Акт V · Династия Чан",
+ "music": "vietnam_ceremony",
+ "cover": "yen_tu_ascent_vn",
+ "panels": 3,
+ "scenes": [
+  "throne_to_son_vn",
+  "yen_tu_ascent_vn",
+  "three_patriarchs_vn",
+  "rule_for_son_vn",
+  "cave_hermit_vn"
+ ],
+ "characters": [
+  "tran_nhan_tong_vn",
+  "tran_anh_tong_vn",
+  "phap_loa_vn",
+  "huyen_quang_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "tran_nhan_tong_vn",
+     "is": "school_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "tran_nhan_tong_vn",
+      "is": "returned_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "tran_nhan_tong_vn",
+      "is": "hermit_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "throne_to_son_vn",
+   "characters": [
+    "tran_nhan_tong_vn",
+    "tran_anh_tong_vn"
+   ]
+  },
+  {
+   "scene": "yen_tu_ascent_vn",
+   "characters": [
+    "tran_nhan_tong_vn"
+   ]
+  },
+  {
+   "scene": "three_patriarchs_vn",
+   "characters": [
+    "tran_nhan_tong_vn",
+    "phap_loa_vn",
+    "huyen_quang_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

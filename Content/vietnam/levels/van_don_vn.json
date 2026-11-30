@@ -1,0 +1,78 @@
+{
+ "id": "van_don_vn",
+ "order": 542,
+ "epoch": "vietnam",
+ "act": "Акт V · Династия Чан",
+ "music": "vietnam_battle",
+ "cover": "grain_convoy_vn",
+ "panels": 3,
+ "scenes": [
+  "warfleet_passes_vn",
+  "three_days_grace_vn",
+  "grain_convoy_vn",
+  "go_in_chains_vn",
+  "chase_warfleet_vn"
+ ],
+ "characters": [
+  "tran_khanh_du_vn",
+  "truong_van_ho_vn",
+  "o_ma_nhi_vn",
+  "tran_thanh_tong_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "tran_khanh_du_vn",
+     "is": "redeemed_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "tran_khanh_du_vn",
+      "is": "chained_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "tran_khanh_du_vn",
+      "is": "sunk_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "warfleet_passes_vn",
+   "characters": [
+    "o_ma_nhi_vn",
+    "tran_khanh_du_vn"
+   ]
+  },
+  {
+   "scene": "three_days_grace_vn",
+   "characters": [
+    "tran_thanh_tong_vn",
+    "tran_khanh_du_vn"
+   ]
+  },
+  {
+   "scene": "grain_convoy_vn",
+   "characters": [
+    "tran_khanh_du_vn",
+    "truong_van_ho_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

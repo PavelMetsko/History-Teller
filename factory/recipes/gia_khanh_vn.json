@@ -1,0 +1,63 @@
+{
+  "id": "gia_khanh_vn",
+  "name": "Император Gia Khánh (Цзяцин)",
+  "skin": "#f6d3b4",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "young"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#1e1a1a",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "none"
+    },
+    "beard": {
+      "type": "wispy",
+      "col": "#1e1a1a"
+    },
+    "hat": {
+      "type": "qing",
+      "col": "#1e1e22",
+      "tassel": "#a8312f"
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "none"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "bao",
+      "col": "#e2b93b",
+      "gold": "#2f4a7a",
+      "badge": "round",
+      "belt": "#1e1e22"
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#e2b93b",
+      "cuff": "#2f4a7a"
+    },
+    "legs": {
+      "type": "none"
+    },
+    "boots": {
+      "type": "boots",
+      "col": "#1e1e22",
+      "top": ""
+    }
+  }
+}

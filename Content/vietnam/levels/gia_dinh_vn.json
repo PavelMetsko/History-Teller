@@ -1,0 +1,80 @@
+{
+ "id": "gia_dinh_vn",
+ "order": 860,
+ "epoch": "vietnam",
+ "act": "Акт VIII · Чинь и Нгуен",
+ "music": "vietnam_ceremony",
+ "cover": "gia_dinh_1698_vn",
+ "panels": 3,
+ "scenes": [
+  "dong_nai_settlers_vn",
+  "gia_dinh_1698_vn",
+  "ha_tien_1708_vn",
+  "peam_stays_vn",
+  "oudong_campaign_first_vn"
+ ],
+ "characters": [
+  "nguyen_phuc_chu_vn",
+  "nguyen_huu_canh_vn",
+  "tran_thuong_xuyen_vn",
+  "mac_cuu_vn",
+  "ang_sor_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "mac_cuu_vn",
+     "is": "ha_tien_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "mac_cuu_vn",
+      "is": "khmer_vassal_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "nguyen_huu_canh_vn",
+      "is": "campaign_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "dong_nai_settlers_vn",
+   "characters": [
+    "tran_thuong_xuyen_vn",
+    "ang_sor_vn"
+   ]
+  },
+  {
+   "scene": "gia_dinh_1698_vn",
+   "characters": [
+    "nguyen_phuc_chu_vn",
+    "nguyen_huu_canh_vn",
+    "tran_thuong_xuyen_vn"
+   ]
+  },
+  {
+   "scene": "ha_tien_1708_vn",
+   "characters": [
+    "mac_cuu_vn",
+    "nguyen_phuc_chu_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

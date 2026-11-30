@@ -14099,5 +14099,2605 @@
    "weber_it"
   ],
   "emoji": "📋"
+ },
+ {
+  "id": "lac_long_quan_vn",
+  "name": "Lạc Long Quân",
+  "tags": [
+   "lac_long_quan_vn"
+  ],
+  "emoji": "🐉"
+ },
+ {
+  "id": "au_co_vn",
+  "name": "Âu Cơ",
+  "tags": [
+   "au_co_vn"
+  ],
+  "emoji": "🧚"
+ },
+ {
+  "id": "hung_first_vn",
+  "name": "Первый король Хунг",
+  "tags": [
+   "hung_first_vn"
+  ],
+  "emoji": "👑"
+ },
+ {
+  "id": "lang_lieu_vn",
+  "name": "Принц Lang Liêu",
+  "tags": [
+   "lang_lieu_vn"
+  ],
+  "emoji": "🌾"
+ },
+ {
+  "id": "hung_sixth_vn",
+  "name": "Шестой король Хунг",
+  "tags": [
+   "hung_sixth_vn"
+  ],
+  "emoji": "👑"
+ },
+ {
+  "id": "dream_spirit_vn",
+  "name": "Дух из сна",
+  "tags": [
+   "dream_spirit_vn"
+  ],
+  "emoji": "✨"
+ },
+ {
+  "id": "elder_prince_vn",
+  "name": "Старший принц",
+  "tags": [
+   "elder_prince_vn"
+  ],
+  "emoji": "🦚"
+ },
+ {
+  "id": "giong_vn",
+  "name": "Thánh Gióng",
+  "tags": [
+   "giong_vn"
+  ],
+  "emoji": "🐎"
+ },
+ {
+  "id": "giong_mother_vn",
+  "name": "Мать Gióng",
+  "tags": [
+   "giong_mother_vn"
+  ],
+  "emoji": "👵"
+ },
+ {
+  "id": "royal_herald_vn",
+  "name": "Королевский гонец",
+  "tags": [
+   "royal_herald_vn"
+  ],
+  "emoji": "📯"
+ },
+ {
+  "id": "an_chief_vn",
+  "name": "Вождь захватчиков Ân",
+  "tags": [
+   "an_chief_vn"
+  ],
+  "emoji": "🪓"
+ },
+ {
+  "id": "son_tinh_vn",
+  "name": "Sơn Tinh, дух гор",
+  "tags": [
+   "son_tinh_vn"
+  ],
+  "emoji": "⛰️"
+ },
+ {
+  "id": "thuy_tinh_vn",
+  "name": "Thủy Tinh, дух вод",
+  "tags": [
+   "thuy_tinh_vn"
+  ],
+  "emoji": "🌊"
+ },
+ {
+  "id": "my_nuong_vn",
+  "name": "Принцесса Mỵ Nương",
+  "tags": [
+   "my_nuong_vn"
+  ],
+  "emoji": "👸"
+ },
+ {
+  "id": "hung_last_vn",
+  "name": "Король Хунг",
+  "tags": [
+   "hung_last_vn"
+  ],
+  "emoji": "👑"
+ },
+ {
+  "id": "an_duong_vn",
+  "name": "An Dương Vương",
+  "tags": [
+   "an_duong_vn"
+  ],
+  "emoji": "🏹"
+ },
+ {
+  "id": "my_chau_vn",
+  "name": "Принцесса Mỵ Châu",
+  "tags": [
+   "my_chau_vn"
+  ],
+  "emoji": "🪶"
+ },
+ {
+  "id": "trong_thuy_vn",
+  "name": "Trọng Thủy",
+  "tags": [
+   "trong_thuy_vn"
+  ],
+  "emoji": "💍"
+ },
+ {
+  "id": "trieu_da_vn",
+  "name": "Triệu Đà",
+  "tags": [
+   "trieu_da_vn"
+  ],
+  "emoji": "🐅"
+ },
+ {
+  "id": "le_loi_vn",
+  "name": "Lê Lợi",
+  "tags": [
+   "le_loi_vn"
+  ],
+  "emoji": "🗡️"
+ },
+ {
+  "id": "le_than_vn",
+  "name": "Рыбак Lê Thận",
+  "tags": [
+   "le_than_vn"
+  ],
+  "emoji": "🎣"
+ },
+ {
+  "id": "kim_quy_vn",
+  "name": "Золотая черепаха Kim Quy",
+  "tags": [
+   "kim_quy_vn"
+  ],
+  "emoji": "🐢"
+ },
+ {
+  "id": "cao_lo_vn",
+  "name": "Мастер Cao Lỗ",
+  "tags": [
+   "cao_lo_vn"
+  ],
+  "emoji": "🛠️"
+ },
+ {
+  "id": "empress_lu_vn",
+  "name": "Императрица Люй",
+  "tags": [
+   "empress_lu_vn"
+  ],
+  "emoji": "👸"
+ },
+ {
+  "id": "luc_gia_vn",
+  "name": "Посол Lục Giả",
+  "tags": [
+   "luc_gia_vn"
+  ],
+  "emoji": "📜"
+ },
+ {
+  "id": "lu_gia_vn",
+  "name": "Канцлер Lữ Gia",
+  "tags": [
+   "lu_gia_vn"
+  ],
+  "emoji": "🧓"
+ },
+ {
+  "id": "cu_thi_vn",
+  "name": "Вдовствующая королева Cù thị",
+  "tags": [
+   "cu_thi_vn"
+  ],
+  "emoji": "👸"
+ },
+ {
+  "id": "kien_duc_vn",
+  "name": "Triệu Kiến Đức",
+  "tags": [
+   "kien_duc_vn"
+  ],
+  "emoji": "👑"
+ },
+ {
+  "id": "lo_bac_duc_vn",
+  "name": "Полководец Lộ Bác Đức",
+  "tags": [
+   "lo_bac_duc_vn"
+  ],
+  "emoji": "⚔️"
+ },
+ {
+  "id": "trung_trac_vn",
+  "name": "Trưng Trắc",
+  "tags": [
+   "trung_trac_vn"
+  ],
+  "emoji": "🐘"
+ },
+ {
+  "id": "trung_nhi_vn",
+  "name": "Trưng Nhị",
+  "tags": [
+   "trung_nhi_vn"
+  ],
+  "emoji": "🗡️"
+ },
+ {
+  "id": "thi_sach_vn",
+  "name": "Thi Sách",
+  "tags": [
+   "thi_sach_vn"
+  ],
+  "emoji": "📜"
+ },
+ {
+  "id": "to_dinh_vn",
+  "name": "Наместник Tô Định",
+  "tags": [
+   "to_dinh_vn"
+  ],
+  "emoji": "💰"
+ },
+ {
+  "id": "ma_vien_vn",
+  "name": "Полководец Mã Viện",
+  "tags": [
+   "ma_vien_vn"
+  ],
+  "emoji": "⚔️"
+ },
+ {
+  "id": "si_nhiep_vn",
+  "name": "Sĩ Nhiếp",
+  "tags": [
+   "si_nhiep_vn"
+  ],
+  "emoji": "📚"
+ },
+ {
+  "id": "sun_quan_vn",
+  "name": "Сунь Цюань",
+  "tags": [
+   "sun_quan_vn"
+  ],
+  "emoji": "👑"
+ },
+ {
+  "id": "luy_lau_monk_vn",
+  "name": "Монах из Luy Lâu",
+  "tags": [
+   "luy_lau_monk_vn"
+  ],
+  "emoji": "🪷"
+ },
+ {
+  "id": "si_huy_vn",
+  "name": "Sĩ Huy, сын",
+  "tags": [
+   "si_huy_vn"
+  ],
+  "emoji": "🗡️"
+ },
+ {
+  "id": "ba_trieu_vn",
+  "name": "Triệu Thị Trinh",
+  "tags": [
+   "ba_trieu_vn"
+  ],
+  "emoji": "🐘"
+ },
+ {
+  "id": "trieu_quoc_dat_vn",
+  "name": "Triệu Quốc Đạt, брат",
+  "tags": [
+   "trieu_quoc_dat_vn"
+  ],
+  "emoji": "🗡️"
+ },
+ {
+  "id": "luc_dan_vn",
+  "name": "Наместник Lục Dận",
+  "tags": [
+   "luc_dan_vn"
+  ],
+  "emoji": "⚔️"
+ },
+ {
+  "id": "ly_bi_vn",
+  "name": "Lý Bí",
+  "tags": [
+   "ly_bi_vn"
+  ],
+  "emoji": "👑"
+ },
+ {
+  "id": "tinh_thieu_vn",
+  "name": "Советник Tinh Thiều",
+  "tags": [
+   "tinh_thieu_vn"
+  ],
+  "emoji": "📜"
+ },
+ {
+  "id": "trieu_quang_phuc_vn",
+  "name": "Triệu Quang Phục",
+  "tags": [
+   "trieu_quang_phuc_vn"
+  ],
+  "emoji": "🌾"
+ },
+ {
+  "id": "tran_ba_tien_vn",
+  "name": "Полководец Trần Bá Tiên",
+  "tags": [
+   "tran_ba_tien_vn"
+  ],
+  "emoji": "⚔️"
+ },
+ {
+  "id": "mai_thuc_loan_vn",
+  "name": "Mai Thúc Loan",
+  "tags": [
+   "mai_thuc_loan_vn"
+  ],
+  "emoji": "🖤"
+ },
+ {
+  "id": "quang_so_khach_vn",
+  "name": "Протектор Quang Sở Khách",
+  "tags": [
+   "quang_so_khach_vn"
+  ],
+  "emoji": "🏯"
+ },
+ {
+  "id": "cham_ally_vn",
+  "name": "Посол Чампы",
+  "tags": [
+   "cham_ally_vn"
+  ],
+  "emoji": "🤝"
+ },
+ {
+  "id": "duong_tu_huc_vn",
+  "name": "Полководец Dương Tư Húc",
+  "tags": [
+   "duong_tu_huc_vn"
+  ],
+  "emoji": "⚔️"
+ },
+ {
+  "id": "phung_hung_vn",
+  "name": "Phùng Hưng",
+  "tags": [
+   "phung_hung_vn"
+  ],
+  "emoji": "🐯"
+ },
+ {
+  "id": "phung_hai_vn",
+  "name": "Phùng Hải, брат",
+  "tags": [
+   "phung_hai_vn"
+  ],
+  "emoji": "💪"
+ },
+ {
+  "id": "cao_chinh_binh_vn",
+  "name": "Протектор Cao Chính Bình",
+  "tags": [
+   "cao_chinh_binh_vn"
+  ],
+  "emoji": "💰"
+ },
+ {
+  "id": "phung_an_vn",
+  "name": "Phùng An, сын",
+  "tags": [
+   "phung_an_vn"
+  ],
+  "emoji": "👦"
+ },
+ {
+  "id": "khuc_thua_du_vn",
+  "name": "Khúc Thừa Dụ",
+  "tags": [
+   "khuc_thua_du_vn"
+  ],
+  "emoji": "🏡"
+ },
+ {
+  "id": "khuc_hao_vn",
+  "name": "Khúc Hạo, сын",
+  "tags": [
+   "khuc_hao_vn"
+  ],
+  "emoji": "📜"
+ },
+ {
+  "id": "doc_co_ton_vn",
+  "name": "Протектор Độc Cô Tổn",
+  "tags": [
+   "doc_co_ton_vn"
+  ],
+  "emoji": "🚪"
+ },
+ {
+  "id": "tang_envoy_vn",
+  "name": "Посланец двора Тан",
+  "tags": [
+   "tang_envoy_vn"
+  ],
+  "emoji": "📯"
+ },
+ {
+  "id": "duong_dinh_nghe_vn",
+  "name": "Dương Đình Nghệ",
+  "tags": [
+   "duong_dinh_nghe_vn"
+  ],
+  "emoji": "🗡️"
+ },
+ {
+  "id": "khuc_thua_my_vn",
+  "name": "Khúc Thừa Mỹ",
+  "tags": [
+   "khuc_thua_my_vn"
+  ],
+  "emoji": "⛓️"
+ },
+ {
+  "id": "ly_tien_vn",
+  "name": "Наместник Lý Tiến",
+  "tags": [
+   "ly_tien_vn"
+  ],
+  "emoji": "🏯"
+ },
+ {
+  "id": "kieu_cong_tien_vn",
+  "name": "Kiều Công Tiễn",
+  "tags": [
+   "kieu_cong_tien_vn"
+  ],
+  "emoji": "🐍"
+ },
+ {
+  "id": "ngo_quyen_vn",
+  "name": "Ngô Quyền",
+  "tags": [
+   "ngo_quyen_vn"
+  ],
+  "emoji": "🌊"
+ },
+ {
+  "id": "luu_hoang_thao_vn",
+  "name": "Принц Lưu Hoằng Tháo",
+  "tags": [
+   "luu_hoang_thao_vn"
+  ],
+  "emoji": "⛵"
+ },
+ {
+  "id": "duong_tam_kha_vn",
+  "name": "Dương Tam Kha",
+  "tags": [
+   "duong_tam_kha_vn"
+  ],
+  "emoji": "🛡️"
+ },
+ {
+  "id": "dinh_bo_linh_vn",
+  "name": "Đinh Bộ Lĩnh",
+  "tags": [
+   "dinh_bo_linh_vn"
+  ],
+  "emoji": "🚩"
+ },
+ {
+  "id": "tran_lam_vn",
+  "name": "Воевода Trần Lãm",
+  "tags": [
+   "tran_lam_vn"
+  ],
+  "emoji": "🧓"
+ },
+ {
+  "id": "ngo_xuong_xi_vn",
+  "name": "Ngô Xương Xí",
+  "tags": [
+   "ngo_xuong_xi_vn"
+  ],
+  "emoji": "🏯"
+ },
+ {
+  "id": "dinh_lien_vn",
+  "name": "Đinh Liễn",
+  "tags": [
+   "dinh_lien_vn"
+  ],
+  "emoji": "🗡️"
+ },
+ {
+  "id": "duong_van_nga_vn",
+  "name": "Императрица Dương Vân Nga",
+  "tags": [
+   "duong_van_nga_vn"
+  ],
+  "emoji": "👘"
+ },
+ {
+  "id": "dinh_toan_vn",
+  "name": "Đinh Toàn",
+  "tags": [
+   "dinh_toan_vn"
+  ],
+  "emoji": "👶"
+ },
+ {
+  "id": "le_hoan_vn",
+  "name": "Lê Hoàn",
+  "tags": [
+   "le_hoan_vn"
+  ],
+  "emoji": "🐉"
+ },
+ {
+  "id": "pham_cu_lang_vn",
+  "name": "Полководец Phạm Cự Lạng",
+  "tags": [
+   "pham_cu_lang_vn"
+  ],
+  "emoji": "📣"
+ },
+ {
+  "id": "hau_nhan_bao_vn",
+  "name": "Полководец Hầu Nhân Bảo",
+  "tags": [
+   "hau_nhan_bao_vn"
+  ],
+  "emoji": "⚔️"
+ },
+ {
+  "id": "phap_thuan_vn",
+  "name": "Монах Pháp Thuận",
+  "tags": [
+   "phap_thuan_vn"
+  ],
+  "emoji": "🛶"
+ },
+ {
+  "id": "ly_giac_vn",
+  "name": "Посол Lý Giác",
+  "tags": [
+   "ly_giac_vn"
+  ],
+  "emoji": "📜"
+ },
+ {
+  "id": "le_long_dinh_vn",
+  "name": "Lê Long Đĩnh",
+  "tags": [
+   "le_long_dinh_vn"
+  ],
+  "emoji": "😈"
+ },
+ {
+  "id": "ly_cong_uan_vn",
+  "name": "Lý Công Uẩn",
+  "tags": [
+   "ly_cong_uan_vn"
+  ],
+  "emoji": "🐲"
+ },
+ {
+  "id": "dao_cam_moc_vn",
+  "name": "Сановник Đào Cam Mộc",
+  "tags": [
+   "dao_cam_moc_vn"
+  ],
+  "emoji": "🗣️"
+ },
+ {
+  "id": "van_hanh_vn",
+  "name": "Монах Vạn Hạnh",
+  "tags": [
+   "van_hanh_vn"
+  ],
+  "emoji": "🪷"
+ },
+ {
+  "id": "ly_thai_tong_vn",
+  "name": "Король Lý Thái Tông",
+  "tags": [
+   "ly_thai_tong_vn"
+  ],
+  "emoji": "💤"
+ },
+ {
+  "id": "thien_tue_vn",
+  "name": "Монах Thiền Tuệ",
+  "tags": [
+   "thien_tue_vn"
+  ],
+  "emoji": "🪷"
+ },
+ {
+  "id": "omen_courtier_vn",
+  "name": "Придворный сановник",
+  "tags": [
+   "omen_courtier_vn"
+  ],
+  "emoji": "😟"
+ },
+ {
+  "id": "pillar_builder_vn",
+  "name": "Зодчий",
+  "tags": [
+   "pillar_builder_vn"
+  ],
+  "emoji": "🛠️"
+ },
+ {
+  "id": "ly_thanh_tong_vn",
+  "name": "Король Lý Thánh Tông",
+  "tags": [
+   "ly_thanh_tong_vn"
+  ],
+  "emoji": "👑"
+ },
+ {
+  "id": "y_lan_vn",
+  "name": "Ỷ Lan",
+  "tags": [
+   "y_lan_vn"
+  ],
+  "emoji": "🌿"
+ },
+ {
+  "id": "che_cu_vn",
+  "name": "Chế Củ, король Чампы",
+  "tags": [
+   "che_cu_vn"
+  ],
+  "emoji": "🐘"
+ },
+ {
+  "id": "ly_thuong_kiet_vn",
+  "name": "Lý Thường Kiệt",
+  "tags": [
+   "ly_thuong_kiet_vn"
+  ],
+  "emoji": "⚔️"
+ },
+ {
+  "id": "ly_nhan_tong_vn",
+  "name": "Lý Nhân Tông",
+  "tags": [
+   "ly_nhan_tong_vn"
+  ],
+  "emoji": "👦"
+ },
+ {
+  "id": "le_van_thinh_vn",
+  "name": "Книжник Lê Văn Thịnh",
+  "tags": [
+   "le_van_thinh_vn"
+  ],
+  "emoji": "📚"
+ },
+ {
+  "id": "ly_dao_thanh_vn",
+  "name": "Канцлер Lý Đạo Thành",
+  "tags": [
+   "ly_dao_thanh_vn"
+  ],
+  "emoji": "🧓"
+ },
+ {
+  "id": "tong_dan_vn",
+  "name": "Вождь Tông Đản",
+  "tags": [
+   "tong_dan_vn"
+  ],
+  "emoji": "⛰️"
+ },
+ {
+  "id": "to_giam_vn",
+  "name": "Комендант Tô Giám",
+  "tags": [
+   "to_giam_vn"
+  ],
+  "emoji": "🏯"
+ },
+ {
+  "id": "vuong_an_thach_vn",
+  "name": "Канцлер Ван Аньши",
+  "tags": [
+   "vuong_an_thach_vn"
+  ],
+  "emoji": "📜"
+ },
+ {
+  "id": "quach_quy_vn",
+  "name": "Полководец Quách Quỳ",
+  "tags": [
+   "quach_quy_vn"
+  ],
+  "emoji": "⚔️"
+ },
+ {
+  "id": "trieu_tiet_vn",
+  "name": "Полководец Triệu Tiết",
+  "tags": [
+   "trieu_tiet_vn"
+  ],
+  "emoji": "🛡️"
+ },
+ {
+  "id": "to_hien_thanh_vn",
+  "name": "Регент Tô Hiến Thành",
+  "tags": [
+   "to_hien_thanh_vn"
+  ],
+  "emoji": "⚖️"
+ },
+ {
+  "id": "chieu_linh_vn",
+  "name": "Императрица Chiêu Linh",
+  "tags": [
+   "chieu_linh_vn"
+  ],
+  "emoji": "💰"
+ },
+ {
+  "id": "ly_cao_tong_vn",
+  "name": "Lý Cao Tông",
+  "tags": [
+   "ly_cao_tong_vn"
+  ],
+  "emoji": "👑"
+ },
+ {
+  "id": "tran_trung_ta_vn",
+  "name": "Сановник Trần Trung Tá",
+  "tags": [
+   "tran_trung_ta_vn"
+  ],
+  "emoji": "📚"
+ },
+ {
+  "id": "vu_tan_duong_vn",
+  "name": "Сановник Vũ Tán Đường",
+  "tags": [
+   "vu_tan_duong_vn"
+  ],
+  "emoji": "🍵"
+ },
+ {
+  "id": "quach_boc_vn",
+  "name": "Quách Bốc",
+  "tags": [
+   "quach_boc_vn"
+  ],
+  "emoji": "🔥"
+ },
+ {
+  "id": "pham_binh_di_vn",
+  "name": "Полководец Phạm Bỉnh Di",
+  "tags": [
+   "pham_binh_di_vn"
+  ],
+  "emoji": "⚔️"
+ },
+ {
+  "id": "ly_hue_tong_vn",
+  "name": "Lý Huệ Tông (принц Sảm)",
+  "tags": [
+   "ly_hue_tong_vn"
+  ],
+  "emoji": "🤴"
+ },
+ {
+  "id": "tran_thi_dung_vn",
+  "name": "Trần Thị Dung",
+  "tags": [
+   "tran_thi_dung_vn"
+  ],
+  "emoji": "🐟"
+ },
+ {
+  "id": "ly_chieu_hoang_vn",
+  "name": "Lý Chiêu Hoàng",
+  "tags": [
+   "ly_chieu_hoang_vn"
+  ],
+  "emoji": "👧"
+ },
+ {
+  "id": "tran_canh_vn",
+  "name": "Trần Cảnh",
+  "tags": [
+   "tran_canh_vn"
+  ],
+  "emoji": "🧒"
+ },
+ {
+  "id": "tran_thu_do_vn",
+  "name": "Trần Thủ Độ",
+  "tags": [
+   "tran_thu_do_vn"
+  ],
+  "emoji": "🦅"
+ },
+ {
+  "id": "tran_lieu_vn",
+  "name": "Trần Liễu",
+  "tags": [
+   "tran_lieu_vn"
+  ],
+  "emoji": "🌊"
+ },
+ {
+  "id": "le_phu_tran_vn",
+  "name": "Lê Phụ Trần",
+  "tags": [
+   "le_phu_tran_vn"
+  ],
+  "emoji": "🛡️"
+ },
+ {
+  "id": "ngot_luong_vn",
+  "name": "Урянхадай",
+  "tags": [
+   "ngot_luong_vn"
+  ],
+  "emoji": "🏹"
+ },
+ {
+  "id": "tran_nhan_tong_vn",
+  "name": "Король Trần Nhân Tông",
+  "tags": [
+   "tran_nhan_tong_vn"
+  ],
+  "emoji": "👑"
+ },
+ {
+  "id": "tran_quoc_toan_vn",
+  "name": "Trần Quốc Toản",
+  "tags": [
+   "tran_quoc_toan_vn"
+  ],
+  "emoji": "🍊"
+ },
+ {
+  "id": "tran_hung_dao_vn",
+  "name": "Trần Hưng Đạo",
+  "tags": [
+   "tran_hung_dao_vn"
+  ],
+  "emoji": "⚔️"
+ },
+ {
+  "id": "tran_thanh_tong_vn",
+  "name": "Старший король Trần Thánh Tông",
+  "tags": [
+   "tran_thanh_tong_vn"
+  ],
+  "emoji": "🧓"
+ },
+ {
+  "id": "thoat_hoan_vn",
+  "name": "Принц Thoát Hoan",
+  "tags": [
+   "thoat_hoan_vn"
+  ],
+  "emoji": "🏹"
+ },
+ {
+  "id": "toa_do_vn",
+  "name": "Полководец Toa Đô",
+  "tags": [
+   "toa_do_vn"
+  ],
+  "emoji": "🐎"
+ },
+ {
+  "id": "tran_binh_trong_vn",
+  "name": "Trần Bình Trọng",
+  "tags": [
+   "tran_binh_trong_vn"
+  ],
+  "emoji": "👻"
+ },
+ {
+  "id": "tran_ich_tac_vn",
+  "name": "Князь Trần Ích Tắc",
+  "tags": [
+   "tran_ich_tac_vn"
+  ],
+  "emoji": "🪭"
+ },
+ {
+  "id": "tran_khanh_du_vn",
+  "name": "Trần Khánh Dư",
+  "tags": [
+   "tran_khanh_du_vn"
+  ],
+  "emoji": "⛵"
+ },
+ {
+  "id": "truong_van_ho_vn",
+  "name": "Trương Văn Hổ",
+  "tags": [
+   "truong_van_ho_vn"
+  ],
+  "emoji": "🌾"
+ },
+ {
+  "id": "o_ma_nhi_vn",
+  "name": "Флотоводец Ô Mã Nhi",
+  "tags": [
+   "o_ma_nhi_vn"
+  ],
+  "emoji": "⚓"
+ },
+ {
+  "id": "phan_tiep_vn",
+  "name": "Флотоводец Phàn Tiếp",
+  "tags": [
+   "phan_tiep_vn"
+  ],
+  "emoji": "🚢"
+ },
+ {
+  "id": "pham_ngu_lao_vn",
+  "name": "Phạm Ngũ Lão",
+  "tags": [
+   "pham_ngu_lao_vn"
+  ],
+  "emoji": "🧺"
+ },
+ {
+  "id": "tran_anh_tong_vn",
+  "name": "Король Trần Anh Tông",
+  "tags": [
+   "tran_anh_tong_vn"
+  ],
+  "emoji": "🍶"
+ },
+ {
+  "id": "phap_loa_vn",
+  "name": "Монах Pháp Loa",
+  "tags": [
+   "phap_loa_vn"
+  ],
+  "emoji": "🪷"
+ },
+ {
+  "id": "huyen_quang_vn",
+  "name": "Монах Huyền Quang",
+  "tags": [
+   "huyen_quang_vn"
+  ],
+  "emoji": "📿"
+ },
+ {
+  "id": "huyen_tran_vn",
+  "name": "Принцесса Huyền Trân",
+  "tags": [
+   "huyen_tran_vn"
+  ],
+  "emoji": "👸"
+ },
+ {
+  "id": "che_man_vn",
+  "name": "Chế Mân, король Чампы",
+  "tags": [
+   "che_man_vn"
+  ],
+  "emoji": "🐘"
+ },
+ {
+  "id": "tran_khac_chung_vn",
+  "name": "Посол Trần Khắc Chung",
+  "tags": [
+   "tran_khac_chung_vn"
+  ],
+  "emoji": "⛵"
+ },
+ {
+  "id": "chu_van_an_vn",
+  "name": "Учитель Chu Văn An",
+  "tags": [
+   "chu_van_an_vn"
+  ],
+  "emoji": "📖"
+ },
+ {
+  "id": "tran_du_tong_vn",
+  "name": "Король Trần Dụ Tông",
+  "tags": [
+   "tran_du_tong_vn"
+  ],
+  "emoji": "🎲"
+ },
+ {
+  "id": "pham_su_manh_vn",
+  "name": "Phạm Sư Mạnh",
+  "tags": [
+   "pham_su_manh_vn"
+  ],
+  "emoji": "🖌️"
+ },
+ {
+  "id": "le_quat_vn",
+  "name": "Lê Quát",
+  "tags": [
+   "le_quat_vn"
+  ],
+  "emoji": "📜"
+ },
+ {
+  "id": "che_bong_nga_vn",
+  "name": "Chế Bồng Nga, король Чампы",
+  "tags": [
+   "che_bong_nga_vn"
+  ],
+  "emoji": "⛵"
+ },
+ {
+  "id": "tran_due_tong_vn",
+  "name": "Король Trần Duệ Tông",
+  "tags": [
+   "tran_due_tong_vn"
+  ],
+  "emoji": "👑"
+ },
+ {
+  "id": "ho_quy_ly_vn",
+  "name": "Hồ Quý Ly",
+  "tags": [
+   "ho_quy_ly_vn"
+  ],
+  "emoji": "🧮"
+ },
+ {
+  "id": "tran_khat_chan_vn",
+  "name": "Полководец Trần Khát Chân",
+  "tags": [
+   "tran_khat_chan_vn"
+  ],
+  "emoji": "🎯"
+ },
+ {
+  "id": "tran_thuan_tong_vn",
+  "name": "Король Trần Thuận Tông",
+  "tags": [
+   "tran_thuan_tong_vn"
+  ],
+  "emoji": "🧎"
+ },
+ {
+  "id": "tran_thieu_de_vn",
+  "name": "Trần Thiếu Đế",
+  "tags": [
+   "tran_thieu_de_vn"
+  ],
+  "emoji": "👶"
+ },
+ {
+  "id": "ho_quy_ly_old_vn",
+  "name": "Hồ Quý Ly",
+  "tags": [
+   "ho_quy_ly_old_vn"
+  ],
+  "emoji": "👑"
+ },
+ {
+  "id": "ho_nguyen_trung_vn",
+  "name": "Hồ Nguyên Trừng",
+  "tags": [
+   "ho_nguyen_trung_vn"
+  ],
+  "emoji": "💣"
+ },
+ {
+  "id": "truong_phu_vn",
+  "name": "Trương Phụ (Чжан Фу)",
+  "tags": [
+   "truong_phu_vn"
+  ],
+  "emoji": "⚔️"
+ },
+ {
+  "id": "moc_thanh_vn",
+  "name": "Mộc Thạnh (Му Шэн)",
+  "tags": [
+   "moc_thanh_vn"
+  ],
+  "emoji": "🐎"
+ },
+ {
+  "id": "gian_dinh_vn",
+  "name": "Giản Định",
+  "tags": [
+   "gian_dinh_vn"
+  ],
+  "emoji": "👑"
+ },
+ {
+  "id": "trung_quang_vn",
+  "name": "Trùng Quang",
+  "tags": [
+   "trung_quang_vn"
+  ],
+  "emoji": "🌅"
+ },
+ {
+  "id": "dang_tat_vn",
+  "name": "Đặng Tất",
+  "tags": [
+   "dang_tat_vn"
+  ],
+  "emoji": "🛡️"
+ },
+ {
+  "id": "dang_dung_vn",
+  "name": "Đặng Dung",
+  "tags": [
+   "dang_dung_vn"
+  ],
+  "emoji": "🌙"
+ },
+ {
+  "id": "le_lai_vn",
+  "name": "Lê Lai",
+  "tags": [
+   "le_lai_vn"
+  ],
+  "emoji": "🥋"
+ },
+ {
+  "id": "ma_ky_vn",
+  "name": "Mã Kỳ, минский военачальник",
+  "tags": [
+   "ma_ky_vn"
+  ],
+  "emoji": "🪭"
+ },
+ {
+  "id": "nguyen_chich_vn",
+  "name": "Nguyễn Chích",
+  "tags": [
+   "nguyen_chich_vn"
+  ],
+  "emoji": "🧭"
+ },
+ {
+  "id": "dinh_le_vn",
+  "name": "Đinh Lễ",
+  "tags": [
+   "dinh_le_vn"
+  ],
+  "emoji": "🐘"
+ },
+ {
+  "id": "vuong_thong_vn",
+  "name": "Vương Thông (Ван Тун)",
+  "tags": [
+   "vuong_thong_vn"
+  ],
+  "emoji": "🏰"
+ },
+ {
+  "id": "le_sat_vn",
+  "name": "Lê Sát",
+  "tags": [
+   "le_sat_vn"
+  ],
+  "emoji": "🪓"
+ },
+ {
+  "id": "tran_luu_vn",
+  "name": "Trần Lựu",
+  "tags": [
+   "tran_luu_vn"
+  ],
+  "emoji": "🎋"
+ },
+ {
+  "id": "lieu_thang_vn",
+  "name": "Liễu Thăng (Лю Шэн)",
+  "tags": [
+   "lieu_thang_vn"
+  ],
+  "emoji": "🦚"
+ },
+ {
+  "id": "nguyen_trai_vn",
+  "name": "Nguyễn Trãi",
+  "tags": [
+   "nguyen_trai_vn"
+  ],
+  "emoji": "🖋️"
+ },
+ {
+  "id": "tran_cao_vn",
+  "name": "Trần Cảo",
+  "tags": [
+   "tran_cao_vn"
+  ],
+  "emoji": "🎭"
+ },
+ {
+  "id": "le_thai_tong_vn",
+  "name": "Lê Thái Tông",
+  "tags": [
+   "le_thai_tong_vn"
+  ],
+  "emoji": "👑"
+ },
+ {
+  "id": "nguyen_thi_lo_vn",
+  "name": "Nguyễn Thị Lộ",
+  "tags": [
+   "nguyen_thi_lo_vn"
+  ],
+  "emoji": "📖"
+ },
+ {
+  "id": "nguyen_thi_anh_vn",
+  "name": "Nguyễn Thị Anh",
+  "tags": [
+   "nguyen_thi_anh_vn"
+  ],
+  "emoji": "👸"
+ },
+ {
+  "id": "le_nghi_dan_vn",
+  "name": "Lê Nghi Dân",
+  "tags": [
+   "le_nghi_dan_vn"
+  ],
+  "emoji": "🪜"
+ },
+ {
+  "id": "le_nhan_tong_vn",
+  "name": "Lê Nhân Tông",
+  "tags": [
+   "le_nhan_tong_vn"
+  ],
+  "emoji": "👑"
+ },
+ {
+  "id": "nguyen_xi_vn",
+  "name": "Nguyễn Xí",
+  "tags": [
+   "nguyen_xi_vn"
+  ],
+  "emoji": "🛡️"
+ },
+ {
+  "id": "le_thanh_tong_vn",
+  "name": "Lê Thánh Tông",
+  "tags": [
+   "le_thanh_tong_vn"
+  ],
+  "emoji": "📜"
+ },
+ {
+  "id": "tra_toan_vn",
+  "name": "Trà Toàn, король Чампы",
+  "tags": [
+   "tra_toan_vn"
+  ],
+  "emoji": "🌴"
+ },
+ {
+  "id": "bo_tri_tri_vn",
+  "name": "Bô Trì Trì",
+  "tags": [
+   "bo_tri_tri_vn"
+  ],
+  "emoji": "⚓"
+ },
+ {
+  "id": "hong_duc_judge_vn",
+  "name": "Судья",
+  "tags": [
+   "hong_duc_judge_vn"
+  ],
+  "emoji": "⚖️"
+ },
+ {
+  "id": "hong_duc_widow_vn",
+  "name": "Вдова",
+  "tags": [
+   "hong_duc_widow_vn"
+  ],
+  "emoji": "🤍"
+ },
+ {
+  "id": "hong_duc_kinsman_vn",
+  "name": "Племянник покойного",
+  "tags": [
+   "hong_duc_kinsman_vn"
+  ],
+  "emoji": "🪭"
+ },
+ {
+  "id": "than_nhan_trung_vn",
+  "name": "Thân Nhân Trung",
+  "tags": [
+   "than_nhan_trung_vn"
+  ],
+  "emoji": "🐢"
+ },
+ {
+  "id": "ngo_si_lien_vn",
+  "name": "Ngô Sĩ Liên",
+  "tags": [
+   "ngo_si_lien_vn"
+  ],
+  "emoji": "📖"
+ },
+ {
+  "id": "luong_the_vinh_vn",
+  "name": "Lương Thế Vinh",
+  "tags": [
+   "luong_the_vinh_vn"
+  ],
+  "emoji": "🧮"
+ },
+ {
+  "id": "mac_dang_dung_vn",
+  "name": "Mạc Đăng Dung",
+  "tags": [
+   "mac_dang_dung_vn"
+  ],
+  "emoji": "🎣"
+ },
+ {
+  "id": "le_cung_hoang_vn",
+  "name": "Lê Cung Hoàng",
+  "tags": [
+   "le_cung_hoang_vn"
+  ],
+  "emoji": "👑"
+ },
+ {
+  "id": "le_dowager_vn",
+  "name": "Вдовствующая императрица",
+  "tags": [
+   "le_dowager_vn"
+  ],
+  "emoji": "🕯️"
+ },
+ {
+  "id": "mac_dang_doanh_vn",
+  "name": "Mạc Đăng Doanh",
+  "tags": [
+   "mac_dang_doanh_vn"
+  ],
+  "emoji": "🌊"
+ },
+ {
+  "id": "nguyen_kim_vn",
+  "name": "Nguyễn Kim",
+  "tags": [
+   "nguyen_kim_vn"
+  ],
+  "emoji": "🛡️"
+ },
+ {
+  "id": "le_trang_tong_vn",
+  "name": "Lê Trang Tông",
+  "tags": [
+   "le_trang_tong_vn"
+  ],
+  "emoji": "👑"
+ },
+ {
+  "id": "trinh_kiem_vn",
+  "name": "Trịnh Kiểm",
+  "tags": [
+   "trinh_kiem_vn"
+  ],
+  "emoji": "🐎"
+ },
+ {
+  "id": "duong_chap_nhat_vn",
+  "name": "Dương Chấp Nhất",
+  "tags": [
+   "duong_chap_nhat_vn"
+  ],
+  "emoji": "🍈"
+ },
+ {
+  "id": "nguyen_hoang_vn",
+  "name": "Nguyễn Hoàng",
+  "tags": [
+   "nguyen_hoang_vn"
+  ],
+  "emoji": "🧭"
+ },
+ {
+  "id": "nguyen_binh_khiem_vn",
+  "name": "Nguyễn Bỉnh Khiêm",
+  "tags": [
+   "nguyen_binh_khiem_vn"
+  ],
+  "emoji": "🔮"
+ },
+ {
+  "id": "nguyen_phuc_nguyen_vn",
+  "name": "Nguyễn Phúc Nguyên",
+  "tags": [
+   "nguyen_phuc_nguyen_vn"
+  ],
+  "emoji": "⛵"
+ },
+ {
+  "id": "trinh_tung_vn",
+  "name": "Trịnh Tùng",
+  "tags": [
+   "trinh_tung_vn"
+  ],
+  "emoji": "🐅"
+ },
+ {
+  "id": "mac_mau_hop_vn",
+  "name": "Mạc Mậu Hợp",
+  "tags": [
+   "mac_mau_hop_vn"
+  ],
+  "emoji": "🏯"
+ },
+ {
+  "id": "le_the_tong_vn",
+  "name": "Lê Thế Tông",
+  "tags": [
+   "le_the_tong_vn"
+  ],
+  "emoji": "👑"
+ },
+ {
+  "id": "mac_kinh_cung_vn",
+  "name": "Mạc Kính Cung",
+  "tags": [
+   "mac_kinh_cung_vn"
+  ],
+  "emoji": "⛰️"
+ },
+ {
+  "id": "ngoc_hoa_vn",
+  "name": "Принцесса Ngọc Hoa",
+  "tags": [
+   "ngoc_hoa_vn"
+  ],
+  "emoji": "🌸"
+ },
+ {
+  "id": "araki_sotaro_vn",
+  "name": "Араки Сотаро",
+  "tags": [
+   "araki_sotaro_vn"
+  ],
+  "emoji": "⛵"
+ },
+ {
+  "id": "nihon_headman_vn",
+  "name": "Староста японского квартала",
+  "tags": [
+   "nihon_headman_vn"
+  ],
+  "emoji": "🏮"
+ },
+ {
+  "id": "ngoc_van_vn",
+  "name": "Принцесса Ngọc Vạn",
+  "tags": [
+   "ngoc_van_vn"
+  ],
+  "emoji": "🪷"
+ },
+ {
+  "id": "chey_chettha_vn",
+  "name": "Чей Четта II, король кхмеров",
+  "tags": [
+   "chey_chettha_vn"
+  ],
+  "emoji": "🛕"
+ },
+ {
+  "id": "siam_envoy_vn",
+  "name": "Посол Сиама",
+  "tags": [
+   "siam_envoy_vn"
+  ],
+  "emoji": "🐘"
+ },
+ {
+  "id": "dao_duy_tu_vn",
+  "name": "Đào Duy Từ",
+  "tags": [
+   "dao_duy_tu_vn"
+  ],
+  "emoji": "🐃"
+ },
+ {
+  "id": "trinh_trang_vn",
+  "name": "Trịnh Tráng",
+  "tags": [
+   "trinh_trang_vn"
+  ],
+  "emoji": "🐅"
+ },
+ {
+  "id": "nguyen_huu_dat_vn",
+  "name": "Nguyễn Hữu Dật",
+  "tags": [
+   "nguyen_huu_dat_vn"
+  ],
+  "emoji": "🛡️"
+ },
+ {
+  "id": "de_pina_vn",
+  "name": "Франсишку де Пина",
+  "tags": [
+   "de_pina_vn"
+  ],
+  "emoji": "👂"
+ },
+ {
+  "id": "de_rhodes_vn",
+  "name": "Александр де Род",
+  "tags": [
+   "de_rhodes_vn"
+  ],
+  "emoji": "📕"
+ },
+ {
+  "id": "catechist_vn",
+  "name": "Вьетнамский катехист",
+  "tags": [
+   "catechist_vn"
+  ],
+  "emoji": "🗣️"
+ },
+ {
+  "id": "rome_printer_vn",
+  "name": "Римский печатник",
+  "tags": [
+   "rome_printer_vn"
+  ],
+  "emoji": "🖨️"
+ },
+ {
+  "id": "trinh_tac_vn",
+  "name": "Trịnh Tạc",
+  "tags": [
+   "trinh_tac_vn"
+  ],
+  "emoji": "🐅"
+ },
+ {
+  "id": "nguyen_phuc_tan_vn",
+  "name": "Nguyễn Phúc Tần",
+  "tags": [
+   "nguyen_phuc_tan_vn"
+  ],
+  "emoji": "🏯"
+ },
+ {
+  "id": "nguyen_phuc_hiep_vn",
+  "name": "Принц Nguyễn Phúc Hiệp",
+  "tags": [
+   "nguyen_phuc_hiep_vn"
+  ],
+  "emoji": "🌟"
+ },
+ {
+  "id": "nguyen_phuc_chu_vn",
+  "name": "Nguyễn Phúc Chu",
+  "tags": [
+   "nguyen_phuc_chu_vn"
+  ],
+  "emoji": "🏯"
+ },
+ {
+  "id": "nguyen_huu_canh_vn",
+  "name": "Nguyễn Hữu Cảnh",
+  "tags": [
+   "nguyen_huu_canh_vn"
+  ],
+  "emoji": "📋"
+ },
+ {
+  "id": "tran_thuong_xuyen_vn",
+  "name": "Trần Thượng Xuyên",
+  "tags": [
+   "tran_thuong_xuyen_vn"
+  ],
+  "emoji": "⛵"
+ },
+ {
+  "id": "mac_cuu_vn",
+  "name": "Mạc Cửu",
+  "tags": [
+   "mac_cuu_vn"
+  ],
+  "emoji": "🎲"
+ },
+ {
+  "id": "ang_sor_vn",
+  "name": "Чей Четта IV, король кхмеров",
+  "tags": [
+   "ang_sor_vn"
+  ],
+  "emoji": "🛕"
+ },
+ {
+  "id": "doan_thi_diem_vn",
+  "name": "Đoàn Thị Điểm",
+  "tags": [
+   "doan_thi_diem_vn"
+  ],
+  "emoji": "🖌️"
+ },
+ {
+  "id": "dang_tran_con_vn",
+  "name": "Đặng Trần Côn",
+  "tags": [
+   "dang_tran_con_vn"
+  ],
+  "emoji": "📜"
+ },
+ {
+  "id": "nguyen_kieu_vn",
+  "name": "Nguyễn Kiều",
+  "tags": [
+   "nguyen_kieu_vn"
+  ],
+  "emoji": "🧳"
+ },
+ {
+  "id": "truong_phuc_loan_vn",
+  "name": "Trương Phúc Loan",
+  "tags": [
+   "truong_phuc_loan_vn"
+  ],
+  "emoji": "💰"
+ },
+ {
+  "id": "nguyen_phuc_khoat_vn",
+  "name": "Nguyễn Phúc Khoát",
+  "tags": [
+   "nguyen_phuc_khoat_vn"
+  ],
+  "emoji": "👑"
+ },
+ {
+  "id": "nguyen_phuc_luan_vn",
+  "name": "Nguyễn Phúc Luân",
+  "tags": [
+   "nguyen_phuc_luan_vn"
+  ],
+  "emoji": "📜"
+ },
+ {
+  "id": "phuc_thuan_boy_vn",
+  "name": "Nguyễn Phúc Thuần",
+  "tags": [
+   "phuc_thuan_boy_vn"
+  ],
+  "emoji": "🧒"
+ },
+ {
+  "id": "nguyen_nhac_vn",
+  "name": "Nguyễn Nhạc",
+  "tags": [
+   "nguyen_nhac_vn"
+  ],
+  "emoji": "🔥"
+ },
+ {
+  "id": "nguyen_hue_vn",
+  "name": "Nguyễn Huệ (Quang Trung)",
+  "tags": [
+   "nguyen_hue_vn"
+  ],
+  "emoji": "🐎"
+ },
+ {
+  "id": "nguyen_lu_vn",
+  "name": "Nguyễn Lữ",
+  "tags": [
+   "nguyen_lu_vn"
+  ],
+  "emoji": "🌾"
+ },
+ {
+  "id": "truong_van_hien_vn",
+  "name": "Учитель Trương Văn Hiến",
+  "tags": [
+   "truong_van_hien_vn"
+  ],
+  "emoji": "📚"
+ },
+ {
+  "id": "nguyen_khac_tuyen_vn",
+  "name": "Наместник Nguyễn Khắc Tuyên",
+  "tags": [
+   "nguyen_khac_tuyen_vn"
+  ],
+  "emoji": "🏯"
+ },
+ {
+  "id": "nguyen_anh_vn",
+  "name": "Nguyễn Ánh (Gia Long)",
+  "tags": [
+   "nguyen_anh_vn"
+  ],
+  "emoji": "👑"
+ },
+ {
+  "id": "dinh_vuong_thuan_vn",
+  "name": "Правитель Nguyễn Phúc Thuần",
+  "tags": [
+   "dinh_vuong_thuan_vn"
+  ],
+  "emoji": "🏵️"
+ },
+ {
+  "id": "nguyen_phuc_duong_vn",
+  "name": "Nguyễn Phúc Dương",
+  "tags": [
+   "nguyen_phuc_duong_vn"
+  ],
+  "emoji": "🎗️"
+ },
+ {
+  "id": "chieu_tang_vn",
+  "name": "Сиамский принц Chiêu Tăng",
+  "tags": [
+   "chieu_tang_vn"
+  ],
+  "emoji": "⛵"
+ },
+ {
+  "id": "chieu_suong_vn",
+  "name": "Сиамский принц Chiêu Sương",
+  "tags": [
+   "chieu_suong_vn"
+  ],
+  "emoji": "🐘"
+ },
+ {
+  "id": "nguyen_huu_chinh_vn",
+  "name": "Nguyễn Hữu Chỉnh",
+  "tags": [
+   "nguyen_huu_chinh_vn"
+  ],
+  "emoji": "🦅"
+ },
+ {
+  "id": "le_hien_tong_vn",
+  "name": "Император Lê Hiển Tông",
+  "tags": [
+   "le_hien_tong_vn"
+  ],
+  "emoji": "👴"
+ },
+ {
+  "id": "le_ngoc_han_vn",
+  "name": "Принцесса Lê Ngọc Hân",
+  "tags": [
+   "le_ngoc_han_vn"
+  ],
+  "emoji": "🌸"
+ },
+ {
+  "id": "trinh_khai_vn",
+  "name": "Правитель Trịnh Khải",
+  "tags": [
+   "trinh_khai_vn"
+  ],
+  "emoji": "🗡️"
+ },
+ {
+  "id": "pigneau_vn",
+  "name": "Епископ Pigneau de Béhaine",
+  "tags": [
+   "pigneau_vn"
+  ],
+  "emoji": "✝️"
+ },
+ {
+  "id": "prince_canh_vn",
+  "name": "Принц Cảnh",
+  "tags": [
+   "prince_canh_vn"
+  ],
+  "emoji": "👦"
+ },
+ {
+  "id": "louis_xvi_vn",
+  "name": "Людовик XVI",
+  "tags": [
+   "louis_xvi_vn"
+  ],
+  "emoji": "⚜️"
+ },
+ {
+  "id": "montmorin_vn",
+  "name": "Министр Montmorin",
+  "tags": [
+   "montmorin_vn"
+  ],
+  "emoji": "🖋️"
+ },
+ {
+  "id": "ton_si_nghi_vn",
+  "name": "Наместник Tôn Sĩ Nghị",
+  "tags": [
+   "ton_si_nghi_vn"
+  ],
+  "emoji": "🐉"
+ },
+ {
+  "id": "le_chieu_thong_vn",
+  "name": "Император Lê Chiêu Thống",
+  "tags": [
+   "le_chieu_thong_vn"
+  ],
+  "emoji": "🏵️"
+ },
+ {
+  "id": "ngo_van_so_vn",
+  "name": "Полководец Ngô Văn Sở",
+  "tags": [
+   "ngo_van_so_vn"
+  ],
+  "emoji": "🛡️"
+ },
+ {
+  "id": "ngo_thi_nham_vn",
+  "name": "Советник Ngô Thì Nhậm",
+  "tags": [
+   "ngo_thi_nham_vn"
+  ],
+  "emoji": "📜"
+ },
+ {
+  "id": "nguyen_thiep_vn",
+  "name": "Учитель Nguyễn Thiếp",
+  "tags": [
+   "nguyen_thiep_vn"
+  ],
+  "emoji": "🏔️"
+ },
+ {
+  "id": "bui_thi_xuan_vn",
+  "name": "Bùi Thị Xuân",
+  "tags": [
+   "bui_thi_xuan_vn"
+  ],
+  "emoji": "🐘"
+ },
+ {
+  "id": "tran_quang_dieu_vn",
+  "name": "Полководец Trần Quang Diệu",
+  "tags": [
+   "tran_quang_dieu_vn"
+  ],
+  "emoji": "⚔️"
+ },
+ {
+  "id": "canh_thinh_vn",
+  "name": "Император Cảnh Thịnh",
+  "tags": [
+   "canh_thinh_vn"
+  ],
+  "emoji": "🏵️"
+ },
+ {
+  "id": "le_van_duyet_vn",
+  "name": "Lê Văn Duyệt",
+  "tags": [
+   "le_van_duyet_vn"
+  ],
+  "emoji": "🐅"
+ },
+ {
+  "id": "le_quang_dinh_vn",
+  "name": "Посол Lê Quang Định",
+  "tags": [
+   "le_quang_dinh_vn"
+  ],
+  "emoji": "📜"
+ },
+ {
+  "id": "gia_khanh_vn",
+  "name": "Император Gia Khánh (Цзяцин)",
+  "tags": [
+   "gia_khanh_vn"
+  ],
+  "emoji": "🐉"
+ },
+ {
+  "id": "nguyen_van_thanh_vn",
+  "name": "Nguyễn Văn Thành",
+  "tags": [
+   "nguyen_van_thanh_vn"
+  ],
+  "emoji": "⚖️"
+ },
+ {
+  "id": "nguyen_du_vn",
+  "name": "Nguyễn Du",
+  "tags": [
+   "nguyen_du_vn"
+  ],
+  "emoji": "🖌️"
+ },
+ {
+  "id": "pham_quy_thich_vn",
+  "name": "Phạm Quý Thích",
+  "tags": [
+   "pham_quy_thich_vn"
+  ],
+  "emoji": "🪵"
+ },
+ {
+  "id": "minh_mang_vn",
+  "name": "Император Minh Mạng",
+  "tags": [
+   "minh_mang_vn"
+  ],
+  "emoji": "👑"
+ },
+ {
+  "id": "nguyen_cong_tru_vn",
+  "name": "Nguyễn Công Trứ",
+  "tags": [
+   "nguyen_cong_tru_vn"
+  ],
+  "emoji": "🌾"
+ },
+ {
+  "id": "coast_peasant_vn",
+  "name": "Безземельный крестьянин",
+  "tags": [
+   "coast_peasant_vn"
+  ],
+  "emoji": "🧺"
+ },
+ {
+  "id": "land_surveyor_vn",
+  "name": "Землемер",
+  "tags": [
+   "land_surveyor_vn"
+  ],
+  "emoji": "📏"
+ },
+ {
+  "id": "le_chat_vn",
+  "name": "Наместник Lê Chất",
+  "tags": [
+   "le_chat_vn"
+  ],
+  "emoji": "🦁"
+ },
+ {
+  "id": "new_tong_doc_vn",
+  "name": "Новый губернатор",
+  "tags": [
+   "new_tong_doc_vn"
+  ],
+  "emoji": "🖋️"
+ },
+ {
+  "id": "le_van_khoi_vn",
+  "name": "Lê Văn Khôi",
+  "tags": [
+   "le_van_khoi_vn"
+  ],
+  "emoji": "🔥"
+ },
+ {
+  "id": "marchand_vn",
+  "name": "Отец Joseph Marchand",
+  "tags": [
+   "marchand_vn"
+  ],
+  "emoji": "✝️"
+ },
+ {
+  "id": "truong_minh_giang_vn",
+  "name": "Полководец Trương Minh Giảng",
+  "tags": [
+   "truong_minh_giang_vn"
+  ],
+  "emoji": "⚔️"
+ },
+ {
+  "id": "cao_ba_quat_vn",
+  "name": "Cao Bá Quát",
+  "tags": [
+   "cao_ba_quat_vn"
+  ],
+  "emoji": "🦗"
+ },
+ {
+  "id": "tu_duc_vn",
+  "name": "Император Tự Đức",
+  "tags": [
+   "tu_duc_vn"
+  ],
+  "emoji": "📜"
+ },
+ {
+  "id": "le_duy_cu_vn",
+  "name": "Lê Duy Cự",
+  "tags": [
+   "le_duy_cu_vn"
+  ],
+  "emoji": "🏵️"
+ },
+ {
+  "id": "thieu_tri_vn",
+  "name": "Император Thiệu Trị",
+  "tags": [
+   "thieu_tri_vn"
+  ],
+  "emoji": "👑"
+ },
+ {
+  "id": "nguyen_tri_phuong_vn",
+  "name": "Nguyễn Tri Phương",
+  "tags": [
+   "nguyen_tri_phuong_vn"
+  ],
+  "emoji": "🛡️"
+ },
+ {
+  "id": "lapierre_vn",
+  "name": "Капитан Lapierre",
+  "tags": [
+   "lapierre_vn"
+  ],
+  "emoji": "⚓"
+ },
+ {
+  "id": "rigault_vn",
+  "name": "Rigault de Genouilly",
+  "tags": [
+   "rigault_vn"
+  ],
+  "emoji": "🚢"
+ },
+ {
+  "id": "charner_vn",
+  "name": "Адмирал Charner",
+  "tags": [
+   "charner_vn"
+  ],
+  "emoji": "⚓"
+ },
+ {
+  "id": "truong_dinh_vn",
+  "name": "Trương Định",
+  "tags": [
+   "truong_dinh_vn"
+  ],
+  "emoji": "🌾"
+ },
+ {
+  "id": "nguyen_trung_truc_vn",
+  "name": "Nguyễn Trung Trực",
+  "tags": [
+   "nguyen_trung_truc_vn"
+  ],
+  "emoji": "🔥"
+ },
+ {
+  "id": "phan_thanh_gian_vn",
+  "name": "Phan Thanh Giản",
+  "tags": [
+   "phan_thanh_gian_vn"
+  ],
+  "emoji": "🕊️"
+ },
+ {
+  "id": "bonard_vn",
+  "name": "Адмирал Bonard",
+  "tags": [
+   "bonard_vn"
+  ],
+  "emoji": "⚓"
+ },
+ {
+  "id": "la_grandiere_vn",
+  "name": "Адмирал de La Grandière",
+  "tags": [
+   "la_grandiere_vn"
+  ],
+  "emoji": "🚢"
+ },
+ {
+  "id": "nguyen_truong_to_vn",
+  "name": "Nguyễn Trường Tộ",
+  "tags": [
+   "nguyen_truong_to_vn"
+  ],
+  "emoji": "🖋️"
+ },
+ {
+  "id": "tran_tien_thanh_vn",
+  "name": "Министр Trần Tiễn Thành",
+  "tags": [
+   "tran_tien_thanh_vn"
+  ],
+  "emoji": "📜"
+ },
+ {
+  "id": "gauthier_vn",
+  "name": "Епископ Gauthier",
+  "tags": [
+   "gauthier_vn"
+  ],
+  "emoji": "✝️"
+ },
+ {
+  "id": "garnier_vn",
+  "name": "Francis Garnier",
+  "tags": [
+   "garnier_vn"
+  ],
+  "emoji": "🧭"
+ },
+ {
+  "id": "dupuis_vn",
+  "name": "Купец Jean Dupuis",
+  "tags": [
+   "dupuis_vn"
+  ],
+  "emoji": "🧂"
+ },
+ {
+  "id": "luu_vinh_phuc_vn",
+  "name": "Lưu Vĩnh Phúc",
+  "tags": [
+   "luu_vinh_phuc_vn"
+  ],
+  "emoji": "🏴"
+ },
+ {
+  "id": "nguyen_van_tuong_vn",
+  "name": "Nguyễn Văn Tường",
+  "tags": [
+   "nguyen_van_tuong_vn"
+  ],
+  "emoji": "🦊"
+ },
+ {
+  "id": "le_tuan_vn",
+  "name": "Посол Lê Tuấn",
+  "tags": [
+   "le_tuan_vn"
+  ],
+  "emoji": "📜"
+ },
+ {
+  "id": "philastre_vn",
+  "name": "Paul Philastre",
+  "tags": [
+   "philastre_vn"
+  ],
+  "emoji": "⚖️"
+ },
+ {
+  "id": "dupre_vn",
+  "name": "Адмирал Dupré",
+  "tags": [
+   "dupre_vn"
+  ],
+  "emoji": "⚓"
+ },
+ {
+  "id": "hoang_dieu_vn",
+  "name": "Наместник Hoàng Diệu",
+  "tags": [
+   "hoang_dieu_vn"
+  ],
+  "emoji": "🏯"
+ },
+ {
+  "id": "riviere_vn",
+  "name": "Henri Rivière",
+  "tags": [
+   "riviere_vn"
+  ],
+  "emoji": "⚓"
+ },
+ {
+  "id": "ton_that_ba_vn",
+  "name": "Судья Tôn Thất Bá",
+  "tags": [
+   "ton_that_ba_vn"
+  ],
+  "emoji": "🪢"
+ },
+ {
+  "id": "ton_that_thuyet_vn",
+  "name": "Регент Tôn Thất Thuyết",
+  "tags": [
+   "ton_that_thuyet_vn"
+  ],
+  "emoji": "🗡️"
+ },
+ {
+  "id": "duc_duc_vn",
+  "name": "Dục Đức",
+  "tags": [
+   "duc_duc_vn"
+  ],
+  "emoji": "👑"
+ },
+ {
+  "id": "hiep_hoa_vn",
+  "name": "Император Hiệp Hòa",
+  "tags": [
+   "hiep_hoa_vn"
+  ],
+  "emoji": "🍵"
+ },
+ {
+  "id": "kien_phuc_vn",
+  "name": "Kiến Phúc",
+  "tags": [
+   "kien_phuc_vn"
+  ],
+  "emoji": "👦"
+ },
+ {
+  "id": "ham_nghi_vn",
+  "name": "Император Hàm Nghi",
+  "tags": [
+   "ham_nghi_vn"
+  ],
+  "emoji": "👑"
+ },
+ {
+  "id": "de_courcy_vn",
+  "name": "Генерал de Courcy",
+  "tags": [
+   "de_courcy_vn"
+  ],
+  "emoji": "🎖️"
+ },
+ {
+  "id": "truong_quang_ngoc_vn",
+  "name": "Trương Quang Ngọc",
+  "tags": [
+   "truong_quang_ngoc_vn"
+  ],
+  "emoji": "🗝️"
+ },
+ {
+  "id": "ton_that_dam_vn",
+  "name": "Tôn Thất Đạm",
+  "tags": [
+   "ton_that_dam_vn"
+  ],
+  "emoji": "⛰️"
+ },
+ {
+  "id": "dinh_cong_trang_vn",
+  "name": "Đinh Công Tráng",
+  "tags": [
+   "dinh_cong_trang_vn"
+  ],
+  "emoji": "🎋"
+ },
+ {
+  "id": "phan_dinh_phung_vn",
+  "name": "Phan Đình Phùng",
+  "tags": [
+   "phan_dinh_phung_vn"
+  ],
+  "emoji": "📜"
+ },
+ {
+  "id": "cao_thang_vn",
+  "name": "Cao Thắng",
+  "tags": [
+   "cao_thang_vn"
+  ],
+  "emoji": "🔧"
+ },
+ {
+  "id": "hoang_cao_khai_vn",
+  "name": "Наместник Hoàng Cao Khải",
+  "tags": [
+   "hoang_cao_khai_vn"
+  ],
+  "emoji": "✉️"
+ },
+ {
+  "id": "french_colonel_vn",
+  "name": "Французский полковник",
+  "tags": [
+   "french_colonel_vn"
+  ],
+  "emoji": "🎖️"
+ },
+ {
+  "id": "doumer_vn",
+  "name": "Paul Doumer",
+  "tags": [
+   "doumer_vn"
+  ],
+  "emoji": "🌉"
+ },
+ {
+  "id": "thanh_thai_vn",
+  "name": "Император Thành Thái",
+  "tags": [
+   "thanh_thai_vn"
+  ],
+  "emoji": "👑"
+ },
+ {
+  "id": "bridge_engineer_vn",
+  "name": "Инженер-мостостроитель",
+  "tags": [
+   "bridge_engineer_vn"
+  ],
+  "emoji": "📐"
+ },
+ {
+  "id": "coolie_vn",
+  "name": "Крестьянин из дельты",
+  "tags": [
+   "coolie_vn"
+  ],
+  "emoji": "🧺"
+ },
+ {
+  "id": "hoang_hoa_tham_vn",
+  "name": "Hoàng Hoa Thám",
+  "tags": [
+   "hoang_hoa_tham_vn"
+  ],
+  "emoji": "🐅"
+ },
+ {
+  "id": "ba_ba_can_vn",
+  "name": "Bà Ba Cẩn",
+  "tags": [
+   "ba_ba_can_vn"
+  ],
+  "emoji": "🌿"
+ },
+ {
+  "id": "gallieni_vn",
+  "name": "Полковник Gallieni",
+  "tags": [
+   "gallieni_vn"
+  ],
+  "emoji": "🎖️"
+ },
+ {
+  "id": "le_hoan_1909_vn",
+  "name": "Наместник Lê Hoan",
+  "tags": [
+   "le_hoan_1909_vn"
+  ],
+  "emoji": "📜"
+ },
+ {
+  "id": "phan_boi_chau_vn",
+  "name": "Phan Bội Châu",
+  "tags": [
+   "phan_boi_chau_vn"
+  ],
+  "emoji": "🖌️"
+ },
+ {
+  "id": "cuong_de_vn",
+  "name": "Принц Cường Để",
+  "tags": [
+   "cuong_de_vn"
+  ],
+  "emoji": "👑"
+ },
+ {
+  "id": "liang_qichao_vn",
+  "name": "Лян Цичао",
+  "tags": [
+   "liang_qichao_vn"
+  ],
+  "emoji": "📰"
+ },
+ {
+  "id": "tang_bat_ho_vn",
+  "name": "Tăng Bạt Hổ",
+  "tags": [
+   "tang_bat_ho_vn"
+  ],
+  "emoji": "🧭"
+ },
+ {
+  "id": "nguyen_thuong_hien_vn",
+  "name": "Nguyễn Thượng Hiền",
+  "tags": [
+   "nguyen_thuong_hien_vn"
+  ],
+  "emoji": "📜"
+ },
+ {
+  "id": "luong_van_can_vn",
+  "name": "Lương Văn Can",
+  "tags": [
+   "luong_van_can_vn"
+  ],
+  "emoji": "🏫"
+ },
+ {
+  "id": "phan_chau_trinh_vn",
+  "name": "Phan Châu Trinh",
+  "tags": [
+   "phan_chau_trinh_vn"
+  ],
+  "emoji": "🗣️"
+ },
+ {
+  "id": "tran_quy_cap_vn",
+  "name": "Trần Quý Cáp",
+  "tags": [
+   "tran_quy_cap_vn"
+  ],
+  "emoji": "🖋️"
+ },
+ {
+  "id": "huynh_thuc_khang_vn",
+  "name": "Huỳnh Thúc Kháng",
+  "tags": [
+   "huynh_thuc_khang_vn"
+  ],
+  "emoji": "📜"
+ },
+ {
+  "id": "resident_vn",
+  "name": "Французский резидент",
+  "tags": [
+   "resident_vn"
+  ],
+  "emoji": "🎩"
+ },
+ {
+  "id": "nguyen_tat_thanh_vn",
+  "name": "Nguyễn Tất Thành",
+  "tags": [
+   "nguyen_tat_thanh_vn"
+  ],
+  "emoji": "🧳"
+ },
+ {
+  "id": "saigon_friend_vn",
+  "name": "Друг из Сайгона",
+  "tags": [
+   "saigon_friend_vn"
+  ],
+  "emoji": "🤝"
+ },
+ {
+  "id": "ship_recruiter_vn",
+  "name": "Вербовщик пароходной компании",
+  "tags": [
+   "ship_recruiter_vn"
+  ],
+  "emoji": "📋"
+ },
+ {
+  "id": "ship_captain_vn",
+  "name": "Капитан парохода",
+  "tags": [
+   "ship_captain_vn"
+  ],
+  "emoji": "⚓"
+ },
+ {
+  "id": "duy_tan_vn",
+  "name": "Император Duy Tân",
+  "tags": [
+   "duy_tan_vn"
+  ],
+  "emoji": "🎣"
+ },
+ {
+  "id": "tran_cao_van_vn",
+  "name": "Trần Cao Vân",
+  "tags": [
+   "tran_cao_van_vn"
+  ],
+  "emoji": "📜"
+ },
+ {
+  "id": "thai_phien_vn",
+  "name": "Thái Phiên",
+  "tags": [
+   "thai_phien_vn"
+  ],
+  "emoji": "🕯️"
+ },
+ {
+  "id": "ton_that_de_vn",
+  "name": "Страж Tôn Thất Đề",
+  "tags": [
+   "ton_that_de_vn"
+  ],
+  "emoji": "🛡️"
+ },
+ {
+  "id": "trinh_van_can_vn",
+  "name": "Сержант Trịnh Văn Cấn",
+  "tags": [
+   "trinh_van_can_vn"
+  ],
+  "emoji": "🎖️"
+ },
+ {
+  "id": "luong_ngoc_quyen_vn",
+  "name": "Lương Ngọc Quyến",
+  "tags": [
+   "luong_ngoc_quyen_vn"
+  ],
+  "emoji": "⛓️"
+ },
+ {
+  "id": "do_huu_vi_vn",
+  "name": "Капитан Đỗ Hữu Vị",
+  "tags": [
+   "do_huu_vi_vn"
+  ],
+  "emoji": "✈️"
+ },
+ {
+  "id": "darles_vn",
+  "name": "Резидент Darles",
+  "tags": [
+   "darles_vn"
+  ],
+  "emoji": "🎩"
  }
 ]

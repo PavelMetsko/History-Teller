@@ -1,0 +1,78 @@
+{
+ "id": "phien_an_revolt_vn",
+ "order": 1050,
+ "epoch": "vietnam",
+ "act": "Акт X · Империя Нгуен",
+ "music": "vietnam_battle",
+ "cover": "phien_an_night_vn",
+ "panels": 3,
+ "scenes": [
+  "duyet_posthumous_trial_vn",
+  "phien_an_night_vn",
+  "phien_an_ring_vn",
+  "plead_emperor_vn",
+  "storm_phien_an_vn"
+ ],
+ "characters": [
+  "le_van_khoi_vn",
+  "minh_mang_vn",
+  "marchand_vn",
+  "truong_minh_giang_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "truong_minh_giang_vn",
+     "is": "ring_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "le_van_khoi_vn",
+      "is": "sentenced_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "truong_minh_giang_vn",
+      "is": "repulsed_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "duyet_posthumous_trial_vn",
+   "characters": [
+    "minh_mang_vn",
+    "le_van_khoi_vn"
+   ]
+  },
+  {
+   "scene": "phien_an_night_vn",
+   "characters": [
+    "le_van_khoi_vn"
+   ]
+  },
+  {
+   "scene": "phien_an_ring_vn",
+   "characters": [
+    "truong_minh_giang_vn",
+    "le_van_khoi_vn",
+    "marchand_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

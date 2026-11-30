@@ -1,0 +1,70 @@
+{
+ "id": "phung_hung_vn",
+ "order": 190,
+ "epoch": "vietnam",
+ "act": "Акт II · Древность и северное владычество",
+ "music": "vietnam_ceremony",
+ "cover": "tong_binh_siege_vn",
+ "panels": 3,
+ "scenes": [
+  "duong_lam_vn",
+  "tong_binh_siege_vn",
+  "father_mother_vn",
+  "brother_claims_vn",
+  "protector_parley_vn"
+ ],
+ "characters": [
+  "phung_hung_vn",
+  "phung_hai_vn",
+  "cao_chinh_binh_vn",
+  "phung_an_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "phung_hung_vn",
+     "is": "revered_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "phung_hung_vn",
+      "is": "passed_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "duong_lam_vn",
+   "characters": [
+    "phung_hung_vn",
+    "phung_hai_vn"
+   ]
+  },
+  {
+   "scene": "tong_binh_siege_vn",
+   "characters": [
+    "phung_hung_vn",
+    "cao_chinh_binh_vn"
+   ]
+  },
+  {
+   "scene": "father_mother_vn",
+   "characters": [
+    "phung_an_vn",
+    "phung_hung_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "darles_vn",
+  "name": "Резидент Darles",
+  "skin": "#f7c9aa",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "young"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#1e1e22",
+      "iris": "#3a6a9a",
+      "bushy": true
+    },
+    "hair": {
+      "type": "short",
+      "col": "#1e1e22"
+    },
+    "beard": {
+      "type": "full",
+      "col": "#1e1e22"
+    },
+    "hat": {
+      "type": "pith",
+      "col": "#b9a878"
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "none"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "suit",
+      "col": "#f1ece2",
+      "shirt": "#f4f1ea",
+      "tie": "#a8312f",
+      "long": true
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#f1ece2",
+      "cuff": ""
+    },
+    "legs": {
+      "type": "trousers",
+      "col": "#f1ece2"
+    },
+    "boots": {
+      "type": "boots",
+      "col": "#1e1e22",
+      "top": ""
+    }
+  }
+}

@@ -40705,5 +40705,7058 @@
    "генерал противника",
    "император"
   ]
+ },
+ {
+  "id": "dragon_fairy_vn",
+  "name": "Встреча дракона и феи",
+  "tags": [
+   "sig_dragon_fairy_vn"
+  ],
+  "slots": 2,
+  "emoji": "💞",
+  "action": "полюбить",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "дракон",
+   "фея"
+  ]
+ },
+ {
+  "id": "hundred_eggs_vn",
+  "name": "Мешок со ста яйцами",
+  "tags": [
+   "sig_hundred_eggs_vn"
+  ],
+  "slots": 1,
+  "emoji": "🥚",
+  "action": "родить сыновей",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "мать"
+  ]
+ },
+ {
+  "id": "sea_mountain_vn",
+  "name": "Пятьдесят к морю, пятьдесят в горы",
+  "tags": [
+   "sig_sea_mountain_vn"
+  ],
+  "slots": 3,
+  "emoji": "⛰️",
+  "action": "разделить сыновей",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "уходит к морю",
+   "уходит в горы",
+   "остаётся править"
+  ]
+ },
+ {
+  "id": "stay_mountain_vn",
+  "name": "Остаться вдвоём в горах",
+  "tags": [
+   "sig_stay_mountain_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏞️",
+  "action": "не расставаться",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "дракон",
+   "фея"
+  ]
+ },
+ {
+  "id": "heir_contest_vn",
+  "name": "Король ищет наследника",
+  "tags": [
+   "sig_heir_contest_vn"
+  ],
+  "slots": 2,
+  "emoji": "📜",
+  "action": "объявить состязание",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "король",
+   "восемнадцатый сын"
+  ]
+ },
+ {
+  "id": "rice_dream_vn",
+  "name": "Сон бедного принца",
+  "tags": [
+   "sig_rice_dream_vn"
+  ],
+  "slots": 2,
+  "emoji": "💤",
+  "action": "услышать совет",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "дух",
+   "спящий"
+  ]
+ },
+ {
+  "id": "square_round_vn",
+  "name": "Квадратный и круглый пироги",
+  "tags": [
+   "sig_square_round_vn"
+  ],
+  "slots": 2,
+  "emoji": "🍙",
+  "action": "поднести дар",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "даритель",
+   "король"
+  ]
+ },
+ {
+  "id": "rare_gifts_vn",
+  "name": "Искать диковины за морями",
+  "tags": [
+   "sig_rare_gifts_vn"
+  ],
+  "slots": 1,
+  "emoji": "🦚",
+  "action": "уйти на поиски",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "искатель"
+  ]
+ },
+ {
+  "id": "herald_call_vn",
+  "name": "Гонец ищет героя",
+  "tags": [
+   "sig_herald_call_vn"
+  ],
+  "slots": 2,
+  "emoji": "📯",
+  "action": "позвать на помощь",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "гонец",
+   "мальчик"
+  ]
+ },
+ {
+  "id": "village_feeds_vn",
+  "name": "Вся деревня несёт рис",
+  "tags": [
+   "sig_village_feeds_vn"
+  ],
+  "slots": 2,
+  "emoji": "🍚",
+  "action": "накормить",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "мать",
+   "мальчик"
+  ]
+ },
+ {
+  "id": "iron_horse_vn",
+  "name": "Железный конь дышит огнём",
+  "tags": [
+   "sig_iron_horse_vn"
+  ],
+  "slots": 2,
+  "emoji": "🔥",
+  "action": "разбить врага",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "всадник",
+   "захватчик"
+  ]
+ },
+ {
+  "id": "child_battle_vn",
+  "name": "Выйти на бой ребёнком",
+  "tags": [
+   "sig_child_battle_vn"
+  ],
+  "slots": 2,
+  "emoji": "👶",
+  "action": "не ждать",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "мальчик",
+   "захватчик"
+  ]
+ },
+ {
+  "id": "dawn_gifts_vn",
+  "name": "Дары на рассвете",
+  "tags": [
+   "sig_dawn_gifts_vn"
+  ],
+  "slots": 2,
+  "emoji": "🐘",
+  "action": "привезти выкуп",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "жених",
+   "король"
+  ]
+ },
+ {
+  "id": "mountain_wedding_vn",
+  "name": "Свадьба в горах Tản Viên",
+  "tags": [
+   "sig_mountain_wedding_vn"
+  ],
+  "slots": 2,
+  "emoji": "💍",
+  "action": "увезти невесту",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "жених",
+   "невеста"
+  ]
+ },
+ {
+  "id": "flood_war_vn",
+  "name": "Вода идёт на гору",
+  "tags": [
+   "sig_flood_war_vn"
+  ],
+  "slots": 2,
+  "emoji": "🌊",
+  "action": "выстоять",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "нападающий",
+   "защитник"
+  ]
+ },
+ {
+  "id": "water_gifts_vn",
+  "name": "Жемчуг и кораллы из глубин",
+  "tags": [
+   "sig_water_gifts_vn"
+  ],
+  "slots": 2,
+  "emoji": "🐚",
+  "action": "привезти выкуп",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "жених",
+   "король"
+  ]
+ },
+ {
+  "id": "trigger_swap_vn",
+  "name": "Показать мужу волшебный арбалет",
+  "tags": [
+   "sig_trigger_swap_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏹",
+  "action": "подменить курок",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "муж",
+   "жена"
+  ]
+ },
+ {
+  "id": "back_to_father_vn",
+  "name": "Навестить отца",
+  "tags": [
+   "sig_back_to_father_vn"
+  ],
+  "slots": 2,
+  "emoji": "🚪",
+  "action": "отвезти курок",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "сын",
+   "отец"
+  ]
+ },
+ {
+  "id": "co_loa_falls_vn",
+  "name": "Арбалет не стреляет",
+  "tags": [
+   "sig_co_loa_falls_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏯",
+  "action": "взять крепость",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "нападающий",
+   "защитник"
+  ]
+ },
+ {
+  "id": "tell_father_vn",
+  "name": "Рассказать отцу о расспросах мужа",
+  "tags": [
+   "sig_tell_father_vn"
+  ],
+  "slots": 2,
+  "emoji": "🗣️",
+  "action": "предупредить",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "дочь",
+   "отец"
+  ]
+ },
+ {
+  "id": "co_loa_assault_vn",
+  "name": "Штурмовать крепость в лоб",
+  "tags": [
+   "v_battle"
+  ],
+  "slots": 2,
+  "emoji": "⚔️",
+  "action": "битва",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "нападающий",
+   "защитник"
+  ]
+ },
+ {
+  "id": "net_blade_vn",
+  "name": "Трижды в сети — один и тот же клинок",
+  "tags": [
+   "sig_net_blade_vn"
+  ],
+  "slots": 1,
+  "emoji": "🎣",
+  "action": "вытащить клинок",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "рыбак"
+  ]
+ },
+ {
+  "id": "blade_glows_vn",
+  "name": "Клинок светится в хижине",
+  "tags": [
+   "sig_blade_glows_vn"
+  ],
+  "slots": 2,
+  "emoji": "✨",
+  "action": "узнать меч",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "рыбак",
+   "вождь"
+  ]
+ },
+ {
+  "id": "turtle_asks_vn",
+  "name": "Черепаха всплывает у лодки",
+  "tags": [
+   "sig_turtle_asks_vn"
+  ],
+  "slots": 2,
+  "emoji": "🐢",
+  "action": "вернуть меч",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "черепаха",
+   "король"
+  ]
+ },
+ {
+  "id": "keep_sword_vn",
+  "name": "Оставить меч в сокровищнице",
+  "tags": [
+   "sig_keep_sword_vn"
+  ],
+  "slots": 1,
+  "emoji": "🔒",
+  "action": "запереть меч",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "король"
+  ]
+ },
+ {
+  "id": "sell_iron_vn",
+  "name": "Продать железку кузнецу",
+  "tags": [
+   "sig_sell_iron_vn"
+  ],
+  "slots": 1,
+  "emoji": "🔨",
+  "action": "продать",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "рыбак"
+  ]
+ },
+ {
+  "id": "au_lac_union_vn",
+  "name": "Два народа — одно королевство",
+  "tags": [
+   "sig_au_lac_union_vn"
+  ],
+  "slots": 2,
+  "emoji": "🤝",
+  "action": "объединить",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "вождь Âu Việt",
+   "король Lạc Việt"
+  ]
+ },
+ {
+  "id": "spiral_walls_vn",
+  "name": "Три кольца валов на равнине",
+  "tags": [
+   "sig_spiral_walls_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏯",
+  "action": "строить крепость",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "король",
+   "строитель"
+  ]
+ },
+ {
+  "id": "bolt_workshop_vn",
+  "name": "Мастерская бронзовых стрел",
+  "tags": [
+   "sig_bolt_workshop_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏹",
+  "action": "вооружить стены",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "мастер",
+   "король"
+  ]
+ },
+ {
+  "id": "hill_capital_vn",
+  "name": "Оставить столицу в горах",
+  "tags": [
+   "sig_hill_capital_vn"
+  ],
+  "slots": 1,
+  "emoji": "⛰️",
+  "action": "не спускаться",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "король"
+  ]
+ },
+ {
+  "id": "hung_war_vn",
+  "name": "Добить старую династию",
+  "tags": [
+   "v_battle"
+  ],
+  "slots": 2,
+  "emoji": "⚔️",
+  "action": "битва",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "нападающий",
+   "защитник"
+  ]
+ },
+ {
+  "id": "han_seal_vn",
+  "name": "Печать от императора Хань",
+  "tags": [
+   "sig_han_seal_vn"
+  ],
+  "slots": 2,
+  "emoji": "📜",
+  "action": "принять печать",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "посол",
+   "король"
+  ]
+ },
+ {
+  "id": "iron_ban_vn",
+  "name": "Запрет продавать железо",
+  "tags": [
+   "sig_iron_ban_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛓️",
+  "action": "закрыть торговлю",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "императрица",
+   "король"
+  ]
+ },
+ {
+  "id": "take_au_lac_vn",
+  "name": "Nam Việt доходит до Красной реки",
+  "tags": [
+   "sig_take_au_lac_vn"
+  ],
+  "slots": 2,
+  "emoji": "🗺️",
+  "action": "присоединить",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "император Юга",
+   "король Âu Lạc"
+  ]
+ },
+ {
+  "id": "go_to_changan_vn",
+  "name": "Поехать ко двору в Чанъань",
+  "tags": [
+   "sig_go_to_changan_vn"
+  ],
+  "slots": 2,
+  "emoji": "🐎",
+  "action": "явиться лично",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "король",
+   "императрица"
+  ]
+ },
+ {
+  "id": "han_parley_vn",
+  "name": "Выпросить отмену запрета",
+  "tags": [
+   "v_parley"
+  ],
+  "slots": 2,
+  "emoji": "🤝",
+  "action": "переговоры",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "кто требует",
+   "кто уступает"
+  ]
+ },
+ {
+  "id": "chancellor_coup_vn",
+  "name": "Переворот старого канцлера",
+  "tags": [
+   "sig_chancellor_coup_vn"
+  ],
+  "slots": 2,
+  "emoji": "🗡️",
+  "action": "свергнуть",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "канцлер",
+   "королева"
+  ]
+ },
+ {
+  "id": "new_king_vn",
+  "name": "Новый король — сын от южанки",
+  "tags": [
+   "sig_new_king_vn"
+  ],
+  "slots": 2,
+  "emoji": "👑",
+  "action": "возвести на трон",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "канцлер",
+   "принц"
+  ]
+ },
+ {
+  "id": "panyu_burns_vn",
+  "name": "Столица в огне",
+  "tags": [
+   "sig_panyu_burns_vn"
+  ],
+  "slots": 2,
+  "emoji": "🔥",
+  "action": "взять столицу",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "полководец Хань",
+   "король"
+  ]
+ },
+ {
+  "id": "quiet_annex_vn",
+  "name": "Отдать печать без боя",
+  "tags": [
+   "sig_quiet_annex_vn"
+  ],
+  "slots": 2,
+  "emoji": "📜",
+  "action": "сдать страну",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "королева",
+   "полководец Хань"
+  ]
+ },
+ {
+  "id": "governor_cruelty_vn",
+  "name": "Наместник карает непокорного",
+  "tags": [
+   "sig_governor_cruelty_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛓️",
+  "action": "казнить",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "наместник",
+   "знатный муж"
+  ]
+ },
+ {
+  "id": "me_linh_rising_vn",
+  "name": "Сёстры поднимают Mê Linh",
+  "tags": [
+   "sig_me_linh_rising_vn"
+  ],
+  "slots": 3,
+  "emoji": "🐘",
+  "action": "восстать",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "старшая сестра",
+   "младшая сестра",
+   "наместник"
+  ]
+ },
+ {
+  "id": "ma_vien_march_vn",
+  "name": "Старый полководец идёт на юг",
+  "tags": [
+   "sig_ma_vien_march_vn"
+  ],
+  "slots": 2,
+  "emoji": "⚔️",
+  "action": "подавить",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "полководец Хань",
+   "королева"
+  ]
+ },
+ {
+  "id": "sister_submits_vn",
+  "name": "Младшая сестра кланяется наместнику",
+  "tags": [
+   "sig_sister_submits_vn"
+  ],
+  "slots": 2,
+  "emoji": "🙇",
+  "action": "покориться",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "младшая сестра",
+   "наместник"
+  ]
+ },
+ {
+  "id": "trung_parley_vn",
+  "name": "Просить у наместника справедливости",
+  "tags": [
+   "v_parley"
+  ],
+  "slots": 2,
+  "emoji": "🤝",
+  "action": "переговоры",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "кто требует",
+   "кто уступает"
+  ]
+ },
+ {
+  "id": "luy_lau_school_vn",
+  "name": "Школы и пагоды Luy Lâu",
+  "tags": [
+   "sig_luy_lau_school_vn"
+  ],
+  "slots": 2,
+  "emoji": "📚",
+  "action": "учить",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "наместник",
+   "монах"
+  ]
+ },
+ {
+  "id": "pearl_tribute_vn",
+  "name": "Жемчуг и слоны для Сунь Цюаня",
+  "tags": [
+   "sig_pearl_tribute_vn"
+  ],
+  "slots": 2,
+  "emoji": "🐘",
+  "action": "послать дань",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "наместник",
+   "властитель У"
+  ]
+ },
+ {
+  "id": "ninety_years_vn",
+  "name": "Сорок лет мира",
+  "tags": [
+   "sig_ninety_years_vn"
+  ],
+  "slots": 2,
+  "emoji": "🕊️",
+  "action": "передать край",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "отец",
+   "сын"
+  ]
+ },
+ {
+  "id": "own_kingdom_vn",
+  "name": "Объявить себя королём",
+  "tags": [
+   "sig_own_kingdom_vn"
+  ],
+  "slots": 1,
+  "emoji": "👑",
+  "action": "отделиться",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "наместник"
+  ]
+ },
+ {
+  "id": "wu_war_vn",
+  "name": "Встретить войско У в поле",
+  "tags": [
+   "v_battle"
+  ],
+  "slots": 2,
+  "emoji": "⚔️",
+  "action": "битва",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "нападающий",
+   "защитник"
+  ]
+ },
+ {
+  "id": "no_concubine_vn",
+  "name": "«Не стану ничьей наложницей»",
+  "tags": [
+   "sig_no_concubine_vn"
+  ],
+  "slots": 2,
+  "emoji": "🔥",
+  "action": "отказаться",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "брат",
+   "сестра"
+  ]
+ },
+ {
+  "id": "mount_nua_vn",
+  "name": "Гора Nưa",
+  "tags": [
+   "sig_mount_nua_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛰️",
+  "action": "возглавить",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "сестра",
+   "брат"
+  ]
+ },
+ {
+  "id": "six_months_vn",
+  "name": "Полгода боёв",
+  "tags": [
+   "sig_six_months_vn"
+  ],
+  "slots": 2,
+  "emoji": "⚔️",
+  "action": "подавить",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "наместник",
+   "воительница"
+  ]
+ },
+ {
+  "id": "marry_off_vn",
+  "name": "Выйти замуж, как велит брат",
+  "tags": [
+   "sig_marry_off_vn"
+  ],
+  "slots": 2,
+  "emoji": "💍",
+  "action": "послушаться",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "сестра",
+   "брат"
+  ]
+ },
+ {
+  "id": "chiefs_bribe_vn",
+  "name": "Подкупить наместника",
+  "tags": [
+   "v_bribe"
+  ],
+  "slots": 2,
+  "emoji": "💰",
+  "action": "подкуп",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "кто платит",
+   "кого покупают"
+  ]
+ },
+ {
+  "id": "ten_thousand_springs_vn",
+  "name": "Десять тысяч вёсен",
+  "tags": [
+   "sig_ten_thousand_springs_vn"
+  ],
+  "slots": 2,
+  "emoji": "🌸",
+  "action": "провозгласить",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "император",
+   "советник"
+  ]
+ },
+ {
+  "id": "lake_defeat_vn",
+  "name": "Разлив у озера Điển Triệt",
+  "tags": [
+   "sig_lake_defeat_vn"
+  ],
+  "slots": 2,
+  "emoji": "🌊",
+  "action": "разбить",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "полководец Лян",
+   "император"
+  ]
+ },
+ {
+  "id": "pass_command_vn",
+  "name": "Власть — тому, кто продолжит",
+  "tags": [
+   "sig_pass_command_vn"
+  ],
+  "slots": 2,
+  "emoji": "🤝",
+  "action": "передать войско",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "император",
+   "преемник"
+  ]
+ },
+ {
+  "id": "yield_to_liang_vn",
+  "name": "Сдаться империи Лян",
+  "tags": [
+   "sig_yield_to_liang_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏳️",
+  "action": "сложить оружие",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "император",
+   "полководец Лян"
+  ]
+ },
+ {
+  "id": "liang_field_vn",
+  "name": "Дать решающий бой в поле",
+  "tags": [
+   "v_battle"
+  ],
+  "slots": 2,
+  "emoji": "⚔️",
+  "action": "битва",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "нападающий",
+   "защитник"
+  ]
+ },
+ {
+  "id": "hoan_rising_vn",
+  "name": "Восстание в Hoan Châu",
+  "tags": [
+   "sig_hoan_rising_vn"
+  ],
+  "slots": 2,
+  "emoji": "🔥",
+  "action": "восстать",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "вождь",
+   "протектор"
+  ]
+ },
+ {
+  "id": "southern_allies_vn",
+  "name": "Союз с Чампой и Ченлой",
+  "tags": [
+   "sig_southern_allies_vn"
+  ],
+  "slots": 2,
+  "emoji": "🤝",
+  "action": "позвать соседей",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "вождь",
+   "союзник"
+  ]
+ },
+ {
+  "id": "old_road_vn",
+  "name": "Сто тысяч по дороге Mã Viện",
+  "tags": [
+   "sig_old_road_vn"
+  ],
+  "slots": 2,
+  "emoji": "⚔️",
+  "action": "подавить",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "полководец Тан",
+   "Чёрный император"
+  ]
+ },
+ {
+  "id": "carry_on_vn",
+  "name": "Нести подать дальше",
+  "tags": [
+   "sig_carry_on_vn"
+  ],
+  "slots": 1,
+  "emoji": "🧺",
+  "action": "терпеть",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "носильщик"
+  ]
+ },
+ {
+  "id": "duong_lam_vn",
+  "name": "Братья-силачи из Đường Lâm",
+  "tags": [
+   "sig_duong_lam_vn"
+  ],
+  "slots": 2,
+  "emoji": "💪",
+  "action": "поднять округу",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "старший брат",
+   "младший брат"
+  ]
+ },
+ {
+  "id": "tong_binh_siege_vn",
+  "name": "Осада Tống Bình",
+  "tags": [
+   "sig_tong_binh_siege_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏯",
+  "action": "взять город",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "вождь",
+   "протектор"
+  ]
+ },
+ {
+  "id": "father_mother_vn",
+  "name": "«Отец и мать народа»",
+  "tags": [
+   "sig_father_mother_vn"
+  ],
+  "slots": 2,
+  "emoji": "🙏",
+  "action": "почтить отца",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "сын",
+   "отец"
+  ]
+ },
+ {
+  "id": "brother_claims_vn",
+  "name": "Отдать власть брату",
+  "tags": [
+   "sig_brother_claims_vn"
+  ],
+  "slots": 2,
+  "emoji": "🤝",
+  "action": "уступить",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "брат",
+   "вождь"
+  ]
+ },
+ {
+  "id": "protector_parley_vn",
+  "name": "Договориться о налогах",
+  "tags": [
+   "v_parley"
+  ],
+  "slots": 2,
+  "emoji": "🤝",
+  "action": "переговоры",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "кто требует",
+   "кто уступает"
+  ]
+ },
+ {
+  "id": "empty_seat_vn",
+  "name": "Протектор сослан",
+  "tags": [
+   "sig_empty_seat_vn"
+  ],
+  "slots": 2,
+  "emoji": "🚪",
+  "action": "сослать",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "посланец двора",
+   "протектор"
+  ]
+ },
+ {
+  "id": "quiet_title_vn",
+  "name": "Должность задним числом",
+  "tags": [
+   "sig_quiet_title_vn"
+  ],
+  "slots": 2,
+  "emoji": "📜",
+  "action": "попросить печать",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "землевладелец",
+   "посланец двора"
+  ]
+ },
+ {
+  "id": "light_taxes_vn",
+  "name": "Лёгкие налоги, простые законы",
+  "tags": [
+   "sig_light_taxes_vn"
+  ],
+  "slots": 2,
+  "emoji": "⚖️",
+  "action": "провести реформы",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "сын",
+   "отец"
+  ]
+ },
+ {
+  "id": "loud_crown_vn",
+  "name": "Объявить себя королём",
+  "tags": [
+   "sig_loud_crown_vn"
+  ],
+  "slots": 1,
+  "emoji": "👑",
+  "action": "короноваться",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "землевладелец"
+  ]
+ },
+ {
+  "id": "southern_han_takes_vn",
+  "name": "Южная Хань берёт Đại La",
+  "tags": [
+   "sig_southern_han_takes_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛓️",
+  "action": "пленить",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "наместник Южной Хань",
+   "правитель"
+  ]
+ },
+ {
+  "id": "three_thousand_sons_vn",
+  "name": "Три тысячи приёмных сыновей",
+  "tags": [
+   "sig_three_thousand_sons_vn"
+  ],
+  "slots": 2,
+  "emoji": "🗡️",
+  "action": "изгнать",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "военачальник",
+   "наместник"
+  ]
+ },
+ {
+  "id": "adopted_son_knife_vn",
+  "name": "Нож приёмного сына",
+  "tags": [
+   "sig_adopted_son_knife_vn"
+  ],
+  "slots": 2,
+  "emoji": "🐍",
+  "action": "убить",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "приближённый",
+   "правитель"
+  ]
+ },
+ {
+  "id": "serve_han_vn",
+  "name": "Служить новому хозяину",
+  "tags": [
+   "sig_serve_han_vn"
+  ],
+  "slots": 2,
+  "emoji": "🙇",
+  "action": "покориться",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "военачальник",
+   "наместник"
+  ]
+ },
+ {
+  "id": "avenge_lord_vn",
+  "name": "Месть за тестя",
+  "tags": [
+   "sig_avenge_lord_vn"
+  ],
+  "slots": 2,
+  "emoji": "🗡️",
+  "action": "покарать",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "мститель",
+   "убийца"
+  ]
+ },
+ {
+  "id": "river_stakes_vn",
+  "name": "Колья в устье реки",
+  "tags": [
+   "sig_river_stakes_vn"
+  ],
+  "slots": 2,
+  "emoji": "🪵",
+  "action": "вбить колья",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "полководец",
+   "шурин"
+  ]
+ },
+ {
+  "id": "ebb_tide_vn",
+  "name": "Отлив",
+  "tags": [
+   "sig_ebb_tide_vn"
+  ],
+  "slots": 2,
+  "emoji": "🌊",
+  "action": "заманить и ударить",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "полководец",
+   "принц Южной Хань"
+  ]
+ },
+ {
+  "id": "open_sea_vn",
+  "name": "Встретить флот в открытом море",
+  "tags": [
+   "sig_open_sea_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛵",
+  "action": "выйти в море",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "полководец",
+   "принц Южной Хань"
+  ]
+ },
+ {
+  "id": "han_fleet_parley_vn",
+  "name": "Откупиться от флота",
+  "tags": [
+   "v_bribe"
+  ],
+  "slots": 2,
+  "emoji": "💰",
+  "action": "подкуп",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "кто платит",
+   "кого покупают"
+  ]
+ },
+ {
+  "id": "bo_hai_patron_vn",
+  "name": "Под знамя старого воеводы",
+  "tags": [
+   "sig_bo_hai_patron_vn"
+  ],
+  "slots": 2,
+  "emoji": "🤝",
+  "action": "встать под знамя",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "воевода",
+   "пришлый вождь"
+  ]
+ },
+ {
+  "id": "warlord_yields_vn",
+  "name": "Внук Ngô Quyền складывает оружие",
+  "tags": [
+   "sig_warlord_yields_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏳️",
+  "action": "подчинить",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "полководец",
+   "воевода"
+  ]
+ },
+ {
+  "id": "hoa_lu_throne_vn",
+  "name": "Император среди скал Hoa Lư",
+  "tags": [
+   "sig_hoa_lu_throne_vn"
+  ],
+  "slots": 2,
+  "emoji": "👑",
+  "action": "провозгласить",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "император",
+   "старший сын"
+  ]
+ },
+ {
+  "id": "lone_march_vn",
+  "name": "Идти на воевод одному",
+  "tags": [
+   "sig_lone_march_vn"
+  ],
+  "slots": 2,
+  "emoji": "⚔️",
+  "action": "напасть",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "нападающий",
+   "воевода"
+  ]
+ },
+ {
+  "id": "co_loa_seat_vn",
+  "name": "Сесть в древней Cổ Loa",
+  "tags": [
+   "sig_co_loa_seat_vn"
+  ],
+  "slots": 1,
+  "emoji": "🏯",
+  "action": "занять старую столицу",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "победитель"
+  ]
+ },
+ {
+  "id": "child_on_throne_vn",
+  "name": "Шестилетний император",
+  "tags": [
+   "sig_child_on_throne_vn"
+  ],
+  "slots": 3,
+  "emoji": "👶",
+  "action": "возвести на трон",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "императрица-мать",
+   "наследник",
+   "главнокомандующий"
+  ]
+ },
+ {
+  "id": "army_acclaims_vn",
+  "name": "«Сначала император — потом поход»",
+  "tags": [
+   "sig_army_acclaims_vn"
+  ],
+  "slots": 2,
+  "emoji": "📣",
+  "action": "провозгласить",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "полководец",
+   "регент"
+  ]
+ },
+ {
+  "id": "dragon_robe_vn",
+  "name": "Халат с драконом",
+  "tags": [
+   "sig_dragon_robe_vn"
+  ],
+  "slots": 2,
+  "emoji": "🐉",
+  "action": "облачить",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "императрица-мать",
+   "регент"
+  ]
+ },
+ {
+  "id": "child_banner_vn",
+  "name": "В поход под знаменем ребёнка",
+  "tags": [
+   "sig_child_banner_vn"
+  ],
+  "slots": 2,
+  "emoji": "🚩",
+  "action": "выступить",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "полководец",
+   "император-ребёнок"
+  ]
+ },
+ {
+  "id": "mother_rules_vn",
+  "name": "Править самой за сына",
+  "tags": [
+   "sig_mother_rules_vn"
+  ],
+  "slots": 2,
+  "emoji": "🪭",
+  "action": "взять власть",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "императрица-мать",
+   "император-ребёнок"
+  ]
+ },
+ {
+  "id": "feigned_surrender_vn",
+  "name": "Притворная сдача",
+  "tags": [
+   "sig_feigned_surrender_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏳️",
+  "action": "заманить",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "император",
+   "полководец Сун"
+  ]
+ },
+ {
+  "id": "song_recognition_vn",
+  "name": "Дары победителя и грамота Сун",
+  "tags": [
+   "sig_song_recognition_vn"
+  ],
+  "slots": 2,
+  "emoji": "📜",
+  "action": "принять посла",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "посол Сун",
+   "император"
+  ]
+ },
+ {
+  "id": "goose_verse_vn",
+  "name": "Стихи о гусях",
+  "tags": [
+   "sig_goose_verse_vn"
+  ],
+  "slots": 2,
+  "emoji": "🪿",
+  "action": "закончить строфу",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "монах-лодочник",
+   "посол Сун"
+  ]
+ },
+ {
+  "id": "open_field_song_vn",
+  "name": "Встретить армию Сун в поле",
+  "tags": [
+   "sig_open_field_song_vn"
+  ],
+  "slots": 2,
+  "emoji": "⚔️",
+  "action": "принять бой",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "император",
+   "полководец Сун"
+  ]
+ },
+ {
+  "id": "march_north_vn",
+  "name": "Гнать врага за границу и дальше",
+  "tags": [
+   "sig_march_north_vn"
+  ],
+  "slots": 1,
+  "emoji": "🐎",
+  "action": "идти на север",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "император"
+  ]
+ },
+ {
+  "id": "loyal_tears_vn",
+  "name": "Оплакать убитого короля",
+  "tags": [
+   "sig_loyal_tears_vn"
+  ],
+  "slots": 2,
+  "emoji": "😢",
+  "action": "остаться верным",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "офицер стражи",
+   "новый король"
+  ]
+ },
+ {
+  "id": "kapok_omen_vn",
+  "name": "Дерево, разбитое молнией",
+  "tags": [
+   "sig_kapok_omen_vn"
+  ],
+  "slots": 2,
+  "emoji": "⚡",
+  "action": "растолковать знак",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "наставник",
+   "начальник стражи"
+  ]
+ },
+ {
+  "id": "empty_throne_offer_vn",
+  "name": "«Чего вы ждёте?»",
+  "tags": [
+   "sig_empty_throne_offer_vn"
+  ],
+  "slots": 2,
+  "emoji": "👑",
+  "action": "уговорить",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "сановник",
+   "начальник стражи"
+  ]
+ },
+ {
+  "id": "guard_coup_vn",
+  "name": "Свергнуть жестокого короля",
+  "tags": [
+   "sig_guard_coup_vn"
+  ],
+  "slots": 2,
+  "emoji": "🗡️",
+  "action": "поднять стражу",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "начальник стражи",
+   "король"
+  ]
+ },
+ {
+  "id": "flee_palace_vn",
+  "name": "Бежать, как все",
+  "tags": [
+   "sig_flee_palace_vn"
+  ],
+  "slots": 1,
+  "emoji": "🚪",
+  "action": "скрыться",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "офицер стражи"
+  ]
+ },
+ {
+  "id": "co_phap_homecoming_vn",
+  "name": "Поездка на родину, в Cổ Pháp",
+  "tags": [
+   "sig_co_phap_homecoming_vn"
+  ],
+  "slots": 2,
+  "emoji": "🌾",
+  "action": "увидеть равнину",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "король",
+   "наставник"
+  ]
+ },
+ {
+  "id": "capital_edict_vn",
+  "name": "Указ о переносе столицы",
+  "tags": [
+   "sig_capital_edict_vn"
+  ],
+  "slots": 2,
+  "emoji": "📜",
+  "action": "объявить указ",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "король",
+   "первый сановник"
+  ]
+ },
+ {
+  "id": "rising_dragon_vn",
+  "name": "Дракон над ладьёй",
+  "tags": [
+   "sig_rising_dragon_vn"
+  ],
+  "slots": 1,
+  "emoji": "🐉",
+  "action": "дать имя городу",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "король"
+  ]
+ },
+ {
+  "id": "hoa_lu_walls_vn",
+  "name": "Укрепить скалы Hoa Lư",
+  "tags": [
+   "sig_hoa_lu_walls_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛰️",
+  "action": "остаться",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "король",
+   "первый сановник"
+  ]
+ },
+ {
+  "id": "village_capital_vn",
+  "name": "Сделать столицей родную деревню",
+  "tags": [
+   "sig_village_capital_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏡",
+  "action": "строить дома",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "король",
+   "наставник"
+  ]
+ },
+ {
+  "id": "lotus_dream_told_vn",
+  "name": "Сон о лотосе",
+  "tags": [
+   "sig_lotus_dream_told_vn"
+  ],
+  "slots": 2,
+  "emoji": "💤",
+  "action": "рассказать сон",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "король",
+   "сановник"
+  ]
+ },
+ {
+  "id": "monk_reads_dream_vn",
+  "name": "Совет монаха",
+  "tags": [
+   "sig_monk_reads_dream_vn"
+  ],
+  "slots": 2,
+  "emoji": "🪷",
+  "action": "истолковать сон",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "монах",
+   "король"
+  ]
+ },
+ {
+  "id": "pillar_in_pond_vn",
+  "name": "Каменный столб посреди пруда",
+  "tags": [
+   "sig_pillar_in_pond_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏗️",
+  "action": "строить",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "король",
+   "зодчий"
+  ]
+ },
+ {
+  "id": "ill_omen_vn",
+  "name": "Счесть сон дурным знаком",
+  "tags": [
+   "sig_ill_omen_vn"
+  ],
+  "slots": 2,
+  "emoji": "😟",
+  "action": "испугаться",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "сановник",
+   "король"
+  ]
+ },
+ {
+  "id": "plain_temple_vn",
+  "name": "Построить обычный храм",
+  "tags": [
+   "sig_plain_temple_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛩️",
+  "action": "строить",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "король",
+   "зодчий"
+  ]
+ },
+ {
+  "id": "y_lan_regent_vn",
+  "name": "Страна остаётся на Ỷ Lan",
+  "tags": [
+   "sig_y_lan_regent_vn"
+  ],
+  "slots": 2,
+  "emoji": "🌿",
+  "action": "доверить страну",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "король",
+   "мать наследника"
+  ]
+ },
+ {
+  "id": "che_cu_taken_vn",
+  "name": "Погоня до кхмерской границы",
+  "tags": [
+   "sig_che_cu_taken_vn"
+  ],
+  "slots": 3,
+  "emoji": "🐎",
+  "action": "настичь",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "король в походе",
+   "полководец",
+   "король Чампы"
+  ]
+ },
+ {
+  "id": "three_districts_vn",
+  "name": "Три округа за свободу",
+  "tags": [
+   "sig_three_districts_vn"
+  ],
+  "slots": 2,
+  "emoji": "🗺️",
+  "action": "договориться",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "пленный король",
+   "король"
+  ]
+ },
+ {
+  "id": "y_lan_to_camp_vn",
+  "name": "Взять Ỷ Lan с собой в поход",
+  "tags": [
+   "sig_y_lan_to_camp_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛵",
+  "action": "увезти",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "король",
+   "мать наследника"
+  ]
+ },
+ {
+  "id": "captive_for_life_vn",
+  "name": "Оставить пленника в Thăng Long",
+  "tags": [
+   "sig_captive_for_life_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛓️",
+  "action": "не отпускать",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "король",
+   "пленный король"
+  ]
+ },
+ {
+  "id": "confucius_shrine_vn",
+  "name": "Храм Конфуция в столице",
+  "tags": [
+   "sig_confucius_shrine_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛩️",
+  "action": "отдать в учение",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "король",
+   "наследник"
+  ]
+ },
+ {
+  "id": "first_exam_vn",
+  "name": "Первый экзамен",
+  "tags": [
+   "sig_first_exam_vn"
+  ],
+  "slots": 2,
+  "emoji": "🖌️",
+  "action": "испытать знания",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "юный король",
+   "книжник"
+  ]
+ },
+ {
+  "id": "laureate_tutor_vn",
+  "name": "Победитель учит короля",
+  "tags": [
+   "sig_laureate_tutor_vn"
+  ],
+  "slots": 2,
+  "emoji": "📖",
+  "action": "учить",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "наставник",
+   "юный король"
+  ]
+ },
+ {
+  "id": "office_by_birth_vn",
+  "name": "Раздать должности по родству",
+  "tags": [
+   "sig_office_by_birth_vn"
+  ],
+  "slots": 2,
+  "emoji": "🧬",
+  "action": "назначить своих",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "канцлер",
+   "юный король"
+  ]
+ },
+ {
+  "id": "office_for_silver_vn",
+  "name": "Купить место при дворе",
+  "tags": [
+   "v_bribe"
+  ],
+  "slots": 2,
+  "emoji": "💰",
+  "action": "подкуп",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "кто платит",
+   "кого покупают"
+  ]
+ },
+ {
+  "id": "two_columns_vn",
+  "name": "Удар первым: флот и горцы",
+  "tags": [
+   "sig_two_columns_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛵",
+  "action": "ударить первым",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "флотоводец",
+   "вождь горцев"
+  ]
+ },
+ {
+  "id": "ung_siege_vn",
+  "name": "Сорок два дня у стен Ung Châu",
+  "tags": [
+   "sig_ung_siege_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏯",
+  "action": "взять крепость",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "полководец",
+   "комендант"
+  ]
+ },
+ {
+  "id": "burn_and_leave_vn",
+  "name": "Сжечь склады и уйти",
+  "tags": [
+   "sig_burn_and_leave_vn"
+  ],
+  "slots": 1,
+  "emoji": "🔥",
+  "action": "вернуться",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "полководец"
+  ]
+ },
+ {
+  "id": "wait_at_home_vn",
+  "name": "Сидеть и ждать врага",
+  "tags": [
+   "sig_wait_at_home_vn"
+  ],
+  "slots": 1,
+  "emoji": "🛡️",
+  "action": "ждать",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "полководец"
+  ]
+ },
+ {
+  "id": "hold_ung_vn",
+  "name": "Оставить в городе гарнизон",
+  "tags": [
+   "sig_hold_ung_vn"
+  ],
+  "slots": 2,
+  "emoji": "🚩",
+  "action": "удержать",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "полководец",
+   "вождь горцев"
+  ]
+ },
+ {
+  "id": "song_court_plea_vn",
+  "name": "Просить двор Сун отменить поход",
+  "tags": [
+   "v_parley"
+  ],
+  "slots": 2,
+  "emoji": "🤝",
+  "action": "переговоры",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "кто требует",
+   "кто уступает"
+  ]
+ },
+ {
+  "id": "river_rampart_vn",
+  "name": "Вал на южном берегу",
+  "tags": [
+   "sig_river_rampart_vn"
+  ],
+  "slots": 1,
+  "emoji": "🪵",
+  "action": "строить вал",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "полководец"
+  ]
+ },
+ {
+  "id": "night_camp_raid_vn",
+  "name": "Ночной удар через реку",
+  "tags": [
+   "sig_night_camp_raid_vn"
+  ],
+  "slots": 2,
+  "emoji": "🌙",
+  "action": "ударить ночью",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "полководец",
+   "полководец Сун"
+  ]
+ },
+ {
+  "id": "face_saving_peace_vn",
+  "name": "Мир, сохраняющий лицо",
+  "tags": [
+   "sig_face_saving_peace_vn"
+  ],
+  "slots": 2,
+  "emoji": "🕊️",
+  "action": "предложить мир",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "полководец",
+   "главнокомандующий Сун"
+  ]
+ },
+ {
+  "id": "fight_to_the_end_vn",
+  "name": "Добивать армию Сун",
+  "tags": [
+   "sig_fight_to_the_end_vn"
+  ],
+  "slots": 2,
+  "emoji": "⚔️",
+  "action": "идти в наступление",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "полководец",
+   "главнокомандующий Сун"
+  ]
+ },
+ {
+  "id": "court_leaves_capital_vn",
+  "name": "Увезти короля из столицы",
+  "tags": [
+   "sig_court_leaves_capital_vn"
+  ],
+  "slots": 2,
+  "emoji": "🚪",
+  "action": "бежать",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "полководец",
+   "юный король"
+  ]
+ },
+ {
+  "id": "infant_king_oath_vn",
+  "name": "Король двух лет от роду",
+  "tags": [
+   "sig_infant_king_oath_vn"
+  ],
+  "slots": 2,
+  "emoji": "👶",
+  "action": "принять опеку",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "регент",
+   "малолетний король"
+  ]
+ },
+ {
+  "id": "gold_sent_back_vn",
+  "name": "Золото возвращается во дворец",
+  "tags": [
+   "sig_gold_sent_back_vn"
+  ],
+  "slots": 2,
+  "emoji": "🚫",
+  "action": "отказать",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "вдовствующая императрица",
+   "регент"
+  ]
+ },
+ {
+  "id": "worthy_successor_vn",
+  "name": "Назвать того, кто занят делом",
+  "tags": [
+   "sig_worthy_successor_vn"
+  ],
+  "slots": 2,
+  "emoji": "🗣️",
+  "action": "назвать преемника",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "больной регент",
+   "сановник"
+  ]
+ },
+ {
+  "id": "bedside_favorite_vn",
+  "name": "Назвать того, кто ухаживал",
+  "tags": [
+   "sig_bedside_favorite_vn"
+  ],
+  "slots": 2,
+  "emoji": "🍵",
+  "action": "отблагодарить",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "больной регент",
+   "сановник"
+  ]
+ },
+ {
+  "id": "dowager_gold_vn",
+  "name": "Принять золото императрицы",
+  "tags": [
+   "v_bribe"
+  ],
+  "slots": 2,
+  "emoji": "💰",
+  "action": "подкуп",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "кто платит",
+   "кого покупают"
+  ]
+ },
+ {
+  "id": "general_slain_vn",
+  "name": "Король верит доносу",
+  "tags": [
+   "sig_general_slain_vn"
+  ],
+  "slots": 2,
+  "emoji": "🗡️",
+  "action": "казнить",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "король",
+   "полководец"
+  ]
+ },
+ {
+  "id": "gates_broken_vn",
+  "name": "Ворота столицы выломаны",
+  "tags": [
+   "sig_gates_broken_vn"
+  ],
+  "slots": 3,
+  "emoji": "🔥",
+  "action": "ворваться",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "мститель",
+   "король",
+   "наследник"
+  ]
+ },
+ {
+  "id": "fisher_bride_vn",
+  "name": "Свадьба в рыбацком Hải Ấp",
+  "tags": [
+   "sig_fisher_bride_vn"
+  ],
+  "slots": 2,
+  "emoji": "💍",
+  "action": "породниться",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "беглый принц",
+   "дочь рода Trần"
+  ]
+ },
+ {
+  "id": "general_heard_vn",
+  "name": "Выслушать полководца",
+  "tags": [
+   "sig_general_heard_vn"
+  ],
+  "slots": 2,
+  "emoji": "👂",
+  "action": "разобраться",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "король",
+   "полководец"
+  ]
+ },
+ {
+  "id": "prince_to_hills_vn",
+  "name": "Бежать в горы вслед за отцом",
+  "tags": [
+   "sig_prince_to_hills_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛰️",
+  "action": "уйти в горы",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "наследник",
+   "король"
+  ]
+ },
+ {
+  "id": "throne_to_daughter_vn",
+  "name": "Трон — младшей дочери",
+  "tags": [
+   "sig_throne_to_daughter_vn"
+  ],
+  "slots": 2,
+  "emoji": "👧",
+  "action": "отречься",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "больной король",
+   "младшая дочь"
+  ]
+ },
+ {
+  "id": "betel_scarf_vn",
+  "name": "Платок для бетеля",
+  "tags": [
+   "sig_betel_scarf_vn"
+  ],
+  "slots": 2,
+  "emoji": "💦",
+  "action": "выбрать",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "императрица",
+   "паж"
+  ]
+ },
+ {
+  "id": "throne_to_husband_vn",
+  "name": "«У государыни есть муж»",
+  "tags": [
+   "sig_throne_to_husband_vn"
+  ],
+  "slots": 3,
+  "emoji": "👑",
+  "action": "передать трон",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "начальник стражи",
+   "муж",
+   "императрица"
+  ]
+ },
+ {
+  "id": "guard_takes_throne_vn",
+  "name": "Сесть на трон самому",
+  "tags": [
+   "sig_guard_takes_throne_vn"
+  ],
+  "slots": 2,
+  "emoji": "🗡️",
+  "action": "захватить",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "начальник стражи",
+   "императрица"
+  ]
+ },
+ {
+  "id": "father_returns_vn",
+  "name": "Вернуть трон отцу",
+  "tags": [
+   "sig_father_returns_vn"
+  ],
+  "slots": 2,
+  "emoji": "🔙",
+  "action": "позвать из монастыря",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "императрица",
+   "король-монах"
+  ]
+ },
+ {
+  "id": "weeds_and_roots_vn",
+  "name": "«Сорняки рвут с корнем»",
+  "tags": [
+   "sig_weeds_and_roots_vn"
+  ],
+  "slots": 2,
+  "emoji": "🌿",
+  "action": "намекнуть",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "глава рода",
+   "король-монах"
+  ]
+ },
+ {
+  "id": "brothers_wife_vn",
+  "name": "Королю нужен наследник",
+  "tags": [
+   "sig_brothers_wife_vn"
+  ],
+  "slots": 2,
+  "emoji": "💍",
+  "action": "переженить",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "глава рода",
+   "молодой король"
+  ]
+ },
+ {
+  "id": "king_shields_brother_vn",
+  "name": "Король закрывает брата собой",
+  "tags": [
+   "sig_king_shields_brother_vn"
+  ],
+  "slots": 3,
+  "emoji": "🛡️",
+  "action": "заслонить",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "глава рода",
+   "король",
+   "мятежный брат"
+  ]
+ },
+ {
+  "id": "rebel_cut_down_vn",
+  "name": "Зарубить мятежника",
+  "tags": [
+   "sig_rebel_cut_down_vn"
+  ],
+  "slots": 2,
+  "emoji": "🗡️",
+  "action": "казнить",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "глава рода",
+   "мятежный брат"
+  ]
+ },
+ {
+  "id": "stay_on_yen_tu_vn",
+  "name": "Остаться в монастыре на горе",
+  "tags": [
+   "sig_stay_on_yen_tu_vn"
+  ],
+  "slots": 1,
+  "emoji": "⛰️",
+  "action": "уйти от мира",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "король"
+  ]
+ },
+ {
+  "id": "elephants_shot_vn",
+  "name": "Слоны против конных лучников",
+  "tags": [
+   "sig_elephants_shot_vn"
+  ],
+  "slots": 3,
+  "emoji": "🐘",
+  "action": "отступить под стрелами",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "нойон",
+   "король",
+   "щит короля"
+  ]
+ },
+ {
+  "id": "head_not_fallen_vn",
+  "name": "«Моя голова ещё на плечах»",
+  "tags": [
+   "sig_head_not_fallen_vn"
+  ],
+  "slots": 2,
+  "emoji": "🗣️",
+  "action": "спросить совета",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "король",
+   "старый дядя"
+  ]
+ },
+ {
+  "id": "dong_bo_dau_vn",
+  "name": "Ночной удар у пристани Đông Bộ Đầu",
+  "tags": [
+   "sig_dong_bo_dau_vn"
+  ],
+  "slots": 2,
+  "emoji": "🌙",
+  "action": "ударить ночью",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "король",
+   "нойон"
+  ]
+ },
+ {
+  "id": "flee_to_song_vn",
+  "name": "Уйти к Сун",
+  "tags": [
+   "sig_flee_to_song_vn"
+  ],
+  "slots": 1,
+  "emoji": "🚪",
+  "action": "бежать",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "король"
+  ]
+ },
+ {
+  "id": "meet_with_gifts_vn",
+  "name": "Выйти к нойону с дарами",
+  "tags": [
+   "sig_meet_with_gifts_vn"
+  ],
+  "slots": 2,
+  "emoji": "🙇",
+  "action": "покориться",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "король",
+   "нойон"
+  ]
+ },
+ {
+  "id": "binh_than_orange_vn",
+  "name": "Совет на ладьях в Bình Than",
+  "tags": [
+   "sig_binh_than_orange_vn"
+  ],
+  "slots": 2,
+  "emoji": "🍊",
+  "action": "не пустить на совет",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "король",
+   "юный князь"
+  ]
+ },
+ {
+  "id": "supreme_command_vn",
+  "name": "Одно войско — один полководец",
+  "tags": [
+   "sig_supreme_command_vn"
+  ],
+  "slots": 2,
+  "emoji": "⚔️",
+  "action": "вручить командование",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "король",
+   "князь"
+  ]
+ },
+ {
+  "id": "dien_hong_elders_vn",
+  "name": "Старейшины во дворце Diên Hồng",
+  "tags": [
+   "sig_dien_hong_elders_vn"
+  ],
+  "slots": 2,
+  "emoji": "📣",
+  "action": "спросить народ",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "старший король",
+   "король"
+  ]
+ },
+ {
+  "id": "go_to_khubilai_vn",
+  "name": "Поехать ко двору Хубилая",
+  "tags": [
+   "sig_go_to_khubilai_vn"
+  ],
+  "slots": 1,
+  "emoji": "🐎",
+  "action": "явиться лично",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "король"
+  ]
+ },
+ {
+  "id": "princes_decide_vn",
+  "name": "Решить в кругу князей",
+  "tags": [
+   "sig_princes_decide_vn"
+  ],
+  "slots": 2,
+  "emoji": "🚪",
+  "action": "закрыть двери",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "старший король",
+   "князь"
+  ]
+ },
+ {
+  "id": "ghost_of_the_south_vn",
+  "name": "«Лучше быть призраком на Юге»",
+  "tags": [
+   "sig_ghost_of_the_south_vn"
+  ],
+  "slots": 3,
+  "emoji": "👻",
+  "action": "прикрыть отход",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "принц Юань",
+   "пленный полководец",
+   "главнокомандующий"
+  ]
+ },
+ {
+  "id": "tay_ket_vn",
+  "name": "Tây Kết: южная армия разбита",
+  "tags": [
+   "sig_tay_ket_vn"
+  ],
+  "slots": 2,
+  "emoji": "⚔️",
+  "action": "перейти в наступление",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "главнокомандующий",
+   "полководец Юань"
+  ]
+ },
+ {
+  "id": "copper_tube_vn",
+  "name": "Принц бежит к границе",
+  "tags": [
+   "sig_copper_tube_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏃",
+  "action": "изгнать",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "главнокомандующий",
+   "принц Юань"
+  ]
+ },
+ {
+  "id": "northern_title_vn",
+  "name": "Принять княжество на Севере",
+  "tags": [
+   "sig_northern_title_vn"
+  ],
+  "slots": 2,
+  "emoji": "🎁",
+  "action": "перейти к врагу",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "принц Юань",
+   "пленный полководец"
+  ]
+ },
+ {
+  "id": "yield_counsel_vn",
+  "name": "Послушать князя: покориться",
+  "tags": [
+   "sig_yield_counsel_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏳️",
+  "action": "сдаться",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "князь-перебежчик",
+   "главнокомандующий"
+  ]
+ },
+ {
+  "id": "warfleet_passes_vn",
+  "name": "Боевой флот прорывается",
+  "tags": [
+   "sig_warfleet_passes_vn"
+  ],
+  "slots": 2,
+  "emoji": "⚓",
+  "action": "прорваться",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "флотоводец Юань",
+   "страж пролива"
+  ]
+ },
+ {
+  "id": "three_days_grace_vn",
+  "name": "«Дайте мне два-три дня»",
+  "tags": [
+   "sig_three_days_grace_vn"
+  ],
+  "slots": 2,
+  "emoji": "⏳",
+  "action": "просить отсрочку",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "старший король",
+   "виновный"
+  ]
+ },
+ {
+  "id": "grain_convoy_vn",
+  "name": "Караван с зерном без охраны",
+  "tags": [
+   "sig_grain_convoy_vn"
+  ],
+  "slots": 2,
+  "emoji": "🌾",
+  "action": "перехватить",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "страж пролива",
+   "начальник каравана"
+  ]
+ },
+ {
+  "id": "go_in_chains_vn",
+  "name": "Покорно ехать на суд",
+  "tags": [
+   "sig_go_in_chains_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛓️",
+  "action": "подчиниться",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "виновный",
+   "старший король"
+  ]
+ },
+ {
+  "id": "chase_warfleet_vn",
+  "name": "Гнаться за боевым флотом",
+  "tags": [
+   "sig_chase_warfleet_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛵",
+  "action": "догнать",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "страж пролива",
+   "флотоводец Юань"
+  ]
+ },
+ {
+  "id": "ironwood_stakes_vn",
+  "name": "Колья из железного дерева",
+  "tags": [
+   "sig_ironwood_stakes_vn"
+  ],
+  "slots": 1,
+  "emoji": "🪵",
+  "action": "вбить колья",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "главнокомандующий"
+  ]
+ },
+ {
+  "id": "high_tide_lure_vn",
+  "name": "Заманить на большой воде",
+  "tags": [
+   "sig_high_tide_lure_vn"
+  ],
+  "slots": 2,
+  "emoji": "🌊",
+  "action": "заманить",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "главнокомандующий",
+   "флотоводец Юань"
+  ]
+ },
+ {
+  "id": "ebb_and_fire_vn",
+  "name": "Отлив и горящие плоты",
+  "tags": [
+   "sig_ebb_and_fire_vn"
+  ],
+  "slots": 3,
+  "emoji": "🔥",
+  "action": "ударить в отлив",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "главнокомандующий",
+   "флотоводец Юань",
+   "второй флотоводец"
+  ]
+ },
+ {
+  "id": "deep_water_fight_vn",
+  "name": "Встретить флот на глубокой воде",
+  "tags": [
+   "sig_deep_water_fight_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛵",
+  "action": "принять бой",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "главнокомандующий",
+   "второй флотоводец"
+  ]
+ },
+ {
+  "id": "all_to_the_passes_vn",
+  "name": "Увести всё войско на перевалы",
+  "tags": [
+   "sig_all_to_the_passes_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛰️",
+  "action": "уйти от реки",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "командир засады",
+   "главнокомандующий"
+  ]
+ },
+ {
+  "id": "throne_to_son_vn",
+  "name": "Отдать трон сыну",
+  "tags": [
+   "sig_throne_to_son_vn"
+  ],
+  "slots": 2,
+  "emoji": "👑",
+  "action": "отречься",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "король",
+   "наследник"
+  ]
+ },
+ {
+  "id": "yen_tu_ascent_vn",
+  "name": "Подняться на гору Yên Tử",
+  "tags": [
+   "sig_yen_tu_ascent_vn"
+  ],
+  "slots": 1,
+  "emoji": "⛰️",
+  "action": "уйти в монахи",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "бывший король"
+  ]
+ },
+ {
+  "id": "three_patriarchs_vn",
+  "name": "Три патриарха Бамбукового леса",
+  "tags": [
+   "sig_three_patriarchs_vn"
+  ],
+  "slots": 3,
+  "emoji": "🪷",
+  "action": "передать учение",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "первый патриарх",
+   "второй патриарх",
+   "третий патриарх"
+  ]
+ },
+ {
+  "id": "rule_for_son_vn",
+  "name": "Вернуться править за сына",
+  "tags": [
+   "sig_rule_for_son_vn"
+  ],
+  "slots": 2,
+  "emoji": "🍶",
+  "action": "вернуть власть",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "бывший король",
+   "король"
+  ]
+ },
+ {
+  "id": "cave_hermit_vn",
+  "name": "Затвориться в келье одному",
+  "tags": [
+   "sig_cave_hermit_vn"
+  ],
+  "slots": 1,
+  "emoji": "🕯️",
+  "action": "молчать",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "монах"
+  ]
+ },
+ {
+  "id": "two_districts_gift_vn",
+  "name": "Сватовство и два округа",
+  "tags": [
+   "sig_two_districts_gift_vn"
+  ],
+  "slots": 2,
+  "emoji": "🗺️",
+  "action": "скрепить союз",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "король Чампы",
+   "король Đại Việt"
+  ]
+ },
+ {
+  "id": "cham_queen_vn",
+  "name": "Королева Чампы",
+  "tags": [
+   "sig_cham_queen_vn"
+  ],
+  "slots": 2,
+  "emoji": "💍",
+  "action": "выдать замуж",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "король Чампы",
+   "принцесса"
+  ]
+ },
+ {
+  "id": "sea_return_vn",
+  "name": "Ладья уходит в море",
+  "tags": [
+   "sig_sea_return_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛵",
+  "action": "увезти вдову",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "посол",
+   "вдова"
+  ]
+ },
+ {
+  "id": "court_says_no_vn",
+  "name": "Послушать придворных",
+  "tags": [
+   "sig_court_says_no_vn"
+  ],
+  "slots": 2,
+  "emoji": "🙅",
+  "action": "отказать",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "король Đại Việt",
+   "сестра"
+  ]
+ },
+ {
+  "id": "districts_by_war_vn",
+  "name": "Взять округа войной",
+  "tags": [
+   "sig_districts_by_war_vn"
+  ],
+  "slots": 2,
+  "emoji": "⚔️",
+  "action": "напасть",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "король Đại Việt",
+   "король Чампы"
+  ]
+ },
+ {
+  "id": "huynh_cung_school_vn",
+  "name": "Школа и государев наследник",
+  "tags": [
+   "sig_huynh_cung_school_vn"
+  ],
+  "slots": 2,
+  "emoji": "📖",
+  "action": "учить",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "учитель",
+   "ученик"
+  ]
+ },
+ {
+  "id": "seven_heads_plea_vn",
+  "name": "Прошение о семи головах",
+  "tags": [
+   "sig_seven_heads_plea_vn"
+  ],
+  "slots": 2,
+  "emoji": "📜",
+  "action": "подать прошение",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "учитель",
+   "король"
+  ]
+ },
+ {
+  "id": "hang_the_cap_vn",
+  "name": "Повесить шапку",
+  "tags": [
+   "sig_hang_the_cap_vn"
+  ],
+  "slots": 1,
+  "emoji": "🎩",
+  "action": "уйти со службы",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "учитель"
+  ]
+ },
+ {
+  "id": "keep_quiet_vn",
+  "name": "Промолчать и остаться при дворе",
+  "tags": [
+   "sig_keep_quiet_vn"
+  ],
+  "slots": 2,
+  "emoji": "🤐",
+  "action": "смолчать",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "учитель",
+   "король"
+  ]
+ },
+ {
+  "id": "take_office_back_vn",
+  "name": "Принять новую должность",
+  "tags": [
+   "sig_take_office_back_vn"
+  ],
+  "slots": 2,
+  "emoji": "🎁",
+  "action": "вернуться",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "ученик-сановник",
+   "учитель"
+  ]
+ },
+ {
+  "id": "do_ban_ambush_vn",
+  "name": "Пустой город Đồ Bàn",
+  "tags": [
+   "sig_do_ban_ambush_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏯",
+  "action": "заманить",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "король Чампы",
+   "король Đại Việt"
+  ]
+ },
+ {
+  "id": "cham_fleet_north_vn",
+  "name": "Флот Чампы на Красной реке",
+  "tags": [
+   "sig_cham_fleet_north_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛵",
+  "action": "идти на север",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "король Чампы",
+   "первый министр"
+  ]
+ },
+ {
+  "id": "hai_trieu_volley_vn",
+  "name": "Залп на реке Hải Triều",
+  "tags": [
+   "sig_hai_trieu_volley_vn"
+  ],
+  "slots": 2,
+  "emoji": "🎯",
+  "action": "бить по одному кораблю",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "полководец",
+   "король Чампы"
+  ]
+ },
+ {
+  "id": "districts_returned_vn",
+  "name": "Вернуть Чампе спорные округа",
+  "tags": [
+   "sig_districts_returned_vn"
+  ],
+  "slots": 2,
+  "emoji": "🗺️",
+  "action": "уступить землю",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "первый министр",
+   "король Чампы"
+  ]
+ },
+ {
+  "id": "treasury_to_hills_vn",
+  "name": "Увезти казну в горы и отойти",
+  "tags": [
+   "sig_treasury_to_hills_vn"
+  ],
+  "slots": 1,
+  "emoji": "🚪",
+  "action": "отступить",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "полководец"
+  ]
+ },
+ {
+  "id": "paper_money_vn",
+  "name": "Бумага вместо меди",
+  "tags": [
+   "sig_paper_money_vn"
+  ],
+  "slots": 2,
+  "emoji": "💵",
+  "action": "ввести деньги",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "первый министр",
+   "король-зять"
+  ]
+ },
+ {
+  "id": "stone_capital_vn",
+  "name": "Каменная столица Tây Đô",
+  "tags": [
+   "sig_stone_capital_vn"
+  ],
+  "slots": 3,
+  "emoji": "🏯",
+  "action": "перевезти двор",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "первый министр",
+   "король-зять",
+   "трёхлетний внук"
+  ]
+ },
+ {
+  "id": "grandfather_throne_vn",
+  "name": "Дед снимает внука с трона",
+  "tags": [
+   "sig_grandfather_throne_vn"
+  ],
+  "slots": 2,
+  "emoji": "👑",
+  "action": "взять трон",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "дед-регент",
+   "король-ребёнок"
+  ]
+ },
+ {
+  "id": "don_son_oath_vn",
+  "name": "Удар на клятве у горы Đốn Sơn",
+  "tags": [
+   "sig_don_son_oath_vn"
+  ],
+  "slots": 2,
+  "emoji": "🗡️",
+  "action": "убить",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "заговорщик",
+   "первый министр"
+  ]
+ },
+ {
+  "id": "regent_forever_vn",
+  "name": "Править из-за спины внука",
+  "tags": [
+   "sig_regent_forever_vn"
+  ],
+  "slots": 2,
+  "emoji": "🪑",
+  "action": "остаться регентом",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "дед-регент",
+   "король-ребёнок"
+  ]
+ },
+ {
+  "id": "ming_border_1406_vn",
+  "name": "Войско Мин переходит границу",
+  "tags": [
+   "sig_ming_border_1406_vn"
+  ],
+  "slots": 2,
+  "emoji": "🚩",
+  "action": "объявить поход",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "главнокомандующий",
+   "второй полководец"
+  ]
+ },
+ {
+  "id": "da_bang_falls_vn",
+  "name": "Крепость Đa Bang пала",
+  "tags": [
+   "sig_da_bang_falls_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏯",
+  "action": "взять крепость",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "нападающий",
+   "защитник"
+  ]
+ },
+ {
+  "id": "cao_vong_capture_vn",
+  "name": "Погоня до Hà Tĩnh",
+  "tags": [
+   "sig_cao_vong_capture_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛓️",
+  "action": "взять в плен",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "преследователь",
+   "беглец"
+  ]
+ },
+ {
+  "id": "ho_win_hearts_vn",
+  "name": "Послушать сына и вернуть доверие людей",
+  "tags": [
+   "sig_ho_win_hearts_vn"
+  ],
+  "slots": 2,
+  "emoji": "🌾",
+  "action": "уступить",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "правитель",
+   "сын-советник"
+  ]
+ },
+ {
+  "id": "ho_field_battle_vn",
+  "name": "Дать бой в чистом поле",
+  "tags": [
+   "v_battle"
+  ],
+  "slots": 2,
+  "emoji": "⚔️",
+  "action": "битва",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "нападающий",
+   "защитник"
+  ]
+ },
+ {
+  "id": "bo_co_victory_vn",
+  "name": "Победа у Bô Cô",
+  "tags": [
+   "sig_bo_co_victory_vn"
+  ],
+  "slots": 2,
+  "emoji": "⚔️",
+  "action": "разбить врага",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "полководец",
+   "король"
+  ]
+ },
+ {
+  "id": "slander_execution_vn",
+  "name": "Король верит доносу",
+  "tags": [
+   "sig_slander_execution_vn"
+  ],
+  "slots": 3,
+  "emoji": "🗡️",
+  "action": "казнить",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "король",
+   "полководец",
+   "сын полководца"
+  ]
+ },
+ {
+  "id": "chi_la_throne_vn",
+  "name": "Новый король в Chi La",
+  "tags": [
+   "sig_chi_la_throne_vn"
+  ],
+  "slots": 2,
+  "emoji": "👑",
+  "action": "возвести на трон",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "сын полководца",
+   "принц"
+  ]
+ },
+ {
+  "id": "march_dong_quan_1409_vn",
+  "name": "Идти на Đông Quan вместе",
+  "tags": [
+   "sig_march_dong_quan_1409_vn"
+  ],
+  "slots": 2,
+  "emoji": "🐎",
+  "action": "довериться",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "король",
+   "полководец"
+  ]
+ },
+ {
+  "id": "son_revenge_vn",
+  "name": "Отомстить королю",
+  "tags": [
+   "sig_son_revenge_vn"
+  ],
+  "slots": 2,
+  "emoji": "🔥",
+  "action": "убить",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "мститель",
+   "король"
+  ]
+ },
+ {
+  "id": "lung_nhai_oath_vn",
+  "name": "Клятва в Lũng Nhai",
+  "tags": [
+   "sig_lung_nhai_oath_vn"
+  ],
+  "slots": 2,
+  "emoji": "🩸",
+  "action": "поклясться",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "вождь",
+   "соратник"
+  ]
+ },
+ {
+  "id": "chi_linh_trap_vn",
+  "name": "Кольцо у горы Chí Linh",
+  "tags": [
+   "sig_chi_linh_trap_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛰️",
+  "action": "окружить",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "осаждающий",
+   "вождь"
+  ]
+ },
+ {
+  "id": "robe_swap_vn",
+  "name": "Чужой халат",
+  "tags": [
+   "sig_robe_swap_vn"
+  ],
+  "slots": 2,
+  "emoji": "🥋",
+  "action": "выдать себя за вождя",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "двойник",
+   "вождь"
+  ]
+ },
+ {
+  "id": "lone_breakout_vn",
+  "name": "Прорываться самому",
+  "tags": [
+   "sig_lone_breakout_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏃",
+  "action": "идти напролом",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "вождь",
+   "осаждающий"
+  ]
+ },
+ {
+  "id": "ming_office_vn",
+  "name": "Принять чин от Мин",
+  "tags": [
+   "sig_ming_office_vn"
+  ],
+  "slots": 2,
+  "emoji": "📜",
+  "action": "пойти на службу",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "кто сулит чин",
+   "староста"
+  ]
+ },
+ {
+  "id": "nguyen_chich_council_vn",
+  "name": "Совет: идти на юг",
+  "tags": [
+   "sig_nguyen_chich_council_vn"
+  ],
+  "slots": 2,
+  "emoji": "🧭",
+  "action": "выслушать план",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "советник",
+   "вождь"
+  ]
+ },
+ {
+  "id": "nghe_an_base_vn",
+  "name": "Nghệ An даёт людей и рис",
+  "tags": [
+   "sig_nghe_an_base_vn"
+  ],
+  "slots": 2,
+  "emoji": "🌾",
+  "action": "собрать войско",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "вождь",
+   "полководец"
+  ]
+ },
+ {
+  "id": "tot_dong_ambush_vn",
+  "name": "Грязь у Tốt Động",
+  "tags": [
+   "sig_tot_dong_ambush_vn"
+  ],
+  "slots": 2,
+  "emoji": "🌧️",
+  "action": "заманить в засаду",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "засада",
+   "нападающий"
+  ]
+ },
+ {
+  "id": "dong_quan_rush_vn",
+  "name": "Идти на столицу прямо из гор",
+  "tags": [
+   "sig_dong_quan_rush_vn"
+  ],
+  "slots": 1,
+  "emoji": "🏔️",
+  "action": "ударить сразу",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "вождь"
+  ]
+ },
+ {
+  "id": "tot_dong_open_field_vn",
+  "name": "Встретить врага в чистом поле",
+  "tags": [
+   "v_battle"
+  ],
+  "slots": 2,
+  "emoji": "⚔️",
+  "action": "битва",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "нападающий",
+   "защитник"
+  ]
+ },
+ {
+  "id": "pha_luy_retreat_vn",
+  "name": "Отступать от заставы к заставе",
+  "tags": [
+   "sig_pha_luy_retreat_vn"
+  ],
+  "slots": 2,
+  "emoji": "🎋",
+  "action": "притвориться разбитым",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "отступающий",
+   "преследователь"
+  ]
+ },
+ {
+  "id": "chi_lang_pass_vn",
+  "name": "Перевал Chi Lăng",
+  "tags": [
+   "sig_chi_lang_pass_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛰️",
+  "action": "ударить из засады",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "засада",
+   "преследователь"
+  ]
+ },
+ {
+  "id": "seal_to_moc_vn",
+  "name": "Печать убитого — второму полководцу",
+  "tags": [
+   "sig_seal_to_moc_vn"
+  ],
+  "slots": 2,
+  "emoji": "📦",
+  "action": "показать трофеи",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "победитель",
+   "второй полководец"
+  ]
+ },
+ {
+  "id": "border_stand_vn",
+  "name": "Стоять насмерть на границе",
+  "tags": [
+   "sig_border_stand_vn"
+  ],
+  "slots": 2,
+  "emoji": "🛡️",
+  "action": "принять бой",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "защитник",
+   "нападающий"
+  ]
+ },
+ {
+  "id": "le_hoa_attack_vn",
+  "name": "Сначала ударить по второй армии",
+  "tags": [
+   "sig_le_hoa_attack_vn"
+  ],
+  "slots": 2,
+  "emoji": "🐎",
+  "action": "напасть",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "нападающий",
+   "защитник"
+  ]
+ },
+ {
+  "id": "trai_letters_vn",
+  "name": "Письма в осаждённую крепость",
+  "tags": [
+   "sig_trai_letters_vn"
+  ],
+  "slots": 2,
+  "emoji": "✉️",
+  "action": "уговорить",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "автор писем",
+   "осаждённый"
+  ]
+ },
+ {
+  "id": "dong_quan_oath_vn",
+  "name": "Клятва у стен Đông Quan",
+  "tags": [
+   "sig_dong_quan_oath_vn"
+  ],
+  "slots": 2,
+  "emoji": "🤝",
+  "action": "отпустить с миром",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "победитель",
+   "уходящий"
+  ]
+ },
+ {
+  "id": "binh_ngo_proclaim_vn",
+  "name": "«Великое воззвание об умиротворении У»",
+  "tags": [
+   "sig_binh_ngo_proclaim_vn"
+  ],
+  "slots": 2,
+  "emoji": "📜",
+  "action": "объявить стране",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "автор",
+   "вождь"
+  ]
+ },
+ {
+  "id": "slay_surrendered_vn",
+  "name": "Перебить сдавшихся",
+  "tags": [
+   "sig_slay_surrendered_vn"
+  ],
+  "slots": 2,
+  "emoji": "🩸",
+  "action": "отомстить",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "победитель",
+   "сдавшийся"
+  ]
+ },
+ {
+  "id": "tran_cao_regent_vn",
+  "name": "Править от имени короля Чан",
+  "tags": [
+   "sig_tran_cao_regent_vn"
+  ],
+  "slots": 2,
+  "emoji": "🎭",
+  "action": "остаться в тени",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "вождь",
+   "король Чан"
+  ]
+ },
+ {
+  "id": "con_son_visit_vn",
+  "name": "В гостях у старого советника",
+  "tags": [
+   "sig_con_son_visit_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏞️",
+  "action": "навестить",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "король",
+   "хозяин"
+  ]
+ },
+ {
+  "id": "lychee_night_vn",
+  "name": "Ночь в саду личи",
+  "tags": [
+   "sig_lychee_night_vn"
+  ],
+  "slots": 2,
+  "emoji": "🌒",
+  "action": "остаться на ночлег",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "король",
+   "наставница"
+  ]
+ },
+ {
+  "id": "hasty_verdict_vn",
+  "name": "Приговор за двенадцать дней",
+  "tags": [
+   "sig_hasty_verdict_vn"
+  ],
+  "slots": 3,
+  "emoji": "⚖️",
+  "action": "осудить весь род",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "регентша",
+   "обвиняемая",
+   "её муж"
+  ]
+ },
+ {
+  "id": "straight_road_vn",
+  "name": "Ехать прямо в столицу",
+  "tags": [
+   "sig_straight_road_vn"
+  ],
+  "slots": 1,
+  "emoji": "🛣️",
+  "action": "не задерживаться",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "король"
+  ]
+ },
+ {
+  "id": "open_inquiry_vn",
+  "name": "Назначить открытое следствие",
+  "tags": [
+   "sig_open_inquiry_vn"
+  ],
+  "slots": 2,
+  "emoji": "🔎",
+  "action": "расследовать",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "регентша",
+   "обвиняемая"
+  ]
+ },
+ {
+  "id": "night_ladders_vn",
+  "name": "Лестницы у дворцовой стены",
+  "tags": [
+   "sig_night_ladders_vn"
+  ],
+  "slots": 2,
+  "emoji": "🪜",
+  "action": "захватить трон",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "заговорщик",
+   "король"
+  ]
+ },
+ {
+  "id": "veterans_strike_vn",
+  "name": "Старые полководцы наносят удар",
+  "tags": [
+   "sig_veterans_strike_vn"
+  ],
+  "slots": 2,
+  "emoji": "⚔️",
+  "action": "свергнуть",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "полководец",
+   "узурпатор"
+  ]
+ },
+ {
+  "id": "tu_thanh_throne_vn",
+  "name": "Трон — младшему принцу",
+  "tags": [
+   "sig_tu_thanh_throne_vn"
+  ],
+  "slots": 2,
+  "emoji": "👑",
+  "action": "возвести на трон",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "полководец",
+   "принц"
+  ]
+ },
+ {
+  "id": "xi_takes_throne_vn",
+  "name": "Сесть на трон самому",
+  "tags": [
+   "sig_xi_takes_throne_vn"
+  ],
+  "slots": 1,
+  "emoji": "🪑",
+  "action": "забрать власть",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "полководец"
+  ]
+ },
+ {
+  "id": "capital_escape_1459_vn",
+  "name": "Бежать из столицы",
+  "tags": [
+   "v_flee"
+  ],
+  "slots": 1,
+  "emoji": "🚪",
+  "action": "уход",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "беглец"
+  ]
+ },
+ {
+  "id": "hoa_chau_raid_vn",
+  "name": "Поход на Hóa Châu",
+  "tags": [
+   "sig_hoa_chau_raid_vn"
+  ],
+  "slots": 1,
+  "emoji": "🐘",
+  "action": "вернуть земли",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "король Чампы"
+  ]
+ },
+ {
+  "id": "vijaya_falls_vn",
+  "name": "Vijaya, 1471",
+  "tags": [
+   "sig_vijaya_falls_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏯",
+  "action": "взять столицу",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "король Đại Việt",
+   "король Чампы"
+  ]
+ },
+ {
+  "id": "panduranga_tribute_vn",
+  "name": "Послы из Panduranga",
+  "tags": [
+   "sig_panduranga_tribute_vn"
+  ],
+  "slots": 2,
+  "emoji": "🤝",
+  "action": "признать правителя",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "правитель юга",
+   "король Đại Việt"
+  ]
+ },
+ {
+  "id": "ming_arbitration_vn",
+  "name": "Ждать решения императора Мин",
+  "tags": [
+   "sig_ming_arbitration_vn"
+  ],
+  "slots": 1,
+  "emoji": "⏳",
+  "action": "положиться на суд",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "король Đại Việt"
+  ]
+ },
+ {
+  "id": "march_to_panduranga_vn",
+  "name": "Идти дальше на юг",
+  "tags": [
+   "sig_march_to_panduranga_vn"
+  ],
+  "slots": 2,
+  "emoji": "🗡️",
+  "action": "не останавливаться",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "король Đại Việt",
+   "правитель юга"
+  ]
+ },
+ {
+  "id": "hong_duc_promulgate_vn",
+  "name": "Свод законов — в каждый суд",
+  "tags": [
+   "sig_hong_duc_promulgate_vn"
+  ],
+  "slots": 2,
+  "emoji": "📚",
+  "action": "дать закон",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "король",
+   "судья"
+  ]
+ },
+ {
+  "id": "widow_petition_vn",
+  "name": "Вдова приходит в суд",
+  "tags": [
+   "sig_widow_petition_vn"
+  ],
+  "slots": 2,
+  "emoji": "🤍",
+  "action": "подать жалобу",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "просительница",
+   "судья"
+  ]
+ },
+ {
+  "id": "daughter_share_vn",
+  "name": "Доля дочери",
+  "tags": [
+   "sig_daughter_share_vn"
+  ],
+  "slots": 3,
+  "emoji": "⚖️",
+  "action": "вынести решение",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "судья",
+   "вдова",
+   "родич мужа"
+  ]
+ },
+ {
+  "id": "clan_custom_vn",
+  "name": "Решить по обычаю рода",
+  "tags": [
+   "sig_clan_custom_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏚️",
+  "action": "забрать землю",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "родич мужа",
+   "вдова"
+  ]
+ },
+ {
+  "id": "hong_duc_bribe_vn",
+  "name": "Задобрить судью",
+  "tags": [
+   "v_bribe"
+  ],
+  "slots": 2,
+  "emoji": "💰",
+  "action": "подкуп",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "кто платит",
+   "кого покупают"
+  ]
+ },
+ {
+  "id": "palace_exam_1463_vn",
+  "name": "Дворцовый экзамен",
+  "tags": [
+   "sig_palace_exam_1463_vn"
+  ],
+  "slots": 2,
+  "emoji": "🖌️",
+  "action": "выбрать лучших",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "первый лауреат",
+   "король"
+  ]
+ },
+ {
+  "id": "chronicle_1479_vn",
+  "name": "«Полное собрание истории Đại Việt»",
+  "tags": [
+   "sig_chronicle_1479_vn"
+  ],
+  "slots": 2,
+  "emoji": "📖",
+  "action": "написать историю",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "историк",
+   "король"
+  ]
+ },
+ {
+  "id": "stone_stelae_vn",
+  "name": "Имена в камне",
+  "tags": [
+   "sig_stone_stelae_vn"
+  ],
+  "slots": 2,
+  "emoji": "🐢",
+  "action": "поставить стелы",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "автор надписи",
+   "король"
+  ]
+ },
+ {
+  "id": "paper_lists_vn",
+  "name": "Хватит и списка на бумаге",
+  "tags": [
+   "sig_paper_lists_vn"
+  ],
+  "slots": 2,
+  "emoji": "📄",
+  "action": "вывесить список",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "сановник",
+   "король"
+  ]
+ },
+ {
+  "id": "degree_for_sale_vn",
+  "name": "Купить учёную степень",
+  "tags": [
+   "v_bribe"
+  ],
+  "slots": 2,
+  "emoji": "💰",
+  "action": "подкуп",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "кто платит",
+   "кого покупают"
+  ]
+ },
+ {
+  "id": "puppet_cung_hoang_vn",
+  "name": "Посадить на трон младшего брата",
+  "tags": [
+   "sig_puppet_cung_hoang_vn"
+  ],
+  "slots": 2,
+  "emoji": "🪆",
+  "action": "возвести на трон",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "полководец",
+   "принц"
+  ]
+ },
+ {
+  "id": "abdication_1527_vn",
+  "name": "Указ об отречении",
+  "tags": [
+   "sig_abdication_1527_vn"
+  ],
+  "slots": 2,
+  "emoji": "📜",
+  "action": "заставить отречься",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "полководец",
+   "король"
+  ]
+ },
+ {
+  "id": "mac_handover_vn",
+  "name": "Трон — сыну, власть — себе",
+  "tags": [
+   "sig_mac_handover_vn"
+  ],
+  "slots": 2,
+  "emoji": "🌊",
+  "action": "передать трон",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "государь-отец",
+   "сын"
+  ]
+ },
+ {
+  "id": "dowager_call_vn",
+  "name": "Императрица зовёт верных",
+  "tags": [
+   "sig_dowager_call_vn"
+  ],
+  "slots": 2,
+  "emoji": "🕯️",
+  "action": "поднять провинции",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "императрица",
+   "король"
+  ]
+ },
+ {
+  "id": "eternal_regent_vn",
+  "name": "Остаться первым сановником",
+  "tags": [
+   "sig_eternal_regent_vn"
+  ],
+  "slots": 1,
+  "emoji": "🪭",
+  "action": "не трогать трон",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "полководец"
+  ]
+ },
+ {
+  "id": "sam_chau_throne_vn",
+  "name": "Король в изгнании",
+  "tags": [
+   "sig_sam_chau_throne_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛰️",
+  "action": "возвести на трон",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "полководец",
+   "принц"
+  ]
+ },
+ {
+  "id": "kim_son_in_law_vn",
+  "name": "Дочь — способному командиру",
+  "tags": [
+   "sig_kim_son_in_law_vn"
+  ],
+  "slots": 2,
+  "emoji": "💍",
+  "action": "породниться",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "тесть",
+   "зять"
+  ]
+ },
+ {
+  "id": "poisoned_melon_vn",
+  "name": "Дыня от перебежчика",
+  "tags": [
+   "sig_poisoned_melon_vn"
+  ],
+  "slots": 3,
+  "emoji": "🍈",
+  "action": "отравить",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "перебежчик",
+   "полководец",
+   "зять"
+  ]
+ },
+ {
+  "id": "turn_away_defector_vn",
+  "name": "Не принимать перебежчика",
+  "tags": [
+   "sig_turn_away_defector_vn"
+  ],
+  "slots": 2,
+  "emoji": "🚫",
+  "action": "прогнать",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "полководец",
+   "перебежчик"
+  ]
+ },
+ {
+  "id": "kim_own_throne_vn",
+  "name": "Самому стать королём",
+  "tags": [
+   "sig_kim_own_throne_vn"
+  ],
+  "slots": 1,
+  "emoji": "👑",
+  "action": "забрать трон",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "полководец"
+  ]
+ },
+ {
+  "id": "bach_van_advice_vn",
+  "name": "Совет отшельника",
+  "tags": [
+   "sig_bach_van_advice_vn"
+  ],
+  "slots": 2,
+  "emoji": "🔮",
+  "action": "спросить мудреца",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "проситель",
+   "мудрец"
+  ]
+ },
+ {
+  "id": "ask_thuan_hoa_vn",
+  "name": "Попроситься в дальнюю провинцию",
+  "tags": [
+   "sig_ask_thuan_hoa_vn"
+  ],
+  "slots": 2,
+  "emoji": "🧭",
+  "action": "уехать наместником",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "проситель",
+   "правитель"
+  ]
+ },
+ {
+  "id": "hoang_deathbed_vn",
+  "name": "Завет сыну",
+  "tags": [
+   "sig_hoang_deathbed_vn"
+  ],
+  "slots": 2,
+  "emoji": "🕯️",
+  "action": "передать край",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "отец",
+   "сын"
+  ]
+ },
+ {
+  "id": "court_rivalry_vn",
+  "name": "Бороться за место при дворе",
+  "tags": [
+   "sig_court_rivalry_vn"
+  ],
+  "slots": 2,
+  "emoji": "⚔️",
+  "action": "спорить о власти",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "соперник",
+   "правитель"
+  ]
+ },
+ {
+  "id": "stay_at_court_vn",
+  "name": "Остаться на севере в почёте",
+  "tags": [
+   "sig_stay_at_court_vn"
+  ],
+  "slots": 1,
+  "emoji": "🏛️",
+  "action": "не возвращаться",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "гость двора"
+  ]
+ },
+ {
+  "id": "thang_long_rout_vn",
+  "name": "Разгром под столицей",
+  "tags": [
+   "sig_thang_long_rout_vn"
+  ],
+  "slots": 2,
+  "emoji": "⚔️",
+  "action": "разбить войско",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "нападающий",
+   "защитник"
+  ]
+ },
+ {
+  "id": "pagoda_capture_vn",
+  "name": "Монах поневоле",
+  "tags": [
+   "sig_pagoda_capture_vn"
+  ],
+  "slots": 2,
+  "emoji": "🛕",
+  "action": "найти беглеца",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "победитель",
+   "беглец"
+  ]
+ },
+ {
+  "id": "le_enters_capital_vn",
+  "name": "Король Ле въезжает в Thăng Long",
+  "tags": [
+   "sig_le_enters_capital_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏯",
+  "action": "вернуть столицу",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "король",
+   "правитель"
+  ]
+ },
+ {
+  "id": "tung_own_throne_vn",
+  "name": "Самому стать королём",
+  "tags": [
+   "sig_tung_own_throne_vn"
+  ],
+  "slots": 1,
+  "emoji": "👑",
+  "action": "забрать трон",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "победитель"
+  ]
+ },
+ {
+  "id": "cao_bang_chase_vn",
+  "name": "Гнаться за Мак в горы",
+  "tags": [
+   "sig_cao_bang_chase_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛰️",
+  "action": "преследовать",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "преследователь",
+   "беглец"
+  ]
+ },
+ {
+  "id": "nihon_quarter_vn",
+  "name": "Корабль у японского квартала",
+  "tags": [
+   "sig_nihon_quarter_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏮",
+  "action": "встать на якорь",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "купец",
+   "староста"
+  ]
+ },
+ {
+  "id": "lord_adopts_vn",
+  "name": "Фамилия Nguyễn для чужеземца",
+  "tags": [
+   "sig_lord_adopts_vn"
+  ],
+  "slots": 2,
+  "emoji": "📜",
+  "action": "принять в род",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "правитель",
+   "купец"
+  ]
+ },
+ {
+  "id": "hoi_an_wedding_vn",
+  "name": "Свадьба в Hội An",
+  "tags": [
+   "sig_hoi_an_wedding_vn"
+  ],
+  "slots": 2,
+  "emoji": "💍",
+  "action": "сыграть свадьбу",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "жених",
+   "невеста"
+  ]
+ },
+ {
+  "id": "hasty_suit_vn",
+  "name": "Посвататься прямо с корабля",
+  "tags": [
+   "sig_hasty_suit_vn"
+  ],
+  "slots": 2,
+  "emoji": "🎁",
+  "action": "просить руки",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "жених",
+   "отец"
+  ]
+ },
+ {
+  "id": "customs_dodge_vn",
+  "name": "Торговать в обход таможни",
+  "tags": [
+   "sig_customs_dodge_vn"
+  ],
+  "slots": 1,
+  "emoji": "🌙",
+  "action": "скрыть груз",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "купец"
+  ]
+ },
+ {
+  "id": "oudong_ally_vn",
+  "name": "Искать противовес Сиаму",
+  "tags": [
+   "sig_oudong_ally_vn"
+  ],
+  "slots": 2,
+  "emoji": "⚖️",
+  "action": "предложить союз",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "король кхмеров",
+   "правитель Нгуен"
+  ]
+ },
+ {
+  "id": "khmer_wedding_vn",
+  "name": "Свадьба в Удонге",
+  "tags": [
+   "sig_khmer_wedding_vn"
+  ],
+  "slots": 2,
+  "emoji": "💍",
+  "action": "скрепить союз браком",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "король кхмеров",
+   "невеста"
+  ]
+ },
+ {
+  "id": "prey_nokor_customs_vn",
+  "name": "Просьба о таможне",
+  "tags": [
+   "sig_prey_nokor_customs_vn"
+  ],
+  "slots": 3,
+  "emoji": "📜",
+  "action": "просить разрешения",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "кто просит (через послов)",
+   "королева",
+   "кто разрешает"
+  ]
+ },
+ {
+  "id": "siam_vassal_vn",
+  "name": "Признать власть Сиама",
+  "tags": [
+   "sig_siam_vassal_vn"
+  ],
+  "slots": 2,
+  "emoji": "🐘",
+  "action": "покориться",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "посол",
+   "король кхмеров"
+  ]
+ },
+ {
+  "id": "prey_nokor_seize_vn",
+  "name": "Занять город войском",
+  "tags": [
+   "sig_prey_nokor_seize_vn"
+  ],
+  "slots": 1,
+  "emoji": "🗡️",
+  "action": "взять силой",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "правитель Нгуен"
+  ]
+ },
+ {
+  "id": "herdsman_presented_vn",
+  "name": "Пастух перед правителем",
+  "tags": [
+   "sig_herdsman_presented_vn"
+  ],
+  "slots": 2,
+  "emoji": "🐃",
+  "action": "представить ко двору",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "пастух-книжник",
+   "правитель"
+  ]
+ },
+ {
+  "id": "false_bottom_tray_vn",
+  "name": "Поднос с двойным дном",
+  "tags": [
+   "sig_false_bottom_tray_vn"
+  ],
+  "slots": 2,
+  "emoji": "🎁",
+  "action": "вернуть указ",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "автор загадки",
+   "адресат"
+  ]
+ },
+ {
+  "id": "luy_thay_wall_vn",
+  "name": "Стена от гор до моря",
+  "tags": [
+   "sig_luy_thay_wall_vn"
+  ],
+  "slots": 2,
+  "emoji": "🧱",
+  "action": "строить стену",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "учитель",
+   "ученик"
+  ]
+ },
+ {
+  "id": "pay_trinh_tribute_vn",
+  "name": "Заплатить, что требуют",
+  "tags": [
+   "sig_pay_trinh_tribute_vn"
+  ],
+  "slots": 2,
+  "emoji": "💰",
+  "action": "послать дань",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "правитель юга",
+   "правитель севера"
+  ]
+ },
+ {
+  "id": "north_march_1627_vn",
+  "name": "Самим идти войной на север",
+  "tags": [
+   "v_battle"
+  ],
+  "slots": 2,
+  "emoji": "⚔️",
+  "action": "битва",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "нападающий",
+   "защитник"
+  ]
+ },
+ {
+  "id": "tones_in_letters_vn",
+  "name": "Шесть тонов — латинскими буквами",
+  "tags": [
+   "sig_tones_in_letters_vn"
+  ],
+  "slots": 2,
+  "emoji": "👂",
+  "action": "записать речь на слух",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "носитель языка",
+   "миссионер"
+  ]
+ },
+ {
+  "id": "pina_teaches_vn",
+  "name": "Урок для новичка",
+  "tags": [
+   "sig_pina_teaches_vn"
+  ],
+  "slots": 2,
+  "emoji": "🎓",
+  "action": "научить",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "учитель",
+   "ученик"
+  ]
+ },
+ {
+  "id": "rome_press_vn",
+  "name": "Типография в Риме",
+  "tags": [
+   "sig_rome_press_vn"
+  ],
+  "slots": 2,
+  "emoji": "🖨️",
+  "action": "напечатать словарь",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "составитель",
+   "печатник"
+  ]
+ },
+ {
+  "id": "nom_catechism_vn",
+  "name": "Писать иероглифами chữ Nôm",
+  "tags": [
+   "sig_nom_catechism_vn"
+  ],
+  "slots": 2,
+  "emoji": "🖌️",
+  "action": "выбрать письмо учёных",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "миссионер",
+   "переписчик"
+  ]
+ },
+ {
+  "id": "via_interpreter_vn",
+  "name": "Проповедовать через переводчика",
+  "tags": [
+   "sig_via_interpreter_vn"
+  ],
+  "slots": 2,
+  "emoji": "🗣️",
+  "action": "не учить язык",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "миссионер",
+   "переводчик"
+  ]
+ },
+ {
+  "id": "hiep_command_vn",
+  "name": "Войско — двадцатилетнему сыну",
+  "tags": [
+   "sig_hiep_command_vn"
+  ],
+  "slots": 2,
+  "emoji": "🌟",
+  "action": "назначить командующим",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "правитель",
+   "принц"
+  ]
+ },
+ {
+  "id": "tran_ninh_night_vn",
+  "name": "Ночь у пролома",
+  "tags": [
+   "sig_tran_ninh_night_vn"
+  ],
+  "slots": 2,
+  "emoji": "🔥",
+  "action": "послать подмогу",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "командующий",
+   "полководец"
+  ]
+ },
+ {
+  "id": "gianh_withdraw_vn",
+  "name": "Север уходит за реку",
+  "tags": [
+   "sig_gianh_withdraw_vn"
+  ],
+  "slots": 2,
+  "emoji": "🌊",
+  "action": "выстоять",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "защитник",
+   "нападающий"
+  ]
+ },
+ {
+  "id": "abandon_tran_ninh_vn",
+  "name": "Оставить Trấn Ninh",
+  "tags": [
+   "sig_abandon_tran_ninh_vn"
+  ],
+  "slots": 1,
+  "emoji": "🏚️",
+  "action": "отойти",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "полководец"
+  ]
+ },
+ {
+  "id": "cross_gianh_vn",
+  "name": "Самим идти за реку",
+  "tags": [
+   "sig_cross_gianh_vn"
+  ],
+  "slots": 2,
+  "emoji": "🗡️",
+  "action": "наступать",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "нападающий",
+   "защитник"
+  ]
+ },
+ {
+  "id": "dong_nai_settlers_vn",
+  "name": "Беженцы на реке Đồng Nai",
+  "tags": [
+   "sig_dong_nai_settlers_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛵",
+  "action": "поселиться",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "глава переселенцев",
+   "король кхмеров"
+  ]
+ },
+ {
+  "id": "gia_dinh_1698_vn",
+  "name": "Перепись дворов",
+  "tags": [
+   "sig_gia_dinh_1698_vn"
+  ],
+  "slots": 3,
+  "emoji": "📋",
+  "action": "учредить округа",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "правитель",
+   "наместник",
+   "глава переселенцев"
+  ]
+ },
+ {
+  "id": "ha_tien_1708_vn",
+  "name": "Послы из Hà Tiên",
+  "tags": [
+   "sig_ha_tien_1708_vn"
+  ],
+  "slots": 2,
+  "emoji": "✉️",
+  "action": "просить покровительства",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "хозяин порта",
+   "правитель"
+  ]
+ },
+ {
+  "id": "peam_stays_vn",
+  "name": "Остаться под рукой кхмерского короля",
+  "tags": [
+   "sig_peam_stays_vn"
+  ],
+  "slots": 2,
+  "emoji": "🛕",
+  "action": "хранить верность",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "хозяин порта",
+   "король кхмеров"
+  ]
+ },
+ {
+  "id": "oudong_campaign_first_vn",
+  "name": "Начать с военного похода",
+  "tags": [
+   "sig_oudong_campaign_first_vn"
+  ],
+  "slots": 1,
+  "emoji": "🗡️",
+  "action": "идти войной",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "наместник"
+  ]
+ },
+ {
+  "id": "con_writes_lament_vn",
+  "name": "Поэма на языке учёных",
+  "tags": [
+   "sig_con_writes_lament_vn"
+  ],
+  "slots": 1,
+  "emoji": "📜",
+  "action": "написать поэму",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "поэт"
+  ]
+ },
+ {
+  "id": "kieu_embassy_vn",
+  "name": "Муж уезжает с посольством",
+  "tags": [
+   "sig_kieu_embassy_vn"
+  ],
+  "slots": 2,
+  "emoji": "🧳",
+  "action": "проводить",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "посол",
+   "жена"
+  ]
+ },
+ {
+  "id": "nom_lament_vn",
+  "name": "Плач на родном языке",
+  "tags": [
+   "sig_nom_lament_vn"
+  ],
+  "slots": 2,
+  "emoji": "🖌️",
+  "action": "переложить стихами",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "переводчица",
+   "автор"
+  ]
+ },
+ {
+  "id": "han_reply_vn",
+  "name": "Ответить стихами по-китайски",
+  "tags": [
+   "sig_han_reply_vn"
+  ],
+  "slots": 2,
+  "emoji": "🀄",
+  "action": "блеснуть учёностью",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "поэтесса",
+   "автор"
+  ]
+ },
+ {
+  "id": "trinh_palace_vn",
+  "name": "Войти во дворец правителя",
+  "tags": [
+   "sig_trinh_palace_vn"
+  ],
+  "slots": 1,
+  "emoji": "🏯",
+  "action": "принять честь",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "девушка"
+  ]
+ },
+ {
+  "id": "khoat_names_heir_vn",
+  "name": "Завещание правителя",
+  "tags": [
+   "sig_khoat_names_heir_vn"
+  ],
+  "slots": 2,
+  "emoji": "📜",
+  "action": "назвать наследника",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "правитель",
+   "наследник"
+  ]
+ },
+ {
+  "id": "forged_will_vn",
+  "name": "У постели умирающего",
+  "tags": [
+   "sig_forged_will_vn"
+  ],
+  "slots": 2,
+  "emoji": "🕯️",
+  "action": "подменить завещание",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "сановник",
+   "правитель"
+  ]
+ },
+ {
+  "id": "boy_on_throne_vn",
+  "name": "Мальчик на троне",
+  "tags": [
+   "sig_boy_on_throne_vn"
+  ],
+  "slots": 2,
+  "emoji": "🧒",
+  "action": "возвести на трон",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "регент",
+   "мальчик"
+  ]
+ },
+ {
+  "id": "will_read_aloud_vn",
+  "name": "Огласить завещание при всём дворе",
+  "tags": [
+   "sig_will_read_aloud_vn"
+  ],
+  "slots": 1,
+  "emoji": "📣",
+  "action": "объявить",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "правитель"
+  ]
+ },
+ {
+  "id": "loan_own_throne_vn",
+  "name": "Самому сесть на трон",
+  "tags": [
+   "sig_loan_own_throne_vn"
+  ],
+  "slots": 1,
+  "emoji": "👑",
+  "action": "забрать трон",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "сановник"
+  ]
+ },
+ {
+  "id": "hien_prophecy_vn",
+  "name": "Пророчество учителя",
+  "tags": [
+   "sig_hien_prophecy_vn"
+  ],
+  "slots": 2,
+  "emoji": "📚",
+  "action": "выслушать совет",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "учитель",
+   "ученик"
+  ]
+ },
+ {
+  "id": "tay_son_banner_vn",
+  "name": "Красное знамя в горах An Khê",
+  "tags": [
+   "sig_tay_son_banner_vn"
+  ],
+  "slots": 3,
+  "emoji": "🚩",
+  "action": "поднять восстание",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "старший брат",
+   "брат",
+   "брат"
+  ]
+ },
+ {
+  "id": "quy_nhon_cage_vn",
+  "name": "Пленник в клетке",
+  "tags": [
+   "sig_quy_nhon_cage_vn"
+  ],
+  "slots": 2,
+  "emoji": "🪤",
+  "action": "войти в город пленником",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "«пленник»",
+   "наместник"
+  ]
+ },
+ {
+  "id": "quy_nhon_storm_vn",
+  "name": "Штурмовать Quy Nhơn в лоб",
+  "tags": [
+   "sig_quy_nhon_storm_vn"
+  ],
+  "slots": 2,
+  "emoji": "⚔️",
+  "action": "идти на стены",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "вождь",
+   "наместник"
+  ]
+ },
+ {
+  "id": "van_don_clerk_vn",
+  "name": "Вернуться к податным книгам",
+  "tags": [
+   "sig_van_don_clerk_vn"
+  ],
+  "slots": 1,
+  "emoji": "🧾",
+  "action": "служить дальше",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "сборщик податей"
+  ]
+ },
+ {
+  "id": "two_lords_gia_dinh_vn",
+  "name": "Два правителя в Gia Định",
+  "tags": [
+   "sig_two_lords_gia_dinh_vn"
+  ],
+  "slots": 2,
+  "emoji": "⚖️",
+  "action": "разделить власть",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "дядя",
+   "племянник"
+  ]
+ },
+ {
+  "id": "gia_dinh_1777_vn",
+  "name": "Флот Тэйшонов берёт Gia Định",
+  "tags": [
+   "sig_gia_dinh_1777_vn"
+  ],
+  "slots": 3,
+  "emoji": "⛵",
+  "action": "взять юг",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "полководец Тэйшонов",
+   "правитель",
+   "новый правитель"
+  ]
+ },
+ {
+  "id": "anh_returns_vn",
+  "name": "Флот уходит — принц возвращается",
+  "tags": [
+   "sig_anh_returns_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏝️",
+  "action": "выйти из укрытия",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "уводит флот",
+   "выходит из укрытия"
+  ]
+ },
+ {
+  "id": "stay_with_uncle_vn",
+  "name": "Остаться при дяде до конца",
+  "tags": [
+   "sig_stay_with_uncle_vn"
+  ],
+  "slots": 2,
+  "emoji": "🫱",
+  "action": "не покидать правителя",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "племянник",
+   "правитель"
+  ]
+ },
+ {
+  "id": "anh_siam_flight_vn",
+  "name": "Уплыть за море, в Сиам",
+  "tags": [
+   "v_flee"
+  ],
+  "slots": 1,
+  "emoji": "🚪",
+  "action": "уход",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "беглец"
+  ]
+ },
+ {
+  "id": "bangkok_request_vn",
+  "name": "Проситель при сиамском дворе",
+  "tags": [
+   "sig_bangkok_request_vn"
+  ],
+  "slots": 2,
+  "emoji": "🙏",
+  "action": "просить войско",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "проситель",
+   "сиамский принц"
+  ]
+ },
+ {
+  "id": "siam_fleet_delta_vn",
+  "name": "Триста кораблей в дельте Меконга",
+  "tags": [
+   "sig_siam_fleet_delta_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛵",
+  "action": "идти вверх по реке",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "командующий",
+   "второй принц"
+  ]
+ },
+ {
+  "id": "my_tho_ambush_vn",
+  "name": "Ночь между Rạch Gầm и Xoài Mút",
+  "tags": [
+   "sig_my_tho_ambush_vn"
+  ],
+  "slots": 2,
+  "emoji": "🌙",
+  "action": "заманить в засаду",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "полководец",
+   "командующий флотом"
+  ]
+ },
+ {
+  "id": "wide_water_battle_vn",
+  "name": "Встретить флот на широкой воде",
+  "tags": [
+   "sig_wide_water_battle_vn"
+  ],
+  "slots": 2,
+  "emoji": "🌊",
+  "action": "дать бой борт к борту",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "полководец",
+   "сиамский принц"
+  ]
+ },
+ {
+  "id": "gia_dinh_walls_wait_vn",
+  "name": "Ждать за стенами Gia Định",
+  "tags": [
+   "sig_gia_dinh_walls_wait_vn"
+  ],
+  "slots": 1,
+  "emoji": "🧱",
+  "action": "запереться",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "полководец"
+  ]
+ },
+ {
+  "id": "chinh_counsel_vn",
+  "name": "Совет перебежчика",
+  "tags": [
+   "sig_chinh_counsel_vn"
+  ],
+  "slots": 2,
+  "emoji": "🦅",
+  "action": "идти дальше на север",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "советчик",
+   "полководец"
+  ]
+ },
+ {
+  "id": "thang_long_1786_vn",
+  "name": "Флот на Красной реке",
+  "tags": [
+   "sig_thang_long_1786_vn"
+  ],
+  "slots": 2,
+  "emoji": "⚔️",
+  "action": "свергнуть дом Чинь",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "полководец",
+   "правитель Чинь"
+  ]
+ },
+ {
+  "id": "le_court_wedding_vn",
+  "name": "Власть — императору, дочь — победителю",
+  "tags": [
+   "sig_le_court_wedding_vn"
+  ],
+  "slots": 3,
+  "emoji": "💍",
+  "action": "вернуть власть и жениться",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "император",
+   "победитель",
+   "принцесса"
+  ]
+ },
+ {
+  "id": "take_throne_1786_vn",
+  "name": "Сесть на трон самому",
+  "tags": [
+   "sig_take_throne_1786_vn"
+  ],
+  "slots": 1,
+  "emoji": "👑",
+  "action": "объявить себя государем",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "победитель"
+  ]
+ },
+ {
+  "id": "halt_phu_xuan_vn",
+  "name": "Остановиться в Phú Xuân, как велел брат",
+  "tags": [
+   "sig_halt_phu_xuan_vn"
+  ],
+  "slots": 1,
+  "emoji": "✋",
+  "action": "выполнить приказ",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "полководец"
+  ]
+ },
+ {
+  "id": "entrust_prince_vn",
+  "name": "Сын и печать — епископу",
+  "tags": [
+   "sig_entrust_prince_vn"
+  ],
+  "slots": 3,
+  "emoji": "🤲",
+  "action": "доверить сына",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "отец",
+   "епископ",
+   "сын"
+  ]
+ },
+ {
+  "id": "versailles_audience_vn",
+  "name": "Приём в Версале",
+  "tags": [
+   "sig_versailles_audience_vn"
+  ],
+  "slots": 2,
+  "emoji": "⚜️",
+  "action": "представить принца",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "король",
+   "посланник"
+  ]
+ },
+ {
+  "id": "treaty_1787_vn",
+  "name": "Договор 28 ноября",
+  "tags": [
+   "sig_treaty_1787_vn"
+  ],
+  "slots": 2,
+  "emoji": "🖋️",
+  "action": "подписать союз",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "министр",
+   "епископ"
+  ]
+ },
+ {
+  "id": "bishop_alone_vn",
+  "name": "Плыть одному, без принца",
+  "tags": [
+   "sig_bishop_alone_vn"
+  ],
+  "slots": 1,
+  "emoji": "⛵",
+  "action": "не рисковать ребёнком",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "епископ"
+  ]
+ },
+ {
+  "id": "empty_coffers_vn",
+  "name": "«Казна пуста»",
+  "tags": [
+   "sig_empty_coffers_vn"
+  ],
+  "slots": 2,
+  "emoji": "🪙",
+  "action": "отказать просителю",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "министр",
+   "король"
+  ]
+ },
+ {
+  "id": "tam_diep_withdraw_vn",
+  "name": "Отойти к перевалу Tam Điệp",
+  "tags": [
+   "sig_tam_diep_withdraw_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛰️",
+  "action": "сберечь войско",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "советник",
+   "полководец"
+  ]
+ },
+ {
+  "id": "tam_diep_meeting_vn",
+  "name": "Император приходит с юга",
+  "tags": [
+   "sig_tam_diep_meeting_vn"
+  ],
+  "slots": 2,
+  "emoji": "🐎",
+  "action": "соединить войска",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "император Quang Trung",
+   "полководец"
+  ]
+ },
+ {
+  "id": "tet_strike_dong_da_vn",
+  "name": "Удар в дни Тета",
+  "tags": [
+   "sig_tet_strike_dong_da_vn"
+  ],
+  "slots": 3,
+  "emoji": "🎆",
+  "action": "ударить в праздник",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "император Quang Trung",
+   "полководец Цин",
+   "император Lê"
+  ]
+ },
+ {
+  "id": "hold_thang_long_vn",
+  "name": "Принять бой за Thăng Long",
+  "tags": [
+   "sig_hold_thang_long_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏯",
+  "action": "защищать столицу",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "полководец",
+   "полководец Цин"
+  ]
+ },
+ {
+  "id": "wait_after_tet_vn",
+  "name": "Переждать праздник",
+  "tags": [
+   "sig_wait_after_tet_vn"
+  ],
+  "slots": 1,
+  "emoji": "🏮",
+  "action": "дать войску отдохнуть",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "император Quang Trung"
+  ]
+ },
+ {
+  "id": "qing_peace_letters_vn",
+  "name": "Письма в Пекин",
+  "tags": [
+   "sig_qing_peace_letters_vn"
+  ],
+  "slots": 2,
+  "emoji": "🕊️",
+  "action": "заключить мир",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "дипломат",
+   "император"
+  ]
+ },
+ {
+  "id": "hermit_invited_vn",
+  "name": "Четвёртое письмо отшельнику",
+  "tags": [
+   "sig_hermit_invited_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏔️",
+  "action": "уговорить учителя",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "император",
+   "отшельник"
+  ]
+ },
+ {
+  "id": "ai_tu_van_vn",
+  "name": "Плач императрицы",
+  "tags": [
+   "sig_ai_tu_van_vn"
+  ],
+  "slots": 2,
+  "emoji": "🥀",
+  "action": "оплакать",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "императрица",
+   "император"
+  ]
+ },
+ {
+  "id": "summon_by_force_vn",
+  "name": "Привезти мудреца под стражей",
+  "tags": [
+   "sig_summon_by_force_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛓️",
+  "action": "приказать",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "император",
+   "отшельник"
+  ]
+ },
+ {
+  "id": "demand_guangs_vn",
+  "name": "Требовать у Цин две провинции",
+  "tags": [
+   "sig_demand_guangs_vn"
+  ],
+  "slots": 2,
+  "emoji": "🗺️",
+  "action": "послать требование",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "император",
+   "посол"
+  ]
+ },
+ {
+  "id": "thi_nai_fire_vn",
+  "name": "Огонь в бухте Thị Nại",
+  "tags": [
+   "sig_thi_nai_fire_vn"
+  ],
+  "slots": 2,
+  "emoji": "🔥",
+  "action": "сжечь флот",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "флотоводец",
+   "князь"
+  ]
+ },
+ {
+  "id": "phu_xuan_1801_vn",
+  "name": "Обойти осаду — взять столицу",
+  "tags": [
+   "sig_phu_xuan_1801_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏯",
+  "action": "идти на Phú Xuân",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "князь",
+   "император Тэйшонов"
+  ]
+ },
+ {
+  "id": "tran_ninh_wall_vn",
+  "name": "Вал Trấn Ninh",
+  "tags": [
+   "sig_tran_ninh_wall_vn"
+  ],
+  "slots": 2,
+  "emoji": "🐘",
+  "action": "отбить последний удар",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "атакует вал",
+   "держит вал"
+  ]
+ },
+ {
+  "id": "relieve_quy_nhon_vn",
+  "name": "Идти на выручку Quy Nhơn",
+  "tags": [
+   "sig_relieve_quy_nhon_vn"
+  ],
+  "slots": 2,
+  "emoji": "🛡️",
+  "action": "спасать осаждённых",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "князь",
+   "осаждающий"
+  ]
+ },
+ {
+  "id": "recall_dieu_vn",
+  "name": "Вернуть армию к столице",
+  "tags": [
+   "sig_recall_dieu_vn"
+  ],
+  "slots": 2,
+  "emoji": "↩️",
+  "action": "снять осаду",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "император Тэйшонов",
+   "полководец"
+  ]
+ },
+ {
+  "id": "name_swap_beijing_vn",
+  "name": "«Nam Việt»? Лучше «Việt Nam»",
+  "tags": [
+   "sig_name_swap_beijing_vn"
+  ],
+  "slots": 2,
+  "emoji": "🔄",
+  "action": "переставить слова",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "император Цин",
+   "посол"
+  ]
+ },
+ {
+  "id": "investiture_1804_vn",
+  "name": "Имя привезли домой",
+  "tags": [
+   "sig_investiture_1804_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏮",
+  "action": "объявить имя страны",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "посол",
+   "император Gia Long"
+  ]
+ },
+ {
+  "id": "hoang_viet_code_vn",
+  "name": "398 статей",
+  "tags": [
+   "sig_hoang_viet_code_vn"
+  ],
+  "slots": 2,
+  "emoji": "⚖️",
+  "action": "составить свод законов",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "император Gia Long",
+   "составитель"
+  ]
+ },
+ {
+  "id": "insist_nam_viet_vn",
+  "name": "Велеть послу не уступать ни слова",
+  "tags": [
+   "sig_insist_nam_viet_vn"
+  ],
+  "slots": 2,
+  "emoji": "🪨",
+  "action": "настаивать",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "император Gia Long",
+   "посол"
+  ]
+ },
+ {
+  "id": "keep_le_code_vn",
+  "name": "Оставить законы прежней династии",
+  "tags": [
+   "sig_keep_le_code_vn"
+  ],
+  "slots": 1,
+  "emoji": "📚",
+  "action": "ничего не менять",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "сановник"
+  ]
+ },
+ {
+  "id": "du_summoned_vn",
+  "name": "Новая династия зовёт на службу",
+  "tags": [
+   "sig_du_summoned_vn"
+  ],
+  "slots": 2,
+  "emoji": "📯",
+  "action": "призвать ко двору",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "император Gia Long",
+   "учёный"
+  ]
+ },
+ {
+  "id": "kieu_nom_vn",
+  "name": "3254 строки на родном языке",
+  "tags": [
+   "sig_kieu_nom_vn"
+  ],
+  "slots": 1,
+  "emoji": "🖌️",
+  "action": "писать поэму",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "поэт"
+  ]
+ },
+ {
+  "id": "thich_woodblocks_vn",
+  "name": "Друг несёт поэму резчикам",
+  "tags": [
+   "sig_thich_woodblocks_vn"
+  ],
+  "slots": 2,
+  "emoji": "🪵",
+  "action": "пустить по рукам",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "друг",
+   "поэт"
+  ]
+ },
+ {
+  "id": "han_verse_only_vn",
+  "name": "Писать по-китайски, как положено учёному",
+  "tags": [
+   "sig_han_verse_only_vn"
+  ],
+  "slots": 1,
+  "emoji": "🀄",
+  "action": "писать для учёных",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "поэт"
+  ]
+ },
+ {
+  "id": "second_embassy_1820_vn",
+  "name": "Возглавить новое посольство в Пекин",
+  "tags": [
+   "sig_second_embassy_1820_vn"
+  ],
+  "slots": 2,
+  "emoji": "🐎",
+  "action": "назначить послом",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "император",
+   "посол"
+  ]
+ },
+ {
+  "id": "wasteland_memorial_vn",
+  "name": "Доклад о ничьей земле",
+  "tags": [
+   "sig_wasteland_memorial_vn"
+  ],
+  "slots": 2,
+  "emoji": "📜",
+  "action": "предложить план",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "чиновник",
+   "император"
+  ]
+ },
+ {
+  "id": "survey_mudflats_vn",
+  "name": "Сетка каналов на отмели",
+  "tags": [
+   "sig_survey_mudflats_vn"
+  ],
+  "slots": 2,
+  "emoji": "📏",
+  "action": "разметить землю",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "уполномоченный",
+   "землемер"
+  ]
+ },
+ {
+  "id": "settle_coast_vn",
+  "name": "Надел, буйвол и три года без налогов",
+  "tags": [
+   "sig_settle_coast_vn"
+  ],
+  "slots": 2,
+  "emoji": "🐃",
+  "action": "поселить",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "землемер",
+   "поселенец"
+  ]
+ },
+ {
+  "id": "punitive_coast_vn",
+  "name": "Ещё один карательный поход",
+  "tags": [
+   "sig_punitive_coast_vn"
+  ],
+  "slots": 2,
+  "emoji": "⚔️",
+  "action": "усмирить силой",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "чиновник",
+   "бедняк"
+  ]
+ },
+ {
+  "id": "sow_salt_flat_vn",
+  "name": "Сеять на отмели без дамб",
+  "tags": [
+   "sig_sow_salt_flat_vn"
+  ],
+  "slots": 1,
+  "emoji": "🌊",
+  "action": "не ждать землемеров",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "бедняк"
+  ]
+ },
+ {
+  "id": "north_viceroy_dies_vn",
+  "name": "Смерть наместника Севера",
+  "tags": [
+   "sig_north_viceroy_dies_vn"
+  ],
+  "slots": 2,
+  "emoji": "🕯️",
+  "action": "дождаться",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "император",
+   "наместник Севера"
+  ]
+ },
+ {
+  "id": "bac_thanh_abolished_vn",
+  "name": "Север — на провинции",
+  "tags": [
+   "sig_bac_thanh_abolished_vn"
+  ],
+  "slots": 2,
+  "emoji": "🗺️",
+  "action": "назначить губернатора",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "император",
+   "губернатор"
+  ]
+ },
+ {
+  "id": "gia_dinh_abolished_vn",
+  "name": "Смерть наместника Юга",
+  "tags": [
+   "sig_gia_dinh_abolished_vn"
+  ],
+  "slots": 2,
+  "emoji": "🕯️",
+  "action": "завершить реформу",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "наместник Юга",
+   "император"
+  ]
+ },
+ {
+  "id": "remove_duyet_alive_vn",
+  "name": "Сместить Lê Văn Duyệt при жизни",
+  "tags": [
+   "sig_remove_duyet_alive_vn"
+  ],
+  "slots": 2,
+  "emoji": "⚡",
+  "action": "отозвать в столицу",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "император",
+   "наместник Юга"
+  ]
+ },
+ {
+  "id": "keep_fathers_order_vn",
+  "name": "Не трогать порядок отца",
+  "tags": [
+   "sig_keep_fathers_order_vn"
+  ],
+  "slots": 1,
+  "emoji": "🧱",
+  "action": "оставить как есть",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "император"
+  ]
+ },
+ {
+  "id": "duyet_posthumous_trial_vn",
+  "name": "Следствие над мёртвым наместником",
+  "tags": [
+   "sig_duyet_posthumous_trial_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛓️",
+  "action": "арестовать его людей",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "император",
+   "приёмный сын наместника"
+  ]
+ },
+ {
+  "id": "phien_an_night_vn",
+  "name": "Ночь в Phiên An",
+  "tags": [
+   "sig_phien_an_night_vn"
+  ],
+  "slots": 1,
+  "emoji": "🔥",
+  "action": "вырваться и восстать",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "узник"
+  ]
+ },
+ {
+  "id": "phien_an_ring_vn",
+  "name": "Кольцо вокруг крепости",
+  "tags": [
+   "sig_phien_an_ring_vn"
+  ],
+  "slots": 3,
+  "emoji": "🏯",
+  "action": "окружить и ждать",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "полководец",
+   "вождь восставших",
+   "миссионер в крепости"
+  ]
+ },
+ {
+  "id": "plead_emperor_vn",
+  "name": "Просить императора о справедливости",
+  "tags": [
+   "sig_plead_emperor_vn"
+  ],
+  "slots": 2,
+  "emoji": "🙇",
+  "action": "подать прошение",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "узник",
+   "император"
+  ]
+ },
+ {
+  "id": "storm_phien_an_vn",
+  "name": "Взять крепость с ходу",
+  "tags": [
+   "sig_storm_phien_an_vn"
+  ],
+  "slots": 2,
+  "emoji": "⚔️",
+  "action": "штурмовать",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "полководец",
+   "вождь восставших"
+  ]
+ },
+ {
+  "id": "quoc_oai_post_vn",
+  "name": "Должность в глуши",
+  "tags": [
+   "sig_quoc_oai_post_vn"
+  ],
+  "slots": 2,
+  "emoji": "📜",
+  "action": "услать подальше",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "император",
+   "поэт"
+  ]
+ },
+ {
+  "id": "locust_year_vn",
+  "name": "Год саранчи",
+  "tags": [
+   "sig_locust_year_vn"
+  ],
+  "slots": 1,
+  "emoji": "🦗",
+  "action": "бросить службу",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "уездный учитель"
+  ]
+ },
+ {
+  "id": "my_luong_rising_vn",
+  "name": "Знамя дома Lê в Mỹ Lương",
+  "tags": [
+   "sig_my_luong_rising_vn"
+  ],
+  "slots": 2,
+  "emoji": "🚩",
+  "action": "поднять восстание",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "потомок дома Lê",
+   "наставник"
+  ]
+ },
+ {
+  "id": "famine_petition_vn",
+  "name": "Доложить о голоде и ждать ответа",
+  "tags": [
+   "sig_famine_petition_vn"
+  ],
+  "slots": 2,
+  "emoji": "🖋️",
+  "action": "подать доклад",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "уездный учитель",
+   "император"
+  ]
+ },
+ {
+  "id": "rise_without_banner_vn",
+  "name": "Подняться от своего имени",
+  "tags": [
+   "sig_rise_without_banner_vn"
+  ],
+  "slots": 1,
+  "emoji": "🗡️",
+  "action": "обойтись без знамени",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "поэт"
+  ]
+ },
+ {
+  "id": "tourane_volley_vn",
+  "name": "Залп в бухте, 1847",
+  "tags": [
+   "sig_tourane_volley_vn"
+  ],
+  "slots": 3,
+  "emoji": "💥",
+  "action": "открыть огонь",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "командир отряда",
+   "капитан корвета",
+   "император"
+  ]
+ },
+ {
+  "id": "son_tra_landing_vn",
+  "name": "Десант у Sơn Trà, 1858",
+  "tags": [
+   "sig_son_tra_landing_vn"
+  ],
+  "slots": 1,
+  "emoji": "🚢",
+  "action": "высадиться",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "адмирал"
+  ]
+ },
+ {
+  "id": "lien_tri_line_vn",
+  "name": "Земляные валы Liên Trì",
+  "tags": [
+   "sig_lien_tri_line_vn"
+  ],
+  "slots": 2,
+  "emoji": "🧱",
+  "action": "запереть в бухте",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "командующий",
+   "адмирал"
+  ]
+ },
+ {
+  "id": "rash_order_vn",
+  "name": "«Атаковать немедленно!»",
+  "tags": [
+   "sig_rash_order_vn"
+  ],
+  "slots": 2,
+  "emoji": "📜",
+  "action": "торопить",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "император",
+   "командующий"
+  ]
+ },
+ {
+  "id": "march_on_hue_vn",
+  "name": "Идти на столицу Huế",
+  "tags": [
+   "sig_march_on_hue_vn"
+  ],
+  "slots": 1,
+  "emoji": "🏯",
+  "action": "идти вверх по реке",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "адмирал"
+  ]
+ },
+ {
+  "id": "ky_hoa_lines_vn",
+  "name": "Штурм линий Kỳ Hòa",
+  "tags": [
+   "sig_ky_hoa_lines_vn"
+  ],
+  "slots": 3,
+  "emoji": "💥",
+  "action": "взять укрепления",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "адмирал",
+   "командующий",
+   "командир ополчения"
+  ]
+ },
+ {
+  "id": "go_cong_reeds_vn",
+  "name": "Война в протоках Gò Công",
+  "tags": [
+   "sig_go_cong_reeds_vn"
+  ],
+  "slots": 2,
+  "emoji": "🌾",
+  "action": "уйти в дельту",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "командир ополчения",
+   "рыбак-ополченец"
+  ]
+ },
+ {
+  "id": "nhat_tao_fire_vn",
+  "name": "Огонь на реке Nhật Tảo",
+  "tags": [
+   "sig_nhat_tao_fire_vn"
+  ],
+  "slots": 1,
+  "emoji": "🔥",
+  "action": "сжечь корабль",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "вожак отряда"
+  ]
+ },
+ {
+  "id": "bien_hoa_retreat_vn",
+  "name": "Отойти с армией в Biên Hòa",
+  "tags": [
+   "sig_bien_hoa_retreat_vn"
+  ],
+  "slots": 2,
+  "emoji": "🚶",
+  "action": "отступить",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "командующий",
+   "командир ополчения"
+  ]
+ },
+ {
+  "id": "ky_hoa_retake_vn",
+  "name": "Отбивать Kỳ Hòa в открытом поле",
+  "tags": [
+   "v_battle"
+  ],
+  "slots": 2,
+  "emoji": "⚔️",
+  "action": "битва",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "нападающий",
+   "защитник"
+  ]
+ },
+ {
+  "id": "saigon_treaty_1862_vn",
+  "name": "Сайгонский договор, 1862",
+  "tags": [
+   "sig_saigon_treaty_1862_vn"
+  ],
+  "slots": 2,
+  "emoji": "✒️",
+  "action": "подписать",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "адмирал",
+   "посол"
+  ]
+ },
+ {
+  "id": "binh_tay_marshal_vn",
+  "name": "«Главнокомандующий, усмиряющий Запад»",
+  "tags": [
+   "sig_binh_tay_marshal_vn"
+  ],
+  "slots": 2,
+  "emoji": "⚔️",
+  "action": "не сложить оружие",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "посланец двора",
+   "командир ополчения"
+  ]
+ },
+ {
+  "id": "vinh_long_1867_vn",
+  "name": "Vĩnh Long без единого выстрела",
+  "tags": [
+   "sig_vinh_long_1867_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏳️",
+  "action": "занять",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "адмирал",
+   "наместник"
+  ]
+ },
+ {
+  "id": "an_giang_post_vn",
+  "name": "Принять должность в An Giang",
+  "tags": [
+   "sig_an_giang_post_vn"
+  ],
+  "slots": 2,
+  "emoji": "📜",
+  "action": "подчиниться",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "император",
+   "командир ополчения"
+  ]
+ },
+ {
+  "id": "paris_ransom_vn",
+  "name": "Выкупить провинции в Париже",
+  "tags": [
+   "sig_paris_ransom_vn"
+  ],
+  "slots": 2,
+  "emoji": "💰",
+  "action": "договориться о выкупе",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "посол",
+   "император"
+  ]
+ },
+ {
+  "id": "world_memo_vn",
+  "name": "Записка о делах мира",
+  "tags": [
+   "sig_world_memo_vn"
+  ],
+  "slots": 2,
+  "emoji": "🖋️",
+  "action": "подать записку",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "автор",
+   "министр"
+  ]
+ },
+ {
+  "id": "machines_mission_vn",
+  "name": "За учителями и приборами",
+  "tags": [
+   "sig_machines_mission_vn"
+  ],
+  "slots": 2,
+  "emoji": "⚙️",
+  "action": "ехать во Францию",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "епископ",
+   "посланец двора"
+  ]
+ },
+ {
+  "id": "school_shelved_vn",
+  "name": "Школа, которой не будет",
+  "tags": [
+   "sig_school_shelved_vn"
+  ],
+  "slots": 2,
+  "emoji": "🗄️",
+  "action": "отложить",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "император",
+   "автор проектов"
+  ]
+ },
+ {
+  "id": "eight_urgent_vn",
+  "name": "Принять «Восемь неотложных дел»",
+  "tags": [
+   "sig_eight_urgent_vn"
+  ],
+  "slots": 2,
+  "emoji": "📖",
+  "action": "начать реформы",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "автор проектов",
+   "император"
+  ]
+ },
+ {
+  "id": "saigon_interpreter_vn",
+  "name": "Остаться переводчиком в Сайгоне",
+  "tags": [
+   "sig_saigon_interpreter_vn"
+  ],
+  "slots": 1,
+  "emoji": "⚓",
+  "action": "служить адмиралу",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "переводчик"
+  ]
+ },
+ {
+  "id": "red_river_dispute_vn",
+  "name": "Спор на Красной реке",
+  "tags": [
+   "sig_red_river_dispute_vn"
+  ],
+  "slots": 2,
+  "emoji": "🧂",
+  "action": "запретить торговлю",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "купец",
+   "уполномоченный двора"
+  ]
+ },
+ {
+  "id": "hanoi_citadel_1873_vn",
+  "name": "Цитадель Ханоя пала за час",
+  "tags": [
+   "sig_hanoi_citadel_1873_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏯",
+  "action": "штурмовать",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "лейтенант",
+   "защитник"
+  ]
+ },
+ {
+  "id": "cau_giay_1873_vn",
+  "name": "Засада у моста Cầu Giấy, 1873",
+  "tags": [
+   "sig_cau_giay_1873_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏴",
+  "action": "заманить",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "вождь «Чёрных флагов»",
+   "лейтенант"
+  ]
+ },
+ {
+  "id": "expel_dupuis_vn",
+  "name": "Выслать купца, как приказано",
+  "tags": [
+   "sig_expel_dupuis_vn"
+  ],
+  "slots": 2,
+  "emoji": "⚖️",
+  "action": "рассудить",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "арбитр",
+   "купец"
+  ]
+ },
+ {
+  "id": "wait_inside_1873_vn",
+  "name": "Ждать подкреплений за стенами",
+  "tags": [
+   "sig_wait_inside_1873_vn"
+  ],
+  "slots": 1,
+  "emoji": "⏳",
+  "action": "не выходить",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "лейтенант"
+  ]
+ },
+ {
+  "id": "envoy_orders_vn",
+  "name": "Наказ послу",
+  "tags": [
+   "sig_envoy_orders_vn"
+  ],
+  "slots": 2,
+  "emoji": "📜",
+  "action": "послать на переговоры",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "император",
+   "посол"
+  ]
+ },
+ {
+  "id": "hanoi_returned_vn",
+  "name": "Ханой возвращён",
+  "tags": [
+   "sig_hanoi_returned_vn"
+  ],
+  "slots": 2,
+  "emoji": "🗝️",
+  "action": "вернуть города",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "инспектор",
+   "посол"
+  ]
+ },
+ {
+  "id": "giap_tuat_signing_vn",
+  "name": "Договор года Giáp Tuất",
+  "tags": [
+   "sig_giap_tuat_signing_vn"
+  ],
+  "slots": 3,
+  "emoji": "✒️",
+  "action": "подписать",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "адмирал",
+   "глава посольства",
+   "второй посол"
+  ]
+ },
+ {
+  "id": "keep_delta_vn",
+  "name": "Удержать завоёванную дельту",
+  "tags": [
+   "sig_keep_delta_vn"
+  ],
+  "slots": 2,
+  "emoji": "🚩",
+  "action": "не уходить",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "адмирал",
+   "инспектор"
+  ]
+ },
+ {
+  "id": "ask_qing_vn",
+  "name": "Звать на помощь армию Цин",
+  "tags": [
+   "sig_ask_qing_vn"
+  ],
+  "slots": 1,
+  "emoji": "🐉",
+  "action": "просить сюзерена",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "император"
+  ]
+ },
+ {
+  "id": "citadel_readied_vn",
+  "name": "Цитадель готовят к осаде",
+  "tags": [
+   "sig_citadel_readied_vn"
+  ],
+  "slots": 2,
+  "emoji": "🧱",
+  "action": "укрепить",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "наместник",
+   "судья"
+  ]
+ },
+ {
+  "id": "riviere_ultimatum_vn",
+  "name": "Ультиматум на рассвете",
+  "tags": [
+   "sig_riviere_ultimatum_vn"
+  ],
+  "slots": 2,
+  "emoji": "💥",
+  "action": "штурмовать",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "капитан",
+   "наместник"
+  ]
+ },
+ {
+  "id": "cau_giay_1883_vn",
+  "name": "Снова мост Cầu Giấy, 1883",
+  "tags": [
+   "sig_cau_giay_1883_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏴",
+  "action": "заманить",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "вождь «Чёрных флагов»",
+   "капитан"
+  ]
+ },
+ {
+  "id": "obey_ultimatum_vn",
+  "name": "Явиться к капитану, как он требует",
+  "tags": [
+   "sig_obey_ultimatum_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏳️",
+  "action": "подчиниться",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "наместник",
+   "капитан"
+  ]
+ },
+ {
+  "id": "ignore_challenge_vn",
+  "name": "Не отвечать на вызов",
+  "tags": [
+   "sig_ignore_challenge_vn"
+  ],
+  "slots": 1,
+  "emoji": "⏳",
+  "action": "ждать",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "капитан"
+  ]
+ },
+ {
+  "id": "three_days_king_vn",
+  "name": "Три дня на троне",
+  "tags": [
+   "sig_three_days_king_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛓️",
+  "action": "низложить",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "регент",
+   "наследник"
+  ]
+ },
+ {
+  "id": "poison_cup_vn",
+  "name": "Чаша для второго короля",
+  "tags": [
+   "sig_poison_cup_vn"
+  ],
+  "slots": 2,
+  "emoji": "🍵",
+  "action": "заставить выпить яд",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "регент",
+   "император"
+  ]
+ },
+ {
+  "id": "kien_phuc_throne_vn",
+  "name": "Мальчик на троне",
+  "tags": [
+   "sig_kien_phuc_throne_vn"
+  ],
+  "slots": 2,
+  "emoji": "👦",
+  "action": "возвести на трон",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "регент",
+   "юный король"
+  ]
+ },
+ {
+  "id": "curb_regents_vn",
+  "name": "Отнять у регента войско",
+  "tags": [
+   "sig_curb_regents_vn"
+  ],
+  "slots": 2,
+  "emoji": "📜",
+  "action": "сместить",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "император",
+   "регент"
+  ]
+ },
+ {
+  "id": "honor_will_vn",
+  "name": "Исполнить завещание до буквы",
+  "tags": [
+   "sig_honor_will_vn"
+  ],
+  "slots": 2,
+  "emoji": "🕯️",
+  "action": "короновать наследника",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "регент",
+   "наследник"
+  ]
+ },
+ {
+  "id": "hue_night_attack_vn",
+  "name": "Ночная атака в Huế",
+  "tags": [
+   "sig_hue_night_attack_vn"
+  ],
+  "slots": 2,
+  "emoji": "🔥",
+  "action": "ударить первым",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "регент",
+   "генерал"
+  ]
+ },
+ {
+  "id": "can_vuong_edict_vn",
+  "name": "Эдикт «На помощь королю»",
+  "tags": [
+   "sig_can_vuong_edict_vn"
+  ],
+  "slots": 2,
+  "emoji": "📜",
+  "action": "призвать страну",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "император",
+   "регент"
+  ]
+ },
+ {
+  "id": "mountain_betrayal_vn",
+  "name": "Ночь в горной хижине",
+  "tags": [
+   "sig_mountain_betrayal_vn"
+  ],
+  "slots": 2,
+  "emoji": "🗝️",
+  "action": "выдать",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "начальник охраны",
+   "император"
+  ]
+ },
+ {
+  "id": "return_to_hue_vn",
+  "name": "Вернуться во дворец",
+  "tags": [
+   "sig_return_to_hue_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏯",
+  "action": "вернуться",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "император",
+   "генерал"
+  ]
+ },
+ {
+  "id": "deeper_mountains_vn",
+  "name": "Уйти ещё дальше, за перевалы",
+  "tags": [
+   "sig_deeper_mountains_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛰️",
+  "action": "увести",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "сын регента",
+   "император"
+  ]
+ },
+ {
+  "id": "ba_dinh_siege_vn",
+  "name": "Осада Ba Đình",
+  "tags": [
+   "sig_ba_dinh_siege_vn"
+  ],
+  "slots": 2,
+  "emoji": "🎋",
+  "action": "взять крепость",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "осаждающий",
+   "защитник"
+  ]
+ },
+ {
+  "id": "trophy_rifles_vn",
+  "name": "Трофейные винтовки",
+  "tags": [
+   "sig_trophy_rifles_vn"
+  ],
+  "slots": 2,
+  "emoji": "🎯",
+  "action": "отбить оружие",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "командир отряда",
+   "колонна на марше"
+  ]
+ },
+ {
+  "id": "mountain_forge_vn",
+  "name": "Кузница в горах Hương Khê",
+  "tags": [
+   "sig_mountain_forge_vn"
+  ],
+  "slots": 2,
+  "emoji": "🔧",
+  "action": "скопировать ружьё",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "оружейник",
+   "вождь"
+  ]
+ },
+ {
+  "id": "countryman_letter_vn",
+  "name": "Послушать письмо земляка",
+  "tags": [
+   "sig_countryman_letter_vn"
+  ],
+  "slots": 2,
+  "emoji": "✉️",
+  "action": "сложить оружие",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "наместник",
+   "вождь"
+  ]
+ },
+ {
+  "id": "ba_dinh_sortie_vn",
+  "name": "Выйти из крепости в открытое поле",
+  "tags": [
+   "v_battle"
+  ],
+  "slots": 2,
+  "emoji": "⚔️",
+  "action": "битва",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "нападающий",
+   "защитник"
+  ]
+ },
+ {
+  "id": "court_treasury_vn",
+  "name": "Казна двора — под управлением",
+  "tags": [
+   "sig_court_treasury_vn"
+  ],
+  "slots": 2,
+  "emoji": "💰",
+  "action": "забрать финансы",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "генерал-губернатор",
+   "император"
+  ]
+ },
+ {
+  "id": "three_monopolies_vn",
+  "name": "Соль, опиум, рисовое вино",
+  "tags": [
+   "sig_three_monopolies_vn"
+  ],
+  "slots": 2,
+  "emoji": "🧂",
+  "action": "ввести монополии",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "генерал-губернатор",
+   "налогоплательщик"
+  ]
+ },
+ {
+  "id": "red_river_bridge_vn",
+  "name": "Мост через Красную реку",
+  "tags": [
+   "sig_red_river_bridge_vn"
+  ],
+  "slots": 3,
+  "emoji": "🌉",
+  "action": "построить",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "генерал-губернатор",
+   "инженер",
+   "рабочий"
+  ]
+ },
+ {
+  "id": "paris_subsidy_vn",
+  "name": "Просить дотацию у Парижа",
+  "tags": [
+   "sig_paris_subsidy_vn"
+  ],
+  "slots": 1,
+  "emoji": "🏦",
+  "action": "жить в долг",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "генерал-губернатор"
+  ]
+ },
+ {
+  "id": "emperor_refuses_vn",
+  "name": "Не отдавать казну",
+  "tags": [
+   "sig_emperor_refuses_vn"
+  ],
+  "slots": 2,
+  "emoji": "🚫",
+  "action": "отказать",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "император",
+   "генерал-губернатор"
+  ]
+ },
+ {
+  "id": "gallieni_columns_vn",
+  "name": "Колонны идут на Yên Thế",
+  "tags": [
+   "sig_gallieni_columns_vn"
+  ],
+  "slots": 2,
+  "emoji": "🌲",
+  "action": "взять укрепления",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "полковник",
+   "вождь"
+  ]
+ },
+ {
+  "id": "phon_xuong_truce_vn",
+  "name": "Плуг в Phồn Xương",
+  "tags": [
+   "sig_phon_xuong_truce_vn"
+  ],
+  "slots": 2,
+  "emoji": "🌾",
+  "action": "заключить перемирие",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "вождь",
+   "жена и советница"
+  ]
+ },
+ {
+  "id": "yen_the_1909_vn",
+  "name": "Большая облава 1909 года",
+  "tags": [
+   "sig_yen_the_1909_vn"
+  ],
+  "slots": 2,
+  "emoji": "⚔️",
+  "action": "окружить",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "наместник",
+   "вождь"
+  ]
+ },
+ {
+  "id": "take_rank_vn",
+  "name": "Принять чин и уехать из Yên Thế",
+  "tags": [
+   "sig_take_rank_vn"
+  ],
+  "slots": 2,
+  "emoji": "🎗️",
+  "action": "пойти на службу",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "вождь",
+   "наместник"
+  ]
+ },
+ {
+  "id": "yen_the_field_vn",
+  "name": "Принять бой в открытом поле",
+  "tags": [
+   "v_battle"
+  ],
+  "slots": 2,
+  "emoji": "⚔️",
+  "action": "битва",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "нападающий",
+   "защитник"
+  ]
+ },
+ {
+  "id": "secret_passage_vn",
+  "name": "Тайный путь в Японию",
+  "tags": [
+   "sig_secret_passage_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛵",
+  "action": "уплыть",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "проводник",
+   "путник"
+  ]
+ },
+ {
+  "id": "brush_talk_vn",
+  "name": "Беседа кистью в Иокогаме",
+  "tags": [
+   "sig_brush_talk_vn"
+  ],
+  "slots": 2,
+  "emoji": "🖌️",
+  "action": "выслушать совет",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "изгнанник-реформатор",
+   "гость"
+  ]
+ },
+ {
+  "id": "canton_1912_vn",
+  "name": "Кантон, 1912: республика",
+  "tags": [
+   "sig_canton_1912_vn"
+  ],
+  "slots": 2,
+  "emoji": "🚩",
+  "action": "основать общество",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "основатель",
+   "соратник"
+  ]
+ },
+ {
+  "id": "wait_rifles_vn",
+  "name": "Ждать японских винтовок",
+  "tags": [
+   "sig_wait_rifles_vn"
+  ],
+  "slots": 1,
+  "emoji": "⏳",
+  "action": "просить оружие",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "проситель"
+  ]
+ },
+ {
+  "id": "prince_throne_vn",
+  "name": "Вернуть трон принцу",
+  "tags": [
+   "sig_prince_throne_vn"
+  ],
+  "slots": 2,
+  "emoji": "👑",
+  "action": "стоять за монархию",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "принц",
+   "вождь движения"
+  ]
+ },
+ {
+  "id": "hang_dao_school_vn",
+  "name": "Школа на улице Hàng Đào",
+  "tags": [
+   "sig_hang_dao_school_vn"
+  ],
+  "slots": 2,
+  "emoji": "🏫",
+  "action": "открыть школу",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "директор",
+   "лектор"
+  ]
+ },
+ {
+  "id": "quang_nam_learning_vn",
+  "name": "Новое учение в Quảng Nam",
+  "tags": [
+   "sig_quang_nam_learning_vn"
+  ],
+  "slots": 2,
+  "emoji": "✂️",
+  "action": "нести в деревни",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "проповедник обновления",
+   "земляк и соратник"
+  ]
+ },
+ {
+  "id": "tax_trials_1908_vn",
+  "name": "Суды после налоговых протестов",
+  "tags": [
+   "sig_tax_trials_1908_vn"
+  ],
+  "slots": 3,
+  "emoji": "⛓️",
+  "action": "осудить",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "резидент",
+   "обвиняемый",
+   "обвиняемый"
+  ]
+ },
+ {
+  "id": "exam_school_vn",
+  "name": "Учить по-старому — к экзаменам",
+  "tags": [
+   "sig_exam_school_vn"
+  ],
+  "slots": 1,
+  "emoji": "📚",
+  "action": "держаться канона",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "учитель"
+  ]
+ },
+ {
+  "id": "overseas_arms_vn",
+  "name": "Искать оружие за морем",
+  "tags": [
+   "sig_overseas_arms_vn"
+  ],
+  "slots": 1,
+  "emoji": "⚓",
+  "action": "готовить восстание",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "изгнанник"
+  ]
+ },
+ {
+  "id": "saigon_quay_vn",
+  "name": "Разговор у причала",
+  "tags": [
+   "sig_saigon_quay_vn"
+  ],
+  "slots": 2,
+  "emoji": "🤝",
+  "action": "решиться",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "уезжающий",
+   "друг"
+  ]
+ },
+ {
+  "id": "galley_hire_vn",
+  "name": "Помощник повара Văn Ba",
+  "tags": [
+   "sig_galley_hire_vn"
+  ],
+  "slots": 2,
+  "emoji": "📋",
+  "action": "наняться",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "вербовщик",
+   "новичок"
+  ]
+ },
+ {
+  "id": "latouche_sails_vn",
+  "name": "«Amiral Latouche-Tréville» отходит",
+  "tags": [
+   "sig_latouche_sails_vn"
+  ],
+  "slots": 2,
+  "emoji": "🚢",
+  "action": "отплыть",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "капитан",
+   "помощник повара"
+  ]
+ },
+ {
+  "id": "duc_thanh_school_vn",
+  "name": "Остаться учителем в Phan Thiết",
+  "tags": [
+   "sig_duc_thanh_school_vn"
+  ],
+  "slots": 1,
+  "emoji": "🏫",
+  "action": "учить детей",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "учитель"
+  ]
+ },
+ {
+  "id": "eastern_road_vn",
+  "name": "Ехать на Восток, в Японию",
+  "tags": [
+   "sig_eastern_road_vn"
+  ],
+  "slots": 1,
+  "emoji": "🗾",
+  "action": "выбрать другой путь",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "путник"
+  ]
+ },
+ {
+  "id": "hau_ho_fishing_vn",
+  "name": "Рыбалка на озере Hậu Hồ",
+  "tags": [
+   "sig_hau_ho_fishing_vn"
+  ],
+  "slots": 3,
+  "emoji": "🎣",
+  "action": "сговориться",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "учёный",
+   "организатор",
+   "император"
+  ]
+ },
+ {
+  "id": "palace_night_exit_vn",
+  "name": "Ночью из дворца",
+  "tags": [
+   "sig_palace_night_exit_vn"
+  ],
+  "slots": 2,
+  "emoji": "🌙",
+  "action": "уйти к восставшим",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "страж",
+   "император"
+  ]
+ },
+ {
+  "id": "disarmed_barracks_vn",
+  "name": "Казармы заперты",
+  "tags": [
+   "sig_disarmed_barracks_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛓️",
+  "action": "схватить",
+  "actionIcon": "icon_dead",
+  "roles": [
+   "резидент",
+   "император"
+  ]
+ },
+ {
+  "id": "stay_in_palace_vn",
+  "name": "Остаться во дворце",
+  "tags": [
+   "sig_stay_in_palace_vn"
+  ],
+  "slots": 1,
+  "emoji": "🏯",
+  "action": "переждать",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "император"
+  ]
+ },
+ {
+  "id": "treaty_petition_vn",
+  "name": "Требовать пересмотра договора",
+  "tags": [
+   "sig_treaty_petition_vn"
+  ],
+  "slots": 2,
+  "emoji": "📜",
+  "action": "спорить по закону",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "император",
+   "резидент"
+  ]
+ },
+ {
+  "id": "garde_grievance_vn",
+  "name": "Служба под началом резидента",
+  "tags": [
+   "sig_garde_grievance_vn"
+  ],
+  "slots": 2,
+  "emoji": "⛓️",
+  "action": "терпеть",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "резидент",
+   "сержант стражи"
+  ]
+ },
+ {
+  "id": "chained_prisoner_vn",
+  "name": "Узник в кандалах",
+  "tags": [
+   "sig_chained_prisoner_vn"
+  ],
+  "slots": 2,
+  "emoji": "🕯️",
+  "action": "сговориться",
+  "actionIcon": "icon_ally",
+  "roles": [
+   "узник",
+   "сержант стражи"
+  ]
+ },
+ {
+  "id": "thai_nguyen_night_vn",
+  "name": "Ночь на 31 августа",
+  "tags": [
+   "sig_thai_nguyen_night_vn"
+  ],
+  "slots": 2,
+  "emoji": "🚩",
+  "action": "поднять знамя",
+  "actionIcon": "icon_crown",
+  "roles": [
+   "вождь восстания",
+   "советник"
+  ]
+ },
+ {
+  "id": "sail_to_front_vn",
+  "name": "Уплыть на войну во Францию",
+  "tags": [
+   "sig_sail_to_front_vn"
+  ],
+  "slots": 2,
+  "emoji": "✈️",
+  "action": "записаться на фронт",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "офицер",
+   "сержант стражи"
+  ]
+ },
+ {
+  "id": "wait_war_end_vn",
+  "name": "Ждать конца войны",
+  "tags": [
+   "sig_wait_war_end_vn"
+  ],
+  "slots": 1,
+  "emoji": "⏳",
+  "action": "отложить",
+  "actionIcon": "icon_plot",
+  "roles": [
+   "сержант стражи"
+  ]
  }
 ]

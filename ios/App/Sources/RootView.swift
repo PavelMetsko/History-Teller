@@ -547,7 +547,7 @@ struct RootView: View {
         func title(_ id: String) -> String {
             L10n.opt("level.\(id).title") ?? pack?.levels.first { $0.id == id }?.title ?? id
         }
-        for day in [1, 4, 6] {
+        for day in [1, 4, 9] {
             if let pick = dailyPick(day: meta.today + day) { plan.daily[day] = title(pick.level) }
         }
         let lastEpoch = meta.lastLevel.flatMap { id in pack?.levels.first { $0.id == id }?.epoch }

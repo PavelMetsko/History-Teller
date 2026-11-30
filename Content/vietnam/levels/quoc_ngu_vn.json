@@ -1,0 +1,78 @@
+{
+ "id": "quoc_ngu_vn",
+ "order": 840,
+ "epoch": "vietnam",
+ "act": "Акт VIII · Чинь и Нгуен",
+ "music": "vietnam_ceremony",
+ "cover": "rome_press_vn",
+ "panels": 3,
+ "scenes": [
+  "tones_in_letters_vn",
+  "pina_teaches_vn",
+  "rome_press_vn",
+  "nom_catechism_vn",
+  "via_interpreter_vn"
+ ],
+ "characters": [
+  "de_pina_vn",
+  "de_rhodes_vn",
+  "catechist_vn",
+  "rome_printer_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "de_rhodes_vn",
+     "is": "printed_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "de_pina_vn",
+      "is": "nom_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "de_rhodes_vn",
+      "is": "interp_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "tones_in_letters_vn",
+   "characters": [
+    "catechist_vn",
+    "de_pina_vn"
+   ]
+  },
+  {
+   "scene": "pina_teaches_vn",
+   "characters": [
+    "de_pina_vn",
+    "de_rhodes_vn"
+   ]
+  },
+  {
+   "scene": "rome_press_vn",
+   "characters": [
+    "de_rhodes_vn",
+    "rome_printer_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

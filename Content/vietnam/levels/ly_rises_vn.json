@@ -1,0 +1,78 @@
+{
+ "id": "ly_rises_vn",
+ "order": 340,
+ "epoch": "vietnam",
+ "act": "Акт III · Первые династии",
+ "music": "vietnam_tension",
+ "cover": "empty_throne_offer_vn",
+ "panels": 3,
+ "scenes": [
+  "loyal_tears_vn",
+  "kapok_omen_vn",
+  "empty_throne_offer_vn",
+  "guard_coup_vn",
+  "flee_palace_vn"
+ ],
+ "characters": [
+  "le_long_dinh_vn",
+  "ly_cong_uan_vn",
+  "dao_cam_moc_vn",
+  "van_hanh_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "ly_cong_uan_vn",
+     "is": "king_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "ly_cong_uan_vn",
+      "is": "usurper_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "ly_cong_uan_vn",
+      "is": "fled_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "loyal_tears_vn",
+   "characters": [
+    "ly_cong_uan_vn",
+    "le_long_dinh_vn"
+   ]
+  },
+  {
+   "scene": "kapok_omen_vn",
+   "characters": [
+    "van_hanh_vn",
+    "ly_cong_uan_vn"
+   ]
+  },
+  {
+   "scene": "empty_throne_offer_vn",
+   "characters": [
+    "dao_cam_moc_vn",
+    "ly_cong_uan_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

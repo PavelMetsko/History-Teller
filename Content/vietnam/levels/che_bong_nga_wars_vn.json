@@ -1,0 +1,78 @@
+{
+ "id": "che_bong_nga_wars_vn",
+ "order": 582,
+ "epoch": "vietnam",
+ "act": "Акт V · Династия Чан",
+ "music": "vietnam_battle",
+ "cover": "hai_trieu_volley_vn",
+ "panels": 3,
+ "scenes": [
+  "do_ban_ambush_vn",
+  "cham_fleet_north_vn",
+  "hai_trieu_volley_vn",
+  "districts_returned_vn",
+  "treasury_to_hills_vn"
+ ],
+ "characters": [
+  "che_bong_nga_vn",
+  "tran_due_tong_vn",
+  "ho_quy_ly_vn",
+  "tran_khat_chan_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "tran_khat_chan_vn",
+     "is": "held_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "che_bong_nga_vn",
+      "is": "bought_off_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "tran_khat_chan_vn",
+      "is": "fled_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "do_ban_ambush_vn",
+   "characters": [
+    "che_bong_nga_vn",
+    "tran_due_tong_vn"
+   ]
+  },
+  {
+   "scene": "cham_fleet_north_vn",
+   "characters": [
+    "che_bong_nga_vn",
+    "ho_quy_ly_vn"
+   ]
+  },
+  {
+   "scene": "hai_trieu_volley_vn",
+   "characters": [
+    "tran_khat_chan_vn",
+    "che_bong_nga_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

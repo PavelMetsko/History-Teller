@@ -1,0 +1,77 @@
+{
+ "id": "nhu_nguyet_vn",
+ "order": 460,
+ "epoch": "vietnam",
+ "act": "Акт IV · Династия Ли",
+ "music": "vietnam_battle",
+ "cover": "river_rampart_vn",
+ "panels": 3,
+ "scenes": [
+  "river_rampart_vn",
+  "night_camp_raid_vn",
+  "face_saving_peace_vn",
+  "fight_to_the_end_vn",
+  "court_leaves_capital_vn"
+ ],
+ "characters": [
+  "ly_thuong_kiet_vn",
+  "quach_quy_vn",
+  "trieu_tiet_vn",
+  "ly_nhan_tong_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "ly_thuong_kiet_vn",
+     "is": "peace_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "ly_thuong_kiet_vn",
+      "is": "endless_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "ly_thuong_kiet_vn",
+      "is": "court_fled_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "river_rampart_vn",
+   "characters": [
+    "ly_thuong_kiet_vn"
+   ]
+  },
+  {
+   "scene": "night_camp_raid_vn",
+   "characters": [
+    "ly_thuong_kiet_vn",
+    "trieu_tiet_vn"
+   ]
+  },
+  {
+   "scene": "face_saving_peace_vn",
+   "characters": [
+    "ly_thuong_kiet_vn",
+    "quach_quy_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

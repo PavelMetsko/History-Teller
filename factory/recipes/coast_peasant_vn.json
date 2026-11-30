@@ -1,0 +1,60 @@
+{
+  "id": "coast_peasant_vn",
+  "name": "Безземельный крестьянин",
+  "skin": "#f0c39a",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "young"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#1e1a1a",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "topknot",
+      "col": "#1e1a1a"
+    },
+    "beard": {
+      "type": "none"
+    },
+    "hat": {
+      "type": "non_la",
+      "col": "#e6cf94",
+      "strap": "#a8312f"
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "none"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "ao_nau",
+      "col": "#7a5232",
+      "belt": "#d8c7a0"
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#7a5232",
+      "cuff": ""
+    },
+    "legs": {
+      "type": "trousers",
+      "col": "#4a3a30"
+    },
+    "boots": {
+      "type": "barefoot"
+    }
+  }
+}

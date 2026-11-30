@@ -1,0 +1,63 @@
+{
+  "id": "nguyen_anh_vn",
+  "name": "Nguyễn Ánh (Gia Long)",
+  "skin": "#f0c39a",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "young"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#1e1a1a",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "none"
+    },
+    "beard": {
+      "type": "goatee",
+      "col": "#1e1a1a"
+    },
+    "hat": {
+      "type": "xung_thien",
+      "col": "#d8ad3c",
+      "jewel": "#b3263a"
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "none"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "bao",
+      "col": "#d98a2b",
+      "gold": "#2f4a7a",
+      "badge": "round",
+      "belt": "#7a2a2a"
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#d98a2b",
+      "cuff": "#2f4a7a"
+    },
+    "legs": {
+      "type": "none"
+    },
+    "boots": {
+      "type": "boots",
+      "col": "#1e1e22",
+      "top": ""
+    }
+  }
+}

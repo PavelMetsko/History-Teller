@@ -1,0 +1,78 @@
+{
+ "id": "mac_throne_vn",
+ "order": 760,
+ "epoch": "vietnam",
+ "act": "Акт VII · Поздние Ле и раскол",
+ "music": "vietnam_tension",
+ "cover": "abdication_1527_vn",
+ "panels": 3,
+ "scenes": [
+  "puppet_cung_hoang_vn",
+  "abdication_1527_vn",
+  "mac_handover_vn",
+  "dowager_call_vn",
+  "eternal_regent_vn"
+ ],
+ "characters": [
+  "mac_dang_dung_vn",
+  "le_cung_hoang_vn",
+  "le_dowager_vn",
+  "mac_dang_doanh_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "mac_dang_doanh_vn",
+     "is": "heir_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "le_cung_hoang_vn",
+      "is": "rallied_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "mac_dang_dung_vn",
+      "is": "regent_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "puppet_cung_hoang_vn",
+   "characters": [
+    "mac_dang_dung_vn",
+    "le_cung_hoang_vn"
+   ]
+  },
+  {
+   "scene": "abdication_1527_vn",
+   "characters": [
+    "mac_dang_dung_vn",
+    "le_cung_hoang_vn"
+   ]
+  },
+  {
+   "scene": "mac_handover_vn",
+   "characters": [
+    "mac_dang_dung_vn",
+    "mac_dang_doanh_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

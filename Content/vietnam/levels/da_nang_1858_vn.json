@@ -1,0 +1,79 @@
+{
+ "id": "da_nang_1858_vn",
+ "order": 1110,
+ "epoch": "vietnam",
+ "act": "Акт XI · Французское завоевание",
+ "music": "vietnam_battle",
+ "cover": "son_tra_landing_vn",
+ "panels": 3,
+ "scenes": [
+  "tourane_volley_vn",
+  "son_tra_landing_vn",
+  "lien_tri_line_vn",
+  "rash_order_vn",
+  "march_on_hue_vn"
+ ],
+ "characters": [
+  "thieu_tri_vn",
+  "tu_duc_vn",
+  "nguyen_tri_phuong_vn",
+  "lapierre_vn",
+  "rigault_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "nguyen_tri_phuong_vn",
+     "is": "held_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "nguyen_tri_phuong_vn",
+      "is": "rash_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "rigault_vn",
+      "is": "hue_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "tourane_volley_vn",
+   "characters": [
+    "lapierre_vn",
+    "rigault_vn",
+    "thieu_tri_vn"
+   ]
+  },
+  {
+   "scene": "son_tra_landing_vn",
+   "characters": [
+    "rigault_vn"
+   ]
+  },
+  {
+   "scene": "lien_tri_line_vn",
+   "characters": [
+    "nguyen_tri_phuong_vn",
+    "rigault_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

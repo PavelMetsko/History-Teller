@@ -1,0 +1,76 @@
+{
+ "id": "chinh_phu_vn",
+ "order": 870,
+ "epoch": "vietnam",
+ "act": "Акт VIII · Чинь и Нгуен",
+ "music": "vietnam_romance",
+ "cover": "nom_lament_vn",
+ "panels": 3,
+ "scenes": [
+  "con_writes_lament_vn",
+  "kieu_embassy_vn",
+  "nom_lament_vn",
+  "han_reply_vn",
+  "trinh_palace_vn"
+ ],
+ "characters": [
+  "doan_thi_diem_vn",
+  "dang_tran_con_vn",
+  "nguyen_kieu_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "doan_thi_diem_vn",
+     "is": "nom_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "doan_thi_diem_vn",
+      "is": "han_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "doan_thi_diem_vn",
+      "is": "palace_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "con_writes_lament_vn",
+   "characters": [
+    "dang_tran_con_vn"
+   ]
+  },
+  {
+   "scene": "kieu_embassy_vn",
+   "characters": [
+    "nguyen_kieu_vn",
+    "doan_thi_diem_vn"
+   ]
+  },
+  {
+   "scene": "nom_lament_vn",
+   "characters": [
+    "doan_thi_diem_vn",
+    "dang_tran_con_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

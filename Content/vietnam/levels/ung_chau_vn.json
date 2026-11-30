@@ -1,0 +1,78 @@
+{
+ "id": "ung_chau_vn",
+ "order": 450,
+ "epoch": "vietnam",
+ "act": "Акт IV · Династия Ли",
+ "music": "vietnam_battle",
+ "cover": "ung_siege_vn",
+ "panels": 3,
+ "scenes": [
+  "two_columns_vn",
+  "ung_siege_vn",
+  "burn_and_leave_vn",
+  "wait_at_home_vn",
+  "hold_ung_vn",
+  "song_court_plea_vn"
+ ],
+ "characters": [
+  "ly_thuong_kiet_vn",
+  "tong_dan_vn",
+  "to_giam_vn",
+  "vuong_an_thach_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "ly_thuong_kiet_vn",
+     "is": "home_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "ly_thuong_kiet_vn",
+      "is": "waiting_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "ly_thuong_kiet_vn",
+      "is": "occupier_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "two_columns_vn",
+   "characters": [
+    "ly_thuong_kiet_vn",
+    "tong_dan_vn"
+   ]
+  },
+  {
+   "scene": "ung_siege_vn",
+   "characters": [
+    "ly_thuong_kiet_vn",
+    "to_giam_vn"
+   ]
+  },
+  {
+   "scene": "burn_and_leave_vn",
+   "characters": [
+    "ly_thuong_kiet_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "hoi_an_1619_vn",
+ "order": 810,
+ "epoch": "vietnam",
+ "act": "Акт VIII · Чинь и Нгуен",
+ "music": "vietnam_romance",
+ "cover": "hoi_an_wedding_vn",
+ "panels": 3,
+ "scenes": [
+  "nihon_quarter_vn",
+  "lord_adopts_vn",
+  "hoi_an_wedding_vn",
+  "hasty_suit_vn",
+  "customs_dodge_vn"
+ ],
+ "characters": [
+  "nguyen_phuc_nguyen_vn",
+  "ngoc_hoa_vn",
+  "araki_sotaro_vn",
+  "nihon_headman_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "ngoc_hoa_vn",
+     "is": "wed_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "araki_sotaro_vn",
+      "is": "refused_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "araki_sotaro_vn",
+      "is": "smuggler_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "nihon_quarter_vn",
+   "characters": [
+    "araki_sotaro_vn",
+    "nihon_headman_vn"
+   ]
+  },
+  {
+   "scene": "lord_adopts_vn",
+   "characters": [
+    "nguyen_phuc_nguyen_vn",
+    "araki_sotaro_vn"
+   ]
+  },
+  {
+   "scene": "hoi_an_wedding_vn",
+   "characters": [
+    "araki_sotaro_vn",
+    "ngoc_hoa_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

@@ -45,6 +45,8 @@ SLOTS = {
         "shoulder": ("До плеч", lambda p: P.hair_shoulder(p["col"]), {"col": C("#8a5a34", "Цвет")}),
         "wig": ("Парик XVIII века", lambda p: P.hair_wig(p["col"]), {"col": C("#ece8e2", "Пудра")}),
         "receding": ("Залысины", lambda p: P.hair_receding(p["col"]), {"col": C("#b8b4c0", "Цвет")}),
+        "topknot": ("Пучок на макушке", lambda p: P.hair_topknot(p["col"]), {"col": C("#1e1a1a", "Цвет")}),
+        "parted": ("Пробор и узел (жен.)", lambda p: P.hair_parted(p["col"]), {"col": C("#1e1a1a", "Цвет")}),
     }),
     "beard": ("Борода / усы", {
         "none": NONE,
@@ -53,9 +55,23 @@ SLOTS = {
         "full": ("Борода", lambda p: P.beard_full(p["col"]), {"col": C("#5a3a22", "Цвет")}),
         "long": ("Длинная борода", lambda p: P.beard_long(p["col"]), {"col": C("#8a5a34", "Цвет")}),
         "goatee": ("Бородка", lambda p: P.beard_goatee(p["col"]), {"col": C("#5a3a22", "Цвет")}),
+        "wispy": ("Висячие усы и клин", lambda p: P.beard_wispy(p["col"]), {"col": C("#1e1a1a", "Цвет")}),
     }),
     "hat": ("Головной убор", {
         "none": NONE,
+        "non_la": ("Nón lá", lambda p: P.hat_non_la(p["col"], p["strap"]),
+                   {"col": C("#e6cf94", "Листья"), "strap": C("#a8312f", "Лента")}),
+        "khan": ("Khăn vấn", lambda p: P.hat_khan(p["col"], p["knot"]), {"col": C("#22283a", "Ткань"), "knot": B(False, "Узел сбоку")}),
+        "canh_chuon": ("Шапка мандарина", lambda p: P.hat_canh_chuon(p["col"], p["trim"]),
+                       {"col": C("#1e1e22", "Цвет"), "trim": C("#d4a63c", "Отделка")}),
+        "xung_thien": ("Шапка государя", lambda p: P.hat_xung_thien(p["col"], p["jewel"]),
+                       {"col": C("#d8ad3c", "Золото"), "jewel": C("#b3263a", "Камни")}),
+        "dau_mau": ("Шлем đâu mâu", lambda p: P.hat_dau_mau(p["col"], p["trim"], p["plume"]),
+                    {"col": C("#a9b0b8", "Металл"), "trim": C("#d4a63c", "Обод"), "plume": C("#a8312f", "Кисть")}),
+        "qing": ("Шапка с кистью", lambda p: P.hat_qing(p["col"], p["tassel"]),
+                 {"col": C("#e6cf94", "Основа"), "tassel": C("#a8312f", "Кисть")}),
+        "kepi": ("Кепи", lambda p: P.hat_kepi(p["col"], p["band"]), {"col": C("#2f4a7a", "Околыш"), "band": C("#a8312f", "Верх")}),
+        "pith": ("Пробковый шлем", lambda p: P.hat_pith(p["col"]), {"col": C("#f1ece2", "Цвет")}),
         "kolpak": ("Колпак с пером", lambda p: P.hat_kolpak(p["fur"], p["top"]),
                    {"fur": C("#8a6a4a", "Мех"), "top": C("#9e2a2b", "Верх")}),
         "crown": ("Корона", lambda p: P.hat_crown(p["gold"]), {"gold": C("#d8ad3c", "Золото")}),
@@ -104,6 +120,20 @@ SLOTS = {
         "ruff": ("Брыжи", lambda p: P.ruff(p["col"]), {"col": C("#f4f1ea", "Ткань")}),
     }),
     "outfit": ("Одежда", {
+        "giao_linh": ("Áo giao lĩnh", lambda p: P.giao_linh(p["col"], p["trim"], p["sash"]),
+                      {"col": C("#7a2a2a", "Ткань"), "trim": C("#d4a63c", "Ворот"), "sash": C("#2f4a7a", "Пояс")}),
+        "bao": ("Парадный халат bào", lambda p: P.bao(p["col"], p["gold"], p["badge"], p["belt"]),
+                {"col": C("#e2b93b", "Ткань"), "gold": C("#a8312f", "Узор"),
+                 "badge": ("choice", "round", "Знак", [["round", "дракон"], ["square", "bổ tử"], ["none", "нет"]]),
+                 "belt": C("#7a2a2a", "Пояс")}),
+        "ao_dai": ("Áo ngũ thân", lambda p: P.ao_dai(p["col"], p["trim"], p["long"]),
+                   {"col": C("#2a2a3a", "Ткань"), "trim": C("#1e1e22", "Швы"), "long": B(True, "Длинный")}),
+        "tu_than": ("Áo tứ thân", lambda p: P.tu_than(p["yem"], p["robe"], p["sash"], p["skirt"]),
+                    {"yem": C("#f1ece2", "Yếm"), "robe": C("#7a4a2a", "Халат"), "sash": C("#6fae5a", "Пояс"), "skirt": C("#2a2a2e", "Юбка")}),
+        "armor_vn": ("Пластинчатый доспех", lambda p: P.armor_vn(p["steel"], p["cloth"], p["trim"]),
+                     {"steel": C("#b9a26a", "Пластины"), "cloth": C("#a8312f", "Ткань"), "trim": C("#d4a63c", "Отделка")}),
+        "ao_nau": ("Áo nâu", lambda p: P.ao_nau(p["col"], p["belt"]), {"col": C("#7a5232", "Ткань"), "belt": C("#d8c7a0", "Пояс")}),
+        "kasaya": ("Одеяние монаха", lambda p: P.kasaya(p["col"], p["sash"]), {"col": C("#c9772a", "Ряса"), "sash": C("#8a4a1a", "Накидка")}),
         "coat": ("Кафтан", lambda p: P.coat(p["col"], p["trim"], p["belt"]),
                  {"col": C("#5a6b4a", "Ткань"), "trim": C("#d4a63c", "Отделка"), "belt": C("#6b4426", "Пояс")}),
         "zupan_hussar": ("Жупан + кираса", lambda p: P.zupan_hussar(p["cloth"], p["steel"], p["sash1"], p["sash2"]),
@@ -152,6 +182,7 @@ SLOTS = {
                   {"col": C("#7a5232", "Рама"), "feather": C("#f4f1ea", "Перья")}),
         "tail": ("Хвост чёрта", lambda p: P.devil_tail(p["col"]), {"col": C("#a8262e", "Цвет")}),
         "cape": ("Плащ", lambda p: P.cape(p["col"]), {"col": C("#2f4a7a", "Цвет")}),
+        "shell": ("Панцирь черепахи", lambda p: P.turtle_shell(p["col"], p["rim"]), {"col": C("#5f8a4a", "Панцирь"), "rim": C("#d8ad3c", "Кайма")}),
     }),
     "sleeves": ("Рукава", {
         "std": ("Рукава", lambda p: P.sleeves(p["col"], cuff=p["cuff"]), {"col": C("#5a6b4a", "Ткань"), "cuff": C("#d4a63c", "Манжета")}),
@@ -166,6 +197,7 @@ SLOTS = {
         "boots": ("Сапоги", lambda p: P.boots(p["col"], top=p["top"]), {"col": C("#5a3a22", "Цвет"), "top": C("#7a5232", "Отворот")}),
         "sandals": ("Сандалии", lambda p: P.sandals(p["strap"]), {"strap": C("#8a5a2a", "Ремешки")}),
         "tall": ("Высокие сапоги", lambda p: P.boots(p["col"], tall=True), {"col": C("#2e2622", "Цвет")}),
+        "barefoot": ("Босиком", lambda p: P.barefoot(), {}),
         "none": NONE,
     }),
     "held": ("В руке", {
@@ -182,8 +214,15 @@ SLOTS = {
         "book": ("Книга", lambda p: P.book(p["hand"]), {"hand": HAND}),
         "flask": ("Колба", lambda p: P.flask(p["hand"]), {"hand": HAND}),
         "scroll": ("Свиток", lambda p: P.scroll(p["hand"]), {"hand": HAND}),
+        "fan": ("Веер", lambda p: P.fan(p["hand"]), {"hand": HAND}),
+        "saber": ("Сабля", lambda p: P.saber(p["hand"]), {"hand": HAND}),
     }),
 }
+
+# вьетнамские варианты одежды — в конец списка: вариант по умолчанию (первый) остаётся «Кафтан»
+_o = SLOTS["outfit"][1]
+for _k in ("giao_linh", "bao", "ao_dai", "tu_than", "armor_vn", "ao_nau", "kasaya"):
+    _o[_k] = _o.pop(_k)
 
 
 def schema() -> dict:

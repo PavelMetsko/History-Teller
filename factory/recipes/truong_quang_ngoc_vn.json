@@ -1,0 +1,62 @@
+{
+  "id": "truong_quang_ngoc_vn",
+  "name": "Trương Quang Ngọc",
+  "skin": "#dba779",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "young"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#1e1a1a",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "topknot",
+      "col": "#1e1a1a"
+    },
+    "beard": {
+      "type": "handlebar",
+      "col": "#1e1a1a"
+    },
+    "hat": {
+      "type": "khan",
+      "col": "#7a5232",
+      "knot": false
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "spear",
+      "hand": "hand_r"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "ao_nau",
+      "col": "#6a4a2a",
+      "belt": "#d8c7a0"
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#6a4a2a",
+      "cuff": ""
+    },
+    "legs": {
+      "type": "trousers",
+      "col": "#3a2e28"
+    },
+    "boots": {
+      "type": "barefoot"
+    }
+  }
+}

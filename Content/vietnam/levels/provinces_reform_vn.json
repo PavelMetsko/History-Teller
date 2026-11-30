@@ -1,0 +1,78 @@
+{
+ "id": "provinces_reform_vn",
+ "order": 1040,
+ "epoch": "vietnam",
+ "act": "Акт X · Империя Нгуен",
+ "music": "vietnam_tension",
+ "cover": "bac_thanh_abolished_vn",
+ "panels": 3,
+ "scenes": [
+  "north_viceroy_dies_vn",
+  "bac_thanh_abolished_vn",
+  "gia_dinh_abolished_vn",
+  "remove_duyet_alive_vn",
+  "keep_fathers_order_vn"
+ ],
+ "characters": [
+  "minh_mang_vn",
+  "le_van_duyet_vn",
+  "le_chat_vn",
+  "new_tong_doc_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "minh_mang_vn",
+     "is": "reformed_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "minh_mang_vn",
+      "is": "clash_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "minh_mang_vn",
+      "is": "frozen_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "north_viceroy_dies_vn",
+   "characters": [
+    "minh_mang_vn",
+    "le_chat_vn"
+   ]
+  },
+  {
+   "scene": "bac_thanh_abolished_vn",
+   "characters": [
+    "minh_mang_vn",
+    "new_tong_doc_vn"
+   ]
+  },
+  {
+   "scene": "gia_dinh_abolished_vn",
+   "characters": [
+    "le_van_duyet_vn",
+    "minh_mang_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

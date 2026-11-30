@@ -1,0 +1,79 @@
+{
+ "id": "regent_gold_vn",
+ "order": 470,
+ "epoch": "vietnam",
+ "act": "Акт IV · Династия Ли",
+ "music": "vietnam_tension",
+ "cover": "gold_sent_back_vn",
+ "panels": 3,
+ "scenes": [
+  "infant_king_oath_vn",
+  "gold_sent_back_vn",
+  "worthy_successor_vn",
+  "bedside_favorite_vn",
+  "dowager_gold_vn"
+ ],
+ "characters": [
+  "to_hien_thanh_vn",
+  "chieu_linh_vn",
+  "ly_cao_tong_vn",
+  "tran_trung_ta_vn",
+  "vu_tan_duong_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "to_hien_thanh_vn",
+     "is": "named_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "to_hien_thanh_vn",
+      "is": "bought"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "to_hien_thanh_vn",
+      "is": "flattered_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "infant_king_oath_vn",
+   "characters": [
+    "to_hien_thanh_vn",
+    "ly_cao_tong_vn"
+   ]
+  },
+  {
+   "scene": "gold_sent_back_vn",
+   "characters": [
+    "chieu_linh_vn",
+    "to_hien_thanh_vn"
+   ]
+  },
+  {
+   "scene": "worthy_successor_vn",
+   "characters": [
+    "to_hien_thanh_vn",
+    "tran_trung_ta_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

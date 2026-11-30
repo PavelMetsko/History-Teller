@@ -181,6 +181,9 @@ def build(out: Path, version: int) -> dict:
             shutil.copy(src, dst)
 
     by_id = {l["id"]: l for l in levels}
+    ads_file = CONTENT / "ads.json"
+    ads = json.loads(ads_file.read_text(encoding="utf-8")) if ads_file.exists() else None
+
     ordered = {ch: sorted(ids, key=lambda i: by_id[i]["order"]) for ch, ids in level_ids.items()}
 
     manifest = {
@@ -193,6 +196,8 @@ def build(out: Path, version: int) -> dict:
         ],
         "disabled": disabled,
         "demo": load_demo(),
+        # Настройки рекламы (`Content/ads.json`): частота интерстишела и т.п. Меняются без релиза.
+        **({"ads": ads} if ads else {}),
         "core": sorted(core),
         # Что нужно, чтобы ОТКРЫТЬ карту главы: одни описания уровней (килобайты). Это единственное,
         # чего игрок ждёт перед входом в главу.

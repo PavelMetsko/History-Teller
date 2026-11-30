@@ -1,0 +1,65 @@
+{
+  "id": "rome_printer_vn",
+  "name": "Римский печатник",
+  "skin": "#f7c9aa",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "young"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#8a5a34",
+      "iris": "#3a2418",
+      "bushy": false
+    },
+    "hair": {
+      "type": "curly",
+      "col": "#8a5a34"
+    },
+    "beard": {
+      "type": "handlebar",
+      "col": "#8a5a34"
+    },
+    "hat": {
+      "type": "beret",
+      "col": "#7a2a2a",
+      "feather": ""
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "book",
+      "hand": "hand_r"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "doublet",
+      "col": "#5a4434",
+      "trim": "#d8c7a0",
+      "chain": false
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#e9e0cc",
+      "cuff": ""
+    },
+    "legs": {
+      "type": "trousers",
+      "col": "#3a2e28"
+    },
+    "boots": {
+      "type": "boots",
+      "col": "#5a3a22",
+      "top": ""
+    }
+  }
+}

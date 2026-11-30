@@ -1,0 +1,80 @@
+{
+ "id": "giap_tuat_vn",
+ "order": 1160,
+ "epoch": "vietnam",
+ "act": "Акт XI · Французское завоевание",
+ "music": "vietnam_tension",
+ "cover": "giap_tuat_signing_vn",
+ "panels": 3,
+ "scenes": [
+  "envoy_orders_vn",
+  "hanoi_returned_vn",
+  "giap_tuat_signing_vn",
+  "keep_delta_vn",
+  "ask_qing_vn"
+ ],
+ "characters": [
+  "tu_duc_vn",
+  "nguyen_van_tuong_vn",
+  "le_tuan_vn",
+  "philastre_vn",
+  "dupre_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "dupre_vn",
+     "is": "treaty_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "philastre_vn",
+      "is": "kept_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "tu_duc_vn",
+      "is": "qing_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "envoy_orders_vn",
+   "characters": [
+    "tu_duc_vn",
+    "nguyen_van_tuong_vn"
+   ]
+  },
+  {
+   "scene": "hanoi_returned_vn",
+   "characters": [
+    "philastre_vn",
+    "nguyen_van_tuong_vn"
+   ]
+  },
+  {
+   "scene": "giap_tuat_signing_vn",
+   "characters": [
+    "dupre_vn",
+    "le_tuan_vn",
+    "nguyen_van_tuong_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

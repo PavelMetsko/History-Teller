@@ -1,0 +1,80 @@
+{
+ "id": "duy_tan_plot_vn",
+ "order": 1260,
+ "epoch": "vietnam",
+ "act": "Акт XII · Новый век",
+ "music": "vietnam_tension",
+ "cover": "hau_ho_fishing_vn",
+ "panels": 3,
+ "scenes": [
+  "hau_ho_fishing_vn",
+  "palace_night_exit_vn",
+  "disarmed_barracks_vn",
+  "stay_in_palace_vn",
+  "treaty_petition_vn"
+ ],
+ "characters": [
+  "duy_tan_vn",
+  "tran_cao_van_vn",
+  "thai_phien_vn",
+  "ton_that_de_vn",
+  "resident_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "duy_tan_vn",
+     "is": "exiled_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "duy_tan_vn",
+      "is": "stayed_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "duy_tan_vn",
+      "is": "petition_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "hau_ho_fishing_vn",
+   "characters": [
+    "tran_cao_van_vn",
+    "thai_phien_vn",
+    "duy_tan_vn"
+   ]
+  },
+  {
+   "scene": "palace_night_exit_vn",
+   "characters": [
+    "ton_that_de_vn",
+    "duy_tan_vn"
+   ]
+  },
+  {
+   "scene": "disarmed_barracks_vn",
+   "characters": [
+    "resident_vn",
+    "duy_tan_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

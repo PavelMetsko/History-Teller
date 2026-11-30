@@ -1,0 +1,78 @@
+{
+ "id": "rach_gam_vn",
+ "order": 930,
+ "epoch": "vietnam",
+ "act": "Акт IX · Тэйшоны",
+ "music": "vietnam_battle",
+ "cover": "my_tho_ambush_vn",
+ "panels": 3,
+ "scenes": [
+  "bangkok_request_vn",
+  "siam_fleet_delta_vn",
+  "my_tho_ambush_vn",
+  "wide_water_battle_vn",
+  "gia_dinh_walls_wait_vn"
+ ],
+ "characters": [
+  "nguyen_hue_vn",
+  "chieu_tang_vn",
+  "chieu_suong_vn",
+  "nguyen_anh_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "nguyen_hue_vn",
+     "is": "won_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "nguyen_hue_vn",
+      "is": "sunk_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "nguyen_hue_vn",
+      "is": "walled_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "bangkok_request_vn",
+   "characters": [
+    "nguyen_anh_vn",
+    "chieu_tang_vn"
+   ]
+  },
+  {
+   "scene": "siam_fleet_delta_vn",
+   "characters": [
+    "chieu_tang_vn",
+    "chieu_suong_vn"
+   ]
+  },
+  {
+   "scene": "my_tho_ambush_vn",
+   "characters": [
+    "nguyen_hue_vn",
+    "chieu_tang_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

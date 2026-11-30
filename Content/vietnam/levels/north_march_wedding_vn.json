@@ -1,0 +1,80 @@
+{
+ "id": "north_march_wedding_vn",
+ "order": 940,
+ "epoch": "vietnam",
+ "act": "Акт IX · Тэйшоны",
+ "music": "vietnam_ceremony",
+ "cover": "le_court_wedding_vn",
+ "panels": 3,
+ "scenes": [
+  "chinh_counsel_vn",
+  "thang_long_1786_vn",
+  "le_court_wedding_vn",
+  "take_throne_1786_vn",
+  "halt_phu_xuan_vn"
+ ],
+ "characters": [
+  "nguyen_hue_vn",
+  "nguyen_huu_chinh_vn",
+  "le_hien_tong_vn",
+  "le_ngoc_han_vn",
+  "trinh_khai_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "nguyen_hue_vn",
+     "is": "son_in_law_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "nguyen_hue_vn",
+      "is": "throne_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "nguyen_hue_vn",
+      "is": "halted_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "chinh_counsel_vn",
+   "characters": [
+    "nguyen_huu_chinh_vn",
+    "nguyen_hue_vn"
+   ]
+  },
+  {
+   "scene": "thang_long_1786_vn",
+   "characters": [
+    "nguyen_hue_vn",
+    "trinh_khai_vn"
+   ]
+  },
+  {
+   "scene": "le_court_wedding_vn",
+   "characters": [
+    "le_hien_tong_vn",
+    "nguyen_hue_vn",
+    "le_ngoc_han_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

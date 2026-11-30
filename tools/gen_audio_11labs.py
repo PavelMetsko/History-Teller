@@ -71,6 +71,23 @@ MUSIC = {
     "usa_romance":  {"prompt": f"{STYLE} Tender American folk ballad, Shenandoah-like: solo cello and warm "
                                f"strings, gentle harp, a quiet fiddle answer, nostalgic and longing, slow. "
                                f"Loops seamlessly.", "ms": 60000},
+    # глава «Вьетнам»: вьетнамский колорит — пентатоника, бамбуковая флейта, цитра, барабаны, гонги
+    "vietnam_tension":  {"prompt": f"{STYLE} Vietnamese historical suspense: slow pentatonic melody on a bamboo "
+                                   f"flute over low strings drone in D minor, sparse plucked zither-like harp, a "
+                                   f"single monochord-style sliding cello phrase, soft distant gong. Misty river at "
+                                   f"dawn, uneasy, never loud. Loops seamlessly.", "ms": 60000},
+    "vietnam_battle":   {"prompt": f"{STYLE} Vietnamese war drums before a river battle: deep barrel drums and "
+                                   f"timpani in a driving steady pulse, urgent strings ostinato on a pentatonic "
+                                   f"scale, horns in unison, piercing bamboo-flute-like piccolo calls, bronze gong "
+                                   f"accents. Heroic and determined, no drum kit. Loops seamlessly.", "ms": 60000},
+    "vietnam_ceremony": {"prompt": f"{STYLE} Stately Vietnamese imperial court ceremony: dignified slow procession "
+                                   f"in a major pentatonic mode, oboe and flutes in parallel, bright harp like a "
+                                   f"plucked zither, soft temple bell and gong, ceremonial drum on downbeats, warm "
+                                   f"strings. Solemn and luminous. Loops seamlessly.", "ms": 60000},
+    "vietnam_romance":  {"prompt": f"{STYLE} Tender Vietnamese lullaby-like love theme: solo bamboo flute and solo "
+                                   f"cello duet with gentle slides, pentatonic melody over soft strings and harp "
+                                   f"arpeggios, moonlit lotus pond feeling, nostalgic and longing, very quiet. "
+                                   f"Loops seamlessly.", "ms": 60000},
     # глава «Англия»: английский колорит — лютня, виолы, хорал, народные баллады, медь торжеств
     "england_tension":  {"prompt": f"{STYLE} English historical intrigue: consort of viols in D minor, slow pavane rhythm, "
                                    f"a solo lute melody in Dorian mode, distant cathedral bell, low drone. Courtly suspense, "

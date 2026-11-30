@@ -1,0 +1,73 @@
+{
+ "id": "magic_crossbow_vn",
+ "order": 50,
+ "epoch": "vietnam",
+ "act": "Акт I · Легенды",
+ "music": "vietnam_tension",
+ "cover": "co_loa_falls_vn",
+ "panels": 3,
+ "scenes": [
+  "trigger_swap_vn",
+  "back_to_father_vn",
+  "co_loa_falls_vn",
+  "tell_father_vn",
+  "co_loa_assault_vn"
+ ],
+ "characters": [
+  "an_duong_vn",
+  "my_chau_vn",
+  "trong_thuy_vn",
+  "trieu_da_vn"
+ ],
+ "initialState": {
+  "flags": {
+   "an_duong_vn": [
+    "strong",
+    "standing"
+   ]
+  },
+  "relations": [
+   [
+    "enemy_of",
+    "trieu_da_vn",
+    "an_duong_vn"
+   ]
+  ]
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "an_duong_vn",
+     "is": "fell_vn"
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "trigger_swap_vn",
+   "characters": [
+    "trong_thuy_vn",
+    "my_chau_vn"
+   ]
+  },
+  {
+   "scene": "back_to_father_vn",
+   "characters": [
+    "trong_thuy_vn",
+    "trieu_da_vn"
+   ]
+  },
+  {
+   "scene": "co_loa_falls_vn",
+   "characters": [
+    "trieu_da_vn",
+    "an_duong_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "legend"
+ }
+}

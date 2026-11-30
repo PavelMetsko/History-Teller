@@ -1,0 +1,77 @@
+{
+ "id": "le_restoration_vn",
+ "order": 770,
+ "epoch": "vietnam",
+ "act": "Акт VII · Поздние Ле и раскол",
+ "music": "vietnam_tension",
+ "cover": "poisoned_melon_vn",
+ "panels": 3,
+ "scenes": [
+  "sam_chau_throne_vn",
+  "kim_son_in_law_vn",
+  "poisoned_melon_vn",
+  "turn_away_defector_vn",
+  "kim_own_throne_vn"
+ ],
+ "characters": [
+  "nguyen_kim_vn",
+  "le_trang_tong_vn",
+  "trinh_kiem_vn",
+  "duong_chap_nhat_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "trinh_kiem_vn",
+     "is": "regent_vn"
+    }
+   },
+   {
+    "flag": {
+     "char": "nguyen_kim_vn",
+     "is": "dead"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "nguyen_kim_vn",
+      "is": "usurper_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "sam_chau_throne_vn",
+   "characters": [
+    "nguyen_kim_vn",
+    "le_trang_tong_vn"
+   ]
+  },
+  {
+   "scene": "kim_son_in_law_vn",
+   "characters": [
+    "nguyen_kim_vn",
+    "trinh_kiem_vn"
+   ]
+  },
+  {
+   "scene": "poisoned_melon_vn",
+   "characters": [
+    "duong_chap_nhat_vn",
+    "nguyen_kim_vn",
+    "trinh_kiem_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

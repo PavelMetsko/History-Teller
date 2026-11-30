@@ -1,0 +1,77 @@
+{
+ "id": "seven_heads_vn",
+ "order": 574,
+ "epoch": "vietnam",
+ "act": "Акт V · Династия Чан",
+ "music": "vietnam_tension",
+ "cover": "seven_heads_plea_vn",
+ "panels": 3,
+ "scenes": [
+  "huynh_cung_school_vn",
+  "seven_heads_plea_vn",
+  "hang_the_cap_vn",
+  "keep_quiet_vn",
+  "take_office_back_vn"
+ ],
+ "characters": [
+  "chu_van_an_vn",
+  "tran_du_tong_vn",
+  "pham_su_manh_vn",
+  "le_quat_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "chu_van_an_vn",
+     "is": "retired_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "chu_van_an_vn",
+      "is": "silent_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "chu_van_an_vn",
+      "is": "back_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "huynh_cung_school_vn",
+   "characters": [
+    "chu_van_an_vn",
+    "pham_su_manh_vn"
+   ]
+  },
+  {
+   "scene": "seven_heads_plea_vn",
+   "characters": [
+    "chu_van_an_vn",
+    "tran_du_tong_vn"
+   ]
+  },
+  {
+   "scene": "hang_the_cap_vn",
+   "characters": [
+    "chu_van_an_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

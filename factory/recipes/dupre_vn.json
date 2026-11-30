@@ -1,0 +1,66 @@
+{
+  "id": "dupre_vn",
+  "name": "Адмирал Dupré",
+  "skin": "#f7c9aa",
+  "slots": {
+    "body": {
+      "type": "male"
+    },
+    "age": {
+      "type": "old"
+    },
+    "face": {
+      "type": "std",
+      "brow": "#b8b4b0",
+      "iris": "#3a6a9a",
+      "bushy": false
+    },
+    "hair": {
+      "type": "short",
+      "col": "#b8b4b0"
+    },
+    "beard": {
+      "type": "full",
+      "col": "#b8b4b0"
+    },
+    "hat": {
+      "type": "bicorne",
+      "col": "#1e1e22",
+      "cockade": "#a8312f"
+    },
+    "cape": {
+      "type": "none"
+    },
+    "held": {
+      "type": "none"
+    },
+    "collar": {
+      "type": "none"
+    },
+    "glasses": {
+      "type": "none"
+    },
+    "outfit": {
+      "type": "uniform",
+      "col": "#22304e",
+      "facing": "#a8312f",
+      "trim": "#d4a63c",
+      "sash": "#a8312f",
+      "epaulettes": true
+    },
+    "sleeves": {
+      "type": "std",
+      "col": "#22304e",
+      "cuff": "#d4a63c"
+    },
+    "legs": {
+      "type": "trousers",
+      "col": "#22304e"
+    },
+    "boots": {
+      "type": "boots",
+      "col": "#1e1e22",
+      "top": ""
+    }
+  }
+}

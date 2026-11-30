@@ -1,0 +1,84 @@
+{
+ "id": "nguyen_truong_to_memos_vn",
+ "order": 1140,
+ "epoch": "vietnam",
+ "act": "Акт XI · Французское завоевание",
+ "music": "vietnam_tension",
+ "cover": "world_memo_vn",
+ "panels": 3,
+ "scenes": [
+  "world_memo_vn",
+  "machines_mission_vn",
+  "school_shelved_vn",
+  "eight_urgent_vn",
+  "saigon_interpreter_vn"
+ ],
+ "characters": [
+  "nguyen_truong_to_vn",
+  "tu_duc_vn",
+  "tran_tien_thanh_vn",
+  "gauthier_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "tu_duc_vn",
+     "is": "shelved_vn"
+    }
+   },
+   {
+    "flag": {
+     "char": "nguyen_truong_to_vn",
+     "is": "machines_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "tu_duc_vn",
+      "is": "reformed_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "nguyen_truong_to_vn",
+      "is": "saigon_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "world_memo_vn",
+   "characters": [
+    "nguyen_truong_to_vn",
+    "tran_tien_thanh_vn"
+   ]
+  },
+  {
+   "scene": "machines_mission_vn",
+   "characters": [
+    "gauthier_vn",
+    "nguyen_truong_to_vn"
+   ]
+  },
+  {
+   "scene": "school_shelved_vn",
+   "characters": [
+    "tu_duc_vn",
+    "nguyen_truong_to_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

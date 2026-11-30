@@ -1,0 +1,85 @@
+{
+ "id": "saigon_treaty_vn",
+ "order": 1130,
+ "epoch": "vietnam",
+ "act": "Акт XI · Французское завоевание",
+ "music": "vietnam_tension",
+ "cover": "saigon_treaty_1862_vn",
+ "panels": 3,
+ "scenes": [
+  "saigon_treaty_1862_vn",
+  "binh_tay_marshal_vn",
+  "vinh_long_1867_vn",
+  "an_giang_post_vn",
+  "paris_ransom_vn"
+ ],
+ "characters": [
+  "phan_thanh_gian_vn",
+  "bonard_vn",
+  "truong_dinh_vn",
+  "la_grandiere_vn",
+  "tu_duc_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "truong_dinh_vn",
+     "is": "marshal_vn"
+    }
+   },
+   {
+    "flag": {
+     "char": "la_grandiere_vn",
+     "is": "six_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "truong_dinh_vn",
+      "is": "obeyed_vn"
+     }
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "phan_thanh_gian_vn",
+      "is": "ransom_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "saigon_treaty_1862_vn",
+   "characters": [
+    "bonard_vn",
+    "phan_thanh_gian_vn"
+   ]
+  },
+  {
+   "scene": "binh_tay_marshal_vn",
+   "characters": [
+    "phan_thanh_gian_vn",
+    "truong_dinh_vn"
+   ]
+  },
+  {
+   "scene": "vinh_long_1867_vn",
+   "characters": [
+    "la_grandiere_vn",
+    "phan_thanh_gian_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "id": "co_loa_vn",
+ "order": 110,
+ "epoch": "vietnam",
+ "act": "Акт II · Древность и северное владычество",
+ "music": "vietnam_ceremony",
+ "cover": "spiral_walls_vn",
+ "panels": 3,
+ "scenes": [
+  "au_lac_union_vn",
+  "spiral_walls_vn",
+  "bolt_workshop_vn",
+  "hill_capital_vn",
+  "hung_war_vn"
+ ],
+ "characters": [
+  "an_duong_vn",
+  "hung_last_vn",
+  "cao_lo_vn"
+ ],
+ "initialState": {
+  "flags": {},
+  "relations": []
+ },
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "an_duong_vn",
+     "is": "armed_vn"
+    }
+   },
+   {
+    "not": {
+     "flag": {
+      "char": "an_duong_vn",
+      "is": "hill_vn"
+     }
+    }
+   }
+  ]
+ },
+ "solution": [
+  {
+   "scene": "au_lac_union_vn",
+   "characters": [
+    "an_duong_vn",
+    "hung_last_vn"
+   ]
+  },
+  {
+   "scene": "spiral_walls_vn",
+   "characters": [
+    "an_duong_vn",
+    "cao_lo_vn"
+   ]
+  },
+  {
+   "scene": "bolt_workshop_vn",
+   "characters": [
+    "cao_lo_vn",
+    "an_duong_vn"
+   ]
+  }
+ ],
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}
