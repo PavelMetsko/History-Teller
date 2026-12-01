@@ -8,7 +8,6 @@ CREATE TABLE IF NOT EXISTS players (
   first_seen  INTEGER NOT NULL,   -- unix ms
   last_seen   INTEGER NOT NULL
 );
-CREATE INDEX IF NOT EXISTS players_last_seen ON players(last_seen);
 CREATE INDEX IF NOT EXISTS players_first_seen ON players(first_seen);
 
 CREATE TABLE IF NOT EXISTS events (
@@ -19,6 +18,5 @@ CREATE TABLE IF NOT EXISTS events (
   level   TEXT,
   chapter TEXT
 );
-CREATE INDEX IF NOT EXISTS events_ts ON events(ts);
-CREATE INDEX IF NOT EXISTS events_type_level ON events(type, level);
-CREATE INDEX IF NOT EXISTS events_type_chapter ON events(type, chapter, iid);
+-- Индексов у events нет: сводка читает не события, а накопительные итоги (f_level, f_day, f_type,
+-- agg, meta). Эти таблицы создаёт сам воркер при первом запуске — см. SCHEMA в worker.js.

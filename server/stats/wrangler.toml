@@ -8,6 +8,10 @@ routes = [
   { pattern = "stats.historyteller.app", custom_domain = true },
 ]
 
+# Раз в час новые события досчитываются в готовые итоги (см. rollup в worker.js).
+[triggers]
+crons = ["0 * * * *"]
+
 [[d1_databases]]
 binding = "DB"
 database_name = "ht-stats"
