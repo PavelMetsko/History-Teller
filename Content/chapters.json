@@ -1,6 +1,6 @@
 [
   {"id": "rome", "number": 1, "cover": "forum", "icon": "building.columns.fill", "free": false, "minAppVersion": "1.0"},
-  {"id": "vietnam", "number": 2, "cover": "bach_dang_938_vn", "icon": "leaf.fill", "free": false, "minAppVersion": "1.0"},
+  {"id": "vietnam", "number": 2, "cover": "ebb_tide_vn", "icon": "leaf.fill", "free": false, "minAppVersion": "1.0"},
   {"id": "usa", "number": 3, "cover": "boston_tea_us", "icon": "star.fill", "free": false, "minAppVersion": "1.0"},
   {"id": "tudor", "number": 4, "cover": "tower", "icon": "crown.fill", "free": false, "minAppVersion": "1.0"},
   {"id": "poland", "number": 5, "cover": "eagle_nest_pl", "icon": "shield.fill", "free": false, "minAppVersion": "1.0"},

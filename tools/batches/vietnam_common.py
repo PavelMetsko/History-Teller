@@ -10,8 +10,8 @@ import poland_1 as P
 from poland_1 import char, scene, actor, setf, remf, addr, rule, flag, nflag, texts  # noqa: F401
 
 P.LEVELS = P.rp("Content/vietnam/levels")
-P.CHAPTER = {"id": "vietnam", "number": 9, "cover": "bach_dang_938_vn", "icon": "leaf.fill", "free": False,
-             "minAppVersion": "99.0"}
+P.CHAPTER = {"id": "vietnam", "number": 2, "cover": "ebb_tide_vn", "icon": "leaf.fill", "free": False,
+             "minAppVersion": "1.0"}
 
 ACTS = ["Акт I · Легенды", "Акт II · Древность и северное владычество", "Акт III · Первые династии",
         "Акт IV · Династия Ли", "Акт V · Династия Чан", "Акт VI · Мин и Лам Сон", "Акт VII · Поздние Ле и раскол",
