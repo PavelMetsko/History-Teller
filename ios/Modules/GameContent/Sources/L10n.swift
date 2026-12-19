@@ -30,6 +30,10 @@ public enum L10n {
     public static func resolvedLanguage() -> String {
         if let o = UserDefaults.standard.string(forKey: "ht.lang"),
            !o.isEmpty, available.contains(o) { return o }
+        return deviceLanguage()
+    }
+
+    static func deviceLanguage() -> String {
         for pref in Locale.preferredLanguages {
             let code = String(pref.prefix(2)).lowercased()
             if available.contains(code) { return code }
@@ -42,6 +46,8 @@ public enum L10n {
     /// между сборкой и публикацией такой ключ показывался игроку голым (`ui.swap_hint`).
     /// Правило: добавил ключ в код — продублируй его здесь.
     private static let builtin: [String: [String: String]] = [
+        "ui.resume": ["ru": "Продолжить", "en": "Continue", "vi": "Tiếp tục", "de": "Weiter", "es": "Continuar", "fr": "Continuer", "it": "Continua", "nl": "Verder", "pl": "Kontynuuj", "pt": "Continuar"],
+        "ui.chapters": ["ru": "Главы", "en": "Chapters", "vi": "Các chương", "de": "Kapitel", "es": "Capítulos", "fr": "Chapitres", "it": "Capitoli", "nl": "Hoofdstukken", "pl": "Rozdziały", "pt": "Capítulos"],
         "ui.terms": [
             "ru": "Условия использования", "en": "Terms of Use", "es": "Términos de uso",
             "de": "Nutzungsbedingungen", "fr": "Conditions d'utilisation",

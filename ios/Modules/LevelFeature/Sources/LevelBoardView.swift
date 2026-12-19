@@ -59,6 +59,7 @@ public struct LevelBoardView: View {
     @State private var dragPanelOffset: CGSize = .zero
 
     private let onSolved: (() -> Void)?
+    private let onContinue: (() -> Void)?
     private let onExit: (() -> Void)?
     private let hint: HintConfig?
     private let boardSpace = "board"
@@ -68,6 +69,7 @@ public struct LevelBoardView: View {
                 hint: HintConfig? = nil,
                 onSolved: (() -> Void)? = nil,
                 onExit: (() -> Void)? = nil,
+                onContinue: (() -> Void)? = nil,
                 debugArrangement: [(scene: String?, chars: [String])]? = nil,
                 debugShowFact: Bool = false) {
         let m = LevelBoardModel(level: level, db: db)
@@ -75,6 +77,7 @@ public struct LevelBoardView: View {
         if debugShowFact { m.showFact = true }
         _model = State(initialValue: m)
         self.onSolved = onSolved
+        self.onContinue = onContinue
         self.onExit = onExit
         self.hint = hint
     }
@@ -125,7 +128,7 @@ public struct LevelBoardView: View {
             if celebrate { ConfettiView().allowsHitTesting(false).transition(.opacity) }
             if awaitingReveal && !model.showFact { revealButton.zIndex(9) }
             if model.showFact { factPopup.zIndex(10) }
-            if showInfo { hintPopup.zIndex(11) }
+            if showInfo { introPopup.zIndex(11) }
         }
         .coordinateSpace(.named(boardSpace))
         .onPreferenceChange(PanelFramesKey.self) { panelFrames = $0 }
@@ -306,7 +309,7 @@ public struct LevelBoardView: View {
 
     private func dismissFact() {
         withAnimation(.easeInOut(duration: 0.2)) { model.showFact = false }
-        onExit?()
+        (onContinue ?? onExit)?()
     }
 
     /// «Ещё раз» — сбросить доску и играть тот же уровень заново.
@@ -589,18 +592,18 @@ public struct LevelBoardView: View {
         withAnimation(.easeInOut(duration: 0.2)) { model.showFact = false }
     }
 
-    private func closeHint() { withAnimation(.easeInOut(duration: 0.2)) { showInfo = false } }
+    private func closeIntro() { withAnimation(.easeInOut(duration: 0.2)) { showInfo = false } }
 
-    private var hintPopup: some View {
+    private var introPopup: some View {
         ZStack {
             Color.black.opacity(0.5).ignoresSafeArea()
-                .onTapGesture { closeHint() }
+                .onTapGesture { closeIntro() }
                 .transition(.opacity)
             GeometryReader { geo in
-                HintPopupCard(
+                IntroPopupCard(
                     title: model.level.title,
-                    text: [model.level.initialText, model.level.goalHint].compactMap { $0 }.joined(separator: "\n\n"),
-                    onClose: closeHint
+                    text: model.level.initialText ?? "",
+                    onClose: closeIntro
                 )
                 .frame(maxHeight: max(200, geo.size.height - 24))
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
@@ -1021,8 +1024,11 @@ private struct CharacterSprite: View {
     }
 
     var body: some View {
+        let puppet = ContentSync.shared.manifest?.paperActors?.contains(charId) == true
         Image(art: baseImageName)
             .resizable().scaledToFit().frame(height: spriteH)
+            .scaleEffect(x: puppet && fallsLeft ? -1 : 1, y: 1)
+            .modifier(PuppetEntrance(active: puppet && !dead, left: fallsLeft))
             .modifier(Tremble(active: plotting && !usePlotPose))     // дрожь-фолбэк, если нет позы «заговорщик»
             // нет позы «повержен» → старый фолбэк: сереет, валится набок
             .grayscale(topple ? 0.9 : 0)
@@ -1333,8 +1339,8 @@ private struct ConfettiView: View {
 
 // MARK: - Fact popup
 
-/// Подсказка в стиле финального окна: пергамент-карточка с плашкой «Подсказка», заголовком и текстом.
-private struct HintPopupCard: View {
+/// Повтор вступления без решения уровня.
+private struct IntroPopupCard: View {
     let title: String
     let text: String
     let onClose: () -> Void
@@ -1344,8 +1350,6 @@ private struct HintPopupCard: View {
             VStack(spacing: 0) {
                 ScrollView {
                     VStack(spacing: 12) {
-                        PillLabel(L10n.s("ui.hint"), systemImage: "lightbulb.fill",
-                                  background: DS.Palette.gold.opacity(0.25))
                         Text(title).font(.serifTitle(22)).foregroundStyle(DS.Palette.ink)
                             .multilineTextAlignment(.center)
                         if !text.isEmpty {
@@ -1464,5 +1468,22 @@ private struct CoachPulse: ViewModifier {
             .animation(.easeOut(duration: 0.18), value: active)
             .onAppear { phase = active }
             .onChange(of: active) { _, now in phase = now }
+    }
+}
+
+private struct PuppetEntrance: ViewModifier {
+    let active: Bool
+    let left: Bool
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @State private var landed = false
+
+    func body(content: Content) -> some View {
+        let start = active && !reduceMotion && !landed
+        return content
+            .rotationEffect(.degrees(start ? (left ? 16 : -16) : 0), anchor: .bottom)
+            .offset(y: start ? -14 : 0)
+            .onAppear {
+                withAnimation(.spring(response: 0.38, dampingFraction: 0.48)) { landed = true }
+            }
     }
 }

@@ -161,6 +161,10 @@ public final class LevelBoardModel {
     /// Первый по порядку эталонный кадр, которого на доске ещё нет.
     private var nextHintTarget: Int? {
         guard let solution = level.solution, !isSolved else { return nil }
+        if level.id.hasPrefix("rr_") || level.id.hasPrefix("vr_") || level.id.hasPrefix("us_") || level.id.hasPrefix("gb_") || level.id.hasPrefix("pl_") || level.id.hasPrefix("fr_") || level.id.hasPrefix("ru_") || level.id.hasPrefix("it_") || level.id.hasPrefix("bz_") {
+            guard panels.count == solution.count else { return nil }
+            return panels.indices.first { !matches(panels[$0], solution[$0]) }
+        }
         var used = Set<Int>()
         var missing: Int?
         for (j, ref) in solution.enumerated() {
@@ -181,6 +185,18 @@ public final class LevelBoardModel {
     public func applyHint() -> Int? {
         guard let j = nextHintTarget, let solution = level.solution else { return nil }
         let target = solution[j]
+        if level.id.hasPrefix("rr_") || level.id.hasPrefix("vr_") || level.id.hasPrefix("us_") || level.id.hasPrefix("gb_") || level.id.hasPrefix("pl_") || level.id.hasPrefix("fr_") || level.id.hasPrefix("ru_") || level.id.hasPrefix("it_") || level.id.hasPrefix("bz_") {
+            if panels[j].sceneId != target.sceneId,
+               let source = panels.indices.first(where: {
+                   panels[$0].sceneId == target.sceneId && solution[$0].sceneId != target.sceneId
+               }) {
+                panels.swapAt(j, source)
+            }
+            panels[j] = target
+            selected = nil
+            recompute()
+            return j
+        }
         let correct = Set(panels.indices.filter { i in solution.contains { matches(panels[i], $0) } })
         let slot = (j < panels.count && !correct.contains(j)) ? j
             : panels.indices.first { panels[$0].sceneId == nil }

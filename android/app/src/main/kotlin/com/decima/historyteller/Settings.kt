@@ -101,7 +101,7 @@ fun SettingsScreen(settings: Settings, onLangChange: (String) -> Unit, onClose: 
     var music by remember { mutableStateOf(settings.music) }
     var sfx by remember { mutableStateOf(settings.sfx) }
     var haptics by remember { mutableStateOf(settings.haptics) }
-    var lang by remember { mutableStateOf(settings.lang) }
+    val lang = settings.lang
 
     Box(Modifier.fillMaxSize().background(Color.Black.copy(alpha = 0.45f)).clickable { onClose() },
         contentAlignment = Alignment.Center) {
@@ -124,7 +124,7 @@ fun SettingsScreen(settings: Settings, onLangChange: (String) -> Unit, onClose: 
                 }
                 Divider()
                 LanguageRow(lang) { code ->
-                    lang = code; settings.lang = code; onLangChange(code)
+                    onLangChange(code)
                 }
                 // Форма согласия Google заново — обязательна там, где она показывалась (ЕЭЗ/UK/CH).
                 val privacyRequired by ConsentService.privacyOptionsRequired.collectAsState()

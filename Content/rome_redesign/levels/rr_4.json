@@ -1,0 +1,58 @@
+{
+ "id": "rr_4",
+ "epoch": "rome_redesign",
+ "order": 40,
+ "act": "Легенды царского Рима",
+ "panels": 3,
+ "cover": "rr_sab_home",
+ "music": "italy_tension",
+ "scenes": [
+  "rr_sab_games",
+  "rr_sab_camp",
+  "rr_sab_ferry",
+  "rr_sab_home"
+ ],
+ "characters": [
+  "rr_sab_r",
+  "rr_sab_f",
+  "rr_sab_s",
+  "rr_sab_t"
+ ],
+ "solution": [
+  {
+   "scene": "rr_sab_home",
+   "characters": [
+    "rr_sab_f",
+    "rr_sab_s"
+   ]
+  },
+  {
+   "scene": "rr_sab_games",
+   "characters": [
+    "rr_sab_r",
+    "rr_sab_f",
+    "rr_sab_s"
+   ]
+  },
+  {
+   "scene": "rr_sab_camp",
+   "characters": [
+    "rr_sab_f",
+    "rr_sab_t"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "rr_sab_f",
+     "is": "war"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "legend"
+ }
+}

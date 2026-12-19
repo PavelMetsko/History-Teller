@@ -66,6 +66,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 import teller.engine.*
 import kotlin.math.PI
@@ -80,10 +81,15 @@ import kotlin.random.Random
 class BoardModel(val level: LevelDef, val db: ContentDb) {
     sealed class Sel { data class Scene(val id: String) : Sel(); data class Char(val id: String) : Sel() }
 
-    var panels by mutableStateOf(List(max(1, level.panels)) { Panel(null, mutableListOf()) })
+    private fun openingPanels() = List(max(1, level.panels)) { index ->
+        if (index == 0 && level.id == "rr_1" && "rr_alba_river" in level.scenes)
+            Panel("rr_alba_river", mutableListOf())
+        else Panel(null, mutableListOf())
+    }
+    var panels by mutableStateOf(openingPanels())
         private set
     var selected by mutableStateOf<Sel?>(null)
-    var result by mutableStateOf(Engine.run(List(max(1, level.panels)) { Panel(null, mutableListOf()) }, db, level.createInitialWorld()))
+    var result by mutableStateOf(Engine.run(panels, db, level.createInitialWorld()))
         private set
 
     /** Колбэк звука (устанавливает BoardScreen → Audio.sfx). */
@@ -101,10 +107,49 @@ class BoardModel(val level: LevelDef, val db: ContentDb) {
     init { seenEventKeys = result.events.map(::eventKey).toSet() }
 
     val world get() = result.world
+    internal val motions = readMotions(level.id)
+    internal val storyBoard = "rr_alba_river" in level.scenes || motions.isNotEmpty()
+    // A changed cause invalidates queued outcomes. Playback is serial, editing stays live.
+    private val scheduled = mutableStateMapOf<Int, Int>()
+    private var clips = emptyList<String?>()
+    internal fun runId(i: Int) = scheduled[i]
+    internal fun queued(i: Int) = scheduled.containsKey(i) && scheduled.keys.any { it < i }
+    internal suspend fun waitUntilReady(i: Int) {
+        if (motions.isNotEmpty()) snapshotFlow { scheduled.keys.none { it < i } }.first { it }
+    }
+    internal fun finished(i: Int, run: Int?) {
+        if (run != null && scheduled[i] == run) scheduled.remove(i)
+    }
+    private fun updateClips() {
+        if (motions.isEmpty()) return
+        val current = panels.indices.map { motionKey(it)?.takeIf(motions::containsKey) }
+        for (i in current.indices) {
+            if (current[i] == null) scheduled.remove(i)
+            else if (current[i] != clips.getOrNull(i)) scheduled[i] = changeToken + 1
+        }
+        clips = current
+    }
+    internal var rejected by mutableStateOf<StoryIssue?>(null)
+    internal var rejectionToken by mutableIntStateOf(0)
+        private set
+    internal fun cityBuilt(i: Int) = snapshot(i).let {
+        it.hasFlag("rr_found_r","built") || it.hasFlag("rr_found_e","built") || it.hasFlag("rr_found_r","shared")
+    }
+    internal fun motionKey(i: Int): String? {
+        val event = result.events.firstOrNull { it.panelIndex == i }
+        if (event != null) return event.ruleId
+        val panel = panels[i]
+        val actor = panel.characters.singleOrNull() ?: return null
+        if (panel.sceneId == "rr_found_wall") {
+            if (!cityBuilt(i)) return if (actor == "rr_found_r") "rr_found_missingRed" else "rr_found_missing"
+            return if (actor == "rr_found_e") "rr_found_alone" else "rr_found_wait"
+        }
+        return null
+    }
     val isSolved get() = level.goal.isMet(world)
     val roster get() = level.characters
     val isBoardComplete
-        get() = panels.all { p -> p.sceneId != null && db.scenes[p.sceneId]?.let { p.characters.size == it.slots } == true }
+        get() = panels.all { p -> p.sceneId != null && db.scenes[p.sceneId]?.let { (p.characters.size == it.slots || (p.sceneId == "rr_found_build" && p.characters.size == 1)) } == true }
 
     /**
      * Текущий шаг гида: первый невыполненный. Шаги закрываются состоянием доски, а не
@@ -138,6 +183,16 @@ class BoardModel(val level: LevelDef, val db: ContentDb) {
 
     fun snapshot(i: Int): World = result.snapshots.getOrElse(i) { world }
     fun slots(i: Int): Int = panels[i].sceneId?.let { db.scenes[it]?.slots } ?: 0
+    // A caption belongs to the event that actually fired, including failed attempts.
+    fun caption(i: Int): String? {
+        val panel = panels[i]
+        val scene = panel.sceneId ?: return null
+        if (panel.characters.size != slots(i) && scene != "rr_found_build") return null
+        if (panel.characters.isEmpty()) return null
+        return result.events.asSequence().filter { it.panelIndex == i }
+            .mapNotNull { L10n.opt("event.${it.ruleId}") }.firstOrNull()
+            ?: L10n.opt("scene.$scene.unresolved")
+    }
     fun sceneName(id: String) = db.scenes[id]?.name ?: id
     fun charName(id: String) = db.characters[id]?.name ?: id
     fun sceneAction(id: String) = db.scenes[id]?.action
@@ -197,11 +252,20 @@ class BoardModel(val level: LevelDef, val db: ContentDb) {
     // Один акцент на все события доски: порт iOS, см. комментарий там.
     private fun sfxFor(b: Beat): String = if (b.kind == Kind.DOWNFALL) "error" else "accent"
 
+    // If the player filled the hut first, let the river scene finish before the adoption.
+    private var riverUntil = 0L
+    fun remainingRiverMs() = (riverUntil - android.os.SystemClock.uptimeMillis()).coerceAtLeast(0L)
+
     private fun recompute() {
+        rejected = null
         autoAssignSlots()   // до симуляции: порядок внутри панели подбираем за игрока
         result = Engine.run(panels, db, level.createInitialWorld())
         autoArrange()   // «пострадавший» бита — правее активного (косметика, только сцены без ролей)
+        updateClips()
         val fresh = result.events.filter { eventKey(it) !in seenEventKeys }
+        if (fresh.any { it.ruleId == "rr_alba_nurse" }) {
+            riverUntil = android.os.SystemClock.uptimeMillis() + 2050
+        }
         lastBeats = fresh.map(::beat)
         seenEventKeys = result.events.map(::eventKey).toSet()
         lastBeats.map { sfxFor(it) }.distinct().forEach { onSfx?.invoke(it) }
@@ -285,7 +349,18 @@ class BoardModel(val level: LevelDef, val db: ContentDb) {
     }
     fun place(i: Int, charId: String) {
         val p = panels[i]
-        if (p.sceneId == null || p.characters.size >= slots(i) || charId in p.characters) return
+        if (p.sceneId == null || p.characters.size >= slots(i) || charId in p.characters) {
+            if (storyBoard) {
+                val reason = when {
+                    p.sceneId == null -> "scene"
+                    p.characters.size >= slots(i) -> "full"
+                    else -> "duplicate"
+                }
+                rejected = StoryIssue(i, "ui.story.$reason")
+                rejectionToken++
+            }
+            return
+        }
         onSfx?.invoke("place")
         update(i) { Panel(it.sceneId, (it.characters + charId).toMutableList()) }
     }
@@ -295,7 +370,7 @@ class BoardModel(val level: LevelDef, val db: ContentDb) {
     }
     fun reset() {
         onSfx?.invoke("remove")
-        panels = List(max(1, level.panels)) { Panel(null, mutableListOf()) }
+        panels = openingPanels()
         selected = null; recompute()
     }
     /** Кадр совпадает с эталонным: та же сцена и тот же состав (порядок людей не важен). */
@@ -312,6 +387,7 @@ class BoardModel(val level: LevelDef, val db: ContentDb) {
     fun hintTarget(): Int? {
         if (isSolved) return null
         val sol = level.solution ?: return null
+        if (isStoryChapter(level.epoch, level.id)) return storyHintIndex(panels, sol)
         val used = BooleanArray(panels.size)
         for (j in sol.indices) {
             val k = panels.indices.firstOrNull { !used[it] && matches(panels[it], sol[j]) }
@@ -329,6 +405,13 @@ class BoardModel(val level: LevelDef, val db: ContentDb) {
     fun applyHint(): Int? {
         val j = hintTarget() ?: return null
         val sol = level.solution!!
+        if (isStoryChapter(level.epoch, level.id)) {
+            panels = applyStoryHint(panels, sol, j)
+            selected = null
+            onSfx?.invoke("place")
+            recompute()
+            return j
+        }
         val target = sol[j]
         val correct = panels.indices.filter { i -> sol.any { matches(panels[i], it) } }.toSet()
         val slot = when {
@@ -524,16 +607,16 @@ private fun Modifier.tokenDrag(drag: DragState, item: BoardModel.Sel, art: Strin
 /**
  * Доска уровня. [onSolved] возвращает награду первого решения (null — повтор): с ней после
  * карточки факта открывается экран награды, а уход с него — [onRewardDone] (интерстишел,
- * затем «следующий эпизод» или карта). Без награды «Дальше» ведёт на карту, как раньше.
+ * затем «следующий эпизод» или карта). Без награды переходим сразу к следующей истории.
  */
 @Composable
 fun BoardScreen(levelId: String, nextLevelId: String?, onSolved: () -> Meta.SolveReward?, onExit: () -> Unit,
-                onRewardDone: (goNext: Boolean) -> Unit, onPremium: (epoch: String) -> Unit) {
+                onContinue: () -> Unit, onRewardDone: (goNext: Boolean) -> Unit, onPremium: (epoch: String) -> Unit) {
     val level = GameContent.level(levelId) ?: return
     val model = remember(levelId) { BoardModel(level, GameContent.db) }
     model.onSfx = { Audio.sfx(it) }
     val ctx = LocalContext.current
-    var showFact by remember { mutableStateOf(false) }
+    var showFact by remember(levelId) { mutableStateOf(false) }
     /** Награда первого решения ждёт, пока игрок закроет карточку факта. */
     var pendingReward by remember(levelId) { mutableStateOf<Meta.SolveReward?>(null) }
     var showReward by remember(levelId) { mutableStateOf(false) }
@@ -557,15 +640,21 @@ fun BoardScreen(levelId: String, nextLevelId: String?, onSolved: () -> Meta.Solv
     }
     /** Уровень решён, история ещё не открыта: на доске висит зов «Дальше». */
     var awaitingReveal by remember(levelId) { mutableStateOf(false) }
-    var showHint by remember { mutableStateOf(false) }
+    val reel = remember(levelId) { ContentSync.fileFor("films/$levelId.mp4") }
+    var watching by remember(levelId) { mutableStateOf(false) }
+    var intro by remember(levelId) { mutableStateOf(isStoryChapter(level.epoch, level.id)) }
     var celebrate by remember(levelId) { mutableStateOf(false) }
     val boardShake = remember(levelId) { Animatable(0f) }
     LaunchedEffect(levelId) { Audio.startMusic(level.music ?: "theme") }
-    LaunchedEffect(model.isSolved) {
-        if (model.isSolved) {
+    val solved = model.isSolved
+    LaunchedEffect(levelId, solved) {
+        if (solved) {
             // Историю не выкидываем сама собой: игрок только что собрал сцену и хочет
             // разглядеть, что получилось. Вместо этого зовём кнопкой — открыть её можно
             // когда захочется, а из карточки вернуться назад на доску.
+            if ("rr_alba_river" in level.scenes) delay(model.remainingRiverMs() + ADOPTION_MS)
+            model.waitUntilReady(model.panels.size)
+            if (!model.isSolved) return@LaunchedEffect
             Audio.sfx("win"); onSolved()?.let { pendingReward = it }; celebrate = true
             delay(1000); awaitingReveal = true
             delay(1900); celebrate = false
@@ -577,14 +666,14 @@ fun BoardScreen(levelId: String, nextLevelId: String?, onSolved: () -> Meta.Solv
     // неверный ход: доска заполнена, но цель не достигнута — тряска (+ звук, если панели «мертвы»)
     LaunchedEffect(model.changeToken) {
         // Полная, но нерешённая доска без единого диагноза (уровень без эталона) — общая тряска.
-        if (!model.isSolved && model.isBoardComplete && (0 until model.panels.size).all { model.diagnose(it) == BoardModel.Diag.OK }) {
+        if (!model.storyBoard && !model.isSolved && model.isBoardComplete && (0 until model.panels.size).all { model.diagnose(it) == BoardModel.Diag.OK }) {
             if (model.lastBeats.isEmpty()) Audio.sfx("error")
             boardShake.snapTo(0f); boardShake.animateTo(1f, tween(450, easing = LinearEasing))
         }
     }
     // Валидация мгновенная: как только у панели появился диагноз — звук и тряска.
     LaunchedEffect(model.wrongToken) {
-        if (model.wrongToken > 0) {
+        if (model.wrongToken > 0 && !model.storyBoard) {
             Audio.sfx("error")
             boardShake.snapTo(0f); boardShake.animateTo(1f, tween(450, easing = LinearEasing))
         }
@@ -593,6 +682,20 @@ fun BoardScreen(levelId: String, nextLevelId: String?, onSolved: () -> Meta.Solv
     val shakeDx = (sin(boardShake.value * PI * 3) * 9.0 * (1f - boardShake.value)).toFloat()
 
     val drag = remember(levelId) { DragState() }
+    // Check each edited panel independently. Never wait for the other panels to fill.
+    val issues = remember(model, model.changeToken) {
+        model.panels.indices.map { index ->
+            if (model.storyBoard && isStoryChapter(model.level.epoch, model.level.id))
+                placementIssue(levelId, model.panels, model.level.solution, model.isSolved, index)
+            else null
+        }
+    }
+    LaunchedEffect(model, model.rejectionToken) {
+        if (model.rejected != null) {
+            delay(2600)
+            model.rejected = null
+        }
+    }
     // По вертикали полей меньше, чем по горизонтали: экран в ландшафте низкий,
     // и каждая точка высоты уходит кадрам, а не полям страницы.
     Box(Modifier.fillMaxSize().padding(horizontal = 14.dp, vertical = 6.dp)
@@ -606,7 +709,7 @@ fun BoardScreen(levelId: String, nextLevelId: String?, onSolved: () -> Meta.Solv
                     // titleBar — чекбокс+заголовок по центру (как iOS); лента слева и кнопки справа не наезжают
                     Box(Modifier.fillMaxWidth().padding(bottom = 6.dp)) {
                         // Справа три кнопки (💡 ℹ︎ ↺) — поля симметричны, чтобы цель стояла по центру.
-                        val sidePad = if (level.solution != null && !model.isSolved) 120.dp else 72.dp
+                        val sidePad = if (level.solution != null && !model.isSolved) 120.dp else 94.dp
                         Row(Modifier.align(Alignment.Center).padding(horizontal = sidePad),
                             verticalAlignment = Alignment.CenterVertically) {
                             Box(Modifier.size(22.dp).clip(RoundedCornerShape(5.dp))
@@ -625,7 +728,7 @@ fun BoardScreen(levelId: String, nextLevelId: String?, onSolved: () -> Meta.Solv
                         }
                         Row(Modifier.align(Alignment.CenterEnd), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                             if (level.solution != null && !model.isSolved) HintButton(level.epoch) { onHintTap() }
-                            IconMini(Icons.Filled.Info) { showHint = true }
+                            IconMini(Icons.Filled.Info) { intro = true }
                             IconMini(Icons.Filled.Refresh) { model.reset() }
                         }
                     }
@@ -648,7 +751,7 @@ fun BoardScreen(levelId: String, nextLevelId: String?, onSolved: () -> Meta.Solv
                             val shown = prefs.getInt("swap_hint_shown", 0)
                             // На туториальных уровнях плашку не показываем: там про перетаскивание
                             // говорит гид, и две подсказки разом только загромождают доску.
-                            if (shown < 1 && !showSwapHint && !model.isSolved && model.level.coach.isEmpty() &&
+                            if (!model.storyBoard && shown < 1 && !showSwapHint && !model.isSolved && model.level.coach.isEmpty() &&
                                 model.panels.count { it.sceneId != null } >= 2) {
                                 prefs.edit().putInt("swap_hint_shown", shown + 1).apply()
                                 showSwapHint = true
@@ -681,7 +784,7 @@ fun BoardScreen(levelId: String, nextLevelId: String?, onSolved: () -> Meta.Solv
                         val n = max(1, model.panels.size)
                         val gap = 14.dp
                         val cellH = min(maxHeight.value, 430f).dp
-                        val cellW = min(((maxWidth - gap * (n - 1)).value / n), cellH.value * 1.2f).dp
+                        val cellW = min(((maxWidth - gap * (n - 1)).value / n), cellH.value * (if ("rr_alba_river" in level.scenes) 1.76f else 1.2f)).dp
                         var draggingPanel by remember { mutableStateOf(-1) }
                         var dragDX by remember { mutableStateOf(0f) }
                         val stepPx = with(LocalDensity.current) { (cellW + gap).toPx() }
@@ -719,7 +822,18 @@ fun BoardScreen(levelId: String, nextLevelId: String?, onSolved: () -> Meta.Solv
                                             onDragCancel = { draggingPanel = -1; dragDX = 0f })
                                     } else Modifier)
                                 ) {
-                                    PanelCell(model, i, cellW, cellH, beats, model.changeToken, drag)
+                                    val issue = model.rejected?.takeIf { it.index == i } ?: issues[i]
+                                    val tip = issue?.let {
+                                        when (it.key) {
+                                            "ui.story.removeActor" -> (L10n.opt(it.key) ?: "Remove %s")
+                                                .replace("%s", model.charName(it.argument!!))
+                                            "ui.story.moveFrame" -> (L10n.opt(it.key) ?: "Move to frame %s")
+                                                .replace("%s", it.argument!!)
+                                            else -> L10n.opt(it.key)
+                                        }
+                                    }
+                                    PanelCell(model, i, cellW, cellH, beats, model.changeToken, drag, tip,
+                                        issue?.takeIf { it.key == "ui.story.removeActor" }?.argument)
                                     if (glowPanel == i) key(glowToken) {
                                         HintGlow(Modifier.matchParentSize()) { if (glowPanel == i) glowPanel = -1 }
                                     }
@@ -753,7 +867,11 @@ fun BoardScreen(levelId: String, nextLevelId: String?, onSolved: () -> Meta.Solv
         if (drag.item != null && ghost != null) {
             val gp = artPainter(ghost)
             if (gp != null) {
-                if (drag.isChar) {
+                if (ghost == "char_rr_alba_twins") {
+                    Image(gp, null, Modifier.offset {
+                        IntOffset((drag.pos.x - 29.dp.toPx()).roundToInt(), (drag.pos.y - 24.dp.toPx()).roundToInt())
+                    }.size(58.dp,48.dp).alpha(.94f), contentScale = ContentScale.Fit)
+                } else if (drag.isChar) {
                     Image(gp, null,
                         Modifier.offset { IntOffset((drag.pos.x - 38.dp.toPx()).roundToInt(), (drag.pos.y - 48.dp.toPx()).roundToInt()) }
                             .height(96.dp).alpha(0.92f).graphicsLayer { scaleX = 1.1f; scaleY = 1.1f },
@@ -766,15 +884,35 @@ fun BoardScreen(levelId: String, nextLevelId: String?, onSolved: () -> Meta.Solv
                 }
             }
         }
-        if (celebrate) ConfettiOverlay()
-        if (showHint) HintPopup(level.title, listOfNotNull(level.initialText, level.goalHint).joinToString("\n\n")) { showHint = false }
-        if (awaitingReveal && !showFact) RevealButton { Audio.sfx("select"); showFact = true }
-        if (showFact) FactPopup(level,
-            onReplay = { Audio.sfx("select"); showFact = false; model.reset() },
+        if (celebrate) {
+            if (levelId == "rr_1" || model.motions.isNotEmpty()) LaurelBurst() else ConfettiOverlay()
+        }
+        if (intro) IntroPopup(level.id, level.title, level.initialText.orEmpty(), level.epoch) { intro = false }
+        if (model.isSolved && awaitingReveal && !showFact && !watching) RevealButton {
+            Audio.sfx("select")
+            if (reel != null) watching = true else showFact = true
+        }
+        if (watching && reel != null) HistoryFilm(reel, levelId) {
+            watching = false
+            showFact = true
+        }
+        if (showFact) FactPopup(level, nextLevelId != null || pendingReward != null,
+            onReplay = {
+                showFact = false
+                watching = false
+                awaitingReveal = false
+                celebrate = false
+                glowPanel = -1
+                model.reset()
+            },
             onBack = { showFact = false }) {
             showFact = false
-            // Первое решение — экран награды; повтор — на карту, как раньше.
-            if (pendingReward != null) { Audio.sfx("select"); showReward = true } else exit()
+            // Повтор и просмотр не выдают наград и не запускают рекламу.
+            when {
+                pendingReward != null -> { Audio.sfx("select"); showReward = true }
+                nextLevelId != null -> { Audio.sfx("select"); onContinue() }
+                else -> exit()
+            }
         }
         if (hintsOut) HintsOutDialog(
             onWatch = {
@@ -910,14 +1048,85 @@ private fun stateBadges(charId: String, w: World): List<String> = buildList {
 
 @Composable
 private fun PanelCell(model: BoardModel, i: Int, cellW: androidx.compose.ui.unit.Dp, cellH: androidx.compose.ui.unit.Dp,
-                     beats: List<BoardModel.Beat>, changeToken: Int, drag: DragState) {
+                     beats: List<BoardModel.Beat>, changeToken: Int, drag: DragState, tip: String?, extraActor: String?) {
     val panel = model.panels[i]
-    val diag = model.diagnose(i)
+    val outcome = model.caption(i)
+    val encounter = if (model.level.id == "rr_1" || model.motions.isNotEmpty()) model.motionKey(i) else null
+    val motion = model.motions[encounter]
+    // Decode the next panel while earlier panels play. Leave the cast on screen
+    // until the complete set of poses is ready, including on a cold cache.
+    val motionArt = motion?.assets.orEmpty().associateWith { key(it) { artPainter(it) } }
+    val ready by rememberUpdatedState(motionArt.values.all { it != null })
+    val river = panel.sceneId == "rr_alba_river"
+    val joint = encounter == "rr_alba_nurse" || encounter == "rr_alba_raise"
+    val run = model.runId(i)
+    val queued = model.queued(i)
+    var replay by remember(encounter) { mutableIntStateOf(0) }
+    val time = remember(encounter, replay) { Animatable(0f) }
+    LaunchedEffect(encounter, replay, run) {
+        if (motion != null) {
+            if (run != null || replay != 0 && time.value < 1f) {
+                if (run != null) model.waitUntilReady(i)
+                // A missing file must not deadlock feedback or the victory screen.
+                if (!ready) kotlinx.coroutines.withTimeoutOrNull(1500L) {
+                    snapshotFlow { ready }.first { it }
+                }
+                time.animateTo(1f, tween(motion.duration,easing=LinearEasing))
+                model.finished(i, run)
+            } else time.snapTo(1f)
+        }
+        else if (joint) {
+            if (!river && replay == 0) delay(model.remainingRiverMs())
+            time.animateTo(1f, tween(if (river) 2400 else ADOPTION_MS, easing = LinearEasing))
+        }
+    }
+    val frame = motion?.takeUnless { queued || !ready }?.let { it.frames[minOf((time.value * it.frames.size).toInt(), it.frames.lastIndex)] }
+    val advice = tip
+    // A correctly assembled later panel can wait for an earlier cause. A fallback
+    // animation must not tell the player to change this panel in the meantime.
+    val waitingFor = remember(model, changeToken, i) {
+        val solution = model.level.solution
+        if (!isStoryChapter(model.level.epoch, model.level.id) || solution == null || solution.size != model.panels.size ||
+            model.isSolved || panel.sceneId != solution[i].sceneId ||
+            panel.characters.toSet() != solution[i].characters.toSet()) null
+        else (0 until i).firstOrNull { j ->
+            val earlier = model.panels[j]
+            earlier.sceneId != solution[j].sceneId ||
+                earlier.characters.toSet() != solution[j].characters.toSet()
+        }
+    }
+    val caption = advice ?: when {
+        waitingFor != null -> L10n.opt("ui.story.prior")?.replace("%s", (waitingFor + 1).toString())
+        queued -> L10n.opt("ui.story.wait")
+        model.storyBoard && panel.sceneId in listOf("rr_found_wall","rr_found_gate") &&
+            model.snapshot(i).hasFlag("rr_found_r","stalled") -> L10n.opt("ui.story.stalled")
+        frame != null -> frame.caption?.let { L10n.opt(it) } ?: outcome
+        panel.characters.size == 1 && panel.sceneId == "rr_found_hill" -> L10n.opt("level.rr_2.solo")
+        panel.characters.size == 1 && panel.sceneId == "rr_found_gate" -> L10n.opt("level.rr_2.gate")
+        (panel.sceneId?.startsWith("rr_k") == true || usesStagedCast(model.level.epoch, model.level.id)) && panel.characters.isNotEmpty() &&
+            panel.characters.size < model.slots(i) -> L10n.opt("scene.${panel.sceneId}.partial")
+        model.level.id == "rr_4" && panel.characters.size == 2 && panel.sceneId == "rr_sab_games" ->
+            L10n.opt("level.rr_4.duo." + panel.characters.map { it.last() }.sorted().joinToString(""))
+        model.level.id == "rr_4" && panel.characters.size == 1 ->
+            L10n.opt("level.rr_4.solo." + panel.sceneId?.removePrefix("rr_sab_"))
+        model.level.id == "rr_3" && panel.characters.size == 1 ->
+            L10n.opt("level.rr_3.solo." + panel.sceneId?.removePrefix("rr_ref_"))
+        river && panel.characters.isEmpty() -> L10n.opt("level.rr_1.start")
+        river && panel.characters == listOf("rr_alba_twins") -> L10n.opt("level.rr_1.alone")
+        panel.sceneId == "rr_alba_home" && panel.characters == listOf("rr_alba_shepherd") -> L10n.opt("level.rr_1.bring")
+        panel.sceneId == "rr_alba_home" && panel.characters == listOf("rr_alba_twins") -> L10n.opt("level.rr_1.family")
+        river && joint && time.value < .72f -> L10n.opt("level.rr_1.approach")
+        joint && !river && time.value < .27f -> L10n.opt("level.rr_1.lift")
+        joint && !river && time.value < .79f -> L10n.opt("level.rr_1.cradle")
+        else -> outcome
+    }
+    val diag = if (caption == null && !model.storyBoard) model.diagnose(i) else BoardModel.Diag.OK
     val highlighted = model.selected != null
     val hovered = drag.hover == i          // панель под перетаскиваемым токеном
     val isOrderHint = diag == BoardModel.Diag.WRONG_ORDER || diag == BoardModel.Diag.WRONG_SLOTS
     val border = when {
         hovered -> Palette.gold
+        advice != null -> Color(0xFFC52A32)
         highlighted -> Palette.gold
         isOrderHint -> Palette.gold
         diag != BoardModel.Diag.OK -> Palette.maroon
@@ -931,13 +1140,21 @@ private fun PanelCell(model: BoardModel, i: Int, cellW: androidx.compose.ui.unit
     LaunchedEffect(changeToken) {
         if (impactBeats.isNotEmpty()) { panelShake.snapTo(0f); panelShake.animateTo(1f, tween(380, easing = LinearEasing)) }
     }
-    val pDx = (sin(panelShake.value * PI * 3) * 5.0 * (1f - panelShake.value)).toFloat()
+    val warning = remember(i) { Animatable(0f) }
+    LaunchedEffect(advice, panel.sceneId, model.rejectionToken) {
+        if (advice != null) {
+            warning.snapTo(0f)
+            warning.animateTo(1f, tween(320, easing = LinearEasing))
+        }
+    }
+    val alertDx = if (advice != null) (sin(warning.value * PI * 5) * 5 * (1 - warning.value)).toFloat() else 0f
+    val pDx = alertDx + (sin(panelShake.value * PI * 3) * 5.0 * (1f - panelShake.value)).toFloat()
     Box(
         Modifier.size(cellW, cellH).graphicsLayer { translationX = pDx.dp.toPx() }
             .onGloballyPositioned { c -> drag.root?.let { drag.panelRects[i] = it.localBoundingBoxOf(c) } }
             .clip(RoundedCornerShape(10.dp))
             .background(Palette.panel)
-            .border(if (highlighted || hovered || diag != BoardModel.Diag.OK) 3.dp else 2.dp, border, RoundedCornerShape(10.dp))
+            .border(if (advice != null) 4.dp else if (highlighted || hovered || diag != BoardModel.Diag.OK) 3.dp else 2.dp, border, RoundedCornerShape(10.dp))
             .clickable(enabled = model.selected != null) { model.applySelection(i) }
     ) {
         val sid = panel.sceneId
@@ -945,13 +1162,23 @@ private fun PanelCell(model: BoardModel, i: Int, cellW: androidx.compose.ui.unit
             // сцена появляется с лёгким наплывом
             val sceneAppear = remember(sid) { Animatable(0f) }
             LaunchedEffect(sid) { sceneAppear.animateTo(1f, tween(280, easing = FastOutSlowInEasing)) }
-            val scenePainter = artPainter("scene_$sid")
+            // The settlement and the gate cannot appear before either brother starts building.
+            val frontier = (sid == "rr_found_wall" || sid == "rr_found_gate") && (queued || !model.cityBuilt(i))
+            val scenePainter = artPainter(if (frontier) "scene_rr_found_hill" else "scene_$sid")
             if (scenePainter != null) Image(scenePainter, null,
                 Modifier.fillMaxSize().graphicsLayer {
                     alpha = sceneAppear.value
                     val s = 0.9f + 0.1f * sceneAppear.value; scaleX = s; scaleY = s
                 }, contentScale = ContentScale.Crop)
-            model.sceneAction(sid)?.let { action ->
+            if (river || sid == "rr_alba_home") TiberLight(river)
+            if (caption != null && advice == null) {
+                Box(Modifier.align(Alignment.TopStart).padding(start = 4.dp, top = 5.dp, end = 32.dp)
+                    .clip(RoundedCornerShape(8.dp)).background(Palette.paper.copy(.96f))
+                    .padding(horizontal = 5.dp, vertical = 3.dp)) {
+                    Text(caption, color = Palette.ink, fontSize = 11.sp, lineHeight = 12.sp,
+                        fontFamily = Fonts.rounded, fontWeight = FontWeight.Bold)
+                }
+            } else if (advice == null) model.sceneAction(sid)?.let { action ->
                 // Отступ справа — под крестик «убрать сцену»: длинные подписи вроде
                 // «заступничество» иначе уезжали ему под кнопку.
                 Box(Modifier.padding(7.dp).padding(end = 28.dp).clip(RoundedCornerShape(10.dp))
@@ -964,7 +1191,7 @@ private fun PanelCell(model: BoardModel, i: Int, cellW: androidx.compose.ui.unit
                 }
             }
             // Постоянный значок «что тут происходит» — сердце, мечи, корона… (см. panelSymbols).
-            model.panelSymbols.getOrNull(i)?.let { sym ->
+            if (caption == null && model.motions.isEmpty()) model.panelSymbols.getOrNull(i)?.let { sym ->
                 Box(Modifier.align(Alignment.TopCenter).padding(top = 34.dp).clip(CircleShape)
                     .background(Palette.paper.copy(0.9f)).border(1.dp, Palette.ink.copy(0.35f), CircleShape)
                     .padding(5.dp), contentAlignment = Alignment.Center) {
@@ -986,8 +1213,27 @@ private fun PanelCell(model: BoardModel, i: Int, cellW: androidx.compose.ui.unit
             }
             // персонажи снизу
             val slots = model.slots(i)
-            val spriteH = cellH * 0.6f
-            Row(Modifier.align(Alignment.BottomCenter).fillMaxWidth().padding(bottom = 4.dp),
+            val spriteH = minOf(cellH * 0.6f, cellW * (if (slots == 3) 0.45f else 0.72f))
+            if (motion != null && frame != null) {
+                StoryActors(model, i, motionArt, frame, time.value >= 1f) { replay++ }
+            } else if (joint) {
+                Rescue(model, i, river, time.value) { replay++ }
+            } else if ((river || sid == "rr_alba_home") && "rr_alba_twins" in panel.characters) {
+                BoxWithConstraints(Modifier.align(Alignment.BottomCenter).fillMaxWidth(.90f)
+                    .fillMaxHeight(.77f).padding(bottom = 8.dp)) {
+                    val h = maxHeight
+                    val adult = panel.characters.firstOrNull { it != "rr_alba_twins" }
+                    Box(Modifier.align(Alignment.BottomCenter).offset(x = -h * .39f)) {
+                        if (adult == null) EmptySlot(spriteH)
+                        else CharSprite(model, i, adult, 0, spriteH, beats)
+                    }
+                    val basket = artPainter("char_rr_alba_twins")
+                    if (basket != null) TwinsBasket(basket, river, Modifier.clickable {
+                        if (model.selected != null) model.applySelection(i)
+                        else model.removeChar(i, "rr_alba_twins")
+                    })
+                }
+            } else Row(Modifier.align(Alignment.BottomCenter).fillMaxWidth().padding(bottom = 4.dp),
                 horizontalArrangement = Arrangement.Center, verticalAlignment = Alignment.Bottom) {
                 for (slot in 0 until slots) {
                     if (slot < panel.characters.size) {
@@ -1022,10 +1268,17 @@ private fun PanelCell(model: BoardModel, i: Int, cellW: androidx.compose.ui.unit
             // всплывающий символ события (у короны/любви/убийства/битвы — свой пропс/анимация)
             Box(Modifier.align(Alignment.TopCenter).padding(top = cellH * 0.14f)) {
                 beats.filter {
-                    it.kind != BoardModel.Kind.CROWN && it.kind != BoardModel.Kind.LOVE &&
+                    motion == null && it.kind != BoardModel.Kind.CROWN && it.kind != BoardModel.Kind.LOVE &&
                         it.kind != BoardModel.Kind.KILL && it.kind != BoardModel.Kind.BATTLE &&
                         it.kind != BoardModel.Kind.CONQUER && it.kind != BoardModel.Kind.MARCH
                 }.forEach { b -> key(changeToken, b) { FlyingBadge(b.symbol) } }
+            }
+            if (advice != null) {
+                StoryWarning(advice, Modifier.align(Alignment.TopStart).padding(start = 5.dp, top = 5.dp, end = 32.dp)
+                    .then(if (extraActor != null) Modifier.clickable {
+                        model.clearSelection()
+                        model.removeChar(i, extraActor)
+                    } else Modifier))
             }
             // подсказка об ошибке
             wrongHint(diag)?.let { hint ->
@@ -1036,17 +1289,58 @@ private fun PanelCell(model: BoardModel, i: Int, cellW: androidx.compose.ui.unit
                 }
             }
         } else {
-            // как на iOS: значок над подписью — пустой кадр читается как «сюда нужна сцена»
-            Column(Modifier.align(Alignment.Center), horizontalAlignment = Alignment.CenterHorizontally) {
+            if (advice != null) {
+                StoryWarning(advice, Modifier.align(Alignment.Center).padding(8.dp))
+            } else Column(Modifier.align(Alignment.Center), horizontalAlignment = Alignment.CenterHorizontally) {
                 // Только базовый набор иконок: расширенного (TouchApp/Image) в проекте нет.
                 Icon(Icons.Filled.Add, null,
                     tint = if (highlighted) Palette.maroon else Palette.inkSoft.copy(0.6f),
                     modifier = Modifier.size(20.dp))
                 Spacer(Modifier.height(4.dp))
-                Text(if (highlighted) L10n.s("ui.tap") else L10n.s("ui.scene"),
+                Text(if ((model.level.scenes.firstOrNull()?.startsWith("rr_k") == true || usesStagedCast(model.level.epoch, model.level.id)) && !highlighted) {
+                        val ready = i == 0 || model.motionKey(i-1)?.endsWith("_win${i-1}") == true
+                        if (ready) L10n.s("level.${model.level.id}.prompt$i") else L10n.s("ui.scene")
+                    } else if (model.level.id == "rr_4" && !highlighted) {
+                        when {
+                            i == 0 -> L10n.s("level.rr_4.start")
+                            i == 1 && model.motionKey(0) == "rr_sab_invite" -> L10n.s("level.rr_4.second")
+                            i == 2 && model.motionKey(1) == "rr_sab_signal" -> L10n.s("level.rr_4.third")
+                            else -> L10n.s("ui.scene")
+                        }
+                    } else if (model.level.id == "rr_3" && !highlighted) {
+                        when {
+                            i == 0 -> L10n.s("level.rr_3.start")
+                            i == 1 && model.motionKey(0) == "rr_ref_refused" -> L10n.s("level.rr_3.second")
+                            i == 2 && model.motionKey(1) == "rr_ref_asylum" -> L10n.s("level.rr_3.third")
+                            else -> L10n.s("ui.scene")
+                        }
+                    } else if (model.level.id == "rr_2" && !highlighted && model.motions.isNotEmpty()) {
+                        when {
+                            i == 0 -> L10n.s("level.rr_2.start")
+                            i == 1 && model.motionKey(0) == "rr_found_rivals" -> L10n.s("level.rr_2.second")
+                            i == 2 && model.motionKey(1) == "rr_found_founder" -> L10n.s("level.rr_2.third")
+                            else -> L10n.s("ui.scene")
+                        }
+                    }
+                    else if (i == 1 && model.snapshot(0).hasFlag("rr_alba_twins","nursed"))
+                        L10n.s("level.rr_1.follow") else if (highlighted) L10n.s("ui.tap") else L10n.s("ui.scene"),
+                    modifier = Modifier.padding(horizontal = 10.dp), textAlign = TextAlign.Center,
                     color = Palette.inkSoft.copy(0.7f), fontSize = 11.sp, fontFamily = Fonts.rounded)
             }
         }
+    }
+}
+
+@Composable
+private fun StoryWarning(message: String, modifier: Modifier) {
+    Row(modifier.clip(RoundedCornerShape(8.dp)).background(Color(0xFF941C2D))
+        .padding(horizontal = 6.dp, vertical = 5.dp), verticalAlignment = Alignment.CenterVertically) {
+        Box(Modifier.size(17.dp).background(Color.White, CircleShape), contentAlignment = Alignment.Center) {
+            Text("!", fontSize = 12.sp, lineHeight = 13.sp, fontWeight = FontWeight.Black, color = Color(0xFF941C2D))
+        }
+        Spacer(Modifier.width(5.dp))
+        Text(message, color = Color.White, fontWeight = FontWeight.Bold, fontFamily = Fonts.rounded,
+            fontSize = 11.sp, lineHeight = 12.sp)
     }
 }
 
@@ -1064,6 +1358,126 @@ private fun EmptySlot(spriteH: androidx.compose.ui.unit.Dp) {
         contentAlignment = Alignment.Center
     ) {
         Text("+", color = hint, fontSize = (spriteH.value * 0.26f).sp, fontWeight = FontWeight.Bold, fontFamily = Fonts.serif)
+    }
+}
+
+private const val ADOPTION_MS = 4000
+// Hold the beard tug and nose tap. Neighbouring drawings share the same ground line.
+private val adoptionCuts = floatArrayOf(.105f, .16f, .255f, .423f, .475f, .53f, .65f, .79f)
+private val adoptionHeight = floatArrayOf(.88f, .84f, .795f, .81f, .845f, .89f, 1f, 1f, 1f)
+private val adoptionX = floatArrayOf(-.06f, -.04f, -.02f, -.02f, -.04f, -.02f, 0f, 0f, 0f)
+
+@Composable
+private fun BoxScope.Adoption(t: Float) {
+    val index = adoptionCuts.count { t >= it }
+    val drawings = (0..8).map { artPainter("char_rr_alba_shepherd_rescue$it") }
+    val frame = drawings[index] ?: drawings.firstOrNull { it != null } ?: return
+    val settle = ((t - .79f) / .21f).coerceIn(0f,1f)
+    val tick by rememberInfiniteTransition(label="hearth").animateFloat(0f, 6.283185f,
+        infiniteRepeatable(tween(3600,easing=LinearEasing)), label="sleep")
+    val glow = ((t - .53f) / .26f).coerceIn(0f,1f)
+    androidx.compose.foundation.Canvas(Modifier.fillMaxSize()) {
+        val width = size.height * (1f - .51f * glow)
+        drawOval(Color(0x553F1D0B), Offset((size.width-width)/2 - size.height*.10f, size.height*.94f),
+            androidx.compose.ui.geometry.Size(width,size.height*.06f))
+        if (glow > 0f && glow < 1f) repeat(6) { k ->
+            val x = size.width/2 + size.height * (if (k%2==0) -.43f else .43f) * (.8f+glow*.55f)
+            val y = size.height * (.34f + (k/2)*.12f - .25f*glow)
+            val r = size.height * .033f * sin(PI*glow).toFloat()
+            val color = Color(0xFFFFEF99)
+            drawLine(color, Offset(x-r,y), Offset(x+r,y),1.4.dp.toPx())
+            drawLine(color, Offset(x,y-r*1.5f), Offset(x,y+r*1.5f),1.4.dp.toPx())
+        }
+    }
+    Image(frame,null,Modifier.align(Alignment.BottomCenter).fillMaxHeight(adoptionHeight[index])
+        .graphicsLayer {
+            translationX = size.height * (adoptionX[index] + .013f * settle * sin(tick))
+            translationY = -size.height * .009f * settle * (1f + cos(tick))
+        },alignment=Alignment.BottomCenter)
+}
+
+// Match both the scale and the ground anchor of the first shared drawing.
+@Composable
+private fun BoxWithConstraintsScope.TwinsBasket(painter: androidx.compose.ui.graphics.painter.Painter,
+                                              river: Boolean, hit: Modifier = Modifier) {
+    val x = if (river) maxWidth * .155f else maxHeight * .125f
+    Image(painter, null, Modifier.align(Alignment.BottomCenter).offset(x=x)
+        .height(maxHeight * .40f).width(minOf(maxWidth * .33f, maxHeight * .49f)).then(hit),
+        alignment=Alignment.BottomCenter)
+}
+
+// Keep the contact between hands, muzzle and basket in the same drawing.
+@Composable
+private fun BoxScope.Rescue(model: BoardModel, i: Int, river: Boolean, t: Float, replay: () -> Unit) {
+    val adult = if (river) "rr_alba_wolf" else "rr_alba_shepherd"
+    val actor = artPainter("char_$adult")
+    val babies = artPainter("char_rr_alba_twins")
+    val lower = artPainter("char_${adult}_plot")
+    val touch = if (river) artPainter("char_${adult}_defeated") else lower
+    val shelter = artPainter("char_${adult}_triumph")
+    BoxWithConstraints(Modifier.align(Alignment.BottomCenter).fillMaxWidth(.90f).fillMaxHeight(.77f)
+        .padding(bottom = 8.dp)) {
+        val w = maxWidth
+        val h = maxHeight
+        if (!river) {
+            Adoption(t)
+        } else {
+            val approach = FastOutSlowInEasing.transform((t / .32f).coerceIn(0f,1f))
+            androidx.compose.foundation.Canvas(Modifier.fillMaxSize()) {
+                val width = size.width * .66f
+                drawOval(Color(0x443F1D0B), Offset((size.width-width)/2, size.height*.924f),
+                    androidx.compose.ui.geometry.Size(width,size.height*.08f))
+            }
+            if (t < .32f && actor != null && babies != null) {
+                TwinsBasket(babies, true)
+                Image(actor,null,Modifier.align(Alignment.BottomCenter)
+                    .offset(x=w*(-.49f+.32f*approach), y=-h*.035f*kotlin.math.abs(sin(approach*PI*3).toFloat()))
+                    .height(h*.76f).width(w*.46f),alignment=Alignment.BottomCenter)
+            } else {
+                val drawing = when {
+                    t < .47f -> lower
+                    t < .68f -> touch
+                    else -> shelter
+                }
+                if (drawing != null) Image(drawing,null,Modifier.align(Alignment.BottomCenter)
+                    .fillMaxWidth().fillMaxHeight(.83f),
+                    alignment=Alignment.BottomCenter)
+            }
+        }
+        Row(Modifier.fillMaxSize()) {
+            for (id in listOf(adult,"rr_alba_twins")) Box(Modifier.weight(1f).fillMaxHeight()
+                .clickable { if (model.selected != null) model.applySelection(i) else model.removeChar(i,id) })
+        }
+    }
+    if (t >= 1f) Box(Modifier.align(Alignment.BottomEnd).padding(6.dp).size(28.dp)
+        .background(Palette.paper.copy(.93f),CircleShape).clickable(onClick=replay),
+        contentAlignment=Alignment.Center) {
+        Text("↻",color=Palette.ink,fontSize=18.sp)
+    }
+}
+
+@Composable
+private fun TiberLight(river: Boolean) {
+    val loop = rememberInfiniteTransition(label="bank")
+    val tick by loop.animateFloat(0f, 6.283185f,
+        infiniteRepeatable(tween(4200,easing=LinearEasing)),label="light")
+    androidx.compose.foundation.Canvas(Modifier.fillMaxSize()) {
+        val w = size.width
+        val h = size.height
+        if (river) {
+            repeat(17) { k ->
+                val x = w*(.11f+(k*37%75)*.01f+.017f*sin(tick+k))
+                val y = h*(.56f+(k*13%15)*.01f)
+                val glint = (.5f+.5f*sin(2*tick+k*3))
+                drawLine(Color.White.copy(alpha=.74f*glint),Offset(x,y),Offset(x+w*.07f*glint,y),1.3.dp.toPx())
+            }
+        } else {
+            repeat(9) { k ->
+                val age = (tick / 6.283185f + k/9f) % 1f
+                drawCircle(Color(0xffffcc52).copy(alpha=1f-age),1.5.dp.toPx(),
+                    Offset(w*(.92f+.036f*sin(tick*2+k)), h*(.61f-.33f*age)))
+            }
+        }
     }
 }
 
@@ -1155,12 +1569,14 @@ private fun CharSprite(model: BoardModel, i: Int, cid: String, slot: Int, sprite
     Box(contentAlignment = Alignment.TopCenter) {
         val poseName = if (useDeadPose) "char_${cid}_dead" else if (useDefeatedPose) "char_${cid}_defeated"
             else if (usePlotPose) "char_${cid}_plot" else if (useTriumphPose) "char_${cid}_triumph" else "char_$cid"
+        val puppet = cid.startsWith("rr_") || cid.startsWith("vr_") || cid.startsWith("us_") || cid.startsWith("gb_") || cid.startsWith("pl_") || cid.startsWith("fr_") || cid.startsWith("ru_") || cid.startsWith("it_") || cid.startsWith("bz_") || ContentSync.manifest?.paperActors?.contains(cid) == true
         val cdPainter = artPainter(poseName)
         if (cdPainter != null) Image(cdPainter, null,
             Modifier.height(spriteH).graphicsLayer {
                 transformOrigin = androidx.compose.ui.graphics.TransformOrigin(0.5f, 1f)
-                val s = appear.value * moScale; scaleX = s; scaleY = s
+                val s = appear.value * moScale; scaleX = if (puppet && fallsLeft) -s else s; scaleY = s
                 rotationZ = fall + tremble + moRot
+                if (puppet && !dead) rotationZ += (1f - appear.value) * (if (fallsLeft) 16f else -16f)
                 // Сдвига вниз у завала нет: вращаем вокруг ступней (transformOrigin выше),
                 // поэтому тело и так ложится на пол. С ним оно уезжало под нижнюю кромку кадра
                 // и обрезалось — выглядело как «падает за сцену».
@@ -1394,7 +1810,7 @@ private fun CharTokenT(model: BoardModel, cid: String, scale: Float, drag: DragS
 }
 
 @Composable
-private fun FactPopup(level: LevelDef, onReplay: () -> Unit, onBack: () -> Unit, onClose: () -> Unit) {
+private fun FactPopup(level: LevelDef, canContinue: Boolean, onReplay: () -> Unit, onBack: () -> Unit, onClose: () -> Unit) {
     // Тап по фону возвращает на доску, а не уводит с уровня: карточку теперь зовут вручную,
     // и закрыть её должно значить «хочу ещё посмотреть на сцену».
     //
@@ -1421,13 +1837,17 @@ private fun FactPopup(level: LevelDef, onReplay: () -> Unit, onBack: () -> Unit,
                 // в ландшафте догадаться, что надо доскроллить, было невозможно.
                 Column(Modifier.weight(1f).verticalScroll(rememberScrollState()),
                     horizontalAlignment = Alignment.CenterHorizontally) {
-                    Pill(L10n.s("ui.solved"), Palette.success.copy(0.2f))
+                    val epilogue = L10n.opt("level.${level.id}.epilogue")
+                    if (epilogue == null) Pill(L10n.s("ui.solved"), Palette.success.copy(0.2f))
+                    else Pill(accuracyLabel(level.factCard?.accuracy ?: "legend"), Palette.gold.copy(0.25f))
                     Spacer(Modifier.height(8.dp))
-                    Text(level.title, color = Palette.ink, fontSize = 22.sp, fontWeight = FontWeight.Bold,
+                    Text(epilogue ?: level.title, color = Palette.ink, fontSize = 22.sp, fontWeight = FontWeight.Bold,
                         fontFamily = Fonts.serif, textAlign = TextAlign.Center)
                     level.factCard?.let { fc ->
-                        Spacer(Modifier.height(8.dp))
-                        Pill(accuracyLabel(fc.accuracy), Palette.gold.copy(0.25f))
+                        if (epilogue == null) {
+                            Spacer(Modifier.height(8.dp))
+                            Pill(accuracyLabel(fc.accuracy), Palette.gold.copy(0.25f))
+                        }
                         Spacer(Modifier.height(8.dp))
                         Text(fc.text, color = Palette.ink, fontSize = 14.sp, fontFamily = Fonts.rounded)
                         Spacer(Modifier.height(8.dp))
@@ -1444,7 +1864,7 @@ private fun FactPopup(level: LevelDef, onReplay: () -> Unit, onBack: () -> Unit,
                     }
                     Box(Modifier.clip(RoundedCornerShape(30.dp)).background(Palette.maroon).clickable { onClose() }
                         .padding(horizontal = 30.dp, vertical = 10.dp)) {
-                        Text(L10n.s("ui.next"), color = Palette.paper, fontSize = 16.sp, fontWeight = FontWeight.Bold, fontFamily = Fonts.serif)
+                        Text(L10n.s(if (canContinue) "ui.next" else "ui.to_map"), color = Palette.paper, fontSize = 16.sp, fontWeight = FontWeight.Bold, fontFamily = Fonts.serif)
                     }
                 }
             }
@@ -1472,10 +1892,10 @@ private fun accuracyLabel(acc: String) = when (acc) {
 
 /** Подсказка к уровню — затемнение + книжная карточка (по кнопке ⓘ, как на iOS). */
 /** Подсказка в стиле финального окна: пергамент-карточка с плашкой «Подсказка», заголовком и текстом. */
-@Composable private fun HintPopup(title: String, text: String, onClose: () -> Unit) {
+@Composable private fun IntroPopup(levelKey: String, title: String, text: String, epoch: String?, onClose: () -> Unit) {
     // indication = null у обеих зон — та же история, что и в FactPopup: с обычным ripple
     // подложка во весь экран вспыхивала на каждый жест прокрутки текста, и это читалось
-    // как мигание экрана. Карточка вдобавок съедает касания, иначе скролл длинной подсказки
+    // как мигание экрана. Карточка вдобавок съедает касания, иначе скролл длинного вступления
     // попутно жмёт «закрыть» на фоне.
     val dismiss = remember { MutableInteractionSource() }
     val swallow = remember { MutableInteractionSource() }
@@ -1486,8 +1906,14 @@ private fun accuracyLabel(acc: String) = when (acc) {
             .clickable(interactionSource = swallow, indication = null) { }) {
             Column(Modifier.padding(22.dp).verticalScroll(rememberScrollState()),
                 horizontalAlignment = Alignment.CenterHorizontally) {
-                Pill(L10n.s("ui.hint"), Palette.gold.copy(0.25f))
-                Spacer(Modifier.height(10.dp))
+                if (isStoryChapter(epoch, levelKey)) {
+                    Pill(L10n.s(when (epoch) {
+                        "rome", "rome_redesign" -> "ui.rr_intro"
+                        "vietnam", "vietnam_redesign" -> "ui.vr_intro"
+                        else -> "chapter.$epoch.title"
+                    }), Palette.gold.copy(0.25f))
+                    Spacer(Modifier.height(10.dp))
+                }
                 Text(title, color = Palette.ink, fontSize = 22.sp, fontWeight = FontWeight.Bold,
                     fontFamily = Fonts.serif, textAlign = TextAlign.Center)
                 if (text.isNotEmpty()) {

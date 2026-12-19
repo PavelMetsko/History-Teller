@@ -1,0 +1,56 @@
+{
+ "id": "vr_12",
+ "epoch": "vietnam_redesign",
+ "order": 230,
+ "act": "Акт II · Древность и северное владычество",
+ "panels": 3,
+ "cover": "vr_12_s0",
+ "music": "vietnam_battle",
+ "scenes": [
+  "vr_12_s2",
+  "vr_12_s0",
+  "vr_12_s1",
+  "vr_12_s3"
+ ],
+ "characters": [
+  "vr_12_c1",
+  "vr_12_c2",
+  "vr_12_c0"
+ ],
+ "solution": [
+  {
+   "scene": "vr_12_s0",
+   "characters": [
+    "vr_12_c1",
+    "vr_12_c0"
+   ]
+  },
+  {
+   "scene": "vr_12_s1",
+   "characters": [
+    "vr_12_c0",
+    "vr_12_c1"
+   ]
+  },
+  {
+   "scene": "vr_12_s2",
+   "characters": [
+    "vr_12_c2",
+    "vr_12_c0"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "vr_12_c2",
+     "is": "vr_12_done2"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "id": "rr_29",
+ "epoch": "rome_redesign",
+ "order": 290,
+ "act": "Ранняя республика",
+ "panels": 3,
+ "cover": "rr_k29_s0",
+ "music": "italy_tension",
+ "scenes": [
+  "rr_k29_s3",
+  "rr_k29_s2",
+  "rr_k29_s1",
+  "rr_k29_s0"
+ ],
+ "characters": [
+  "rr_k29_c67",
+  "rr_k29_c66",
+  "rr_k29_c64"
+ ],
+ "solution": [
+  {
+   "scene": "rr_k29_s0",
+   "characters": [
+    "rr_k29_c67",
+    "rr_k29_c64"
+   ]
+  },
+  {
+   "scene": "rr_k29_s1",
+   "characters": [
+    "rr_k29_c66",
+    "rr_k29_c64"
+   ]
+  },
+  {
+   "scene": "rr_k29_s2",
+   "characters": [
+    "rr_k29_c66",
+    "rr_k29_c64"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "rr_k29_c66",
+     "is": "rr_k29_done2"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "legend"
+ }
+}

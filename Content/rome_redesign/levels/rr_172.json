@@ -1,0 +1,57 @@
+{
+ "id": "rr_172",
+ "epoch": "rome_redesign",
+ "order": 1720,
+ "act": "От Тиберия до Домициана",
+ "panels": 3,
+ "cover": "rr_k172_s0",
+ "music": "italy_tension",
+ "scenes": [
+  "rr_k172_s1",
+  "rr_k172_s3",
+  "rr_k172_s0",
+  "rr_k172_s2"
+ ],
+ "characters": [
+  "rr_k172_c271",
+  "rr_k172_c331",
+  "rr_k172_c330",
+  "rr_k172_c165"
+ ],
+ "solution": [
+  {
+   "scene": "rr_k172_s0",
+   "characters": [
+    "rr_k172_c331",
+    "rr_k172_c271"
+   ]
+  },
+  {
+   "scene": "rr_k172_s1",
+   "characters": [
+    "rr_k172_c271",
+    "rr_k172_c330"
+   ]
+  },
+  {
+   "scene": "rr_k172_s2",
+   "characters": [
+    "rr_k172_c330",
+    "rr_k172_c165"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "rr_k172_c330",
+     "is": "rr_k172_done2"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

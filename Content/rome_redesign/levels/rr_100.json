@@ -1,0 +1,57 @@
+{
+ "id": "rr_100",
+ "epoch": "rome_redesign",
+ "order": 1000,
+ "act": "Кризис республики",
+ "panels": 3,
+ "cover": "rr_k100_s0",
+ "music": "italy_tension",
+ "scenes": [
+  "rr_k100_s2",
+  "rr_k100_s3",
+  "rr_k100_s1",
+  "rr_k100_s0"
+ ],
+ "characters": [
+  "rr_k100_c235",
+  "rr_k100_c234",
+  "rr_k100_c225",
+  "rr_k100_c236"
+ ],
+ "solution": [
+  {
+   "scene": "rr_k100_s0",
+   "characters": [
+    "rr_k100_c236",
+    "rr_k100_c225"
+   ]
+  },
+  {
+   "scene": "rr_k100_s1",
+   "characters": [
+    "rr_k100_c225",
+    "rr_k100_c234"
+   ]
+  },
+  {
+   "scene": "rr_k100_s2",
+   "characters": [
+    "rr_k100_c225",
+    "rr_k100_c235"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "rr_k100_c225",
+     "is": "rr_k100_done2"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

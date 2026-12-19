@@ -21,6 +21,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import hashlib
 import os
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -88,17 +89,29 @@ def existing_objects(s3, bucket: str) -> dict:
 
 def run(bucket: str, src: Path, dry: bool):
     import json
-    env = load_env()
-    s3 = client(env)
 
     manifest_path = src / "manifest.json"
     if not manifest_path.exists():
         sys.exit(f"нет {manifest_path} — сначала python3 tools/publish_content.py")
-    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    raw_manifest = manifest_path.read_bytes()
+    manifest = json.loads(raw_manifest)
 
     # хеш → логический путь, чтобы объекту без расширения проставить осмысленный Content-Type
     kind = {ref["h"]: logical for logical, ref in manifest["files"].items()}
 
+    # Validate exactly the manifest's objects, including local linked builds.
+    # A source edited after staging must never be published under its old digest.
+    for digest in kind:
+        if len(digest)!=64 or any(c not in "0123456789abcdef" for c in digest):
+            sys.exit("Invalid object ID")
+        p = src / 'f' / digest
+        if not p.is_file() or hashlib.sha256(p.read_bytes()).hexdigest() != digest:
+            sys.exit(f"Changed or missing staged object: {p}")
+    if manifest.get("minAppVersion") == "5.0.0":
+        from check_staged_bundle import check, LANGS
+        check(src, LANGS, 2087)
+    env = load_env()
+    s3 = client(env)
     try:
         have = existing_objects(s3, bucket)
     except s3.exceptions.NoSuchBucket:
@@ -106,7 +119,8 @@ def run(bucket: str, src: Path, dry: bool):
     print(f"в бакете уже {len(have)} объектов")
 
     todo = []
-    for p in sorted((src / "f").iterdir()):
+    for digest in sorted(kind):
+        p = src / "f" / digest
         key = f"f/{p.name}"
         if have.get(key) == p.stat().st_size:
             continue
@@ -124,8 +138,11 @@ def run(bucket: str, src: Path, dry: bool):
     def put(item):
         nonlocal done
         p, key = item
+        data=p.read_bytes()
+        if hashlib.sha256(data).hexdigest()!=p.name:
+            raise ValueError(f"Object changed during upload: {p}")
         s3.put_object(
-            Bucket=bucket, Key=key, Body=p.read_bytes(),
+            Bucket=bucket, Key=key, Body=data,
             ContentType=content_type(kind.get(p.name, "")),
             CacheControl="public, max-age=31536000, immutable",
         )
@@ -138,7 +155,7 @@ def run(bucket: str, src: Path, dry: bool):
 
     # Манифест — последним: он и есть переключатель версии.
     s3.put_object(
-        Bucket=bucket, Key="manifest.json", Body=manifest_path.read_bytes(),
+        Bucket=bucket, Key="manifest.json", Body=raw_manifest,
         ContentType="application/json", CacheControl="no-cache",
     )
     print(f"manifest.json v{manifest['version']} опубликован — версия переключена")

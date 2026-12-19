@@ -1,0 +1,19 @@
+{
+ "twins":[10,130,213,396,334],
+ "shepherd":[10,728,6,350,562],
+ "shepherd_plot":[10,48,700,528,534],
+ "shepherd_triumph":[10,744,602,404,636],
+ "wolf":[9,14,60,502,472],
+ "wolf_plot":[9,550,148,692,412],
+ "wolf_defeated":[9,2,740,630,426],
+ "wolf_triumph":[9,640,690,604,518],
+ "shepherd_rescue0":[13, 8, 6, 396, 387],
+ "shepherd_rescue1":[13, 434, 24, 388, 369],
+ "shepherd_rescue2":[13, 840, 46, 401, 351],
+ "shepherd_rescue3":[13, 8, 444, 396, 357],
+ "shepherd_rescue4":[13, 422, 430, 373, 372],
+ "shepherd_rescue5":[13, 880, 414, 329, 386],
+ "shepherd_rescue6":[13, 82, 814, 276, 435],
+ "shepherd_rescue7":[13, 456, 812, 329, 437],
+ "shepherd_rescue8":[13, 908, 814, 274, 434]
+}

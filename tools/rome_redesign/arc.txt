@@ -1,0 +1,329 @@
+101 33–35 240,250,271 117:240,271 46:271,250 26:250,240 41:2
+Цена молчания|The price of silence
+Кто помешал царю назвать тех, кого он подкупил?|Who stopped the king from naming those he bribed?
+Прошло десять лет. Рим воюет с Югуртой, царём Нумидии в Африке. Ходят слухи, что царь подкупил римских военачальников. Его вызвали в Рим назвать имена. Югурта шлёт золото трибуну, который может остановить допрос.|Ten years later Rome is at war with Jugurtha, king of Numidia in Africa. Rumour says he bribed Roman commanders. Summoned to Rome to name names, Jugurtha sends gold to a tribune who can stop the questioning.
+Шатёр/Кто повезёт золото царя?/Шатёр — Югурта, Гонец./«Передай моим друзьям»./Гонец взял кошель.|Tent/Who carries the gold?/Tent — Jugurtha, Courier./“For my friends.”/The courier takes the purse.
+Сделка/Кто возьмёт деньги у гонца?/Сделка — Гонец, Трибун./«Останови допрос»./Трибун принял золото.|Deal/Who takes the gold?/Deal — Courier, Tribune./“Stop the questioning.”/The tribune takes the money.
+Форум/Кто не даст Югурте ответить?/Форум — Трибун, Югурта./«Назови имена!»/Трибун прервал допрос царя.|Forum/Who fears the answer?/Forum — Tribune, Jugurtha./“Name them!”/A tribune stops the questioning.
+Лагерь/Эта сцена здесь лишняя.|Camp/This scene does not belong here.
+Почему Югурта не назвал имён?|Why did Jugurtha name no one?
+В 111 году до н. э. Югурту вызвали в Рим. Его просили назвать римлян, которые брали у него деньги. По словам Саллюстия, подкупленный трибун запретил царю отвечать. Война продолжилась, а римляне стали подозревать в измене собственных командиров.|In 111 BC Rome summoned Jugurtha to name the Romans he had bribed. Sallust says a bribed tribune stopped him answering. The war continued and Romans suspected their own commanders of betrayal.
+
+102 86 167,242,245 111:245 26:242,245 41:245,167 55:2
+Без земли, но с мечом|No land, but a sword
+Как бедняку попасть в легион?|How can a poor man join a legion?
+Война с Югуртой затянулась. Новый римский командующий Марий набирает солдат для похода в Африку. Молодой римлянин готов идти, но у него нет земли. А при наборе обычно спрашивают, чем владеет семья.|The war with Jugurtha drags on. Rome’s new commander Marius recruits troops for Africa. A young Roman volunteers but owns no land. Recruiters usually ask what his family owns.
+Хутор/Кому нечего записать при переписи?/Хутор — Доброволец./«Даже поле чужое»./У юноши нет земли.|Farm/Who owns nothing?/Farm — Volunteer./“Even this field is borrowed.”/The youth owns no land.
+Набор/Кто примет добровольца?/Набор — Марий, Доброволец./«Готов идти со мной?»/Марий записал бедняка.|Recruitment/Who accepts the volunteer?/Recruitment — Marius, Volunteer./“Will you come?”/Marius signs him up.
+Лагерь/Кто научит новичка держать меч?/Лагерь — Доброволец, Легионер./«Встань рядом»./Новичок в строю.|Camp/Who trains the recruit?/Camp — Volunteer, Legionary./“Stand by me.”/The recruit joins the ranks.
+Суд/Эта сцена здесь лишняя.|Court/This scene does not belong here.
+Кто теперь мог служить?|Who could serve?
+В 107 году до н. э. Марий принял в армию многих бедняков, которые сами вызвались служить. Для них поход стал способом заработать. Позже ветераны всё чаще ждали, что полководец поможет им получить землю после службы.|In 107 BC Marius enlisted many poor volunteers. Campaigning offered them a living. Veterans increasingly looked to commanders to help them obtain land after service.
+
+103 102–113 243,240,241 117:241,240 92:243,241 50:243,241,240 46:2
+Гость или пленник?|Guest or prisoner?
+Как взять Югурту без боя?|Capture Jugurtha without a battle.
+Армия Мария теснит Югурту. Тот ищет защиты у Бокха, отца своей жены и царя соседней страны. Марий посылает на переговоры своего помощника Суллу. Бокх хочет мира с Римом. Чем за него заплатить?|As Marius advances, Jugurtha seeks shelter with his wife’s father, King Bocchus. Marius sends his officer Sulla to negotiate. Bocchus wants peace with Rome. What price will he pay?
+Убежище/Кто приютил беглеца?/Убежище — Бокх, Югурта./«Здесь ты в безопасности»./Югурта доверился Бокху.|Refuge/Who shelters the fugitive?/Refuge — Bocchus, Jugurtha./“You are safe.”/Jugurtha trusts Bocchus.
+Переговоры/С кем Бокх поговорит без гостя?/Переговоры — Сулла, Бокх./«Чего хочет Рим?»/Сулла требует выдать Югурту.|Parley/Who meets Bocchus alone?/Parley — Sulla, Bocchus./“What does Rome want?”/Sulla demands Jugurtha.
+Встреча/Кого двое позовут на встречу?/Встреча — Сулла, Бокх, Югурта./«Где моя охрана?»/Бокх передал Югурту Сулле.|Meeting/Who joins the two men?/Meeting — Sulla, Bocchus, Jugurtha./“Where are my guards?”/Bocchus hands Jugurtha over.
+Сенат/Эта сцена здесь лишняя.|Senate/This scene does not belong here.
+Кому досталась слава?|Who got the credit?
+В 105 году до н. э. Бокх выдал Югурту Сулле. Война закончилась. Победу праздновал командующий Марий, а Сулла заказал печать с изображением встречи. Спор о том, кто поймал царя, надолго рассорил двух римлян.|In 105 BC Bocchus surrendered Jugurtha to Sulla. Marius celebrated victory as commander. Sulla had the handover engraved on his seal. Credit for the capture became a lasting rivalry.
+
+104 18–27 246,167,247,242 104:242,246 118:242,246,167 105:242,247,167 75:2
+Две армии, две дороги|Two armies, two roads
+Разбей врагов, пока они не соединились.|Beat the armies before they meet.
+После победы в Африке Рим поручил Марию защищать Италию. С севера идут два народа. Тевтоны движутся вдоль побережья, а кимвры выбрали путь через Альпы. С холма Марий видит только тевтонов.|After his victory in Africa, Marius must defend Italy. Two peoples approach from the north. The Teutones follow the coast. The Cimbri cross the Alps. Marius can see only the Teutones from his hill.
+Высота/За кем наблюдает Марий?/Высота — Марий, Тевтон./«Подождём»./Тевтоны прошли мимо.|Ridge/Who passes Marius?/Ridge — Marius, Teuton./“Wait.”/The Teutones pass.
+Долина/Кого первым настигнут Марий и легионер?/Долина — Марий, Тевтон, Легионер./«Теперь за ними!»/Тевтоны разбиты.|Valley/Who faces Marius and his soldier first?/Valley — Marius, Teuton, Legionary./“Follow them!”/The Teutones fall.
+Верцеллы/Кто уже перешёл Альпы?/Верцеллы — Марий, Кимвр, Легионер./«Снова в строй!»/Римляне одолели кимвров.|Vercellae/Who crossed the Alps?/Vercellae — Marius, Cimbrian, Legionary./“Form up again!”/The Cimbri fall.
+Гавань/Эта сцена здесь лишняя.|Port/This scene does not belong here.
+Почему Марий не бросился сразу в бой?|Why did Marius wait?
+Тевтоны прошли мимо римского лагеря. Марий пошёл за ними и в 102 году до н. э. разбил их у Акв Секстиевых. Теперь он мог помочь второму римскому командиру, Катулу. Через год они вместе победили кимвров у Верцелл.|Marius let the Teutones pass his camp, followed them and defeated them at Aquae Sextiae in 102 BC. He was now free to join the Roman commander Catulus. Together they defeated the Cimbri at Vercellae the next year.
+
+105 I.35–36 249,244,248 26:249,248 46:248,244 42:248,249 41:2
+Невыполненное обещание|A broken promise
+Кто пообещал союзникам право голоса?|Who promised the allies a vote?
+Спустя десять лет союзники Рима в Италии, италики, всё ещё не могут голосовать в Риме. Ещё Гай Гракх пытался это изменить. Теперь народный трибун Друз хочет дать им гражданство. Сенаторы против.|Ten years after the victory over the Cimbri, Rome’s Italian allies still cannot vote in Rome. Gaius Gracchus tried to change that. Now the tribune Drusus wants to grant them citizenship. Senators object.
+Площадь/Кому италик расскажет о службе?/Площадь — Италик, Друз./«Почему я не голосую?»/Друз обещал помочь.|Square/Who hears the ally?/Square — Italian, Drusus./“Why can’t I vote?”/Drusus promises help.
+Сенат/Кто возразит Друзу?/Сенат — Друз, Сенатор./«Мы потеряем голоса!»/Предложение встретило отпор.|Senate/Who opposes Drusus?/Senate — Drusus, Senator./“We’ll lose votes!”/The proposal meets resistance.
+У дома/Кого союзник больше не застанет в живых?/У дома — Друз, Италик./«Я пришёл за ответом»./Друз убит. Помочь некому.|Door/Who has died when the ally returns?/Door — Drusus, Italian./“I came for an answer.”/Drusus is dead.
+Лагерь/Эта сцена здесь лишняя.|Camp/This scene does not belong here.
+Почему италики взялись за оружие?|Why take up arms?
+В 91 году до н. э. Друза убили у него дома. Кто нанёс удар, так и осталось неизвестно. Для многих союзников вместе с Друзом погибла надежда мирно получить римское гражданство. Вскоре началась война.|Drusus was murdered at home in 91 BC. His killer remained unknown. Many allies lost hope of gaining citizenship peacefully. War soon followed.
+
+106 I.37–41 167,249,250 41:249,167 119:249,167 76:249,250 85:2
+Вчерашние товарищи|Former comrades
+Почему два солдата оказались по разные стороны стены?|Why are old comrades fighting each other?
+После гибели Друза в городе Аскуле вспыхнуло восстание. Италик спешит домой. У стен он видит римского легионера, с которым ещё недавно служил вместе. Союзники уже собирают свой совет в Корфинии.|After the death of Drusus, Asculum rises in revolt. An Italian rushes home to defend it. At the walls he finds a Roman legionary who once served beside him. The allies are forming a council of their own at Corfinium.
+Лагерь/Кто раньше делил палатку?/Лагерь — Италик, Легионер./«Держись рядом»./Они служили вместе.|Camp/Who shared a tent?/Camp — Italian, Legionary./“Stay close.”/They served together.
+Аскул/Кто встретится у стен родного города?/Аскул — Италик, Легионер./«Теперь я защищаю свой дом!»/Вчерашние друзья стали врагами.|Asculum/Who meets at the walls?/Asculum — Italian, Legionary./“I defend my home!”/Friends become enemies.
+Корфиний/Кого италик выберет в свой совет?/Корфиний — Италик, Советник./«Выберем своего!»/У союзников своя власть.|Corfinium/Who will the ally elect?/Corfinium — Italian, Councillor./“One of our own!”/The allies govern themselves.
+Амбар/Эта сцена здесь лишняя.|Granary/This scene does not belong here.
+Почему войну назвали Союзнической?|Why the Social War?
+В 91 году до н. э. против Рима выступили многие его союзники в Италии. Они создали собственное государство со столицей в Корфинии и чеканили монеты с именем Италии. Риму пришлось воевать с людьми, которых он сам обучил.|In 91 BC many Italian allies rebelled. They formed a state centred on Corfinium and minted coins bearing Italy’s name. Rome faced men it had trained.
+
+107 I.49–53 238,244,250,249 46:244,250 54:250,249 114:249,238 57:2
+Голос за мир|A vote for peace
+Дай италику право голосовать в Риме.|Give an Italian a vote in Rome.
+Пока одни италийские города воюют, другие верны Риму. Сенатор предлагает наградить тех, кто сохранил мир. У чиновника уже готов список жителей.|Some towns fight while others stay loyal. A senator wants to reward loyalty. A clerk has a list ready.
+Сенат/Кто передаст решение чиновнику?/Сенат — Сенатор, Чиновник./«Начнём с верных городов»./Сенат одобрил предложение.|Senate/Who briefs the clerk?/Senate — Senator, Clerk./“Loyal towns first.”/The proposal wins support.
+Запись/Кого чиновник запишет гражданином?/Запись — Чиновник, Италик./«Твоё имя?»/Италик в списке.|Register/Who registers with the clerk?/Register — Clerk, Italian./“Your name?”/The Italian is listed.
+Выборы/Рядом с кем теперь встанет италик?/Выборы — Италик, Гражданин./«Вот твоя табличка»./Новый гражданин может голосовать.|Election/Who votes beside the Italian?/Election — Italian, Citizen./“Your ballot.”/A new citizen votes.
+Осада/Эта сцена здесь лишняя.|Siege/This scene does not belong here.
+Все получили право голоса сразу?|Did everyone get a vote at once?
+В 90 году до н. э. Рим предложил гражданство верным союзникам. В следующем году новые законы позволили получить его и другим италикам. Война пошла на убыль. Споры о том, как считать голоса новых граждан, ещё долго продолжались.|Rome offered citizenship to loyal allies in 90 BC. Further laws extended it to others the next year. Fighting waned but arguments about counting new voters continued.
+
+108 I.55–56 244,250,243,242 46:243,244 114:244,242,250 41:243,250 75:2
+Два командира на один поход|One campaign, two generals
+Как Марий получил командование, которое сенат доверил Сулле?|How did Marius take command after the Senate chose Sulla?
+На востоке царь Митридат захватил римские земли. Сенат уже поручил поход Сулле. Но его бывший командир Марий тоже хочет вести армию. Трибун Сульпиций предлагает решить спор голосованием.|King Mithridates has seized Roman lands in the east. The Senate has given Sulla command of the campaign. His former commander Marius wants the job too. The tribune Sulpicius calls for a vote.
+Сенат/Кому сенатор поручит поход?/Сенат — Сулла, Сенатор./«Отправляйся на восток»./Сулла получил армию.|Senate/Who gets the campaign?/Senate — Sulla, Senator./“Go east.”/Sulla takes command.
+Собрание/Кого Сульпиций предложит вопреки сенатору?/Собрание — Сенатор, Марий, Сульпиций./«Пусть решит народ»./Командование отдали Марию.|Assembly/Who does the tribune propose against the Senate?/Assembly — Senator, Marius, Sulpicius./“Let the people decide.”/Marius wins command.
+Лагерь/Кому адресовано решение Сульпиция?/Лагерь — Сулла, Сульпиций./«У похода новый командир»./Сулла узнал о своей отставке.|Camp/Who receives the tribune’s order?/Camp — Sulla, Sulpicius./“A new commander.”/Sulla learns he is dismissed.
+Гавань/Эта сцена здесь лишняя.|Harbour/This scene does not belong here.
+Почему солдаты поддержали Суллу?|Why back Sulla?
+В 88 году до н. э. народное собрание передало командование Марию. Солдаты Суллы боялись, что Марий наберёт других и добыча достанется им. Сулла понял, что войско готово сражаться за своего командира даже в Италии.|In 88 BC the assembly transferred command to Marius. Sulla’s men feared losing the campaign and its spoils to new recruits. Sulla realised they would fight for him even in Italy.
+
+109 I.57–60 243,242,167 41:243,167 42:167,243 120:243,242 82:2
+Легионы у своих ворот|Legions at their own gates
+Куда Сулла повернул армию вместо похода на восток?|Where did Sulla take his army instead of going east?
+Марий получил командование. Но солдаты в лагере по-прежнему слушаются Суллу. Между ним и соперником остались ворота родного города.|Marius has command but the troops still obey Sulla. Only the gates of Rome separate the rivals.
+Лагерь/Кого послушает легионер?/Лагерь — Сулла, Легионер./«Идёте со мной?»/Солдаты пошли за Суллой.|Camp/Whom does the legionary obey?/Camp — Sulla, Legionary./“With me?”/The soldiers follow Sulla.
+Ворота/Кто подведёт солдат к Риму?/Ворота — Легионер, Сулла./«Это же наши стены!»/Легионы вошли в Рим.|Gates/Who leads the troops to Rome?/Gates — Legionary, Sulla./“Our own walls!”/The legions enter Rome.
+Улицы/Кого Сулла вытеснит из города?/Улицы — Сулла, Марий./«Они уже здесь!»/Марий бежал.|Streets/Who flees from Sulla?/Streets — Sulla, Marius./“They’re here!”/Marius flees.
+Пролив/Эта сцена здесь лишняя.|Strait/This scene does not belong here.
+Какую черту переступил Сулла?|What line did Sulla cross?
+В 88 году до н. э. Сулла привёл легионы в Рим. Марий бежал. Сулла вернул себе командование и вскоре отправился на восток. Теперь каждый полководец видел, как отменить решение граждан с помощью собственной армии.|In 88 BC Sulla marched his legions into Rome. Marius fled. Sulla regained command and went east. Other generals saw that an army could overturn a vote.
+
+110 I.95–96 238,243,228,244 46:243,244 121:244,238 111:238,228 55:2
+Имя на доске|A name on the board
+Как человек мог лишиться дома без суда?|How can a man lose his home without trial?
+Пока Сулла воевал на востоке, его враги вернули себе Рим. Через несколько лет Сулла снова взял город. Сенатор несёт на площадь список имён. У доски ждут двое соседей. Один боится за свой дом, другой готов его купить.|While Sulla fought in the east, his enemies regained Rome. Years later Sulla has taken the city again. A senator carries a list of names to the square. One neighbour fears for his home. Another is ready to buy it.
+Приказ/Кто передаст список сенатору?/Приказ — Сулла, Сенатор./«Вывесить сегодня»./Сулла утвердил имена.|Order/Who gives the senator a list?/Order — Sulla, Senator./“Post it today.”/Sulla approves the names.
+Доска/Кто увидит своё имя у сенатора?/Доска — Сенатор, Гражданин./«Это моё имя!»/Гражданин объявлен вне закона.|Board/Who reads the senator’s list?/Board — Senator, Citizen./“My name!”/The citizen is outlawed.
+Усадьба/Кто купит дом изгнанного хозяина?/Усадьба — Гражданин, Богач./«Продано!»/У дома новый владелец.|Estate/Who buys the outlaw’s home?/Estate — Citizen, Landowner./“Sold!”/The house changes hands.
+Суд/Эта сцена здесь лишняя.|Court/This scene does not belong here.
+Что такое проскрипции?|What were proscriptions?
+В 82 году до н. э. Сулла начал публиковать списки людей, которых можно было безнаказанно убить. За их головы платили, а имущество продавали с торгов. Такие списки называли проскрипциями. На беде одних семей другие нажили состояние.|In 82 BC Sulla began publishing lists of people who could be killed with impunity. There were rewards and property auctions. These proscriptions made fortunes at other families’ expense.
+
+111 8 253,252,251 122:251,253 42:251,252 47:251,253 55:2
+Оружие с кухни|Kitchen weapons
+Выведи гладиаторов из Капуи без мечей.|Escape Capua without swords.
+Через девять лет после расправ Суллы в Капуе раскрыли план побега. Здесь рабов учат драться на арене. Гладиатор Спартак и его товарищ без оружия. У выхода стражник, а за ближайшей дверью готовят обед.|Nine years after Sulla’s purges, an escape plot comes to light in Capua. Slaves here train to fight in the arena. Spartacus and a fellow gladiator have no weapons. A guard blocks the exit. Dinner is cooking next door.
+Кухня/Где двое найдут хоть что-то острое?/Кухня — Спартак, Гладиатор./«Хватай нож!»/Гладиаторы вооружились.|Kitchen/Where can the pair find blades?/Kitchen — Spartacus, Gladiator./“Grab a knife!”/The men arm themselves.
+Выход/Кто преградит путь Спартаку?/Выход — Спартак, Стражник./«Дорогу!»/Стражник отступил.|Exit/Who bars Spartacus’ way?/Exit — Spartacus, Guard./“Move!”/The guard retreats.
+Дорога/Кто разделит со Спартаком добычу?/Дорога — Спартак, Гладиатор./«В повозках мечи!»/У беглецов настоящее оружие.|Road/Who shares the spoils?/Road — Spartacus, Gladiator./“Swords in the carts!”/The fugitives have weapons.
+Суд/Эта сцена здесь лишняя.|Court/This scene does not belong here.
+Где беглецы взяли мечи?|Where did they get swords?
+В 73 году до н. э. около семидесяти гладиаторов бежали из Капуи с кухонными ножами и вертелами. По дороге они захватили повозки с оружием. К Спартаку начали стекаться рабы из соседних имений. Побег перерос в восстание.|In 73 BC about seventy gladiators fled Capua with knives and spits. They seized wagons of weapons. Slaves from nearby estates joined Spartacus and the escape became a revolt.
+
+112 9 252,251,253 123:251,253 124:253,251 125:251,252 42:2
+Лестница из лозы|A ladder of vines
+Спустись с Везувия мимо римской охраны.|Get down Vesuvius past the guards.
+Беглецы из Капуи укрылись на склоне Везувия. Римский командир Глабр перекрыл единственную тропу и ждёт, когда у людей Спартака кончится еда. Над обрывом вьётся дикий виноград.|The fugitives from Capua have taken refuge on Mount Vesuvius. The Roman commander Glaber blocks the only trail and waits for Spartacus and his men to starve. Wild vines grow over the cliff.
+Вершина/Что двое сплетут из лозы?/Вершина — Спартак, Гладиатор./«Крепко держит!»/Лестница готова.|Summit/What can they weave?/Summit — Spartacus, Gladiator./“It holds!”/The ladder is ready.
+Обрыв/Куда Спартак с товарищем опустят лестницу?/Обрыв — Гладиатор, Спартак./«Дальше по одному»./Беглецы спустились незаметно.|Cliff/Where can both climb down?/Cliff — Gladiator, Spartacus./“One at a time.”/They slip down unseen.
+Лагерь/Кого Спартак застанет со спины?/Лагерь — Спартак, Глабр./«Но тропу же охраняют!»/Глабр потерял лагерь.|Camp/Who is caught from behind?/Camp — Spartacus, Glaber./“But we guard the trail!”/Glaber loses the camp.
+Ворота/Эта сцена здесь лишняя.|Gate/This scene does not belong here.
+Как осаждённые сами напали на римлян?|How did the trapped men attack?
+По рассказу Плутарха, беглецы сплели из виноградных лоз длинные лестницы и спустились с обрыва. Глабр охранял тропу. Удар с другой стороны застал его врасплох. Спартак захватил лагерь, и к победителям потянулись новые люди.|Plutarch says the fugitives wove ladders from vines and climbed down a cliff. Glaber watched the trail. Attacking from behind, Spartacus took the camp and attracted more followers.
+
+113 10–11 253,254,167,251 104:254,167 126:167,251 47:251,253 82:2
+Ночь у рва|Snow over the ditch
+Проведи людей Спартака через ров Красса.|Cross Crassus’ ditch.
+Армия Спартака дошла до юга Италии. Пираты обещали переправить людей на Сицилию, но уплыли без них. Римский полководец Красс отрезал путь назад глубоким рвом. Ночью пошёл снег. Как пройти мимо стражи?|Spartacus has reached southern Italy. Pirates promised to take his men to Sicily but sailed away without them. The Roman general Crassus has cut off the way back with a deep ditch. Snow falls. How can they slip past the guards?
+Приказ/Кому Красс поручит копать?/Приказ — Красс, Легионер./«От моря до моря»./Римляне перекрыли путь.|Orders/Who digs for Crassus?/Orders — Crassus, Legionary./“From sea to sea.”/The route is cut.
+Ров/Мимо чьего поста пройдёт Спартак?/Ров — Легионер, Спартак./«Снег скроет нас»./Через ров можно пройти.|Ditch/Whose post must Spartacus pass?/Ditch — Legionary, Spartacus./“Snow will hide us.”/A crossing opens.
+Прорыв/Кого Спартак уведёт за собой?/Прорыв — Спартак, Гладиатор./«Пока не рассвело!»/Гладиаторы вырвались.|Breakout/Who follows Spartacus?/Breakout — Spartacus, Gladiator./“Before sunrise!”/The gladiators break free.
+Пролив/Пираты уплыли. Выбираться придётся по суше.|Strait/The pirates are gone. Find a way out by land.
+Удалось ли Спартаку уйти?|Did he escape?
+Зимой 72–71 годов до н. э. часть восставших засыпала участок рва землёй и ветками и прорвалась наружу. Теперь Крассу пришлось догонять беглецов. В 71 году его войско разбило Спартака. Сам Спартак погиб в бою.|In the winter of 72–71 BC some rebels filled part of the ditch with earth and branches and broke out. Crassus pursued them and defeated them in 71 BC. Spartacus died in battle.
+
+114 24–28 257,255,165 75:257,165 46:255,165 127:255,257,165 101:2
+Море без пиратов|A sea without pirates
+Освободи путь кораблям с зерном.|Clear the grain route.
+Спартак погиб, а пираты всё ещё хозяйничают на море. Они перехватывают зерно для Рима. Стоит морякам уйти от одной шайки, как в соседней бухте их ждёт другая. Римский полководец Помпей хочет взять под охрану всё море.|Spartacus is dead, but pirates still control the sea. They seize grain bound for Rome. Sailors who escape one band find another in the next bay. Roman general Pompey wants to guard the whole sea.
+Порт/Кто отберёт груз у моряка?/Порт — Пират, Моряк./«За борт!»/Зерно не добралось до Рима.|Port/Who takes the sailor’s cargo?/Port — Pirate, Sailor./“Overboard!”/The grain is lost.
+Сенат/Кого моряк попросит о защите?/Сенат — Помпей, Моряк./«Поставим флот в каждой бухте»./Помпей получил командование.|Senate/Who hears the sailor’s plea?/Senate — Pompey, Sailor./“A fleet in every bay.”/Pompey gets command.
+Киликия/Кого Помпей прижмёт к берегу на глазах моряка?/Киликия — Помпей, Пират, Моряк./«Бежать некуда»./Пират сдался. Путь свободен.|Cilicia/Who surrenders before Pompey and the sailor?/Cilicia — Pompey, Pirate, Sailor./“No escape.”/The sea route opens.
+Альпы/Эта сцена здесь лишняя.|Alps/This scene does not belong here.
+Почему пираты не смогли просто уплыть?|Why couldn’t pirates escape?
+В 67 году до н. э. Помпей разделил море на участки. В каждом действовал свой отряд. Пиратов вытесняли к берегам Киликии, где были их убежища. Многим сдавшимся Помпей дал возможность поселиться на земле.|In 67 BC Pompey assigned squadrons to separate sectors. They drove pirates towards their bases in Cilicia. Many who surrendered were resettled inland.
+
+115 40–47 259,258,271,167 80:259,271 47:271,167 46:167,258 85:2
+Письма против Катилины|Letters against Catiline
+Перехвати письма заговорщиков на выезде из Рима.|Intercept the conspirators’ letters on the road out of Rome.
+Четыре года спустя опасность грозит Риму изнутри. Катилина проиграл выборы и ушёл собирать войско. Консул Цицерон подозревает, что в городе у него есть сообщники. У гонца письма с их печатями.|Four years later Rome faces a threat at home. Catiline has lost an election and left to raise an army. Consul Cicero suspects he has accomplices in the city. A courier carries letters bearing their seals.
+Заговор/Кто вручит гонцу тайные письма?/Заговор — Заговорщик, Гонец./«Печати целы?»/Гонец получил письма.|Plot/Who sends the courier?/Plot — Plotter, Courier./“Seals intact?”/The courier takes the letters.
+Застава/Кто задержит гонца?/Застава — Гонец, Стражник./«Покажи сумку»./Письма у стражи.|Post/Who stops the courier?/Post — Courier, Guard./“Open the bag.”/Guards seize the letters.
+Сенат/Кому стражник вручит письма?/Сенат — Стражник, Цицерон./«Чья это печать?»/Цицерон зачитал письма.|Senate/Who receives the letters?/Senate — Guard, Cicero./“Whose seal?”/Cicero reads them out.
+Амбар/Эта сцена здесь лишняя.|Granary/This scene does not belong here.
+Зачем понадобились письма?|Why were letters crucial?
+В 63 году до н. э. у Мульвиева моста люди Цицерона перехватили письма сторонников Катилины. В сенате авторы узнали свои печати. Пятерых казнили без обычного суда. Позже это решение обернулось изгнанием для самого Цицерона.|In 63 BC Cicero’s men intercepted letters near the Mulvian Bridge. The authors recognised their seals in the Senate. Five men were executed without a normal trial. Cicero was later exiled over this decision.
+
+116 13–14 255,244,254,256 46:255,244 76:255,256 80:256,254,255 57:2
+Сделка троих|A deal for three
+Примири Помпея и Красса ради выборов Цезаря.|Reconcile Pompey and Crassus for Caesar’s election.
+Теперь за власть в Риме борется Юлий Цезарь. Он хочет стать консулом. Помпей, победитель пиратов, просит у сената землю для солдат. Красс, разбивший Спартака, богат и влиятелен. Цезарю нужны оба, а они в ссоре.|Julius Caesar wants to become consul. Pompey, who beat the pirates, needs the Senate to grant land to his soldiers. Crassus, who defeated Spartacus, has money and influence. Caesar needs both men, but they are at odds.
+Сенат/Кому сенатор откажет в земле?/Сенат — Помпей, Сенатор./«Обсудим позже»./Помпею нужен союзник.|Senate/Who needs land?/Senate — Pompey, Senator./“Later.”/Pompey needs support.
+Дом/Кто предложит Помпею сделку?/Дом — Помпей, Цезарь./«Помоги мне на выборах»./Цезарь обещал помочь ветеранам.|House/Who offers a deal?/House — Pompey, Caesar./“Help me win.”/Caesar backs the veterans.
+Уговор/Кого двоим не хватает для союза?/Уговор — Цезарь, Красс, Помпей./«Договорились!»/Трое объединились.|Pact/Who joins the pair?/Pact — Caesar, Crassus, Pompey./“Agreed!”/Three men unite.
+Осада/Эта сцена здесь лишняя.|Siege/This scene does not belong here.
+Что такое первый триумвират?|What was the First Triumvirate?
+Около 60 года до н. э. Цезарь, Помпей и Красс договорились помогать друг другу. Цезарь выиграл выборы и провёл земельный закон, выгодный ветеранам Помпея. Этот частный союз троих позже назвали первым триумвиратом.|Around 60 BC Caesar, Pompey and Crassus made a private pact. Caesar won election and passed a land law benefiting Pompey’s veterans. Their alliance became known as the First Triumvirate.
+
+117 47–53 255,260,256 76:256,260 128:260,255 26:255,256 41:2
+Свадьба союзников|A wedding between allies
+Как Цезарь стал тестем Помпея?|How did Caesar become Pompey’s father-in-law?
+Цезарь и Помпей уже помогают друг другу в политике. Теперь в доме Цезаря готовят свадьбу. Невесту зовут Юлия. Кем она приходится каждому из них?|Caesar and Pompey are political allies. A wedding is planned at Caesar’s house. How is Julia related to each man?
+Дом/Кто отец Юлии?/Дом — Цезарь, Юлия./«В доме будет свадьба»./Юлия прощается с отцом.|House/Who is Julia’s father?/House — Caesar, Julia./“A wedding!”/Julia says goodbye to her father.
+Свадьба/Кто подаст Юлии руку?/Свадьба — Юлия, Помпей./«Вместе»./Юлия вышла замуж за Помпея.|Wedding/Who takes Julia’s hand?/Wedding — Julia, Pompey./“Together.”/Julia marries Pompey.
+Форум/Какие два союзника теперь родня?/Форум — Помпей, Цезарь./«Теперь мы семья»./Цезарь стал тестем Помпея.|Forum/Which allies are now related?/Forum — Pompey, Caesar./“Family now.”/Caesar is Pompey’s father-in-law.
+Лагерь/Эта сцена здесь лишняя.|Camp/This scene does not belong here.
+Что изменилось после свадьбы?|What tied them together?
+В 59 году до н. э. Помпей женился на Юлии, дочери Цезаря. По рассказу Плутарха, супруги очень привязались друг к другу. Когда Цезарь уедет из Рима, Юлия ещё несколько лет будет связывать две семьи.|In 59 BC Pompey married Julia, Caesar’s daughter. Plutarch says the couple grew deeply attached. After Caesar left Rome, Julia would keep the two families close for several years.
+
+118 I.5–29 261,282,256 129:261,282 107:261,256 50:261,282 75:2
+Дорога в обход|The detour
+Проведи повозку гельветов в обход римского поста.|Get the Helvetian wagon past the Roman blockade.
+Через год после свадьбы Юлии Цезарь управляет римскими землями в Галлии. У реки Роны его ждут гельветы. Они переселяются целыми семьями и просят пропустить повозки. В обход ведёт узкая горная тропа.|A year after Julia’s wedding Caesar governs Roman lands in Gaul. At the Rhône the Helvetii are moving with their families. They ask to take their wagons across Roman land. The only other route is a narrow pass.
+Поселение/Кто погрузит вещи на повозку?/Поселение — Гельвет, Повозка./«Берём всё»./Семьи покинули дома.|Village/Who loads the wagon?/Village — Helvetian, Wagon./“Take everything.”/Families leave home.
+Рона/Кто не пропустит гельвета?/Рона — Гельвет, Цезарь./«Дорога закрыта»./Цезарь отказал в проходе.|Rhône/Who blocks the Helvetian?/Rhône — Helvetian, Caesar./“Road closed.”/Caesar refuses passage.
+Ущелье/Что гельвет потянет через горы?/Ущелье — Гельвет, Повозка./«По одной!»/Повозка прошла в обход.|Pass/What must he pull uphill?/Pass — Helvetian, Wagon./“Single file!”/The wagon gets through.
+Порт/Эта сцена здесь лишняя.|Port/This scene does not belong here.
+Почему Цезарь всё равно пошёл за ними?|Why pursue them?
+В 58 году до н. э. Цезарь запретил гельветам пройти через римские земли. Они пошли через горы. Когда союзники Рима пожаловались на разорение полей, Цезарь выступил следом. После поражения у Бибракты многим пришлось вернуться. Так начались походы Цезаря в Галлии.|In 58 BC Caesar refused passage. The Helvetii took the hills. Roman allies complained of raids and Caesar followed. After defeat at Bibracte many returned home. Caesar’s campaigns in Gaul had begun.
+
+119 IV.17–19 167,262,256 77:256,262 130:262,167 104:167,256 87:2
+Десять дней над Рейном|Ten days over the Rhine
+Переведи легион через Рейн без кораблей.|Cross the Rhine without ships.
+Прошло три года. В Галлии Цезарь преследует германских воинов. Те уходят за Рейн и думают, что там они в безопасности. Союзники предлагают лодки. Но Цезарь зовёт мастера и велит принести брёвна.|Three years later Caesar is pursuing German warriors in Gaul. They retreat across the Rhine, certain they are safe. Allies offer boats. Caesar calls for a builder and logs.
+Берег/Кого Цезарь попросит измерить реку?/Берег — Цезарь, Мастер./«Глубоко?»/Мастер выбрал место.|Bank/Who surveys the river?/Bank — Caesar, Builder./“How deep?”/A site is chosen.
+Сваи/Кто поможет мастеру вбить брёвна?/Сваи — Мастер, Легионер./«Бей под углом!»/Настил держится над водой.|Piles/Who drives the piles?/Piles — Builder, Legionary./“At an angle!”/The deck holds.
+За Рейном/Кто поведёт солдата на другой берег?/За Рейном — Легионер, Цезарь./«Вперёд!»/Легион перешёл Рейн.|Far bank/Who leads the soldier?/Far bank — Legionary, Caesar./“Forward!”/The legion crosses.
+Верфь/Эта сцена здесь лишняя.|Shipyard/This scene does not belong here.
+Зачем Цезарь потом разобрал мост?|Why dismantle it?
+По словам Цезаря, в 55 году до н. э. римляне построили мост за десять дней. Через восемнадцать дней на другом берегу войско вернулось и разобрало переправу. Цезарь показал соседям, что река больше не защищает их от легионов.|Caesar says the bridge took ten days in 55 BC. After eighteen days across the Rhine the army returned and removed it. A river alone could no longer keep the legions out.
+
+120 IV.24–26 165,167,256,263 96:165,167 131:167,263 77:263,256 130:2
+За орлом в воду|Follow the eagle
+Кто первым прыгнет за борт и увлечёт за собой легионеров?|Who will jump first and lead the legionaries ashore?
+Тем же летом Цезарь плывёт в Британию. По его словам, оттуда помогали его врагам в Галлии. Корабли не могут подойти к берегу. Легионеры боятся прыгать в воду в доспехах, а потерять знамя с золотым орлом для них позор.|That same summer Caesar sails to Britain. He says the islanders helped his enemies in Gaul. The ships cannot reach shore. The soldiers dread jumping into the sea in armour, but losing their golden eagle would disgrace the legion.
+Корабль/Кому моряк объяснит, что дальше мелко?/Корабль — Моряк, Легионер./«Здесь встанем»./Солдат не решается прыгнуть.|Ship/Who hears the sailor’s warning?/Ship — Sailor, Legionary./“We stop here.”/The soldier hesitates.
+Прибой/За кем легионер прыгнет в волны?/Прибой — Легионер, Знаменосец./«Не отдавайте орла!»/Солдаты пошли за знаменем.|Surf/Who leads the leap?/Surf — Legionary, Standard-bearer./“Save the eagle!”/The soldiers follow.
+Пляж/Кого Цезарь увидит на берегу с орлом?/Пляж — Знаменосец, Цезарь./«Знамя здесь!»/Легион высадился.|Beach/Who brings Caesar the eagle?/Beach — Standard-bearer, Caesar./“Safe!”/The legion lands.
+Мост/Эта сцена здесь лишняя.|Bridge/This scene does not belong here.
+Кто первым решился прыгнуть?|Who jumped first?
+В 55 году до н. э. знаменосец десятого легиона прыгнул в воду с орлом. По словам Цезаря, остальные бросились следом, чтобы спасти знамя. Римляне высадились в Британии, но до завоевания острова оставалось почти сто лет.|In 55 BC the Tenth Legion’s eagle bearer jumped into the sea. Caesar says the men followed to save their standard. Rome landed in Britain nearly a century before the conquest began.
+
+121 23–31 254,167,264 41:254,167 132:167,264 80:254,264 130:2
+Стрелы без конца|Endless arrows
+Покажи, как лучники вынудили Красса пойти на переговоры.|Show how the archers forced Crassus into talks.
+Через два года после первой высадки Цезаря в Британии его союзник Красс ведёт легионы к городу Карры на востоке. Парфянские лучники стреляют с коней и ускакивают. Римляне подняли щиты. Когда же у врага кончатся стрелы?|Two years after Caesar first landed in Britain, his ally Crassus leads legions near Carrhae in the east. Parthian archers shoot from horseback and ride away. The Romans raise their shields. When will the arrows run out?
+Лагерь/Кто ведёт легионы на восток?/Лагерь — Красс, Легионер./«Выходим на рассвете!»/Красс вывел пехоту на равнину.|Camp/Who leads the march east?/Camp — Crassus, Legionary./“At first light!”/Crassus leads his infantry out.
+Пустыня/Кому не догнать всадника?/Пустыня — Легионер, Лучник./«Стрелы скоро кончатся!»/Лучник вернулся с полным колчаном.|Desert/Who can’t catch the rider?/Desert — Legionary, Archer./“He’ll run out soon!”/The archer returns resupplied.
+Переговоры/Кто вышел говорить с парфянами?/Переговоры — Красс, Лучник./«Нам обещали мир»./При встрече вспыхнула ссора.|Talks/Who meets the Parthians?/Talks — Crassus, Archer./“They promised peace.”/A quarrel breaks out.
+Мост/Эта сцена здесь лишняя.|Bridge/This scene does not belong here.
+Откуда брались новые стрелы?|Where did the arrows come from?
+В 53 году до н. э. у Карр парфяне подвозили стрелы на верблюдах. Римляне отступили. На переговорах вспыхнула ссора, и Красс погиб. Годом раньше умерла Юлия, дочь Цезаря и жена Помпея. Теперь двух полководцев уже мало что связывало.|At Carrhae in 53 BC the Parthians brought fresh arrows on camels. The Romans retreated and Crassus died during talks. Julia, Caesar’s daughter and Pompey’s wife, had died the year before. Few ties now held the two generals together.
+
+122 VII.4–28 167,265,261 129:265,261 66:261,167 57:265,167 63:2
+Оставь врага без хлеба|Starve the invaders
+Как галлам остановить армию, которая кормится за их счёт?|How can the Gauls stop an army that lives off their land?
+Через год после гибели Красса вспыхнуло восстание в Галлии, на землях нынешней Франции. Солдаты Цезаря берут зерно в деревнях. Молодой вождь Верцингеториг зовёт соседей на помощь. Чем они готовы пожертвовать ради победы?|A year after Crassus died, revolt breaks out in Gaul, in what is now France. Caesar’s troops take grain from villages. A young leader named Vercingetorix calls his neighbours to help. What are they willing to sacrifice?
+Селение/Кто зовёт соседей на борьбу?/Селение — Верцингеториг, Галл./«Вместе у нас есть шанс!»/Галлы выбрали общего вождя.|Village/Who rallies the Gauls?/Village — Vercingetorix, Gaul./“Together we stand a chance!”/The Gauls choose a leader.
+Поля/Кто уничтожит зерно до прихода римлян?/Поля — Галл, Легионер./«Унеси что можешь. Остальное жги!»/Легионер нашёл лишь пепел.|Fields/Who burns the grain first?/Fields — Gaul, Legionary./“Take what you can. Burn the rest!”/The legionary finds ashes.
+Осада/Где ещё остались припасы?/Осада — Верцингеториг, Легионер./«Этот город мы пощадили…»/Римляне добрались до зерна.|Siege/Where is there still food?/Siege — Vercingetorix, Legionary./“We spared this town…”/Romans find grain inside.
+Выборы/Эта сцена здесь лишняя.|Vote/This scene does not belong here.
+Почему галлы жгли свои запасы?|Why burn their own supplies?
+В 52 году до н. э. Верцингеториг объединил многие племена Галлии. По его призыву галлы сжигали селения, чтобы римлянам нечего было есть. Но жители города Аварика уговорили вождя пощадить их дома. Цезарь взял город и нашёл там зерно для армии.|In 52 BC Vercingetorix united many Gallic tribes. They burned villages to deny the Romans food. The people of Avaricum begged him to spare their town. Caesar captured it and found grain for his army.
+
+123 VII.69–89 256,265,261,262 57:265,256 133:256,262 93:262,261,265 75:2
+Осада в обе стороны|A siege on two fronts
+Зачем Цезарю вторая стена, если город уже окружён?|Why build a second wall around a besieged town?
+Позже в том же году Верцингеториг укрылся с войском в крепости Алезия. Цезарь хочет запереть его внутри. Но к крепости идёт ещё одна армия галлов. Скоро римляне сами окажутся в ловушке.|Later that year Vercingetorix takes refuge in Alesia. Caesar wants to trap him inside. Another Gallic army is coming to the rescue. Soon the Romans may be trapped too.
+Крепость/Какой вождь оказался в ловушке Цезаря?/Крепость — Верцингеториг, Цезарь./«Все выходы перекрыты!»/Галлы заперты в Алезии.|Fort/Which chief is trapped by Caesar?/Fort — Vercingetorix, Caesar./“Every road is blocked!”/The Gauls are trapped.
+Частокол/Кому Цезарь закажет вторую стену?/Частокол — Цезарь, Мастер./«Теперь развернись!»/Мастер укрепил тыл римлян.|Palisade/Who builds the second wall?/Palisade — Caesar, Builder./“Now turn around!”/The builder protects the rear.
+Равнина/Кто спешит к вождю? Кто строил преграду?/Равнина — Мастер, Галл, Верцингеториг./«Мы уже близко!»/Вождь видит, что помощь не пройдёт.|Plain/Who comes to help the chief? Who built the wall?/Plain — Builder, Gaul, Vercingetorix./“Almost there!”/The chief sees the rescue fail.
+Гавань/Эта сцена здесь лишняя.|Port/This scene does not belong here.
+Куда смотрела вторая стена?|Which way did the second wall face?
+В 52 году до н. э. римляне окружили Алезию двумя рядами укреплений. Первый мешал осаждённым вырваться наружу. Второй остановил тех, кто пришёл им на помощь. Верцингеториг сдался. После этой победы Цезарю стало гораздо легче подчинить остальную Галлию.|In 52 BC Roman defences encircled Alesia twice. One line kept the defenders in. The other kept their rescuers out. Vercingetorix surrendered, making it easier for Caesar to conquer the rest of Gaul.
+
+124 I.1–8 256,244,271,255 46:244,255 47:244,271 41:271,256 55:2
+Приказ сложить оружие|Lay down your arms
+Передай Цезарю требование сената. Чем он рискует, если подчинится?|Deliver the Senate’s order. What does Caesar risk by obeying?
+После осады Алезии Цезарь ещё несколько лет командует армией в Галлии. Часть сенаторов боится, что он захватит власть, и ищет защиты у его бывшего союзника Помпея. Сам Цезарь боится суда, если отпустит солдат.|A few years after Alesia, Caesar still commands a loyal army. Some senators fear he will seize power and turn to his former ally Pompey for protection. Caesar fears prosecution if he sends his men home.
+Сенат/Кому сенаторы доверят защиту Рима?/Сенат — Сенатор, Помпей./«Помпей оставит себе войска»./Сенат выбрал сторону Помпея.|Senate/Who will defend Rome?/Senate — Senator, Pompey./“Pompey keeps his troops.”/The Senate backs Pompey.
+Дорога/Кому сенатор отдаст приказ для Цезаря?/Дорога — Сенатор, Гонец./«Доставь это немедленно!»/Гонец спешит на север.|Road/Who takes the order north?/Road — Senator, Courier./“Deliver this at once!”/The courier heads north.
+Лагерь/Кто прочтёт письмо при войске?/Лагерь — Гонец, Цезарь./«А Помпей? Ему можно?»/Цезарь отказался распустить легион.|Camp/Who reads the letter to his men?/Camp — Courier, Caesar./“And Pompey keeps his?”/Caesar refuses to disband.
+Суд/Эта сцена здесь лишняя.|Court/This scene does not belong here.
+Почему договориться не вышло?|Why did talks fail?
+В начале 49 года до н. э. сенат потребовал, чтобы Цезарь распустил войско. Помпей сохранил командование. Цезарь боялся, что без солдат останется один на один с врагами. Он решил идти в Италию с легионом.|Early in 49 BC the Senate demanded that Caesar disband his army. Pompey kept his command. Fearing he would face his enemies alone, Caesar decided to march into Italy with a legion.
+
+125 32 271,256,167,255 41:256,271 134:256,167 42:167,255 75:2
+Шаг за Рубикон|Across the Rubicon
+Покажи, как один переход через реку начал войну между римлянами.|How did crossing a river start a war between Romans?
+Цезарь отказался распустить войско. Между его провинцией и Италией течёт Рубикон. Цезарь может ехать в Рим один, но вести через реку легион ему запрещено. Помпей ждёт вестей в Риме.|Caesar has refused to disband his army. The Rubicon separates his province from Italy. He can go to Rome alone, but taking a legion across is forbidden. Pompey awaits news in Rome.
+Лагерь/Кому гонец передаст последний ответ?/Лагерь — Цезарь, Гонец./«Больше ждать нечего»./Цезарь принял решение.|Camp/Who receives the final answer?/Camp — Caesar, Courier./“No more waiting.”/Caesar decides.
+Рубикон/С кем Цезарь нарушит запрет?/Рубикон — Цезарь, Легионер./«За мной!»/Легион вступил в Италию.|Rubicon/Who crosses with Caesar?/Rubicon — Caesar, Legionary./“Follow me!”/The legion enters Italy.
+Ворота/Кто покинет Рим при вести о легионе?/Ворота — Легионер, Помпей./«Они уже в Италии!»/Помпей ушёл собирать войско.|Gates/Who leaves as the legion approaches?/Gates — Legionary, Pompey./“They’re in Italy!”/Pompey leaves to raise troops.
+Порт/Эта сцена здесь лишняя.|Port/This scene does not belong here.
+Почему все помнят эту речку?|Why remember a tiny river?
+В январе 49 года до н. э. Цезарь перешёл Рубикон с легионом. Теперь он шёл против власти сената с оружием в руках. Помпей покинул Рим, чтобы собрать силы. Так началась гражданская война. С тех пор «перейти Рубикон» значит сделать шаг, после которого назад дороги нет.|In January 49 BC Caesar crossed the Rubicon with a legion, defying the Senate by force. Pompey left Rome to gather troops. Civil war had begun. Today “crossing the Rubicon” means passing the point of no return.
+
+126 III.88–96 167,212,255,256 80:255,212 104:212,256 135:212,167 57:2
+Сюрприз для конницы|A surprise for the cavalry
+Как Цезарю защитить край строя от конницы Помпея?|How can Caesar stop Pompey’s riders outflanking him?
+Помпей увёл войска из Италии в Грецию. Цезарь настиг его у города Фарсала. У Помпея гораздо больше всадников. Он хочет обойти солдат Цезаря сбоку и ударить им в спину.|Pompey took his army from Italy to Greece. Caesar caught up near Pharsalus. Pompey has far more horsemen. He plans to ride around Caesar’s line and attack from behind.
+Шатёр/Кого Помпей отправит в обход?/Шатёр — Помпей, Всадник./«Зайди им за спину!»/Всадник получил приказ.|Tent/Who receives Pompey’s order?/Tent — Pompey, Rider./“Get behind them!”/The rider sets off.
+Холм/Кто заметит манёвр всадника?/Холм — Всадник, Цезарь./«Я знаю, где он ударит»./Цезарь приготовил засаду.|Hill/Who spots the rider?/Hill — Rider, Caesar./“I know where he’ll strike.”/Caesar prepares a trap.
+Фарсал/Кто преградит путь всаднику?/Фарсал — Всадник, Легионер./«Копья вперёд!»/Пехота обратила конницу в бегство.|Pharsalus/Who stops the rider?/Pharsalus — Rider, Legionary./“Spears forward!”/The cavalry retreats.
+Осада/Эта сцена здесь лишняя.|Siege/This scene does not belong here.
+Кто ждал всадников за первым рядом?|Who waited behind the front rank?
+В 48 году до н. э. при Фарсале Цезарь спрятал за своим правым крылом отборных пехотинцев. Когда всадники Помпея пошли в обход, им навстречу вышли солдаты с копьями. Конница отступила. Теперь уже люди Цезаря ударили сбоку и выиграли бой.|At Pharsalus in 48 BC Caesar hid picked infantry behind his right wing. When Pompey’s cavalry swept around, soldiers advanced with spears. The riders fled. Caesar’s men turned the flank and won.
+
+127 76–80 256,268,255,165 75:255,165 136:255,268 138:268,256 46:2
+Берег без спасения|No refuge
+Почему Помпей так и не встретился с Цезарем в Египте?|Why didn’t Pompey meet Caesar in Egypt?
+После поражения при Фарсале Помпей бежит морем в Египет. Когда-то он помог отцу юного царя Птолемея. Теперь он ждёт помощи от сына. Но царский военачальник Ахилла боится, что за беглецом явится Цезарь.|Defeated at Pharsalus, Pompey flees by sea to Egypt. He once helped young King Ptolemy’s father and hopes the son will help him. The royal commander Achillas fears that Caesar will follow.
+Порт/Кого моряк увезёт из Греции?/Порт — Помпей, Моряк./«К берегам Египта!»/Помпей отплыл за помощью.|Port/Who sails from Greece?/Port — Pompey, Sailor./“To Egypt!”/Pompey sets sail.
+Лодка/Кто встретит Помпея у берега?/Лодка — Помпей, Ахилла./«Ваш корабль сядет на мель»./Ахилла заманил Помпея в лодку.|Boat/Who meets Pompey offshore?/Boat — Pompey, Achillas./“Your ship will run aground.”/Achillas lures Pompey aboard.
+Дворец/Чьей благодарности ждёт Ахилла?/Дворец — Ахилла, Цезарь./«Твой враг мёртв»./Цезарь оплакивает Помпея.|Palace/Whose thanks does Achillas expect?/Palace — Achillas, Caesar./“Your enemy is dead.”/Caesar mourns Pompey.
+Сенат/Эта сцена здесь лишняя.|Senate/This scene does not belong here.
+Почему в Египте решили избавиться от Помпея?|Why kill Pompey?
+В 48 году до н. э. советники юного Птолемея XIII решили, что за убийство Помпея Цезарь их наградит. Помпея убили у берега. По словам Плутарха, Цезарь заплакал, когда ему показали печать бывшего союзника. Теперь ему предстояло решить, кто будет править Египтом.|In 48 BC the advisers of young Ptolemy XIII hoped Caesar would reward them for killing Pompey. Pompey was murdered offshore. Plutarch says Caesar wept at the sight of his former ally’s seal. He now faced a dispute over Egypt’s throne.
+
+128 49 268,267,256,266 137:266,267 144:267 138:267,266,256 42:2
+Гостья в свёртке|A guest in a bundle
+Проведи Клеопатру к Цезарю так, чтобы у входа её никто не увидел.|Get Cleopatra to Caesar without letting the guards see her.
+За трон Египта спорят юный царь Птолемей и его сестра Клеопатра. Цезарь готов выслушать обоих, но дворец охраняют люди Птолемея. У Клеопатры есть верный друг Аполлодор, лодка и мешок для постели.|Young King Ptolemy and his sister Cleopatra both claim Egypt’s throne. Caesar will hear them both, but Ptolemy’s men guard the palace. Cleopatra has a friend named Apollodorus, a boat and a bedding sack.
+Причал/Кто поможет царице спрятаться?/Причал — Клеопатра, Аполлодор./«Завяжи покрепче!»/Клеопатра спряталась в мешке.|Dock/Who hides the queen?/Dock — Cleopatra, Apollodorus./“Tie it tight!”/Cleopatra hides in the sack.
+Боковой вход/Кого одного видит стража?/Боковой вход — Аполлодор./«Несёшь постель? Проходи»./Стража пропустила носильщика.|Side door/Who alone can be seen?/Side door — Apollodorus./“Bedding? Go ahead.”/The guards let the carrier pass.
+Покои/Кого Аполлодор представит Цезарю?/Покои — Аполлодор, Клеопатра, Цезарь./«Теперь можно выйти?»/Цезарь выслушал царицу.|Chamber/Who does Apollodorus introduce to Caesar?/Chamber — Apollodorus, Cleopatra, Caesar./“Can I come out?”/Caesar hears the queen.
+Главные ворота/Эта сцена здесь лишняя.|Main gate/This scene does not belong here.
+Кого же пропустила стража?|Who got past the guards?
+По рассказу Плутарха, в 48 году до н. э. Клеопатра ночью подплыла к дворцу и забралась в мешок для постели. Аполлодор завязал его и внёс к Цезарю. Теперь царица могла сама рассказать о споре с братом. Цезарь поддержал её право на трон.|According to Plutarch, in 48 BC Cleopatra came by boat at night and climbed into a bedding sack. Apollodorus tied it up and carried her in to Caesar. She could now tell her side of the dispute. Caesar backed her claim.
+
+129 III.111–112 268,256,165,167 139:268,256 145:256,165 136:165,167 142:2
+Ловушка у моря|Trapped by the sea
+Оставь осаждённому Цезарю путь для подвоза еды и солдат.|Keep a route open for food and troops.
+Цезарь встал на сторону Клеопатры. Ахилла, полководец её брата, окружил дворец в Александрии. На суше все выходы перекрыты. Вход в гавань виден с маяка на острове Фарос.|Caesar has backed Cleopatra. Her brother’s general Achillas surrounds the palace in Alexandria. All land routes are blocked. The lighthouse on the island of Pharos overlooks the harbour entrance.
+Дворец/Кто запер Цезаря у моря?/Дворец — Ахилла, Цезарь./«По суше не пройти!»/Ахилла окружил дворец.|Palace/Who traps Caesar by the sea?/Palace — Achillas, Caesar./“No way out by land!”/Achillas surrounds the palace.
+Маяк/Кто доставит Цезаря к острову?/Маяк — Цезарь, Моряк./«Берём маяк под охрану!»/Римляне держат вход в гавань.|Lighthouse/Who sails Caesar to the island?/Lighthouse — Caesar, Sailor./“Guard the light!”/Rome holds the harbour mouth.
+Берег/Кого теперь может высадить моряк?/Берег — Моряк, Легионер./«Путь свободен!»/Легионер сошёл на берег.|Shore/Who can the sailor land now?/Shore — Sailor, Legionary./“All clear!”/The legionary lands.
+Тронный зал/Эта сцена здесь лишняя.|Throne room/This scene does not belong here.
+Что давал остров с маяком?|Why hold the lighthouse?
+Зимой 48–47 годов до н. э. Цезарь держал часть Александрии у моря. Его люди заняли маяк на Фаросе и сохранили доступ к гавани. Пока шли бои, римляне получали припасы морем. Позже на помощь Цезарю подошло войско с востока.|In the winter of 48–47 BC Caesar held part of the waterfront. His men occupied the lighthouse on Pharos and kept the harbour accessible. Supplies arrived by sea during the fighting. A relief army later came from the east.
+
+130 31–33 269,256,266,270 140:269,256 138:256,266 142:266,270 145:2
+Два трона для одной семьи|Two thrones in one family
+Один брат воевал с Клеопатрой. Кто из братьев в итоге сел рядом с ней?|One brother fought Cleopatra. Which one ended up ruling beside her?
+Цезарь вышел из Александрии навстречу подкреплению. У Нила его ждёт армия Птолемея XIII, брата и соперника Клеопатры. Есть и младший брат, Птолемей XIV. Он ещё ребёнок и в сражении не участвует.|Caesar leaves Alexandria to meet his reinforcements. By the Nile he faces the army of Ptolemy XIII, Cleopatra’s brother and rival. Her younger brother Ptolemy XIV is still a child and takes no part in battle.
+Нил/С кем сражался Цезарь у реки?/Нил — Птолемей XIII, Цезарь./«Отходим к лодкам!»/Птолемей XIII погиб при отступлении.|Nile/Who fought Caesar at the river?/Nile — Ptolemy XIII, Caesar./“Back to the boats!”/Ptolemy XIII dies in retreat.
+Покои/Чьё право на трон признаёт Цезарь?/Покои — Цезарь, Клеопатра./«Ты вернёшься во дворец»./Клеопатра вернула себе власть.|Chamber/Whose claim does Caesar back?/Chamber — Caesar, Cleopatra./“You will return.”/Cleopatra regains power.
+Тронный зал/Кто сядет рядом с царицей?/Тронный зал — Клеопатра, Птолемей XIV./«Править будем вместе»./Младший брат стал соправителем.|Throne room/Who sits beside the queen?/Throne room — Cleopatra, Ptolemy XIV./“We shall rule together.”/The younger brother joins her.
+Маяк/Эта сцена здесь лишняя.|Lighthouse/This scene does not belong here.
+Кому досталась власть в Египте?|Who ruled Egypt?
+В 47 году до н. э. Птолемей XIII утонул при отступлении после битвы у Нила. Цезарь признал правителями Египта Клеопатру и её младшего брата Птолемея XIV. Главные решения принимала царица. Египет остался отдельным царством, а у Цезаря появился богатый союзник.|In 47 BC Ptolemy XIII drowned retreating after the battle of the Nile. Caesar recognised Cleopatra and her younger brother Ptolemy XIV as joint rulers. The queen made the key decisions. Egypt remained a kingdom and Caesar gained a wealthy ally.

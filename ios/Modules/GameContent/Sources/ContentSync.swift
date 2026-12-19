@@ -23,6 +23,17 @@ public struct ContentManifest: Codable, Sendable {
     public let disabled: [String]
     /// Показательный уровень: на нём построены онбординг и экран загрузки главы. Лежит в core.
     public let demo: String?
+    public let paperActors: Set<String>?
+    public let checkpointXP: Int?
+
+    /// Stable five-episode blocks. Only available episodes count within each block.
+    public func checkpoint(_ id: String, completed: (String) -> Bool) -> (marks: [Bool], bonus: Int)? {
+        guard let xp = checkpointXP, (1...1000).contains(xp),
+              let ids = chapters.first(where: { $0.levels.contains(id) })?.levels,
+              let index = ids.firstIndex(of: id), !disabled.contains(id) else { return nil }
+        let block = ids.dropFirst(index / 5 * 5).prefix(5).filter { !disabled.contains($0) }
+        return (block.map(completed), xp)
+    }
     public let core: [String]
     /// Описания уровней главы — всё, что нужно, чтобы открыть её карту. Килобайты.
     public let chapterIndex: [String: [String]]?
@@ -183,10 +194,27 @@ public final class ContentSync {
         return nil
     }
 
-    /// Есть ли на устройстве всё для запуска игры (манифест + core).
-    public var hasCore: Bool {
+    // RU supplies canonical act titles and EN supplies fallback strings. Other
+    // catalogs stay on the CDN until selected, even when listed in a legacy core.
+    private func requiredCore(_ m: ContentManifest, language: String) -> [String] {
+        m.core.filter {
+            !$0.hasPrefix("content/i18n/") || $0 == "content/i18n/ru.json" ||
+                $0 == "content/i18n/en.json" || $0 == "content/i18n/\(language).json"
+        }
+    }
+
+    private func hasCore(language: String) -> Bool {
         guard let m = manifest else { return false }
-        return m.core.allSatisfy { fileURL($0) != nil }
+        return requiredCore(m, language: language).allSatisfy { fileURL($0) != nil }
+    }
+
+    public var hasCore: Bool { hasCore(language: "en") }
+
+    public func ensureLanguage(_ code: String) async throws {
+        let language = code.isEmpty ? L10n.deviceLanguage() : code
+        let path = "content/i18n/\(language).json"
+        guard let ref = manifest?.files[path] else { throw SyncError.corrupted(path) }
+        if fileURL(path) == nil { try await fetchObject(ref, describing: path) }
     }
 
     // MARK: - Синхронизация
@@ -196,34 +224,36 @@ public final class ContentSync {
         cancelPrefetch()     // манифест меняется под ногами, а в конце ещё и чистятся сироты
         phase = .syncing(0)
         do {
-            guard let fresh = try await fetchManifest() else {
+            guard let (fresh, tag) = try await fetchManifest() else {
                 // Контент не менялся с прошлого запуска — на диске всё, что нужно.
                 phase = hasCore ? .ready : .failed("Контент не найден в кеше")
                 return
             }
             guard Self.supports(fresh.minAppVersion) else {
                 // Контент новее приложения целиком — работаем на том, что уже скачано.
-                phase = manifest == nil ? .failed("Требуется обновление приложения") : .ready
+                phase = hasCore ? .ready : .failed("Требуется обновление приложения")
                 return
             }
             // Что уже лежало на диске — считаем по ПРЕЖНЕМУ манифесту, пока он ещё актуален.
             // По новому это не определить: правка, задевшая файл, меняет его хеш, и он
             // выглядел бы никогда не скачанным.
             let installed = downloadedPaths(in: manifest)
-            manifest = fresh
-            try await download(fresh.core, of: fresh)
+            try await download(requiredCore(fresh, language: L10n.resolvedLanguage()), of: fresh)
             // Догружаем изменившееся среди уже скачанного: иначе правка уровня выкинула бы его
             // с карты — файл сменил хеш, а в кеше лежит прежний. Обновляем ровно то, что было,
             // а не главу целиком: с поуровневой загрузкой глава почти всегда скачана частично.
-            try await download(installed.filter { fresh.files[$0] != nil }, of: fresh)
-            saveManifest(fresh)      // манифест фиксируем только когда всё реально на диске
+            try await download(installed.filter { !$0.hasPrefix("content/i18n/") && fresh.files[$0] != nil }, of: fresh)
+            // Не меняем ни активный каталог, ни ETag при сбое загрузки или записи.
+            try saveManifest(fresh)
+            manifest = fresh
+            UserDefaults.standard.set(tag, forKey: Self.etagKey)
             pruneOrphans(fresh)
             ArtStore.invalidate()
             Audio.shared.reset()
             phase = .ready
         } catch {
             // Офлайн — не беда, если прошлый манифест и его файлы уже лежат.
-            phase = manifest != nil ? .ready : .failed(Self.describe(error))
+            phase = hasCore ? .ready : .failed(Self.describe(error))
         }
     }
 
@@ -238,7 +268,19 @@ public final class ContentSync {
         if isChapterIndexReady(id) { phase = .ready; return }
         phase = .syncing(0)
         do {
-            try await download(files, of: m)
+            let key = "content/index/\(id).json"
+            if let packed = m.files[key], files.filter({ fileURL($0) == nil }).count > 1 {
+                let data = try await fetchBytes(packed, describing: key)
+                let entries = try JSONDecoder().decode([String:String].self, from: data)
+                for path in files where fileURL(path) == nil {
+                    guard let entry = entries[path], let ref = m.files[path] else { throw SyncError.corrupted(path) }
+                    let bytes = Data(entry.utf8)
+                    try verify(bytes, ref: ref, path: path)
+                    try bytes.write(to: objects.appendingPathComponent(ref.h), options: .atomic)
+                }
+            } else {
+                try await download(files, of: m)
+            }
             ArtStore.invalidate()
             phase = .ready
         } catch {
@@ -274,9 +316,9 @@ public final class ContentSync {
         // От текущего эпизода вперёд, потом по кругу к началу: чем ближе уровень к игроку,
         // тем раньше он приезжает. Сам текущий идёт первым, до обложек, — по нему кликнут
         // с наибольшей вероятностью, и кликнут скорее, чем долистают карту.
-        let order = Array(ids[start...]) + Array(ids[..<start])
+        let order = (id == "rome_redesign" || id == "vietnam_redesign" || ids.first?.hasPrefix("rr_") == true || ids.first?.hasPrefix("vr_") == true || ids.first?.hasPrefix("us_") == true || ids.first?.hasPrefix("gb_") == true || ids.first?.hasPrefix("pl_") == true || ids.first?.hasPrefix("fr_") == true || ids.first?.hasPrefix("ru_") == true || ids.first?.hasPrefix("it_") == true || ids.first?.hasPrefix("bz_") == true) ? Array(ids[start...].prefix(3)) : Array(ids[start...]) + Array(ids[..<start])
         let queue = (order.first.map { levelFiles($0) } ?? []) + (m.chapterCovers?[id] ?? [])
-            + order.flatMap { levelFiles($0) }
+            + order.dropFirst().flatMap { levelFiles($0) }
 
         prefetch = Task.detached(priority: .utility) { [weak self] in
             guard let self else { return }
@@ -350,31 +392,29 @@ public final class ContentSync {
     /// Манифест — единственное, что запрашивается на КАЖДОМ запуске (сам контент лежит в кеше
     /// по хешу и не перекачивается). Он весит ~100 КБ, поэтому спрашиваем условно, по ETag:
     /// когда контент не менялся, ответ — пустой 304 в пару сотен байт.
-    private func fetchManifest() async throws -> ContentManifest? {
+    private func fetchManifest() async throws -> (ContentManifest, String?)? {
         let url = Self.baseURL.appendingPathComponent("manifest.json")
         var req = URLRequest(url: url)
         req.cachePolicy = .reloadIgnoringLocalCacheData
-        if manifest != nil, let tag = UserDefaults.standard.string(forKey: Self.etagKey) {
+        if hasCore(language: L10n.resolvedLanguage()), let tag = UserDefaults.standard.string(forKey: Self.etagKey) {
             req.setValue(tag, forHTTPHeaderField: "If-None-Match")
         }
         let (data, response) = try await session.data(for: req)
         if let http = response as? HTTPURLResponse, http.statusCode == 304 { return nil }
         try Self.checkOK(response)
         let fresh = try JSONDecoder().decode(ContentManifest.self, from: data)
-        // ETag сохраняем ПОСЛЕ разбора: на битом ответе он бы навсегда заглушил обновления.
-        if let http = response as? HTTPURLResponse,
-           let tag = http.value(forHTTPHeaderField: "Etag") {
-            UserDefaults.standard.set(tag, forKey: Self.etagKey)
-        }
-        return fresh
+        return (fresh, (response as? HTTPURLResponse)?.value(forHTTPHeaderField: "ETag"))
     }
 
-    private static let etagKey = "ht.manifest.etag" 
+    // Ignore validators persisted before a successful cache commit in earlier builds.
+    private static let etagKey = "ht.manifest.committed.etag"
 
     /// Качает недостающие объекты. Прогресс — по байтам, чтобы полоска не скакала на мелких JSON.
     private func download(_ logical: [String], of m: ContentManifest) async throws {
-        let missing = logical.compactMap { path -> (String, ContentManifest.FileRef)? in
-            guard let ref = m.files[path] else { return nil }
+        var seen = Set<String>()
+        let missing = try logical.compactMap { path -> (String, ContentManifest.FileRef)? in
+            guard let ref = m.files[path] else { throw SyncError.corrupted(path) }
+            guard seen.insert(ref.h).inserted else { return nil }
             let dst = objects.appendingPathComponent(ref.h)
             return FileManager.default.fileExists(atPath: dst.path) ? nil : (path, ref)
         }
@@ -390,22 +430,26 @@ public final class ContentSync {
         }
     }
 
-    private func fetchObject(_ ref: ContentManifest.FileRef, describing path: String) async throws {
+    private func fetchBytes(_ ref: ContentManifest.FileRef, describing path: String) async throws -> Data {
         let url = Self.baseURL.appendingPathComponent("f/\(ref.h)")
         let (data, response) = try await session.data(from: url)
         try Self.checkOK(response)
 
+        try verify(data, ref: ref, path: path)
+        return data
+    }
+
+    private func verify(_ data: Data, ref: ContentManifest.FileRef, path: String) throws {
         let actual = SHA256.hash(data: data).map { String(format: "%02x", $0) }.joined()
         guard actual == ref.h else {
             throw SyncError.corrupted(path)
         }
-        // Пишем во временный файл и переименовываем: оборванная закачка не оставит битый объект,
-        // который потом будет считаться готовым. Имя уникальное — фоновая докачка и загрузка
-        // уровня могут одновременно тянуть один объект, и общий `.part` они бы затёрли друг другу.
-        let tmp = objects.appendingPathComponent("\(ref.h).\(UUID().uuidString).part")
-        try data.write(to: tmp, options: .atomic)
-        try? FileManager.default.removeItem(at: objects.appendingPathComponent(ref.h))
-        try FileManager.default.moveItem(at: tmp, to: objects.appendingPathComponent(ref.h))
+    }
+
+    private func fetchObject(_ ref: ContentManifest.FileRef, describing path: String) async throws {
+        let data = try await fetchBytes(ref, describing: path)
+        // A foreground request may finish while a prefetch of the same hash is in flight.
+        try data.write(to: objects.appendingPathComponent(ref.h), options: .atomic)
     }
 
     private var manifestFile: URL { root.appendingPathComponent("manifest.json") }
@@ -415,9 +459,9 @@ public final class ContentSync {
         return try? JSONDecoder().decode(ContentManifest.self, from: data)
     }
 
-    private func saveManifest(_ m: ContentManifest) {
-        guard let data = try? JSONEncoder().encode(m) else { return }
-        try? data.write(to: manifestFile, options: .atomic)
+    private func saveManifest(_ m: ContentManifest) throws {
+        let data = try JSONEncoder().encode(m)
+        try data.write(to: manifestFile, options: .atomic)
         var url = root
         var values = URLResourceValues()
         values.isExcludedFromBackup = true      // контент восстановим из сети, в iCloud ему не место

@@ -1,0 +1,231 @@
+order	level	year	ru	vi	source
+1	vr_1	?	Дети дракона и феи	Con Rồng cháu Tiên	«Lĩnh Nam chích quái» (thế kỷ XIV–XV); Ngô Sĩ Liên, «Đại Việt sử ký toàn thư»
+2	vr_1x1	?	Рис из речной долины	Hạt gạo ven sông	Vietnam National Museum of History, Cơm xôi Đông Sơn
+3	vr_2	?	Пироги для предков	Bánh cúng tổ tiên	«Lĩnh Nam chích quái», «Truyện bánh chưng» (thế kỷ XIV–XV)
+4	vr_3	?	Мальчик на железном коне	Cậu bé cưỡi ngựa sắt	«Lĩnh Nam chích quái», «Truyện Đổng Thiên Vương»
+5	vr_3x1	?	Невеста с песчаного берега	Duyên trên bãi cát	Lĩnh Nam chích quái, Truyện Nhất Dạ Trạch
+6	vr_3x2	?	Письмо на арбузе	Lời nhắn trên quả dưa	Lĩnh Nam chích quái, Truyện dưa hấu · Tiếng Việt 2, tập 2, Kết nối tri thức với cuộc sống, tr. 92–93
+7	vr_4	?	Дух гор и дух вод	Sơn Tinh Thủy Tinh	"Lĩnh Nam Chích Quái", "Truyện Núi Tản Viên"
+8	vr_4x1	-400	Барабан вместо книги	Đọc chuyện trên mặt trống	Vietnam National Museum of History, Trống đồng Ngọc Lũ
+9	vr_4x2	-300	Серьги с двумя головами	Đôi khuyên hai đầu thú	Vietnam National Museum of History, Đồ trang sức Sa Huỳnh
+10	vr_7	-257	Крепость-улитка	Thành Ốc	«Đại Việt sử ký toàn thư»; Nam C. Kim, «The Origins of Ancient Vietnam» (2015)
+11	vr_7x1	?	Коготь золотой черепахи	Móng Rùa Vàng	Lĩnh Nam chích quái, Truyện Rùa Vàng
+12	vr_5	?	Волшебный арбалет	Nỏ thần	«Lĩnh Nam chích quái», «Truyện Rùa Vàng»; khai quật tại Cầu Vực (1959)
+13	vr_8	-196	Император Юга	Hoàng đế phương Nam	Tư Mã Thiên, «Sử ký», quyển 113; «Đại Việt sử ký toàn thư»
+14	vr_8x1	-179	Посол возвращается	Sứ giả trở lại	Sima Qian, Shiji 113
+15	vr_9	-111	Конец Намвьета	Kết thúc Nam Việt	Tư Mã Thiên, «Sử ký», chương 113; Ban Cố, «Hán thư»
+16	vr_9x1	-100	Два начальника	Hai cấp cai quản	K. W. Taylor, The Birth of Vietnam
+17	vr_10	40	Сёстры Чынг	Hai Bà Trưng	Phạm Diệp, «Hậu Hán thư», quyển 24 và 86; «Đại Việt sử ký toàn thư»
+18	vr_10x1	44	Два закона для одного дела	Một vụ, hai cách xử	Fan Ye, Hou Hanshu 24
+19	vr_10x2	105	С моря в деревню	Từ biển vào làng	Regionalising National History, Jiaozhi Ocean
+20	vr_10x3	170	Римский портрет в дельте Меконга	Chân dung La Mã giữa đồng bằng sông Cửu Long	The Metropolitan Museum of Art, The Year One
+21	vr_11	187	Наместник и учёные	Thái thú và các học giả	Trần Thọ, "Tam Quốc Chí", chương 49; "Đại Việt Sử Ký Toàn Thư"
+22	vr_11x1	192	За южной заставой	Bên kia đồn phía nam	Vietnam National Museum of History, Thánh địa Mỹ Sơn
+23	vr_12	248	Оседлать бурю	Cưỡi cơn gió mạnh	«Đại Việt sử ký toàn thư»; Trần Thọ, «Tam quốc chí» (tiểu sử Lục Tốn)
+24	vr_12x1	400	Святилище в долине	Thánh địa giữa thung lũng	UNESCO, My Son Sanctuary
+25	vr_12x2	542	Бегство наместника	Thứ sử bỏ thành	Đại Việt sử ký toàn thư, Tiền Lý Nam Đế
+26	vr_12x3	543	Вести с другой границы	Tin gấp từ phía nam	Đại Việt sử ký toàn thư, Tiền Lý Nam Đế
+27	vr_13	544	Десять тысяч вёсен	Vạn Xuân	«Đại Việt sử ký toàn thư»; Diêu Tư Liêm, «Trần thư»
+28	vr_13x1	547	Лодки в камышах	Thuyền giữa lau sậy	Đại Việt sử ký toàn thư, Triệu Việt Vương
+29	vr_13x2	571	Мир на одну свадьбу	Hòa ước và lễ cưới	Đại Việt sử ký toàn thư, Triệu Việt Vương
+30	vr_13x3	602	Вызов ко двору	Lệnh vào chầu	K. W. Taylor, A History of the Vietnamese
+31	vr_13x4	679	Новое имя на карте	Tên mới trên bản đồ	The Annan Protectorate in northern Vietnam during the Tang period, JRAS
+32	vr_14	722	Чёрный император	Hoàng đế Đen	«Cựu Đường thư», quyển 8 và 184; «Đại Việt sử ký toàn thư»
+33	vr_15	791	Отец и мать народа	Bố Cái Đại Vương	«Đại Việt sử ký toàn thư»; «Việt điện u linh tập» (thế kỷ XIV)
+34	vr_15x1	819	Солдаты разворачиваются	Đoàn quân quay lại	Khảo cứu lại khởi nghĩa Dương Thanh 819–820, Nghiên cứu Lịch sử
+35	vr_15x2	863	Управа за границей	Phủ đô hộ bên kia biên giới	The Annan Protectorate in northern Vietnam during the Tang period, JRAS
+36	vr_15x3	866	Стена вокруг города	Vòng thành bảo vệ Tống Bình	Vietnam National Museum of History, Vật liệu kiến trúc thời Đại La
+37	vr_16	905	Власть в руках местной семьи	Quyền về tay họ Khúc	«Tân Đường thư»; «Tư trị thông giám»; «Đại Việt sử ký toàn thư»
+38	vr_16x1	907	Сколько земли у семьи?	Nhà có bao nhiêu ruộng?	Vietnam National Museum of History, Cải cách Khúc Hạo
+39	vr_16x2	918	Два двора на севере	Hai triều đình phương Bắc	Vietnam National Museum of History, Họ Khúc dấy nghiệp
+40	vr_17	930	Три тысячи сыновей	Ba nghìn con nuôi	«Tư trị thông giám», chương 277; «Đại Việt sử ký toàn thư»
+41	vr_17x1	938	Цена просьбы о помощи	Cái giá của lời cầu cứu	Đại Việt sử ký toàn thư, Ngô Vương
+42	vr_18	938	Колья в реке	Cọc trên sông	«Tư trị thông giám», quyển 281; «Đại Việt sử ký toàn thư»
+43	vr_18x1	944	Кому доверить наследника?	Vua sẽ gửi gắm con cho ai?	Đại Việt sử ký toàn thư, 944
+44	vr_18x2	950	Поворот на дороге	Đổi hướng giữa đường	Đại Việt sử ký toàn thư, 950–951
+45	vr_19	965	Двенадцать воевод	Mười hai sứ quân	«Đại Việt sử ký toàn thư»; K. W. Taylor, «The Birth of Vietnam» (1983)
+46	vr_19x1	970	Зачем в монете дырка?	Lỗ giữa đồng tiền để làm gì?	Bảo tàng Lịch sử Quốc gia, Ghi chú về tiền Thái Bình hưng bảo
+47	vr_19x2	972	Посол из семьи императора	Sứ giả trong hoàng tộc	Đại Việt sử ký toàn thư, 972–973
+48	vr_19x3	978	Кого обошли на троне?	Ai bị gạt khỏi ngôi kế vị?	Đại Việt sử ký toàn thư, 978–979
+49	vr_20	979	Халат дракона	Áo long bào	«Đại Việt sử ký toàn thư»; K. W. Taylor, «The Birth of Vietnam» (1983)
+50	vr_21	981	Меч и стихи	Gươm và Thơ	"Đại Việt Sử Ký Toàn Thư"; "Thiền uyển tập anh" (thế kỷ XIV); "Tống Sử", chương 488
+51	vr_21x1	987	Император за плугом	Vua cầm cày	Đại Việt sử ký toàn thư, 987
+52	vr_21x2	1003	Короткий путь к реке	Lối tắt ra sông	Đại Việt sử ký toàn thư, 1003
+53	vr_22	1005	Сирота из пагоды	Đứa trẻ mồ côi từ chùa	«Đại Việt sử ký toàn thư»; «Thiền uyển tập anh» (thế kỷ XIV)
+54	vr_23	1010	Взлетающий дракон	Thăng Long	Lý Thái Tổ, «Thiên đô chiếu» (1010); «Đại Việt sử ký toàn thư»
+55	vr_23x1	1028	Засада у дворца	Phục binh trước điện	Đại Việt sử ký toàn thư, 1028
+56	vr_23x2	1040	Последний рулон из Сун	Cuộn gấm cuối từ nhà Tống	Đại Việt sử ký toàn thư, 1040
+57	vr_23x3	1042	Где искать нужный закон?	Tìm luật ở đâu?	Đại Việt sử ký toàn thư, 1042
+58	vr_24	1049	Пагода на одном столбе	Chùa Một Cột	«Đại Việt sử ký toàn thư», ghi chép năm 1049
+59	vr_24x1	1055	Холоднее, чем во дворце	Lạnh hơn cả trong cung	Đại Việt sử ký toàn thư, 1054–1055
+60	vr_25	1069	Регентша и поход на юг	Nữ nhiếp chính và cuộc viễn chinh phương Nam	«Đại Việt sử ký toàn thư»; G. Maspero, «Le royaume de Champa» (1928)
+61	vr_26	1070	Храм Литературы	Văn Miếu	«Đại Việt sử ký toàn thư», các ghi chép năm 1070, 1075, 1076 và 1096
+62	vr_27	1075	Удар первым	Đánh phủ đầu	«Đại Việt sử ký toàn thư»; «Tống sử», chương 446 và 488; Hoàng Xuân Hãn, «Lý Thường Kiệt» (1949)
+63	vr_28	1077	Река Ньынгует	Sông Như Nguyệt	«Đại Việt sử ký toàn thư»; «Tống sử»; Hoàng Xuân Hãn, «Lý Thường Kiệt» (1949)
+64	vr_28x1	1084	Учитель на границе	Người thầy nơi biên giới	Bảo tàng Lịch sử Quốc gia, Đệ nhất khai khoa của Việt Nam
+65	vr_28x2	1108	Вода у ворот	Nước sát kinh thành	Lịch sử đê điều Việt Nam, 1108
+66	vr_28x3	1117	Поле без буйвола	Ruộng thiếu trâu	Viện Sử học, Nguyên phi Ỷ Lan với vương triều Lý
+67	vr_28x4	1117	Сын младшего брата	Con của em trai	Đại Việt sử ký toàn thư, 1117–1127
+68	vr_28x5	1138	Кто отдаёт приказы?	Ai ra lệnh?	Việt sử giai thoại, Vụ án Đỗ Anh Vũ
+69	vr_28x6	1149	Где бросить якорь?	Thả neo ở đâu?	Quảng Ninh, Di tích thương cảng Vân Đồn
+70	vr_28x7	1172	Что поместится на карте?	Bản đồ còn thiếu gì?	Đại Việt sử ký toàn thư, 1172
+71	vr_29	1175	Регент не берёт золото	Nhiếp chính không nhận vàng	«Đại Việt sử ký toàn thư», ghi chép năm 1175 và 1179
+72	vr_30	1209	Принц и дочь рыбака	Hoàng tử và con gái người đánh cá	«Đại Việt sử ký toàn thư»; «Đại Việt sử lược» (thế kỷ XIV)
+73	vr_30x1	1216	Куда бежать королевской семье?	Vua và vợ sẽ trốn đi đâu?	Đại Việt sử ký toàn thư, 1216
+74	vr_31	1224	Девочка на троне	Cô bé trên ngai vàng	«Đại Việt sử ký toàn thư»; «Đại Việt sử lược» (thế kỷ XIV)
+75	vr_32	1226	Между братьями	Giữa hai anh em	«Đại Việt sử ký toàn thư»; Trần Thái Tông, lời tựa «Thiền tông chỉ nam»
+76	vr_32x1	1247	Мальчик против знатоков	Cậu bé đua tài	Đại Việt sử ký toàn thư, 1247
+77	vr_32x2	1248	Когда дамба проходит по полю	Khi đê đi qua ruộng	Đại Việt sử ký toàn thư, 1248
+78	vr_32x3	1253	Место за партой	Một chỗ ngồi học	Viện Nghiên cứu Hán Nôm, Các kho sách nhà nước của Việt Nam trước thế kỷ XIX
+79	vr_33	1258	Первые монголы	Mông Cổ lần đầu	«Đại Việt sử ký toàn thư»; «Nguyên sử», quyển 121 và 209
+80	vr_33x1	1258	Два короля за одним столом	Hai vua cùng bàn việc nước	Đại Việt sử ký toàn thư
+81	vr_33x2	1266	Урожай с чужого поля	Ruộng của ai?	Đại Việt sử ký toàn thư
+82	vr_33x3	1272	История для короля	Bộ sử dâng vua	Đại Việt sử ký toàn thư
+83	vr_33x4	1274	Тридцать судов у берега	Ba mươi thuyền ngoài khơi	Đại Việt sử ký toàn thư
+84	vr_34	1282	«Бить!»	«Đánh!»	«Đại Việt sử ký toàn thư», ghi chép các năm 1282 và 1284
+85	vr_34x1	1284	Петух против доспехов	Cựa gà và áo giáp	Trần Quốc Tuấn, Hịch tướng sĩ
+86	vr_34x2	1285	Рис исчезает до прихода врага	Gạo đi trước quân giặc	Đại Việt sử ký toàn thư
+87	vr_35	1285	Призрак Юга	Hồn ma phương Nam	«Đại Việt sử ký toàn thư»; «Nguyên sử», quyển 209; Lê Tắc, «An Nam chí lược» (thế kỷ XIV)
+88	vr_35x1	1285	Четыре строки на пути домой	Bốn câu thơ ngày trở về	Trần Quang Khải, Tụng giá hoàn kinh sư
+89	vr_36	1287	Караван с зерном	Đoàn thuyền lương	«Đại Việt sử ký toàn thư»; «Nguyên sử», chương 209
+90	vr_37	1288	Батьданг: та же река	Bạch Đằng: Dòng sông ấy	«Đại Việt sử ký toàn thư»; «Nguyên sử», quyển 209; khai quật tại Yên Giang (từ năm 1958)
+91	vr_37x1	1289	Сундук с опасными письмами	Hòm thư xin hàng	Đại Việt sử ký toàn thư
+92	vr_37x2	1291	Рис без денег	Gạo không mất tiền	Đại Việt sử ký toàn thư
+93	vr_38	1293	Император-монах	Vua-Thiền sư	«Đại Việt sử ký toàn thư»; «Tam tổ thực lục» (thế kỷ XIV)
+94	vr_38x1	1300	Последний совет полководца	Lời dặn cuối của vị tướng	Đại Việt sử ký toàn thư
+95	vr_39	1301	Принцесса Хюен Чан	Công chúa Huyền Trân	«Đại Việt sử ký toàn thư»; G. Maspero, «Le royaume de Champa» (1928)
+96	vr_39x1	1307	Чья теперь земля?	Đất này của ai?	Đại Việt sử ký toàn thư
+97	vr_39x2	1312	Посол опережает войско	Sứ giả đi trước quân lính	Đại Việt sử ký toàn thư
+98	vr_39x3	1344	Знамя над горой	Lá cờ trên núi	Đại Việt sử ký toàn thư
+99	vr_40	1360	Выбор учителя	Lựa chọn của người thầy	«Đại Việt sử ký toàn thư», ghi chép năm 1370
+100	vr_40x1	1369	Уговоры принцессы	Lời khuyên của công chúa	Đại Việt sử ký toàn thư
+101	vr_40x2	1371	Паруса у столицы	Buồm lạ trước kinh thành	Lịch sử Việt Nam, tập 2
+102	vr_41	1377	Как остановили флот Чампы?	Ai chặn được thủy quân Champa?	«Đại Việt sử ký toàn thư»; «Minh sử», quyển 324; G. Maspero, «Le royaume de Champa» (1928)
+103	vr_41x1	1395	Урок на родном языке	Bài học bằng tiếng Việt	Đại Việt sử ký toàn thư
+104	vr_42	1396	Бумажные деньги и каменная столица	Tiền giấy và kinh đô đá	«Đại Việt sử ký toàn thư»; J. K. Whitmore, «Vietnam, Hồ Quý Ly, and the Ming» (1985)
+105	vr_42x1	1401	Смена хозяина	Đổi chủ	Đại Việt sử ký toàn thư
+106	vr_42x2	1406	Человек, назвавшийся принцем	Người tự nhận là hoàng tử	Trần Trọng Kim, Việt Nam sử lược
+107	vr_43	1406	Обещание двора Мин	Lời hứa của nhà Minh	«Đại Việt sử ký toàn thư», quyển VIII; «Minh thực lục»; Hồ Nguyên Trừng, «Nam Ông mộng lục» (1438)
+108	vr_43x1	1407	Зачем солдатам тетрадь?	Quân lính tìm vở học trò làm gì?	Tạp chí Hán Nôm, 1 (1984)
+109	vr_44	1408	Два короля после одной победы	Một trận thắng, hai vua	«Đại Việt sử ký toàn thư», quyển IX; Đặng Dung, «Cảm hoài»
+110	vr_45	1416	Кто надел халат вождя?	Ai khoác áo chủ tướng?	«Lam Sơn thực lục» (thế kỷ XV); «Đại Việt sử ký toàn thư», quyển X; «Đại Việt thông sử» (Lê Quý Đôn)
+111	vr_45x1	1423	Передышка в горах	Khoảng lặng trên núi	Đại Việt sử ký toàn thư
+112	vr_46	1424	Сначала юг	Trước hết là phía nam	«Đại Việt sử ký toàn thư», quyển X; «Lam Sơn thực lục»; «Minh thực lục»
+113	vr_46x1	1427	Под стенами Сыонгзянга	Dưới chân thành Xương Giang	Đại Việt sử ký toàn thư
+114	vr_47	1427	Перевал Тиланг	Cửa ải Chi Lăng	«Đại Việt sử ký toàn thư», quyển X; «Lam Sơn thực lục»; «Minh thực lục»
+115	vr_48	1427	Лодки для побеждённых	Thuyền cho kẻ bại trận	Nguyễn Trãi, «Bình Ngô đại cáo» (1428) và «Quân trung từ mệnh tập»; «Đại Việt sử ký toàn thư», quyển X
+116	vr_6	?	Озеро Возвращённого меча	Sự tích Hồ Gươm	«Lam Sơn thực lục» (thế kỷ XV), truyền thuyết sau này về hồ Hoàn Kiếm
+117	vr_6x1	1428	Меч или мотыга?	Cầm gươm hay cầm cuốc?	Đại Việt sử ký toàn thư
+118	vr_6x2	1437	Кто здесь король?	Ai mới là vua?	Đại Việt sử ký toàn thư
+119	vr_6x3	1442	Имя в начале списка	Tên đầu bảng	Văn bia khoa Nhâm Tuất 1442, Văn Miếu
+120	vr_49	1442	Сад личи	Vườn vải	«Đại Việt sử ký toàn thư», quyển XI; chiếu chỉ Lê Thánh Tông (1464); Nguyễn Trãi, «Ức Trai thi tập»
+121	vr_49x1	1449	Пройти через мель	Mở đường cho thuyền	Trần Trọng Kim, Việt Nam sử lược, Nhà Lê
+122	vr_50	1459	Три брата, один трон	Ba anh em, một ngai vàng	«Đại Việt sử ký toàn thư», quyển XI–XII
+123	vr_50x1	1466	Куда нести приказ?	Mang lệnh đi đâu?	Đại Việt sử ký toàn thư
+124	vr_50x2	1467	Поворот по сигналу	Quay thuyền theo hiệu lệnh	Đại Việt sử ký toàn thư
+125	vr_51	1471	Виджая, 1471	Đồ Bàn (Vijaya), 1471	«Đại Việt sử ký toàn thư», quyển XII; «Minh thực lục»; G. Maspero, «Le royaume de Champa» (1928); P.-B. Lafont, «Le Campā: géographie, population, histoire» (2007)
+126	vr_51x1	1481	Рис вместо бурьяна	Từ bãi cỏ thành ruộng lúa	Đại Việt sử ký toàn thư
+127	vr_52	1483	Доля дочери	Phần của con gái	«Quốc triều hình luật» (các điều về hôn nhân và đất đai); Nguyễn Ngọc Huy, Tạ Văn Tài, «The Lê Code» (1987)
+128	vr_53	1484	Черепахи с именами	Rùa đá khắc tên	«Đại Việt sử ký toàn thư», quyển XII–XIII; bia tiến sĩ khoa 1442 (Văn Miếu, Hà Nội, 1484)
+129	vr_53x1	1490	Куда повернула река?	Sông đổi dòng đi đâu?	Hồng Đức bản đồ
+130	vr_53x2	1495	Ответь королю в рифму	Họa thơ cùng vua	Quỳnh uyển cửu ca
+131	vr_53x3	1516	Мятеж у пагоды	Nổi dậy ở cửa chùa	Lịch sử Hải Phòng, II
+132	vr_54	1527	Рыбак на троне	Ngư dân lên ngôi	«Đại Việt sử ký toàn thư», quyển XV; Lê Quý Đôn, «Đại Việt thông sử»; «Minh thực lục»
+133	vr_54x1	1529	Экзамен при новой династии	Khoa thi dưới triều mới	Tạp chí Hán Nôm, 6 (79), Giáo dục Nho học và thi cử ở Đông Kinh dưới thời Mạc
+134	vr_55	1545	Отравленная дыня	Quả dưa độc	«Đại Việt sử ký toàn thư», quyển XVI; «Đại Nam thực lục tiền biên», quyển I
+135	vr_55x1	1540	Армия ждёт у границы	Quân chờ ở biên giới	Khâm định Việt sử thông giám cương mục
+136	vr_56	1558	Убежище за горами	Nơi nương náu bên kia núi	«Đại Nam thực lục tiền biên», quyển I; «Đại Việt sử ký toàn thư», quyển XVI–XVII; K. W. Taylor, «A History of the Vietnamese» (2013)
+137	vr_57	1592	Король царствует, правитель правит	Vua Lê, Chúa Trịnh	"Đại Việt Sử Ký Toàn Thư", quyển XVII; Lê Quý Đôn, "Đại Việt Thông Sử"
+138	vr_57x1	1599	Два двора в столице	Triều vua và phủ chúa	Kho dữ liệu Văn hóa số Quốc gia, Phủ chúa Trịnh
+139	vr_57x2	1600	Корабли идут на юг	Đoàn thuyền xuôi nam	Đại Nam thực lục tiền biên, I
+140	vr_57x3	1601	Старуха на холме	Bà lão trên đồi	Đại Nam thực lục tiền biên, I
+141	vr_57x4	1604	Красная печать	Dấu son trên giấy phép	National Archives of Japan, Red Seal Trade
+142	vr_58	1619	Принцесса и купец	Công chúa và thương nhân	«Nguyễn Phúc tộc thế phả» (1995); Iwao Seiichi, «Nan'yō Nihonmachi no kenkyū» (1966); Li Tana, «Nguyễn Cochinchina» (1998)
+143	vr_58x1	1620	Шёлк для Нагасаки	Lụa sang Nagasaki	UNESCO, Hội An Ancient Town
+144	vr_59	1623	Таможня у Прей-Нокора	Trạm thuế quan ở Prey Nokor	Biên niên sử hoàng gia Khmer; Mak Phoeun, «Histoire du Cambodge de la fin du XVIe siècle au début du XVIIIe» (1995); K. W. Taylor, «A History of the Vietnamese» (2013)
+145	vr_60	1631	Стена учителя	Lũy Thầy	"Đại Nam Thực Lục Tiền Biên", quyển II; "Đại Nam Liệt Truyện Tiền Biên", quyển III https://scov.gov.vn/ban-sac-van-hoa/viet-su-giai-thoai/lan-hien-ke-lon-dau-tien-cua-dao-duy-tu.html
+146	vr_60x1	1635	Из Японии больше нет кораблей	Vắng bóng thuyền Nhật	Trung tâm Quản lý Bảo tồn Di sản Văn hóa Hội An, Người Nhật ở Hội An thời các chúa Nguyễn
+147	vr_61	1651	Словарь из Рима	Từ điển từ Rome	A. de Rhodes, «Dictionarium Annamiticum Lusitanum et Latinum» (Rome, 1651), lời tựa; R. Jacques, «Portuguese Pioneers of Vietnamese Linguistics» (2002)
+148	vr_61x1	1656	Когда пора остановиться?	Khi nào nên dừng quân?	Đại Nam thực lục tiền biên, IV
+149	vr_62	1672	Граница на сто лет	Biên giới trăm năm	«Đại Nam thực lục tiền biên», quyển V; «Đại Việt sử ký toàn thư», tục biên, quyển XIX
+150	vr_62x1	1677	Последняя крепость дома Мак	Thành cuối của nhà Mạc	Lịch sử Hải Phòng, II
+151	vr_63	1698	Перепись на юге	Tổng điều tra ở phương Nam	Trịnh Hoài Đức, «Gia Định thành thông chí» (khoảng 1820); «Đại Nam thực lục tiền biên», quyển V–VIII; Mak Phoeun, «Histoire du Cambodge» (1995)
+152	vr_63x1	1710	Голос над рекой	Tiếng chuông bên sông	Cục Di sản văn hóa, Đại hồng chung chùa Thiên Mụ, https://dsvh.gov.vn/dai-hong-chung-chua-thien-mu-3056
+153	vr_63x2	1736	Десять видов Хатьена	Mười cảnh Hà Tiên	Bộ Văn hóa, Thể thao và Du lịch, Tao đàn Chiêu Anh Các
+154	vr_64	1741	Плач жены воина	Lời than của người vợ lính	Đặng Trần Côn, «Chinh phụ ngâm khúc»; Hoàng Xuân Hãn, «Chinh phụ ngâm bị khảo» (1953)
+155	vr_64x1	1744	Новая печать, старый календарь	Ấn mới, niên hiệu cũ	Cổng thông tin Đà Nẵng, Niên biểu Quảng Nam – Đà Nẵng thế kỷ 18
+156	vr_65	1765	Завещание правителя	Di chiếu của chúa	«Đại Nam thực lục tiền biên», quyển X–XI; Lê Quý Đôn, «Phủ biên tạp lục» (1776)
+157	vr_66	1771	Вождь в клетке	Thủ lĩnh trong lồng	"Đại Nam Chính Biên Liệt Truyện" (phần về Tây Sơn); George Dutton, "Cuộc Khởi Nghĩa Tây Sơn" (2006)
+158	vr_66x1	1774	Цена спасения столицы	Cái giá để giữ kinh thành	Trần Trọng Kim, Việt Nam sử lược
+159	vr_66x2	1775	Между двух армий	Giữa hai đạo quân	Trần Trọng Kim, Việt Nam sử lược
+160	vr_67	1777	Возвращение принца	Hoàng tử trở về	«Đại Nam thực lục»; K. W. Taylor, «A History of the Vietnamese» (2013)
+161	vr_67x1	1778	Старые стены для нового двора	Tường cũ, triều đình mới	Bình Định, Thành Hoàng Đế
+162	vr_67x2	1783	Берег, где можно скрыться	Bến nào để lánh nạn?	Đại Nam thực lục
+163	vr_68	1785	Засада на реке Митхо	Trận phục kích trên sông Mỹ Tho	«Đại Nam thực lục»; George Dutton, «The Tây Sơn Uprising» (2006)
+164	vr_68x1	1786	Вода поднимет флот	Nước lên, thuyền tiến	Lịch sử tư tưởng quân sự Việt Nam, tập 2
+165	vr_69	1786	Зять императора	Phò mã Hoàng đế	«Hoàng Lê nhất thống chí»; «Khâm định Việt sử thông giám cương mục»
+166	vr_69x1	1787	Брат у ворот	Anh em hai bên chiến tuyến	Trần Trọng Kim, Việt Nam sử lược
+167	vr_70	1787	Принц в Версале	Hoàng tử ở Versailles	Hiệp ước Versailles ngày 28 tháng 11 năm 1787; Frédéric Mantienne, «Pierre Pigneaux, évêque d'Adran et mandarin de Cochinchine» (2012)
+168	vr_70x1	1788	Без королевских кораблей	Không có chiến thuyền của vua Pháp	Trần Trọng Kim, Việt Nam sử lược
+169	vr_70x2	1788	Просьба за границей	Lời cầu viện bên kia biên giới	Hoàng Lê nhất thống chí
+170	vr_71	1789	Тет у Донгда	Tết ở Đống Đa	«Hoàng Lê nhất thống chí»; «Khâm định Việt sử thông giám cương mục»; George Dutton, «The Tây Sơn Uprising» (2006)
+171	vr_71x1	1790	Кто засеет пустые поля?	Ai sẽ gieo mạ trên đồng hoang?	Bảo tàng Lịch sử Quốc gia, Văn bản Quang Trung
+172	vr_71x2	1790	Крепость с восемью воротами	Thành tám cửa	Kho dữ liệu Văn hóa số Quốc gia, Thành Bát Quái
+173	vr_72	1791	Император и отшельник	Hoàng đế và ẩn sĩ	Hoàng Xuân Hãn, «La Sơn phu tử» (1952); «Đại Nam chính biên liệt truyện»
+174	vr_72x1	1793	Цена подмоги	Cái giá của viện binh	Bảo tàng Lịch sử Quốc gia, Vua Quang Trung
+175	vr_72x2	1794	Календарь ветров	Lịch theo mùa gió	Cục Di sản văn hóa, Lạy trời cho có gió Nồm
+176	vr_72x3	1799	Победа, ставшая ловушкой	Từ thắng trận đến bị vây	Đại Nam thực lục
+177	vr_73	1801	Крепость или столица?	Cứu thành hay đánh kinh đô?	«Đại Nam thực lục»; George Dutton, «The Tây Sơn Uprising» (2006); K. W. Taylor, «A History of the Vietnamese» (2013)
+178	vr_73x1	1802	Печать для севера	Ấn tín ở Bắc Thành	Đại Nam thực lục
+179	vr_73x2	1803	Девять имён для пушек	Chín khẩu súng, chín cái tên	Cục Di sản văn hóa, Bộ Cửu vị thần công
+180	vr_74	1804	Два слова местами	Hai chữ đổi chỗ	«Đại Nam thực lục»; «Hoàng Việt luật lệ» (1815)
+181	vr_75	1813	Повесть о Кьеу	Truyện Kiều	Nguyễn Du, «Truyện Kiều» và «Độc Tiểu Thanh ký»; «Đại Nam chính biên liệt truyện»
+182	vr_75x1	1816	От принца до императора	Từ hoàng tử đến hoàng đế	Đại Nam thực lục
+183	vr_75x2	1820	Путешествие врача	Chuyến đi của ngự y	TNU Journal of Science and Technology 229(08), 325–335
+184	vr_75x3	1824	Дорога из воды	Con đường bằng nước	Bộ Thông tin và Truyền thông, Kỷ niệm 200 năm hoàn thành kênh Vĩnh Tế
+185	vr_76	1828	Земля, отнятая у моря	Đất lấn biển	«Đại Nam thực lục»; «Đại Nam chính biên liệt truyện»
+186	vr_77	1831	Конец наместников	Kết thúc chế độ tổng trấn	«Đại Nam thực lục»; Choi Byung Wook, «Southern Vietnam under the Reign of Minh Mạng» (2004)
+187	vr_78	1833	Крепость Фьенан	Thành Phiên An	«Đại Nam thực lục»; Choi Byung Wook, «Southern Vietnam under the Reign of Minh Mạng» (2004)
+188	vr_78x1	1836	Где кончается моё поле?	Ruộng nhà tôi đến đâu?	Đại Nam thực lục
+189	vr_78x2	1837	Страна на бронзе	Đất nước trên đồng	Bộ Văn hóa, Thể thao và Du lịch, Cửu đỉnh Huế
+190	vr_78x3	1839	Лодка без паруса	Thuyền không buồm	Lịch sử Việt Nam, tập 5
+191	vr_78x4	1847	Два брата ждут ответа	Hai anh em chờ chiếu	Đại Nam thực lục
+192	vr_79	1854	Голод и знамя Ле	Nạn đói và lá cờ nhà Lê	«Đại Nam thực lục»; «Đại Nam chính biên liệt truyện»
+193	vr_80	1858	Залп в бухте Дананг	Loạt đạn ở vịnh Đà Nẵng	«Đại Nam thực lục»; Mark W. McLeod, «The Vietnamese Response to French Intervention, 1862–1874» (1991); K. W. Taylor, «A History of the Vietnamese» (2013)
+194	vr_80x1	1859	За поворотом реки	Sau khúc quanh sông	Bảo tàng Lịch sử Quốc gia, Saigon – Chợ Lớn III
+195	vr_80x2	1860	Рис уходит в море	Gạo ra khơi	The Impact of the Opening of the Port of Saigon on Cochinchina’s Economy, 1988
+196	vr_81	1861	Огонь на реке Няттао	Hỏa hồng Nhật Tảo	«Đại Nam thực lục»; Léopold Pallu de la Barrière, «Histoire de l'expédition de Cochinchine en 1861» (1864); Mark W. McLeod, «The Vietnamese Response to French Intervention» (1991)
+197	vr_81x1	1861	Память о земледельцах	Những người dân cày	Bảo tàng Lịch sử Quốc gia, Đi tìm nghĩa sĩ Cần Giuộc
+198	vr_82	1862	Три провинции и ещё три	Ba tỉnh và thêm ba tỉnh nữa	«Đại Nam thực lục»; Mark W. McLeod, «The Vietnamese Response to French Intervention» (1991); Milton E. Osborne, «The French Presence in Cochinchina and Cambodia» (1969)
+199	vr_82x1	1863	Выкуп за три провинции	Chuộc lại ba tỉnh	Phạm Phú Thứ, Tây hành nhật ký
+200	vr_82x2	1865	Газета для тех, кто не знает французского	Tờ báo về làng	Bảo tàng Lịch sử Quốc gia, Gia Định báo
+201	vr_83	1863	Школа для инженеров	Trường đào tạo kỹ sư	Trương Bá Cần, «Nguyễn Trường Tộ: con người và di thảo» (1988); Mark W. McLeod, «The Vietnamese Response to French Intervention» (1991)
+202	vr_83x1	1866	Река до Китая	Ngược dòng tìm đường	Francis Garnier, Voyage d’exploration en Indo-Chine
+203	vr_83x2	1868	Семь лет после пожара	Bảy năm sau trận hỏa công	Bảo tàng Lịch sử Quốc gia, Nguyễn Trung Trực
+204	vr_84	1873	Посланник берёт Ханой	Người đi dàn xếp lại đánh thành	«Đại Nam thực lục»; Jean Dupuis, «Les Origines de la question du Tong-kin» (1896); Henry McAleavy, «Black Flags in Vietnam» (1968)
+205	vr_85	1874	Цена возвращённого Ханоя	Cái giá của Hà Nội được trả lại	«Đại Nam thực lục»; văn bản hiệp ước ngày 15 tháng 3 năm 1874; Pierre Brocheux, Daniel Hémery, «Indochina: An Ambiguous Colonization» (2009)
+206	vr_85x1	1875	Ворота в Ханой	Cửa ngõ vào Hà Nội	Hải Phòng, Lịch sử phong trào công nhân và công đoàn Hải Phòng, 2003
+207	vr_85x2	1875	Вся история в одном томе?	Một tập có đủ kể hết sử Việt?	Trương Vĩnh Ký, Cours d’histoire annamite, 1875
+208	vr_85x3	1878	Новые буквы в управе	Chữ mới ở công đường	Lafont, arrêté du 6 avril 1878, Cochinchine
+209	vr_86	1882	Последнее донесение	Bản tấu cuối cùng	«Đại Nam thực lục»; Hoàng Diệu, «Di biểu» (1882); Henry McAleavy, «Black Flags in Vietnam» (1968)
+210	vr_87	1883	За четыре месяца — три императора	Bốn tháng ba vua	«Đại Nam thực lục»; văn bản các hiệp ước ngày 25 tháng 8 năm 1883 và 6 tháng 6 năm 1884; K. W. Taylor, «A History of the Vietnamese» (2013)
+211	vr_87x1	1883	Переговоры под пушками	Thương lượng dưới họng pháo	Bảo tàng Lịch sử Quốc gia, Hiệp ước Harman, 25-8-1883
+212	vr_87x2	1885	Мир без посла из Хюэ	Hòa ước vắng sứ thần Huế	Treaty of Tientsin, 9 June 1885, art. II
+213	vr_88	1885	На помощь императору	Cần Vương	«Đại Nam thực lục»; chiếu Cần Vương (ngày 13 tháng 7 năm 1885); David G. Marr, «Vietnamese Anticolonialism 1885–1925» (1971)
+214	vr_89	1886	Ружья Као Тханга	Súng Cao Thắng	Charles Gosselin, «L'Empire d'Annam» (1904); David G. Marr, «Vietnamese Anticolonialism 1885–1925» (1971); «Đại Nam thực lục»
+215	vr_89x1	1887	Одна страна в трёх папках	Một nước, ba tập hồ sơ	Library of Congress, Cambodia, A Country Study
+216	vr_89x2	1889	Сын императора трёх дней	Con của vị vua ba ngày	Bảo tàng Lịch sử Quốc gia, Hoàng đế Thành Thái
+217	vr_89x3	1894	Письмо для младшего брата	Thư gửi người em	Bảo tàng Lịch sử Quốc gia, Chị gái Phan Đình Phùng
+218	vr_89x4	1895	Что значит это слово?	Từ này nghĩa là gì?	Huỳnh Tịnh Của, Đại Nam quấc âm tự vị, 1895–1896
+219	vr_90	1897	Мост Думера	Cầu Doumer	Paul Doumer, «L'Indo-Chine française (Souvenirs)» (1905); Pierre Brocheux, Daniel Hémery, «Indochina: An Ambiguous Colonization» (2009)
+220	vr_90x1	1902	Сначала снова за парту	Học thêm trước khi học y	Đại học Y Hà Nội, Danh sách lãnh đạo qua các thời kỳ
+221	vr_91	1895	Тигр Йентхе	Hùm thiêng Yên Thế	Claude Gendre, «Le Dê Thám: un résistant vietnamien à la colonisation française» (2007); David G. Marr, «Vietnamese Anticolonialism 1885–1925» (1971)
+222	vr_91x1	1904	Гости в доме учёного	Khách đến nhà người sĩ phu	Bảo tàng Lịch sử Quốc gia, Duy Tân Hội
+223	vr_92	1905	Путешествие на Восток	Đông Du	Phan Bội Châu, «Ngục trung thư» (1914) và «Phan Bội Châu niên biểu»; David G. Marr, «Vietnamese Anticolonialism 1885–1925» (1971)
+224	vr_92x1	1907	Мальчик во дворце	Cậu bé trong cung	Bảo tàng Lịch sử Quốc gia, Những vị hoàng đế con nít nổi danh trong sử Việt III
+225	vr_93	1907	Бесплатная школа	Trường học miễn phí	Huỳnh Thúc Kháng, «Thi tù tùng thoại» (1939); Vũ Đức Bằng, «The Dong Kinh Free School Movement, 1907–1908» (1973); David G. Marr, «Vietnamese Anticolonialism 1885–1925» (1971)
+226	vr_93x1	1910	Из порта в горы	Từ cảng lên núi	ERIA, Research Project Report 2009-7-5, Yunnan–Vietnam Railway
+227	vr_94	1911	Ван Ба покидает Сайгон	Văn Ba rời Sài Gòn	Danh sách thủy thủ đoàn tàu hơi nước «Amiral Latouche-Tréville» (1911); William J. Duiker, «Ho Chi Minh: A Life» (2000); Sophie Quinn-Judge, «Ho Chi Minh: The Missing Years, 1919–1941» (2002)
+228	vr_94x1	1911	Десять лет до премьеры	Mười năm chờ sáng đèn	Visit Hanoi, Hanoi Opera House, Architecture and the stage
+229	vr_95	1913	Кому достанется первый номер?	Số báo đến tay ai?	Kho dữ liệu Văn hóa số Quốc gia, Đông Dương tạp chí, https://cdt.gov.vn/data/dong-duong-tap-chi
+230	vr_96	1913	Первый камень	Viên đá đầu tiên	Thành ủy TP.HCM, Kỷ niệm 100 năm thành lập Trường Áo Tím – Gia Long – Minh Khai, 2013

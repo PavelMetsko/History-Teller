@@ -1,0 +1,56 @@
+{
+ "id": "vr_1",
+ "epoch": "vietnam_redesign",
+ "order": 10,
+ "act": "Акт I · Легенды",
+ "panels": 3,
+ "cover": "vr_1_s0",
+ "music": "vietnam_romance",
+ "scenes": [
+  "vr_1_s1",
+  "vr_1_s3",
+  "vr_1_s2",
+  "vr_1_s0"
+ ],
+ "characters": [
+  "vr_1_c1",
+  "vr_1_c2",
+  "vr_1_c0"
+ ],
+ "solution": [
+  {
+   "scene": "vr_1_s0",
+   "characters": [
+    "vr_1_c0",
+    "vr_1_c1"
+   ]
+  },
+  {
+   "scene": "vr_1_s1",
+   "characters": [
+    "vr_1_c1"
+   ]
+  },
+  {
+   "scene": "vr_1_s2",
+   "characters": [
+    "vr_1_c0",
+    "vr_1_c1",
+    "vr_1_c2"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "vr_1_c0",
+     "is": "vr_1_done2"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "legend"
+ }
+}

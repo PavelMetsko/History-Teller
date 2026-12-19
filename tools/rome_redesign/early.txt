@@ -1,0 +1,109 @@
+21 3–5 33,49,50,48 20:33,48 27:49,48 28:50,48 10:2
+Письмо изгнаннику|A letter to the exile
+Найди доказательство заговора до отъезда посла.|How can you expose the plot in time?
+Тарквиния изгнали, а его вещи остались в Риме. Царь прислал за ними послов. За ужином молодые римляне предложили гостям кое-что поважнее. Слуга Виндиций слышал разговор.|Tarquin is in exile, but his belongings are still in Rome. He sends envoys to collect them. At dinner young Romans offer the visitors something far more valuable. A servant named Vindicius overhears.
+Изгнание/Кто отправил посла за вещами?/Тарквинию нужен тот, кого пустят в Рим./«Верни мне моё имущество»./Посол едет в Рим.|Exile/Who sent for the royal property?/Tarquin needs someone Rome will admit./“Bring back my property.”/The envoy sets off for Rome.
+Пир/Где обещания попадут на бумагу?/Юноши должны передать послу письмо для царя./«Откроем ворота. Только вернись!»/Посол получил письмо с печатями.|Feast/Where will promises be put in writing?/The young men must hand the envoy a letter./“Come back! We’ll open the gates.”/The envoy takes the sealed letter.
+Обыск/Кто укажет на письмо?/Виндиций знает, у кого искать письмо./«Проверьте, что везёт посол!»/Письмо перехвачено.|Search/Who knows where the letter is?/Vindicius knows who has it./“Search the envoy’s bags!”/The letter is intercepted.
+Суд/Слово против слова. Где доказательство?|Trial/One word against another. Where is the evidence?
+Почему заговорщики сами себя выдали?|Why did the plotters incriminate themselves?
+Юноши обещали помочь царю вернуться. Послы попросили записать обещание. Виндиций дождался, когда письмо окажется у них, и рассказал всё консулам. При обыске письмо нашли. Среди заговорщиков были два сына Брута, который сам изгнал царя.|Young aristocrats promised to help Tarquin return. The envoys demanded a written pledge. Vindicius waited until they had it and told the consuls. The search revealed the plotters’ names. Two were sons of Brutus, the man who had expelled the king.
+
+22 5 37,50,49 28:37,50 10:37,49 19:37 sab_home:2
+Отец на судейском кресле|A father on the bench
+Почему Брут не спас своих сыновей?|Why didn’t Brutus save his sons?
+Консул Брут должен судить тех, кто хотел вернуть царя. На письме заговорщиков он узнаёт печати собственных сыновей.|A consul must judge the conspirators. Brutus recognises his own sons’ seals. They wanted to bring back the king he had expelled.
+Письмо/Кто помог консулу найти улику?/Виндиций расскажет Бруту, как нашли письмо./«Вот их печати»./Брут узнал имена сыновей.|Letter/Who helped the consul find evidence?/Vindicius tells Brutus about the letter./“Here are their seals.”/Brutus recognises his sons’ names.
+Суд/Кому придётся отвечать перед отцом?/Перед консулом должны стоять обвиняемые, а не свидетель./«Вы обещали вернуть царя?»/Брут приговорил сыновей к смерти.|Trial/Who must answer to their father?/The accused must face the consul, not the witness./“You promised to restore the king?”/Brutus sentences his sons to death.
+Кресло/Кто останется после казни?/Оставь на судейском месте одного отца./Приговор исполнили./Брут остался без сыновей.|Bench/Who remains after the sentence?/Leave the father alone on the bench./The sentence is carried out./Brutus has lost his sons.
+Дом/Дома Брут может выслушать сыновей. Но где он судит как консул?|Home/At home he can listen as a father. Where does he sit as consul?
+Как римляне запомнили Брута?|How did Rome remember Brutus?
+Брут не отменил казнь сыновей. По рассказу Ливия, все смотрели на лицо отца. Римляне вспоминали эту историю, когда спорили, что важнее для правителя, семья или долг перед городом. Раб Виндиций за помощь получил свободу и стал гражданином Рима.|Livy says the crowd watched the father’s face during the executions. Romans retold this grim story to explore what duty to the Republic might cost. Even a consul’s sons faced punishment. Vindicius, who had been enslaved, received freedom and citizenship.
+
+23 6–10 33,51,63 29:33,51 14:51,63 30:63,51 19:2
+Царь ищет царя|A king seeks a king
+Как изгнанный царь привёл к Риму чужую армию?|How did Tarquin bring an army to Rome?
+Тарквинию не удалось вернуть трон ни заговором, ни силой. В бою погиб Брут, но Рим устоял. Теперь изгнанник просит помощи у Порсенны, царя этрусков. Между его войском и Римом течёт Тибр.|Tarquin failed to regain his throne by plotting and then by force. Brutus died in battle, but Rome held out. The exile now turns to Porsenna, an Etruscan king. The Tiber lies between his army and Rome.
+Шатёр/Кого изгнанник попросит о помощи?/Оба царя должны встретиться без римской стражи./«Сегодня изгнали меня. Завтра — тебя»./Порсенна выступил в поход.|Tent/Whose help does the exile seek?/Let the two kings meet without Rome’s guard./“Today they expelled me. Tomorrow, you.”/Porsenna marches.
+Яникул/На какой холм поднимется Порсенна?/На холме римского дозорного застигнет Порсенна./«Этруски на холме!»/Дозорный бросился к реке.|Hill/Who sees the enemy first?/Porsenna surprises a Roman lookout on the hill./“Etruscans on the hill!”/The lookout flees to the river.
+Мост/Что ведёт прямо к городу?/Куда бежит дозорный, туда устремится и Порсенна./«Скорее за мной!»/Враг нащупал путь в Рим.|Bridge/What leads straight into Rome?/Porsenna follows the fleeing lookout./“After him!”/The enemy finds a way in.
+Сенат/Сенаторы не вернут Тарквинию престол.|Senate/The senators won’t give Tarquin his throne back.
+Что увидел Порсенна с холма?|What could Porsenna see?
+Войско Порсенны заняло холм Яникул. При царе Анке римляне построили мост, чтобы быстрее попасть на холм. Теперь по нему так же быстро мог пройти враг. На страже стоял Гораций Коклес, тёзка героя поединка с тремя братьями.|Porsenna’s army took the Janiculum. Under Ancus, Romans built a bridge to reach the hill quickly. Now their enemy could cross just as fast. The guard, Horatius Cocles, shared a name with the hero who once fought three brothers.
+
+24 10 53,54,52 30:53,54 31:53,52 32:53 sab_ferry:2
+Последняя доска|The last plank
+Останови врагов на мосту и спаси Горация.|How can you save Rome by cutting off your retreat?
+Этруски царя Порсенны гонятся за римлянами по мосту через Тибр. Гораций Коклес остаётся прикрывать отступление. Мимо бежит плотник с топором. Что Гораций велит ему сделать?|King Porsenna’s Etruscans chase the Romans across the Tiber bridge. Horatius Cocles stays to cover the retreat. A carpenter runs past with an axe. What order should Horatius give?
+Настил/Кто попросит плотника разобрать мост?/Поставь рядом с топором римлянина с красным щитом./«Стой! Руби за моей спиной!»/Плотник взялся за доски.|Planks/Who will stop the carpenter?/Put the Roman with the red shield beside the axe./“Wait! Cut it down behind me!”/The carpenter starts chopping.
+Оборона/Кто выиграет время?/На мосту Гораций должен встретить этруска./«Долго ещё?»/Щит держит. Мост уже трещит.|Defence/Who can buy time?/Horatius must face the Etruscan on the bridge./“How much longer?”/The shield holds. The bridge cracks.
+Обрыв/Кто остался на дальнем берегу?/Плотник уже в городе. Горацию придётся прыгать одному./Последняя балка рухнула./Гораций доплыл до своих.|Gap/Who is stranded?/The carpenter is safe. Horatius must jump alone./The last beam gives way./Horatius swims back to Rome.
+Лодка/Лодка спасёт двоих. Но по мосту пройдёт целое войско.|Boat/A boat saves two people. The bridge lets an army through.
+Почему враги не вошли в Рим?|Why did the Etruscans stop?
+По легенде, Гораций задержал врагов, пока римляне разбирали мост. Когда рухнули последние брёвна, он прыгнул в реку и доплыл до своих. Ворваться в город с ходу не получилось. Тогда царь Порсенна перекрыл дороги, по которым в Рим везли еду.|Legend says two comrades fought beside Horatius at first. He sent them back when the bridge was almost gone. At the crash of falling timbers he jumped fully armed into the Tiber. Rome gained time. Porsenna turned to cutting off the food supply.
+
+25 12–13 55,56,51 33:55,56 29:55,51 34:55,51 10:2
+Ошибка в лагере|The wrong target
+Почему царь отпустил человека, который хотел его убить?|Why spare a would-be assassin?
+Рим голодает. Муций пробрался в лагерь врага, чтобы убить царя Порсенну. У стола двое в похожей одежде. К одному из них солдаты подходят за деньгами.|Rome is starving. Mucius enters the camp to kill Porsenna. Two men at a table are dressed alike. One pays the soldiers. Who will Mucius mistake for the king?
+Жалованье/Кто выдаёт солдатам деньги?/Муций ошибся. Деньги раздаёт писец./«К нему идут все. Значит, он царь»./Муций убил писца.|Pay/Who has a queue of soldiers?/Mucius guessed wrong. The clerk pays the men./“Everyone goes to him. He must be king.”/Mucius kills the clerk.
+Допрос/Кто оказался настоящим царём?/Приведи задержанного Муция к Порсенне./«Кто ещё пришёл убить меня?»/Царь пригрозил Муцию огнём.|Questioning/Who is the real king?/Bring the prisoner before Porsenna./“Who else has come to kill me?”/The king threatens Mucius with fire.
+Огонь/Кому Муций покажет, что не боится?/Порсенна должен сам увидеть поступок пленника./Муций протянул руку в огонь./Порсенна велел отпустить его.|Fire/Who must see his courage?/Porsenna needs to see it himself./Mucius puts his hand in the flames./Porsenna lets him go.
+Суд/Муция схватили в чужом лагере. До римского суда далеко.|Court/He was caught in the enemy camp, far from a Roman court.
+Что поразило царя?|What frightened Porsenna?
+Муций по ошибке убил писца. В ответ на угрозы царя он положил правую руку в огонь. По легенде, Порсенна отпустил его, поражённый такой смелостью. Муций сказал, что за ним придут ещё сотни римлян. Порсенна решил договориться о мире.|Mucius killed the clerk by mistake. When Porsenna threatened him, he held his right hand in the fire. In the story his courage won him freedom. Mucius warned that hundreds more Romans would follow him. Porsenna sought peace.
+
+26 13 57,58,51 44:57,58 35:57,58 29:57,51 ref_gate:2
+Обратно к врагу|Back to the enemy
+Зачем Рим вернул беглянку царю Порсенне?|Why send a runaway back to Porsenna?
+В знак мира Рим оставил у Порсенны заложников. Пока они у царя, он верит, что Рим сдержит слово. Одна из девушек, Клелия, заметила, что берег никто не охраняет.|Rome gave Porsenna hostages to guarantee peace. One of them, Cloelia, saw the guards leave the riverbank. Only the width of the Tiber lay between her and home.
+Палатки/Кого Клелия уведёт с собой?/Царь не должен заметить, как Клелия уводит подруг./«Стражи ушли. Идите за мной!»/Заложницы выскользнули из лагеря.|Tents/Who leaves with Cloelia?/Keep the king away as she leads her friends out./“They’re gone. Follow me!”/The hostages slip out.
+Тибр/Кто доберётся до Рима?/Клелия не бросила подруг на берегу./«Держитесь рядом!»/Все добрались до своих.|Tiber/Who reaches Rome?/Cloelia didn’t leave her friends behind./“Stay close!”/They all reach safety.
+Шатёр/Кто может разорвать договор?/К царю возвращают только предводительницу побега./«Рим держит слово. А ты?»/Порсенна освободил Клелию.|Tent/Who could break the treaty?/Only the leader of the escape returns to the king./“Rome kept its word. Will you?”/Porsenna frees Cloelia.
+Ворота/За воротами безопасно. Но заложниц хватятся. Что станет с миром?|Gate/The city is safe. But the king will miss his hostages. What of peace?
+Как побег помог другим заложникам?|How did the escape help others?
+Клелия переплыла реку вместе с подругами. Порсенна грозил снова начать войну, если Клелию не вернут. Рим сдержал слово. По легенде, царь так восхитился смелостью девушки, что отпустил её и разрешил взять с собой ещё нескольких заложников.|Porsenna threatened to break the treaty unless Cloelia returned. Rome complied. Impressed by her courage, the king freed her and let her choose other hostages to release. Tradition says she chose young boys. Rome honoured her with an equestrian statue.
+
+27 19–21 33,60,61,59 36:33,59 37:60,61,59 11:61,59 sab_camp:2
+Всадники без коней|Riders without horses
+Зачем всадникам слезать с коней посреди боя?|Why did the commander order riders to dismount?
+Прошло несколько лет. Порсенна давно помирился с Римом, а Тарквиний всё ещё хочет вернуть трон. За него сражаются соседи Рима, латины. У Регильского озера римская пехота едва держится. У командира Постумия остались всадники.|Years have passed. Porsenna made peace with Rome, but Tarquin still wants his throne. Rome’s neighbours, the Latins, fight for him at Lake Regillus. The Roman foot soldiers are exhausted. Their commander Postumius still has riders in reserve.
+Озеро/Кто воюет за возвращение царя?/Тарквиния поддержали латины в зелёных плащах./«Верните мне Рим!»/Латины теснят римскую пехоту.|Lake/Who fights to restore the king?/The Latins in green support Tarquin./“Give me Rome back!”/The Latins press the infantry.
+Кони/Кто видит, где прорвут строй?/Покажи Постумию и всаднику наступающего латина./«Оставьте коней. Прикройте пеших!»/Всадник спешился.|Horses/Who sees the line about to break?/Show Postumius and his rider the advancing Latin./“Leave the horses. Cover our infantry!”/The rider dismounts.
+Передовая/Кто сменит уставшую пехоту?/Всадник встретит латина в пешем строю./«Теперь держим строй вместе!»/Латины отступили.|Front line/Who relieves the infantry?/The rider faces the Latin on foot./“Hold the line together!”/The Latins retreat.
+Лагерь/Отдохнуть в лагере можно. Кто удержит передовую?|Camp/They could rest here. Who would hold the line?
+Чего добился Постумий?|What did Postumius achieve?
+Всадники спешились и встали рядом с уставшими солдатами. Те увидели, что знатные римляне готовы драться с ними плечом к плечу, и снова пошли в бой. Латины побежали. По преданию, Тарквиний больше не пытался вернуть трон силой.|The riders covered the exhausted infantry. Seeing wealthy Romans fight on foot beside them, the soldiers rallied. When the Latins fled, the riders mounted again in pursuit. Tradition tells this as Tarquin’s last attempt to regain his throne by force.
+
+28 23 65,64,66 38:64 39:65,64 26:64 40:2
+Цепи вместо награды|Chains instead of a reward
+Как защитник Рима попал в долги?|How did a defender of Rome fall into debt?
+Тарквиний больше не угрожает Риму. Но что ждёт солдат дома? На площади стоит старик в лохмотьях. Люди узнают в нём бывшего командира. Что случилось с его хозяйством, пока он воевал?|Tarquin no longer threatens Rome. But what awaits soldiers back home? A man in rags appears in the Forum. People recognise a former officer. What happened to his farm while he was fighting?
+Усадьба/Что он увидел, вернувшись домой?/Оставь ветерана одного на разорённой земле./«Ни дома, ни скота. Чем платить налог?»/Ветеран лишился урожая.|Farm/What did he find at home?/Leave the veteran alone on the ruined farm./“No home, no cattle. How can I pay tax?”/His harvest is gone.
+Заём/Кто даст ему деньги под проценты?/Сведи ветерана с тем, у кого есть деньги./«Вернёшь после жатвы»./Долг вырос. Старика заковали.|Loan/Who lends at interest?/Bring the veteran to the man with money./“Pay me after harvest.”/The debt grows. He is put in chains.
+Форум/Как весь город узнает о долге?/Из дома кредитора вырвался сам ветеран./«Вот моя награда за службу!»/Толпа потребовала защиты для должников.|Forum/How does the city hear of this?/The veteran escaped his creditor alone./“My reward for serving Rome!”/The crowd demands protection for debtors.
+Подвал/Под замком никто не услышит рассказ ветерана.|Cellar/Locked away, the veteran has no audience.
+Как долг лишал человека свободы?|How could debt cost a man his freedom?
+Враги сожгли дом ветерана и угнали скот. Чтобы заплатить налог, он занял денег. Долг рос. Ветеран лишился земли, а человек, который дал ему деньги, заставил его работать на себя. Услышав это, другие римляне отказались идти в армию.|While he served, enemies burned his home and stole his cattle. The tax was still due. He borrowed money, but interest grew. He lost his land and his creditor forced him to work in confinement. His account sparked unrest. When the consuls next needed soldiers, men refused to enlist.
+
+29 27–32 67,66,64 41:67,64 42:66,64 43:66,64 3:2
+Рим без плебеев|Rome without the plebs
+Как плебеям заставить сенат выслушать их без боя?|How can the plebeians make the Senate listen without a fight?
+Ветеран оказался в цепях за долги. Многие плебеи, простые римские граждане, боятся той же участи. Им обещали помочь, но вместо этого снова зовут в поход. Кто защитит город, если они уйдут?|The old soldier was put in chains for debt. Many ordinary Romans, the plebeians, fear the same fate. They were promised help. Now they are called up again. Who will defend the city if they leave?
+Набор/Кому нужны солдаты?/Консул зовёт в строй того, кто уже служил./«Сначала помогите должникам!»/Ветеран отказался идти в поход.|Levy/Who needs soldiers?/The consul calls up a man who has served before./“Help the debtors first!”/The veteran refuses to enlist.
+Ворота/Кто уйдёт из города вместе?/Плебеи уходят без консула. Соедини ветерана и земледельца./«Возьмём припасы и уйдём»./Плебеи покинули Рим.|Gate/Who walks out together?/The veteran and farmer leave without the consul./“Pack food. We’re leaving.”/The plebeians walk out.
+Гора/Где им ждать ответа?/Оба плебея разобьют лагерь за городом./«Здесь нас не заставят воевать»./Сенат отправил посланника.|Mount/Where can they wait?/Both plebeians make camp outside Rome./“They can’t force us to fight here.”/The Senate sends an envoy.
+Битва/Если солдаты снова пойдут в бой, у сената нет причин уступать.|Battle/If they fight again, the Senate has no reason to yield.
+Зачем сенат отправил Менения?|Why did the silence worry the Senate?
+По преданию, в 494 году до н. э. плебеи ушли на Священную гору и разбили там лагерь. Рим остался без многих своих защитников. Сенат отправил к ним Менения. Ему предстояло убедить людей вернуться.|Tradition dates the walkout to 494 BC. The plebeians camped on the Sacred Mount and waited peacefully. Who would defend Rome if its neighbours attacked? The Senate sent Menenius Agrippa to persuade them to return. Another promise would hardly do.
+
+30 32–33 68,66,69,64,65 44:68,66 43:66,69,64 26:64,69,65 19:2
+Человек, который скажет «стой»|The man who could say stop
+Найди защитника, который сможет остановить обидчика.|Who will speak up for a plebeian?
+Сенатор Менений пришёл на Священную гору. Он зовёт плебеев домой. Земледелец готов его выслушать. Но в Риме ветерана ждёт человек, которому он должен деньги. Кто помешает ему снова заковать старика в цепи?|Senator Menenius comes to the Sacred Mount to ask the plebeians to return. The farmer will hear him out. But the veteran’s lender waits for him back in Rome. Who can stop him from putting the old man back in chains?
+Лагерь/К кому сенатор пришёл в лагерь?/Менений разговаривает с земледельцем./«Возвращайтесь. Без вас Рим не выстоит»./«А кто защитит нас в городе?»|Camp/Who explains why Rome needs the plebs?/Let Menenius tell the farmer his fable./“Come back. Rome needs you.”/“Who will protect us in Rome?”
+Выборы/Кто выберет защитника для простых людей?/Земледелец и ветеран выбирают своего трибуна. Сенатор не голосует./«Выберем одного из нас!»/Плебеи избрали трибуна.|Election/Who chooses their champion?/The farmer and veteran elect a tribune. The senator has no vote here./“Let’s choose one of our own!”/The plebs elect a tribune.
+Форум/Кто встанет между ветераном и кредитором?/Нужны должник, кредитор и выбранный плебеями защитник./«Стой! Сперва разберёмся в деле»./Теперь у ветерана есть заступник.|Forum/Who steps between the veteran and the lender?/Bring the debtor, lender and elected tribune together./“Stop! Let’s hear his case first.”/The veteran now has someone on his side.
+Сенат/Если защитника назначат сенаторы, кто будет говорить от имени самих плебеев?|Senate/If senators appoint a protector, who speaks for the plebs themselves?
+Зачем нужен народный трибун?|What made a tribune different?
+Плебеи согласились вернуться, когда им разрешили выбирать своих защитников. Их называли народными трибунами. Если консул обижал простого римлянина, трибун мог его остановить. Долги остались, зато теперь людям было к кому обратиться.|Plebeians agreed to return once they could elect their own protectors. A tribune could intervene against mistreatment by a consul. The tribune himself was considered inviolable. Debts did not disappear, but the plebs gained a voice in government. The scene with the lender illustrates their need for protection.

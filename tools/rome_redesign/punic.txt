@@ -1,0 +1,164 @@
+61 7–9 163,161,160 81:160,161 42:160,161 82:161,163 46:2
+Гости с оружием|Armed guests
+Как гости захватили целый город?|How did mercenaries take over Messana?
+С юга Италии видна Сицилия. Вернёмся во времена, когда Тарент ещё был свободен. В сицилийский порт Мессану пришли наёмники из Италии, мамертинцы. Жители впустили их в дома с оружием. Пройдут годы, прежде чем гостям бросит вызов Гиерон из Сиракуз.|You can see Sicily from southern Italy. Go back to the days when Tarentum was still free. Mercenaries from Italy called Mamertines arrived at the Sicilian port of Messana. The locals let them into their homes, weapons and all. Years would pass before Hiero of Syracuse challenged the guests.
+Площадь/Кто поделится ужином с путником?/Житель Мессаны угощает наёмника./«Переночуете у нас»./Гости разошлись по домам.|Square/Who shares supper with a traveller?/The citizen welcomes the mercenary./“Stay with us tonight.”/The guests settle in.
+Ворота/У кого гость отнимет ключ?/Мамертинец нападает на хозяина./«Теперь ворота наши!»/Наёмники захватили город.|Gate/Whose key will the guest seize?/The mercenary turns on his host./“The gates are ours!”/The mercenaries seize the town.
+Пролив/Спустя годы кто придёт из соседних Сиракуз?/Против наёмника выступит Гиерон из Сиракуз./«Довольно грабить соседей!»/Войско Гиерона прижало наёмников к морю.|Strait/Years later, who comes from nearby Syracuse?/Hiero of Syracuse confronts the mercenary./“Stop raiding our neighbours!”/Hiero drives the mercenaries back to the sea.
+Сенат/В Риме пока даже не знают, что случилось в порту.|Senate/Rome has yet to hear what happened in the port.
+Почему за Мессану будут воевать целые державы?|Why would great powers fight over Messana?
+Мамертинцы убили многих хозяев, захватили порт и стали грабить соседей. Они держали Мессану больше двадцати лет. За это время Рим завоевал юг Италии. Когда полководец Гиерон из Сиракуз разбил наёмников, те стали искать помощи за проливом.|The Mamertines killed many of their hosts, seized the port and raided their neighbours. They held Messana for over twenty years. Meanwhile Rome conquered southern Italy. When Hiero, a general from Syracuse, defeated the mercenaries, they looked across the strait for help.
+
+62 10–12 164,161,162,163 82:161,162 46:161,164 42:164,162 83:2
+Один город, два спасителя|One port, two rescuers
+Как две просьбы о помощи привели к войне?|How did two appeals for help start a war?
+Из Мессаны наёмники стали грабить соседей. Гиерон из Сиракуз разбил их войско. Одни наёмники позвали Ганнона из Карфагена, богатого города в Африке. Другие попросили помощи у Рима.|The mercenaries in Messana raided their neighbours until Hiero of Syracuse defeated them. Some called in Hanno from Carthage, a wealthy city in Africa. Others asked Rome for help.
+Крепость/Кого первым пустят в крепость?/Мамертинец встречает карфагенянина Ганнона./«Охраняйте наш порт»./В крепости разместился гарнизон Карфагена.|Citadel/Who gets in first?/The Mamertine welcomes Hanno of Carthage./“Guard our harbour.”/Carthage stations a garrison.
+Рим/Кто ещё получит просьбу?/Мамертинец просит помощи у римского консула./«Не оставляйте нас!»/Рим решил переправить войско.|Rome/Who else gets an appeal?/The Mamertine appeals to Appius, the Roman consul./“Help us too!”/Rome votes to send troops.
+Смена стражи/Чьи гарнизоны сменят друг друга?/Ганнона у ворот сменит римский консул./«Римляне уже в пути!»/Ганнон ушёл. В город вошли римляне.|Changing guard/Who replaces whom?/Bring Hanno and Appius to the same gate./“The Romans are coming!”/Hanno leaves. Rome enters.
+Сиракузы/Гиерон осаждает город. За помощью идут к его соперникам.|Syracuse/Hiero is attacking. Seek his rivals.
+Чем Рим рисковал у себя дома?|What did Rome fear at home?
+С берега Италии видно Сицилию. Рим не хотел видеть прямо напротив крепость Карфагена. Мамертинцы вынудили Ганнона уйти. Карфаген прислал новое войско. В 264 году до н. э. началась Первая Пуническая война. Пунами римляне называли карфагенян.|Sicily is visible from Italy on a clear day. Rome feared a Carthaginian fortress just across the water. The Mamertines forced Hanno out. Carthage sent another army. In 264 BC the First Punic War began. The Roman name for the Carthaginians was Poeni.
+
+63 11–17 165,163,191,164 82:163,191 83:163,164 85:163,165 68:2
+Хлеб для вчерашнего врага|Bread for yesterday’s enemy
+Кто накормит римлян на Сицилии?|Who will feed Rome’s army in Sicily?
+Гиерон стал царём Сиракуз. Вместе с Карфагеном он пытался выбить римлян из Мессаны. Осада провалилась. Теперь римляне идут на Сиракузы. У царя полные амбары. Римлянам за хлебом приходится плыть через море.|Hiero was now king of Syracuse. He joined Carthage in trying to drive the Romans out of Messana. The siege failed. Now the Romans are marching on Syracuse. The king’s granaries are full. The Romans have to sail across the sea for grain.
+Осада/С кем царь осаждал Мессану?/Гиерон и посол Карфагена договариваются об осаде./«Возьмём порт вместе»./Осада провалилась.|Siege/Who joined the king at Messana?/Hiero plans the siege with the Carthaginian envoy./“We’ll take the port together.”/The siege fails.
+Дворец/С кем царь заключит мир?/Гиерон договаривается с римским консулом./«Мой город останется свободным?»/Сиракузы стали союзником Рима.|Palace/Who makes peace?/Hiero negotiates with a Roman consul./“Will my city stay free?”/Syracuse joins Rome.
+Амбар/Кому царь выдаст зерно?/Римский моряк получает хлеб у Гиерона./«Берите ещё мешок»./Запасы можно пополнять на острове.|Granary/Who gets the grain?/A Roman sailor collects grain from Hiero./“Take another sack.”/Rome can now resupply locally.
+Завал/Войско задерживает нехватка хлеба. Дорога свободна.|Barrier/The road is open. Food is running short.
+Чего добился Гиерон?|What did Hiero gain?
+В 263 году до н. э. Гиерон заключил мир с Римом и сохранил своё царство. Теперь римляне получали зерно прямо на острове. Даже если враг перекрывал морской путь, армия могла обедать.|In 263 BC Hiero made peace with Rome and kept his kingdom. The Romans gained a dependable source of grain on the island. Even the enemy fleet could no longer cut off their food so easily.
+
+64 17–19 168,167,169 84:167,169 85:169,168 60:169,167 75:2
+Крепость без ужина|A fortress without supper
+Как римляне взяли город, но упустили его защитников?|How can you take a city but lose its defenders?
+Через год после мира с Сиракузами римляне осаждают другой город на Сицилии, Агригент. Римлянам Гиерон присылает зерно. А у Ганнибала Гискона, командира карфагенского гарнизона, запасы на исходе. Как вывести людей из окружения?|A year after making peace with Syracuse, Rome besieges another Sicilian city, Agrigentum. Hiero sends the Romans grain. Inside the city, Hannibal Gisco commands the Carthaginian garrison. His food is running out. How can he get his men out?
+Стены/Кто замкнёт кольцо?/Легионер перекрывает Гискону выход./«Из ворот никого не выпускать!»/Агригент окружён.|Walls/Who closes the ring?/The legionary blocks Gisco./“Nobody leaves!”/Agrigentum is surrounded.
+Амбар/С кем Гискон проверит остатки зерна?/Гискон проверяет запасы с земледельцем./«Последний мешок уже пуст»./Ждать помощи больше нельзя.|Granary/Who knows how much grain remains?/Gisco checks with the farmer./“The last sack is empty.”/The garrison cannot wait.
+Ночной дозор/Мимо кого пройдёт гарнизон?/Гискон обходит пост легионера./«Тише. В ров бросайте солому»./Гарнизон ушёл под покровом ночи.|Night watch/Whose post must they pass?/Gisco slips past the legionary./“Quiet. Fill the ditch with straw.”/The garrison escapes in the dark.
+Гавань/До берега ещё надо выбраться из осады.|Harbour/First get past the siege lines.
+Что увидели римляне утром?|What did the Romans find at dawn?
+Солдаты Гискона забросали ров корзинами с соломой и выбрались из города. Утром римляне разграбили Агригент и продали многих жителей в рабство. Теперь Рим хотел захватить всю Сицилию. Для этого пришлось бы одолеть Карфаген ещё и на море.|The defenders filled the ditch with baskets of straw and escaped. At dawn Rome sacked Agrigentum and enslaved many inhabitants. Rome now hoped to take all Sicily. How could it hold the coast while Carthage ruled the sea?
+
+65 20–21 171,170,165 86:170,165 87:170,165 88:165,171 90:2
+Моряки на суше|Sailors on dry land
+Научи людей грести, пока корабль ещё строят.|How do you practise rowing before your ship is built?
+Чтобы отнять у Карфагена всю Сицилию, Риму нужен флот. Как построить большой боевой корабль? Волны выбросили на берег один такой корабль Карфагена. А в порту уже ждут сотни будущих гребцов.|To take all of Sicily from Carthage, Rome needs a fleet. How do you build a big warship? The sea has washed a Carthaginian one ashore. Hundreds of new rowers are already waiting in port.
+Отмель/Кто снимет мерки с чужого судна?/Моряк покажет обломки мастеру./«Вот как они крепят рёбра!»/У мастера есть образец.|Shallows/Who measures the stranded ship?/The sailor shows the builder the wreck./“So that’s how the ribs fit!”/The builder has a model.
+Верфь/Кто построит копию?/Мастер с моряком собирают корпус./«Держи доску!»/До спуска на воду ещё далеко.|Shipyard/Who builds a copy?/The builder and sailor assemble the hull./“Hold that plank!”/The hull is still on land.
+Скамьи/Кто задаст ритм гребцу?/Моряк учит гребца на берегу./«Разом! И ещё раз!»/Вёсла двигаются в такт.|Benches/Who sets the rhythm?/The sailor trains the rower ashore./“Together! Again!”/The oars move in time.
+Море/Вёсла есть, а корабль ещё на верфи. Где сесть гребцам?|Sea/The ship is unfinished. Where else can rowers sit?
+Зачем гребцам скамейки на берегу?|Could they train on dry land?
+По рассказу Полибия, римляне взяли за образец чужой корабль. Пока плотники строили флот, гребцы сели на скамьи на берегу и учились разом опускать вёсла по команде. Но как победить тех, кто годами сражался на море?|Polybius says the men sat ashore in the same order as aboard ship. While carpenters built the fleet, crews practised each stroke on command. They still lacked Carthage’s experience. Rome needed a way to make sailors fight on foot.
+
+66 22–23 193,172,196,167 89:172,196 97:196,193 91:167,193 88:2
+Как легиону перейти море пешком?|Can a legion walk across the sea?
+Захвати вражеский корабль, не потопив его.|Capture a ship without sinking it.
+Римский флот вышел в море под командованием Дуилия. У Карфагена опытные моряки. У римлян отличная пехота. Но как ей попасть на чужую палубу? На римском корабле есть подъёмный мостик с острым шипом. Его прозвали «вороном».|The Roman fleet is at sea under Duilius. Carthage has skilled sailors. Rome has excellent foot soldiers. How can they reach the enemy deck? The Roman ship carries a drawbridge with a sharp spike. The sailors call it the Raven.
+Подготовка/Кто отдаст приказ на римском судне?/Дуилий проверяет корабль с поднятым мостиком./«Держите мостик поднятым!»/Шип готов.|Preparation/Who commands the Roman ship?/Duilius inspects the ship with the raised bridge./“Keep it up!”/The spike is ready.
+Сближение/Когда шип достанет до чужого корабля?/Сведи красный и пурпурный корабли борт к борту./«Теперь!»/Шип вонзился в чужую палубу.|Approach/When is the target in reach?/Bring the red and purple ships together./“Now!”/The spike bites into the deck.
+Абордаж/Кто перейдёт на чужую палубу?/Отправь легионера на пурпурный корабль./«За мной!»/Пехота захватила корабль.|Boarding/Who crosses the bridge?/Send the legionary onto the purple ship./“Follow me!”/The infantry takes the ship.
+Скамьи/Быстрее грести мало. Нужно удержать противника рядом.|Benches/Speed alone cannot hold the enemy close.
+Как римляне сцепили корабли?|Why call it a raven?
+Римляне опустили мостик на вражескую палубу. Железный шип вонзился в доски и сцепил корабли. Легионеры перебежали по мостику и дрались как на суше. В 260 году до н. э. у города Милы Рим впервые выиграл крупную битву на море.|The iron spike looked like a beak. When the bridge fell, the spike pierced the deck and held the ships together. Legionaries crossed two abreast. At Mylae in 260 BC Rome won its first major naval victory.
+
+67 26–28 194,193,192,173 96:173,192 90:192,194 97:194,193,192 87:2
+Кто прикроет отставших?|Who guards the stragglers?
+Спаси отставшее судно с лошадьми.|Get the army to Africa even if you have to break off the chase.
+Через четыре года после победы у Мил римляне решились напасть на сам Карфаген в Африке. Корабли консула Регула тянут на буксире суда с лошадьми. Впереди показался вражеский флот и тут же повернул прочь. Гнаться за ним?|Four years after the victory at Mylae, Rome sets out to attack Carthage itself in Africa. Consul Regulus has ships towing horse transports. An enemy fleet appears ahead and turns away at once. Should the Romans give chase?
+Приказ/Кто ведёт боевые корабли?/Свяжи Регула с красным боевым кораблём./«Уходим вперёд!»/Передовые отряды начали погоню.|Orders/Who leads the warships?/Put Regulus on the red ship./“Forward!”/The vanguard gives chase.
+Буксир/Какой корабль тянет судно с лошадьми?/Красный корабль должен отпустить транспорт./«Отдать трос!»/Транспорт остался без буксира.|Tow/Which ship slows the other?/The red warship releases the transport./“Cast off!”/The transport loses its tow.
+Помощь/Кто вернётся, когда подойдёт враг?/Оставь транспорт между двумя флотами. Красный корабль вернётся за ним./«Поворачиваем!»/Римляне выручили отставших.|Rescue/Who comes back when the enemy closes in?/Put the transport between the two fleets. The red ship returns./“Turn back!”/The Romans rescue the stragglers.
+Верфь/Корабли целы. Опасность в том, что они разошлись.|Shipyard/The ships are intact. The danger is the gap between them.
+Зачем карфагеняне отступали?|Why did Carthage retreat?
+Карфагеняне хотели разделить римский флот и разбить его по частям. Римляне погнались за ними, но успели вернуться и спасти отставших. В 256 году до н. э. римская армия высадилась в Африке.|Carthage tried to draw the Roman fleet apart and defeat it piece by piece. Once the fighting at the front ended, the leading Romans got back in time to help the rest. In 256 BC a Roman army landed on the enemy’s home ground in Africa.
+
+68 29–32 191,173,167,174 92:173,167 98:173,191 80:191,174 87:2
+Слишком дорогой мир|A costly peace
+Почему Карфаген решил продолжить войну после поражения?|How did the victor help his enemy find a new commander?
+Консул Регул высадился в Африке и разбил войско Карфагена. Послы просят мира. Регул уверен, что они примут любые условия. Тут из Греции прибывает опытный воин Ксантипп.|Regulus has beaten the Carthaginians in Africa. Their envoys seek peace. The Roman consul is sure they will accept any terms. Meanwhile a Greek mercenary named Xanthippus arrives.
+Высадка/Кто привёл легион в Африку?/Регул выходит на берег с легионером./«Вперёд, к Карфагену!»/Римляне побеждают на суше.|Landing/Who brings the legion ashore?/Regulus lands with a legionary./“On to Carthage!”/Rome wins on land.
+Переговоры/Кому консул продиктует условия?/Карфагенский посол выслушает Регула./«Выбора у вас нет»./Посол отверг условия.|Talks/Who hears the terms?/The Carthaginian envoy listens to Regulus./“You have no choice.”/The envoy refuses.
+Шатёр/К кому посол обратится теперь?/Пусть посол выслушает Ксантиппа./«Зачем вы сражались в холмах?»/Ксантиппу доверили обучать войско.|Tent/Who gets a hearing now?/Let the envoy listen to Xanthippus./“Why fight in the hills?”/Xanthippus takes charge of training.
+Верфь/Регул уже на берегу. Остановить его придётся на суше.|Shipyard/Regulus is ashore. Stop him on land.
+Что заметил Ксантипп?|What did Xanthippus notice?
+Регул потребовал так много, что Карфаген решил рискнуть ещё раз. Ксантипп заметил, что среди холмов слоны и всадники мешают друг другу. Перед новой битвой он вывел солдат тренироваться на равнину.|Carthage decided that even defeat might cost less than those terms. Xanthippus explained that rough ground wasted the advantage of cavalry and elephants. He took the army out to drill on flat ground before facing Regulus.
+
+69 32–34 175,173,174,167 93:174,175 49:175,167 41:167,173,174 68:2
+Для чего слону простор?|Why does an elephant need room?
+Окружи римлян и не дай Регулу уйти.|How can Xanthippus cut off the Roman retreat?
+Ксантипп вывел войско Карфагена на равнину. Впереди слоны, по бокам всадники. Римский командир Регул велит солдатам встать теснее, чтобы выдержать удар слонов. Где теперь римляне уязвимы?|Near Tunis, Xanthippus chooses the battlefield. Elephants hold the centre and cavalry the wings. Regulus packs his infantry into deep ranks to withstand the elephants. Who will protect the sides?
+Равнина/Кому нужен простор для атаки?/Ксантипп выводит слона вперёд./«Оставьте место всадникам!»/Слоны встали перед пехотой.|Plain/Who needs space to charge?/Xanthippus brings out the elephant./“Leave room for the riders!”/Elephants form the front line.
+Натиск/Кто примет первый удар?/Легионер встречает слона щитом./«Сомкните ряды!»/Римляне заняты боем в центре.|Charge/Who takes the first blow?/The legionary faces the elephant./“Close ranks!”/The Roman centre is pinned down.
+Окружение/Кого из римлян захватит Ксантипп?/Ксантипп отрезает Регула от легионера./«Всадники у нас в тылу!»/Регул в плену.|Encirclement/Who slips beyond the legionary’s protection?/Xanthippus cuts Regulus off from his man./“Cavalry behind us!”/Regulus is captured.
+Ущелье/В узком проходе конница не сможет обойти римлян.|Pass/Cavalry cannot outflank the Romans here.
+Как Регул попал в плен?|What decided the battle?
+Слоны заняли римлян спереди. Всадники Карфагена прогнали римскую конницу и ударили сзади. В 255 году до н. э. Регул попал в плен. Уцелевшие солдаты добрались до моря. Теперь за ними нужно было послать корабли.|In 255 BC elephants held the Roman front while Carthaginian cavalry drove off the Roman riders and attacked from behind. Regulus was captured. Survivors reached the coast. Rome had to send a fleet to bring them home.
+
+70 36–37 165,176,164 92:164,176 94:176,165 95:165 87:2
+Опаснее вражеского флота|Deadlier than the enemy fleet
+Почему после спасения солдат пришлось спасать моряков?|Why did the rescuers lose their ships?
+Римские корабли забрали уцелевших солдат из Африки. Консул хочет пройти вдоль скал Сицилии, чтобы города на берегу увидели мощь Рима. Рулевой смотрит на небо и качает головой.|Rome’s fleet has picked up the survivors in Africa. Its commanders want to sail close to Sicily’s rocky coast to impress the towns along it. The pilots look at the sky and shake their heads.
+Маршрут/Кто у руля видит приближение бури?/Старый рулевий спорит с консулом./«Здесь негде укрыться от бури»./Консул настоял на своём.|Route/Who warns the consul?/The pilot argues with the consul./“No shelter here in a storm.”/The consul insists.
+Палуба/Кто попробует удержать судно?/Моряк помогает рулевему у руля./«Отводи от скал!»/Волна несёт корабль к берегу.|Deck/Who tries to hold the ship steady?/The sailor helps the pilot steer./“Keep off the rocks!”/A wave drives them ashore.
+Шторм/Кому достанется обломок мачты?/Оставь моряка среди волн./«Держись!»/Моряк уцелел. Корабль разбит.|Storm/Who grabs the broken mast?/Leave the sailor in the waves./“Hold on!”/The sailor survives the wreck.
+Верфь/Строить новые суда придётся позже. Сейчас флот в море.|Shipyard/Rebuilding comes later. The fleet is still at sea.
+Что случилось у скал?|How many ships came home?
+Командиры не послушали рулевых. У скал флот попал в бурю. По подсчётам Полибия, из 364 кораблей уцелели только 80. Риму пришлось снова рубить лес, строить корабли и искать моряков.|Polybius reports that only 80 of 364 ships survived. He blamed the commanders for ignoring their pilots. Rome had to fell timber, build ships and find crews all over again.
+
+71 49–51 179,177,178,180 41:178,179 94:177,179 96:177,180 85:2
+Пусть тогда пьют|Then let them drink
+Почему после поражения заговорили о курах?|Why did people blame the chickens after a defeat?
+Со дня бури прошло шесть лет. У Дрепаны на Сицилии римский консул Пульхр готовится напасть на флот Карфагена. Перед боем римляне кормят священных кур. Если птицы клюют зерно, боги помогут. А сегодня куры не едят.|Six years have passed since the storm. At Drepana in Sicily, the Roman consul Pulcher prepares to attack the Carthaginian fleet. Before battle the Romans feed sacred chickens. If they peck at the grain, the gods will help. Today the birds refuse to eat.
+Гадание/Кто проверит знак перед боем?/Служитель насыплет курам зерно./«Даже зёрнышка не взяли»./Знак неблагоприятный.|Omen/Who checks the sign?/The keeper feeds the chickens./“Not a single grain.”/The omen is bad.
+Палуба/Кто не станет ждать?/Пульхр приказывает бросить кур за борт./«Не хотят есть? Пусть пьют!»/Флот пошёл в атаку.|Deck/Who refuses to wait?/Pulcher orders the chickens thrown overboard./“They won’t eat? Let them drink!”/The fleet attacks.
+Дрепана/Кто успеет выйти из гавани?/Пульхра встретит карфагенский командир Адгербал./«Они уже в открытом море!»/Римлян прижали к берегу.|Drepana/Who escapes the harbour?/Pulcher meets the Carthaginian commander Adherbal./“They’re already out at sea!”/Rome is caught against the shore.
+Амбар/Зерна хватает. Важно, станут ли клевать птицы.|Granary/There is enough grain. Will the birds eat it?
+Почему римляне проиграли?|What did the chickens have to do with it?
+Пульхр всё равно начал бой и проиграл. Римляне видели в этом наказание за то, что он не послушал богов. Историк Полибий объяснял поражение проще. В 249 году до н. э. враг успел выйти из гавани и мог свободно маневрировать, а римляне оказались прижаты к скалам.|Romans told this story as a warning against ignoring the gods. Polybius gave a tactical explanation for the defeat in 249 BC. Adherbal got his ships out of harbour. He had room to manoeuvre. Rome had rocks at its back.
+
+72 59–63 182,195,181,192 87:181,192 96:192,182 97:192,195 85:2
+Наперегонки с разгрузкой|A race against the cargo
+Найди деньги на флот и перехвати врага до разгрузки.|Fund a fleet and intercept the enemy before the ships unload.
+После поражения у Дрепаны прошло семь лет. Риму снова нужен флот. В казне пусто, а у богатых горожан деньги есть. Консул Лутаций хочет перехватить суда с едой для армии Карфагена, пока они тяжёлые и медленные.|Seven years after the defeat at Drepana, Rome needs another fleet. The treasury is empty, but wealthy citizens have money. Consul Lutatius wants to intercept the ships bringing food to Carthage’s army while they are still heavy and slow.
+Верфь/Кто заплатит за постройку корабля?/Богач даёт деньги на красный корабль./«Вернёте, когда победим»./Новый флот готов.|Shipyard/Who pays for another ship?/The wealthy citizen funds the red ship./“Pay me back when we win.”/The new fleet is ready.
+Выход/Кто решится выйти против ветра?/Лутаций выводит красный корабль из гавани./«Выходим сейчас!»/Римляне перекрыли путь к берегу.|Departure/Who sails into the wind?/Lutatius takes the red ship out./“We sail now!”/Rome blocks the route to shore.
+Перехват/Какое судно ещё не успело разгрузиться?/Перехвати красным кораблём грузовое судно Карфагена./«У них трюмы полны!»/Припасы не дошли.|Intercept/Which ship is still loaded?/Intercept the loaded ship with the red warship./“Their holds are full!”/The supplies never arrive.
+Амбар/Если зерно уже в амбаре, перехватывать поздно.|Granary/Once the grain is ashore, it is too late.
+Почему нельзя было ждать?|Why didn’t Lutatius wait?
+Богатые римляне дали деньги на новый флот. Лутаций повёл корабли против ветра, пока суда врага были полны груза. У берега карфагеняне собирались оставить припасы и взять на борт солдат. Они не успели. В 241 году до н. э. Карфаген попросил мира. Война шла 23 года.|Carthage planned to unload supplies and take experienced soldiers aboard. Lutatius struck while the ships were heavy and the soldiers still ashore. Defeat in 241 BC brought Carthage to the peace table after 23 years of war.
+
+73 Sicily 184,190,185,191 65:191,190 66:190,184,185 96:184,185 83:2
+Кому достанется урожай?|Who gets the harvest?
+Кому теперь отдавать часть урожая?|How did a peace treaty change a Sicilian farmer’s life?
+После войны Карфаген уходит с Сицилии. Земледелец скоро соберёт урожай. За долей Рима приедет квестор, чиновник, который отвечает за деньги и припасы. Кто передаст ему дела?|Carthage must leave Sicily. Harvest is weeks away. A farmer knows he owes part of the crop. Who will come to collect it now?
+Мир/Кто договорится об уходе с острова?/Соедини послов Рима и Карфагена./«Наши гарнизоны уйдут»./Карфаген покидает Сицилию.|Peace/Who agrees to withdraw?/Bring the Roman and Carthaginian envoys together./“Our garrisons will leave.”/Carthage withdraws.
+Обмер/Кто из Рима приедет измерить поле?/Римский посол знакомит земледельца с квестором./«Сколько собрали в этом году?»/Квестор проверил урожай.|Measure/Who takes over locally?/The Roman envoy introduces the farmer to the quaestor./“How much did you harvest?”/The quaestor checks the crop.
+Погрузка/Кто сдаст зерно римскому чиновнику?/Земледелец передаёт свою долю квестору./«Запишите, сколько приняли»./Зерно отправилось в порт.|Loading/Who delivers grain to the official?/The farmer pays his share to the quaestor./“Give me a receipt.”/Grain goes to port.
+Сиракузы/Гиерон сохранил своё царство. Ищи земли, откуда ушёл Карфаген.|Syracuse/Hiero kept his kingdom. Look at former Carthaginian land.
+Что такое провинция?|What was a province?
+На Сицилии со временем появилась первая заморская провинция Рима. Так называли земли, которыми управляли римские чиновники. Во многих городах земледельцы платили налог зерном. Из каждых десяти мешков один шёл Риму. Сиракузами пока правил Гиерон.|In time, Sicily became Rome’s first overseas province, a territory governed by Roman officials. In many towns farmers paid tax in grain. One sack out of every ten went to Rome. Hiero still ruled Syracuse.
+
+74 66–88 188,186,187 98:187,186 41:187,186 93:187,188 97:2
+Война после мира|War after peace
+Как Карфаген сделал своих солдат врагами?|How did Carthage turn its soldiers into enemies?
+Война за Сицилию кончилась. Наёмники, которые сражались за Карфаген под началом Гамилькара, вернулись в Африку за платой. А Карфаген теперь должен ещё и Риму. Казначей просит солдат взять меньше, чем им обещали.|The war for Sicily is over. Mercenaries who fought for Carthage under Hamilcar have returned to Africa for their pay. Now Carthage owes Rome money too. The treasurer asks the soldiers to take less than they were promised.
+Казна/Кому задолжал Карфаген?/Наёмник приходит к казначею./«Я отслужил весь срок»./Выплату отложили.|Treasury/Who is owed money?/The mercenary visits the paymaster./“I served my full term.”/Payment is postponed.
+Лагерь/Кто потребует обещанное силой?/Наёмник встречает казначея в лагере./«Хватит обещаний!»/Солдаты взбунтовались.|Camp/Who demands payment by force?/The mercenary faces the paymaster in camp./“Enough promises!”/The soldiers revolt.
+Африка/Кого отправят против бывших солдат?/Гамилькар выступит против наёмника./«Мы же вместе воевали!»/Началась новая война.|Africa/Who faces the former troops?/Hamilcar fights the mercenary./“We fought together!”/Another war begins.
+Острова/На Сицилии мир. Наёмники уже в Африке.|Islands/Sicily is at peace. The troops are back in Africa.
+Почему солдат поддержали целые города?|Why did whole towns join the soldiers?
+Наёмники подняли мятеж. К ним присоединились жители Африки, у которых Карфаген во время войны забирал всё больше денег и зерна. Почти три года полководец Гамилькар воевал у себя дома. Тем временем восстали и наёмники на Сардинии.|Carthage had demanded ever more grain and money from its African subjects during the war. Many joined the mercenaries. Hamilcar Barca spent nearly three years fighting at home. Meanwhile the revolt spread to Sardinia.
+
+75 79,83,88 191,187,190,189 77:187,189 46:187,190 98:190,191 83:2
+Остров без сражения|An island without a battle
+Как Рим получил Сардинию без новой войны?|How did Rome take Sardinia without another war with Carthage?
+На острове Сардиния взбунтовались наёмники Карфагена. Местные жители прогнали их. Беглецы добрались до Италии, где предложили римлянам вмешаться в спор за остров.|On Sardinia, mercenaries in Carthaginian service revolt. The islanders soon drive them out in turn. The fugitives reach Italy with an offer for the Roman Senate.
+Берег/От кого бежит мятежник?/Житель Сардинии прогоняет наёмника./«Уходите с нашего острова!»/Наёмник бежал в Италию.|Shore/Who drives the rebel away?/The Sardinian expels the mercenary./“Leave our island!”/The mercenary flees to Italy.
+Сенат/Кто предложит римлянам забрать остров?/Беглый наёмник зовёт римлян на Сардинию. Поставь его рядом с послом Рима./«Пришлите войско!»/Рим решил вмешаться.|Senate/Who wants another army to go back with him?/Pair the mercenary with Rome’s envoy./“Send troops!”/Rome decides to intervene.
+Ультиматум/Кто пригрозит новой войной?/Посол Рима предъявит требование послу Карфагена./«Уступите остров или будем воевать»./Карфаген уступил.|Ultimatum/Who threatens war?/The Roman envoy confronts the Carthaginian./“Yield the island or face war.”/Carthage gives in.
+Сиракузы/Сиракузы на Сицилии. Беглецы с другого острова.|Syracuse/Syracuse is on Sicily. The fugitives came from another island.
+Почему Карфаген уступил?|Why did Carthage give in?
+В 238 году до н. э. Рим пригрозил войной. Карфаген только что подавил мятеж у себя дома и уступил. Ему пришлось отдать Сардинию и заплатить ещё около 30 тонн серебра. Полибий считал эту обиду одной из причин новой войны.|In 238 BC Rome threatened war. Carthage had just put down the revolt at home and gave in. It had to surrender Sardinia and pay roughly 30 more tonnes of silver. Polybius saw this grievance as one reason for the next war.

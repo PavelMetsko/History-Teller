@@ -1,0 +1,47 @@
+{
+ "id": "rr_1",
+ "epoch": "rome_redesign",
+ "order": 10,
+ "act": "Легенды царского Рима",
+ "panels": 2,
+ "cover": "rr_alba_river",
+ "music": "italy_romance",
+ "scenes": [
+  "rr_alba_river",
+  "rr_alba_home"
+ ],
+ "characters": [
+  "rr_alba_twins",
+  "rr_alba_wolf",
+  "rr_alba_shepherd"
+ ],
+ "solution": [
+  {
+   "scene": "rr_alba_river",
+   "characters": [
+    "rr_alba_twins",
+    "rr_alba_wolf"
+   ]
+  },
+  {
+   "scene": "rr_alba_home",
+   "characters": [
+    "rr_alba_twins",
+    "rr_alba_shepherd"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "rr_alba_twins",
+     "is": "safe"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "legend"
+ }
+}

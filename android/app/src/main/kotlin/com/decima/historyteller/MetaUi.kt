@@ -54,9 +54,16 @@ import kotlinx.coroutines.launch
  * эпизода дня вместо героев. Прервавшуюся вчера серию предлагаем вернуть плашкой.
  */
 @Composable
-fun MenuScreen(progress: Progress, onPlay: () -> Unit, onAlbum: () -> Unit, onSettings: () -> Unit,
+fun MenuScreen(target: StoryTarget?, onChapters: () -> Unit, progress: Progress, onPlay: () -> Unit, onAlbum: () -> Unit, onSettings: () -> Unit,
                onReset: () -> Unit, onDaily: (chapter: String, level: String) -> Unit,
                onRestoreStreak: () -> Unit, onStreak: () -> Unit) {
+    var confirmReset by remember { mutableStateOf(false) }
+    if (confirmReset) androidx.compose.material3.AlertDialog(
+        onDismissRequest = { confirmReset = false },
+        title = { Text(L10n.s("ui.reset_title")) },
+        text = { Text(L10n.s("ui.reset_msg")) },
+        confirmButton = { androidx.compose.material3.TextButton(onClick = { confirmReset = false; onReset() }) { Text(L10n.s("ui.reset_confirm")) } },
+        dismissButton = { androidx.compose.material3.TextButton(onClick = { confirmReset = false }) { Text(L10n.s("ui.cancel")) } })
     Box(Modifier.fillMaxSize().padding(16.dp)) {
         BookPage(Modifier.fillMaxSize()) {
             Column(Modifier.fillMaxSize().padding(horizontal = 30.dp, vertical = 14.dp)) {
@@ -71,21 +78,33 @@ fun MenuScreen(progress: Progress, onPlay: () -> Unit, onAlbum: () -> Unit, onSe
                             fontWeight = FontWeight.Bold, fontFamily = Fonts.serif)
                         Box(Modifier.padding(top = 6.dp).width(120.dp).height(3.dp)
                             .clip(RoundedCornerShape(2.dp)).background(Palette.gold))
-                        Text(L10n.s("ui.menu_sub"), color = Palette.inkSoft, fontSize = 14.sp,
+                        if (target != null) {
+                            Text(L10n.s("chapter.${target.chapter}.title") + " · №" + target.number,
+                                color = Palette.maroon, fontSize = 13.sp, fontWeight = FontWeight.Bold,
+                                maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(top = 6.dp))
+                            Text(L10n.opt("level.${target.id}.title").orEmpty(), fontSize = 16.sp,
+                                color = Palette.ink, fontFamily = Fonts.serif, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                        } else if (ContentSync.manifest?.paperActors?.contains("caesar") == true) {
+                            Row(Modifier.height(64.dp), horizontalArrangement = Arrangement.spacedBy((-8).dp)) {
+                                ArtImage("char_caesar", Modifier.size(44.dp, 64.dp))
+                                ArtImage("char_cleopatra", Modifier.size(44.dp, 64.dp).graphicsLayer { scaleX = -1f })
+                            }
+                        } else Text(L10n.s("ui.menu_sub"), color = Palette.inkSoft, fontSize = 14.sp,
                             fontFamily = Fonts.rounded, modifier = Modifier.padding(top = 10.dp))
                         Row(Modifier.padding(top = 16.dp), horizontalArrangement = Arrangement.spacedBy(12.dp),
                             verticalAlignment = Alignment.CenterVertically) {
-                            Row(Modifier.clip(RoundedCornerShape(30.dp)).background(Palette.maroon).clickable { onPlay() }
-                                    .padding(horizontal = 32.dp, vertical = 12.dp),
+                            Row(Modifier.clip(TheatreRibbon).background(Palette.ribbon).clickable { onPlay() }
+                                    .padding(horizontal = 16.dp, vertical = 12.dp),
                                 verticalAlignment = Alignment.CenterVertically) {
                                 Icon(Icons.Filled.PlayArrow, null, tint = Palette.paper)
                                 Spacer(Modifier.width(8.dp))
-                                Text(L10n.s("ui.play"), color = Palette.paper, fontSize = 21.sp,
+                                Text(L10n.s(if (target == null) "ui.chapters" else if (target.resume) "ui.resume" else "ui.start"),
+                                    color = Palette.paper, fontSize = 18.sp, maxLines = 1,
                                     fontWeight = FontWeight.Bold, fontFamily = Fonts.serif)
                             }
                             Row(Modifier.clip(RoundedCornerShape(30.dp)).background(Palette.panel)
                                     .border(2.dp, Palette.gold, RoundedCornerShape(30.dp)).clickable { onAlbum() }
-                                    .padding(horizontal = 22.dp, vertical = 11.dp),
+                                    .padding(horizontal = 12.dp, vertical = 11.dp),
                                 verticalAlignment = Alignment.CenterVertically) {
                                 Text("📖", fontSize = 16.sp)
                                 Spacer(Modifier.width(8.dp))
@@ -93,8 +112,12 @@ fun MenuScreen(progress: Progress, onPlay: () -> Unit, onAlbum: () -> Unit, onSe
                                     fontWeight = FontWeight.Bold, fontFamily = Fonts.serif)
                             }
                         }
-                        Text(L10n.s("ui.reset"), color = Palette.inkSoft, fontSize = 12.sp,
-                            fontFamily = Fonts.rounded, modifier = Modifier.padding(top = 12.dp).clickable { onReset() })
+                        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+                            if (target != null) Text(L10n.s("ui.chapters"), color = Palette.maroon, fontSize = 16.sp,
+                                fontWeight = FontWeight.Bold, modifier = Modifier.clickable(onClick = onChapters).padding(vertical = 10.dp))
+                            Text(L10n.s("ui.reset"), color = Palette.inkSoft, fontSize = 12.sp,
+                                fontFamily = Fonts.rounded, modifier = Modifier.clickable { confirmReset = true }.padding(vertical = 10.dp))
+                        }
                     }
                     Daily.pick(progress)?.let { (ch, id) -> DailyCard(ch, id) { onDaily(ch, id) } }
                 }
@@ -344,8 +367,8 @@ private fun AlbumCard(number: Int, id: String, chapterCover: String?, solved: Bo
                 cover?.let { ArtImage("scene_$it", Modifier.fillMaxSize(), ContentScale.Crop) }
                 Row(Modifier.align(Alignment.BottomCenter), horizontalArrangement = Arrangement.spacedBy((-14).dp),
                     verticalAlignment = Alignment.Bottom) {
-                    for (c in remember(id) { albumCast(id).take(2) }) {
-                        ArtImage(charDrawable(c), Modifier.height(75.dp).widthIn(max = 70.dp)
+                    for ((index, c) in remember(id) { albumCast(id).take(2) }.withIndex()) {
+                        ArtImage(charDrawable(c), Modifier.graphicsLayer { if (index == 1 && ContentSync.manifest?.paperActors?.contains(c) == true) scaleX = -1f }.height(75.dp).widthIn(max = 70.dp)
                             .shadow(0.dp), ContentScale.Fit)
                     }
                 }

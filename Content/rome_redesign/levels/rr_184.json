@@ -1,0 +1,57 @@
+{
+ "id": "rr_184",
+ "epoch": "rome_redesign",
+ "order": 1840,
+ "act": "От Нервы до Северов",
+ "panels": 3,
+ "cover": "rr_k184_s2",
+ "music": "italy_tension",
+ "scenes": [
+  "rr_k184_s1",
+  "rr_k184_s3",
+  "rr_k184_s0",
+  "rr_k184_s2"
+ ],
+ "characters": [
+  "rr_k184_c244",
+  "rr_k184_c340",
+  "rr_k184_c341",
+  "rr_k184_c339"
+ ],
+ "solution": [
+  {
+   "scene": "rr_k184_s0",
+   "characters": [
+    "rr_k184_c339",
+    "rr_k184_c340"
+   ]
+  },
+  {
+   "scene": "rr_k184_s1",
+   "characters": [
+    "rr_k184_c340",
+    "rr_k184_c244"
+   ]
+  },
+  {
+   "scene": "rr_k184_s2",
+   "characters": [
+    "rr_k184_c340",
+    "rr_k184_c341"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "rr_k184_c340",
+     "is": "rr_k184_done2"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

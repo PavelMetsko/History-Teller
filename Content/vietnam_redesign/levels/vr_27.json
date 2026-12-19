@@ -1,0 +1,56 @@
+{
+ "id": "vr_27",
+ "epoch": "vietnam_redesign",
+ "order": 620,
+ "act": "Акт IV · Династия Ли",
+ "panels": 3,
+ "cover": "vr_27_s0",
+ "music": "vietnam_battle",
+ "scenes": [
+  "vr_27_s1",
+  "vr_27_s2",
+  "vr_27_s3",
+  "vr_27_s0"
+ ],
+ "characters": [
+  "vr_27_c1",
+  "vr_27_c0",
+  "vr_27_c3",
+  "vr_27_c2"
+ ],
+ "solution": [
+  {
+   "scene": "vr_27_s0",
+   "characters": [
+    "vr_27_c0",
+    "vr_27_c1"
+   ]
+  },
+  {
+   "scene": "vr_27_s1",
+   "characters": [
+    "vr_27_c0",
+    "vr_27_c2"
+   ]
+  },
+  {
+   "scene": "vr_27_s2",
+   "characters": [
+    "vr_27_c0"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "vr_27_c0",
+     "is": "vr_27_done2"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

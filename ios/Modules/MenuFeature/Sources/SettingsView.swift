@@ -11,6 +11,7 @@ public struct SettingsView: View {
     @AppStorage("ht.sfx")     private var sfx     = true
     @AppStorage("ht.haptics") private var haptics = true
     @AppStorage("ht.lang")    private var lang    = ""
+    @State private var requestedLanguage: String?
     @State private var consent = ConsentService.shared
 
     @State private var versionTaps = 0
@@ -82,6 +83,7 @@ public struct SettingsView: View {
             .fixedSize()
             .shadow(color: .black.opacity(0.4), radius: 18, y: 10)
         }
+        .downloadLanguage($requestedLanguage) { lang = $0 }
         .alert("Admin", isPresented: $askPassword) {
             SecureField("Password", text: $passwordInput)
             Button("OK") { Task { await unlock() } }
@@ -145,9 +147,9 @@ public struct SettingsView: View {
             Text(L10n.s("ui.language")).font(.dsBody(17)).foregroundStyle(DS.Palette.ink)
             Spacer(minLength: 20)
             Menu {
-                Button("Auto") { lang = "" }
+                Button("Auto") { requestedLanguage = "" }
                 ForEach(L10n.available, id: \.self) { code in
-                    Button(langNames[code] ?? code) { lang = code }
+                    Button(langNames[code] ?? code) { requestedLanguage = code }
                 }
             } label: {
                 HStack(spacing: 5) {
@@ -191,4 +193,41 @@ public struct SettingsView: View {
 private struct AdminPassword: Identifiable {
     let value: String
     var id: String { value }
+}
+
+/// Keep the current preference until the selected catalog is available offline.
+private struct LanguageDownload: ViewModifier {
+    @Binding var requested: String?
+    let apply: (String) -> Void
+    @State private var failed = false
+
+    func body(content: Content) -> some View {
+        content
+            .disabled(requested != nil)
+            .overlay {
+                if requested != nil {
+                    ProgressView().padding().background(.regularMaterial, in: Capsule())
+                }
+            }
+            .task(id: requested) {
+                guard let code = requested else { return }
+                do {
+                    try await ContentSync.shared.ensureLanguage(code)
+                    guard !Task.isCancelled else { return }
+                    requested = nil
+                    apply(code)
+                } catch {
+                    guard !Task.isCancelled else { return }
+                    requested = nil
+                    failed = true
+                }
+            }
+            .alert(L10n.s("ui.load_fail"), isPresented: $failed) { Button("OK") {} }
+    }
+}
+
+public extension View {
+    func downloadLanguage(_ requested: Binding<String?>, apply: @escaping (String) -> Void) -> some View {
+        modifier(LanguageDownload(requested: requested, apply: apply))
+    }
 }

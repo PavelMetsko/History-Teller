@@ -1,0 +1,58 @@
+{
+ "id": "vr_73",
+ "epoch": "vietnam_redesign",
+ "order": 1770,
+ "act": "Акт IX · Тэйшоны",
+ "panels": 3,
+ "cover": "vr_73_s0",
+ "music": "vietnam_battle",
+ "scenes": [
+  "vr_73_s3",
+  "vr_73_s2",
+  "vr_73_s1",
+  "vr_73_s0"
+ ],
+ "characters": [
+  "vr_73_c4",
+  "vr_73_c3",
+  "vr_73_c2",
+  "vr_73_c0",
+  "vr_73_c1"
+ ],
+ "solution": [
+  {
+   "scene": "vr_73_s0",
+   "characters": [
+    "vr_73_c4",
+    "vr_73_c0"
+   ]
+  },
+  {
+   "scene": "vr_73_s1",
+   "characters": [
+    "vr_73_c0",
+    "vr_73_c3"
+   ]
+  },
+  {
+   "scene": "vr_73_s2",
+   "characters": [
+    "vr_73_c1",
+    "vr_73_c0"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "vr_73_c1",
+     "is": "vr_73_done2"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

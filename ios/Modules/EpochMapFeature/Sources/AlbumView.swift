@@ -195,6 +195,7 @@ private struct AlbumCard: View {
                 HStack(alignment: .bottom, spacing: -14) {
                     ForEach(heroes.indices, id: \.self) { i in
                         Image(uiImage: heroes[i]).resizable().scaledToFit()
+                            .scaleEffect(x: i == 1 && cast.indices.contains(i) && ContentSync.shared.manifest?.paperActors?.contains(cast[i]) == true ? -1 : 1, y: 1)
                             .frame(height: Self.imageHeight * 0.82)
                             .shadow(color: .black.opacity(0.35), radius: 2, y: 1)
                     }

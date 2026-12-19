@@ -27,6 +27,7 @@ struct RootView: View {
     @State private var showGift = false
     /// Эпизод дня, открытый из меню: за его решение — двойной опыт.
     @State private var dailyActive: String?
+    @State private var dailyEntry: String?
     /// Уровень, который открыть сразу, как только приедут описания главы (эпизод дня из меню).
     @State private var levelAfterIndex: String?
     @Environment(\.scenePhase) private var scenePhase
@@ -39,6 +40,7 @@ struct RootView: View {
     /// изменение пак сбрасывается и boot идёт заново — без флага выбор языка всплывал дважды.
     @State private var firstRunOffered = false
     @State private var showLanguagePicker = false
+    @State private var requestedLanguage: String?
     @AppStorage("ht.lang") private var langOverride = ""
     @State private var screen: Screen = {
         let env = ProcessInfo.processInfo.environment
@@ -139,8 +141,11 @@ struct RootView: View {
                         loadingEpoch = nil
                         if let id = levelAfterIndex {
                             levelAfterIndex = nil
-                            openLevel(id)
-                        } else {
+                            if sync.isChapterIndexReady(ep), !sync.isLevelDisabled(id),
+                               self.pack?.levels.contains(where: { $0.id == id }) == true {
+                                openLevel(id)
+                            }
+                        } else if sync.isChapterIndexReady(ep) {
                             go(.map)
                         }
                     }
@@ -178,14 +183,15 @@ struct RootView: View {
             }
 
             if showLanguagePicker {
-                LanguagePickerView(onSelect: { code in
+                LanguagePickerView(onSelect: { requestedLanguage = $0 })
+                .downloadLanguage($requestedLanguage) { code in
                     L10n.setLanguage(code)
                     langOverride = code   // сохраняет выбор и пересобирает пак на новом языке
                     withAnimation(.easeInOut(duration: 0.3)) {
                         showLanguagePicker = false
                         showOnboarding = true
                     }
-                })
+                }
                 .transition(.opacity)
                 .zIndex(60)
             }
@@ -235,9 +241,29 @@ struct RootView: View {
         if let pack {
             switch screen {
             case .menu:
+                let target = storyTarget(chapters: sync.availableChapters.map { ($0.id, $0.levels) },
+                                         bookmark: UserDefaults.standard.string(forKey: "ht.meta.storyChapter"),
+                                         last: meta.lastLevel, lang: L10n.lang,
+                                         solved: progress.isCompleted, disabled: sync.isLevelDisabled)
                 MenuView(
                     meta: menuMeta(pack),
-                    onPlay: { go(.chapters) },
+                    storyHeading: target.map { chapterTitle($0.chapter) + " · №" + String($0.number) },
+                    storyTitle: target.flatMap { L10n.opt("level.\($0.id).title") },
+                    resume: target?.resume ?? false,
+                    onChapters: { go(.chapters) },
+                    onPlay: {
+                        guard let target else { go(.chapters); return }
+                        dailyActive = nil
+                        dailyEntry = nil
+                        selectedEpoch = target.chapter
+                        Telemetry.shared.track(target.resume ? "story_resume" : "story_begin", level: target.id, chapter: target.chapter)
+                        if sync.isChapterIndexReady(target.chapter), pack.levels.contains(where: { $0.id == target.id }) {
+                            openLevel(target.id)
+                        } else {
+                            levelAfterIndex = target.id
+                            loadingEpoch = target.chapter
+                        }
+                    },
                     onReset: { progress.reset(); meta.reset() },
                     onAlbum: { go(.album) },
                     onDaily: { openDaily() },
@@ -262,7 +288,7 @@ struct RootView: View {
                     progress: progress,
                     noAdsTitle: noAdsTitle(selectedEpoch),
                     onNoAds: { openPremium(selectedEpoch) },
-                    onSelect: { dailyActive = nil; openLevel($0) },
+                    onSelect: { dailyActive = nil; dailyEntry = nil; openLevel($0) },
                     onBack: { sync.cancelPrefetch(); go(.chapters) }
                 )
                 .onAppear { startPrefetch() }
@@ -295,16 +321,22 @@ struct RootView: View {
                         hint: HintConfig(badge: store.adsFree(level.epoch) ? "∞" : "\(meta.hints)",
                                          request: { apply in requestHint(id, apply) }),
                         onSolved: { solved(level) },
-                        onExit: {
-                            if let r = pendingReward, r.levelId == id {
-                                pendingReward = nil
-                                withAnimation(.spring(response: 0.45, dampingFraction: 0.8)) { reward = r }
+                        onExit: { finishBoard(id, pack: pack) },
+                        onContinue: {
+                            if pendingReward == nil, let next = nextLevel(after: id, epoch: level.epoch, pack) {
+                                openLevel(next)
                             } else {
-                                go(.map); maybeAskForReview(pack)
+                                finishBoard(id, pack: pack)
                             }
                         }
                     )
                     .onAppear {
+                        let key = "ht.meta.storyChapter"
+                        if dailyEntry != id && !progress.isCompleted(id) {
+                            UserDefaults.standard.set(level.epoch, forKey: key)
+                        } else if UserDefaults.standard.string(forKey: key) == nil {
+                            UserDefaults.standard.set("", forKey: key)
+                        }
                         meta.lastLevel = id
                         Telemetry.shared.track("level_start", level: id, chapter: level.epoch)
                     }
@@ -385,7 +417,9 @@ struct RootView: View {
         progress.markCompleted(id)
         meta.noteLevelFinished()
         let isDaily = dailyActive == id
-        let r = meta.recordSolve(levelId: id, firstSolve: first, isDaily: isDaily)
+        let checkpoint = sync.manifest?.checkpoint(id, completed: progress.isCompleted)
+        let bonus = checkpoint.flatMap { $0.marks.allSatisfy { $0 } ? $0.bonus : nil } ?? 0
+        let r = meta.recordSolve(levelId: id, firstSolve: first, isDaily: isDaily, checkpointXP: bonus)
         Telemetry.shared.track("level_complete", level: id, chapter: level.epoch)
         if r.isDaily { Telemetry.shared.track("daily_done", level: id, chapter: level.epoch) }
         if r.rankedUp { Telemetry.shared.track("rank_up", level: "\(r.levelAfter)") }
@@ -403,6 +437,7 @@ struct RootView: View {
             reward: r.reward,
             levelTitle: level?.title ?? r.levelId,
             coverSceneId: level.flatMap { $0.cover ?? $0.scenes.first },
+            actor: level?.characters.first,
             chapterTitle: L10n.s("chapter.\(r.epoch).title"),
             chapterDone: ids.filter { progress.isCompleted($0) }.count,
             chapterTotal: ids.count,
@@ -483,9 +518,9 @@ struct RootView: View {
     /// Подарок дня — в меню, когда поверх ничего не открыто (язык, онбординг).
     private func maybeOfferGift() {
         guard pack != nil, onboarded, !showOnboarding, !showLanguagePicker,
-              screen == .menu, meta.giftAvailable, !showGift else { return }
+              screen == .menu, meta.xp > 0, meta.giftAvailable, !showGift else { return }
         DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) {
-            guard screen == .menu, meta.giftAvailable else { return }
+            guard screen == .menu, loadingEpoch == nil, loadingLevel == nil, meta.xp > 0, meta.giftAvailable else { return }
             withAnimation(.spring(response: 0.45, dampingFraction: 0.8)) { showGift = true }
         }
     }
@@ -497,7 +532,10 @@ struct RootView: View {
     private func dailyPick(day: Int) -> (chapter: String, level: String)? {
         let key = "ht.meta.dailyPick"
         let parts = UserDefaults.standard.string(forKey: key)?.split(separator: "|").map(String.init) ?? []
-        if parts.count == 3, Int(parts[0]) == day { return (parts[1], parts[2]) }
+        if parts.count == 3, Int(parts[0]) == day, !sync.isLevelDisabled(parts[2]),
+           sync.availableChapters.contains(where: { $0.id == parts[1] && $0.levels.contains(parts[2]) }) {
+            return (parts[1], parts[2])
+        }
         guard let pick = Meta.dailyLevel(day: day,
                                          chapters: sync.availableChapters.map { ($0.id, $0.levels) },
                                          isCompleted: { progress.isCompleted($0) },
@@ -532,6 +570,7 @@ struct RootView: View {
     private func openDaily() {
         guard let pick = dailyPick(day: meta.today) else { return }
         Telemetry.shared.track("daily_open", level: pick.level, chapter: pick.chapter)
+        dailyEntry = pick.level
         dailyActive = meta.dailyDoneToday ? nil : pick.level
         selectedEpoch = pick.chapter
         if sync.isChapterIndexReady(pick.chapter) {
@@ -577,6 +616,16 @@ struct RootView: View {
 
     /// Открыть уровень. Фоновая докачка обычно успевает раньше игрока, и экран загрузки
     /// не показывается вовсе; если нет — ждать приходится здесь, а не перед входом в главу.
+    private func finishBoard(_ id: String, pack: RomeContent.Pack) {
+        if let r = pendingReward, r.levelId == id {
+            pendingReward = nil
+            withAnimation(.spring(response: 0.45, dampingFraction: 0.8)) { reward = r }
+        } else {
+            go(.map)
+            maybeAskForReview(pack)
+        }
+    }
+
     private func openLevel(_ id: String) {
         if sync.isLevelReady(id) {
             go(.level(id))
@@ -597,7 +646,7 @@ struct RootView: View {
     /// его файлы входят в core — поэтому он на диске с первого запуска, ещё до любой главы.
     /// Раньше брался из скачанного Рима, и первая же загрузка главы показывала пустую доску.
     private func demoLevel(_ pack: RomeContent.Pack) -> LevelDef? {
-        if let id = sync.demoLevelId, let lv = pack.levels.first(where: { $0.id == id }) { return lv }
+        if let lv = pack.demo { return lv }
         return pack.levels.first { $0.panels == 3 && ($0.solution?.isEmpty == false) }
             ?? pack.levels.first { $0.solution?.isEmpty == false }
     }
@@ -618,6 +667,9 @@ struct RootView: View {
     }
 
     private func go(_ next: Screen) {
+        if case .level(let id) = next, (selectedEpoch == "rome_redesign" || selectedEpoch == "vietnam_redesign" || id.hasPrefix("rr_") || id.hasPrefix("vr_") || id.hasPrefix("us_") || id.hasPrefix("gb_") || id.hasPrefix("pl_") || id.hasPrefix("fr_") || id.hasPrefix("ru_") || id.hasPrefix("it_") || id.hasPrefix("bz_")) {
+            sync.prefetchChapter(selectedEpoch, startingAt: id)
+        }
         withAnimation(.easeInOut(duration: 0.25)) { screen = next }
     }
 
@@ -743,4 +795,27 @@ private struct BootLoader: View {
             withAnimation(.easeInOut(duration: 1.1).repeatForever(autoreverses: true)) { pulse = true }
         }
     }
+}
+
+// STORY_TARGET
+private struct StoryTarget {
+    let chapter: String
+    let id: String
+    let number: Int
+    let resume: Bool
+}
+
+private func storyTarget(chapters: [(String,[String])], bookmark: String?, last: String?, lang: String,
+                         solved: (String) -> Bool, disabled: (String) -> Bool) -> StoryTarget? {
+    let preferred = bookmark ?? chapters.first { $0.1.contains(last ?? "") }?.0
+    let starter = lang == "vi" ? "vietnam" : "rome"
+    let candidates: [StoryTarget] = chapters.compactMap { ch, ids in
+        let active = ids.filter { !disabled($0) }
+        guard let i = active.firstIndex(where: { !solved($0) }) else { return nil }
+        return StoryTarget(chapter: ch, id: active[i], number: i + 1, resume: i > 0 || preferred == ch)
+    }
+    return candidates.first { $0.chapter == preferred }
+        ?? candidates.first { $0.resume }
+        ?? candidates.first { $0.chapter == starter }
+        ?? candidates.first
 }

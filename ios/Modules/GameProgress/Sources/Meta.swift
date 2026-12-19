@@ -194,6 +194,7 @@ public final class Meta {
 
     public struct SolveReward: Equatable {
         public var xpGained = 0
+        public var checkpointXP = 0
         public var xpBefore = 0
         public var xpAfter = 0
         public var levelBefore = 1
@@ -216,7 +217,7 @@ public final class Meta {
     }
 
     /// Первое решение уровня: опыт, звание, серия, эпизод дня. Повторное — только серия дня.
-    public func recordSolve(levelId: String, firstSolve: Bool, isDaily: Bool) -> SolveReward {
+    public func recordSolve(levelId: String, firstSolve: Bool, isDaily: Bool, checkpointXP: Int = 0) -> SolveReward {
         var r = SolveReward()
         r.streakBefore = currentStreak
         r.tierBefore = Self.flameTier(r.streakBefore)
@@ -244,6 +245,8 @@ public final class Meta {
             }
             r.flameBonus = Self.flameBonus(streak)
             gain += gain * r.flameBonus / 100
+            r.checkpointXP = checkpointXP
+            gain += checkpointXP
             r.xpGained = gain
             set(&xp, xp + gain, K.xp)
         }
@@ -282,6 +285,9 @@ public final class Meta {
 
     /// Сброс прогресса из меню: мета обнуляется вместе с пройденными уровнями, подсказки остаются.
     public func reset() {
+        lastLevel = nil
+        d.removeObject(forKey: "ht.meta.storyChapter")
+        d.removeObject(forKey: "ht.meta.dailyPick")
         set(&xp, 0, K.xp)
         set(&streak, 0, K.streak)
         set(&streakDay, 0, K.streakDay)

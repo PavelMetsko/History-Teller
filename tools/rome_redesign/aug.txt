@@ -1,0 +1,219 @@
+131 50 288,167,271,256 104:288,167 146:288,256 41:256,271 46:2
+Три слова о победе|Three words for victory
+Покажи, как Цезарь выиграл бой, едва успев разбить лагерь.|Win a battle before camp is ready.
+Пока Цезарь был в Египте, царь Фарнак захватил земли под защитой Рима в Малой Азии. Цезарь поспешил туда. У города Зелы римляне ещё копают ров для лагеря, а войско Фарнака уже поднимается к ним в гору.|While Caesar was in Egypt, King Pharnaces seized lands under Roman protection in Asia Minor. Caesar rushed there. At Zela the Romans are still digging a ditch for their camp when the enemy starts climbing towards them.
+Дозор/Кого легионер увидит внизу?/Дозор — Фарнак, Легионер./«Царь идёт прямо на нас!»/Фарнак начал подъём.|Lookout/Who does the legionary spot?/Lookout — Pharnaces, Legionary./“The king is coming!”/Pharnaces starts climbing.
+Зела/Какие два полководца встретятся в бою?/Зела — Фарнак, Цезарь./«Бросайте лопаты!»/Цезарь отбил атаку.|Zela/Which commanders clash?/Zela — Pharnaces, Caesar./“Drop your spades!”/Caesar repels the attack.
+Лагерь/Кто увезёт короткое письмо Цезаря?/Лагерь — Цезарь, Гонец./«И это всё?»/Гонец отправился в Рим.|Camp/Who takes Caesar’s letter?/Camp — Caesar, Courier./“Is that all?”/The courier leaves for Rome.
+Сенат/Эта сцена здесь лишняя.|Senate/This scene does not belong here.
+Что Цезарь написал другу?|What did Caesar write to a friend?
+В 47 году до н. э. легионеры Цезаря успели взяться за оружие и разбили армию Фарнака. По словам Плутарха, чтобы рассказать другу, как быстро он победил, Цезарю хватило трёх слов. «Пришёл, увидел, победил».|In 47 BC Caesar’s men took up arms just in time and defeated Pharnaces. Plutarch says Caesar needed just three Latin words to tell a friend how fast he won. “Veni, vidi, vici.” I came, I saw, I conquered.
+
+132 59 168,256,289 66:168 147:168,289 46:289,256 75:2
+Весна опаздывает|A late spring
+Помоги Цезарю вернуть весну на место в календаре.|Get the seasons back in step with Caesar’s calendar.
+Вернувшись в Рим, Цезарь застал путаницу. По календарю пора сеять, а земля ещё мёрзлая. Римский год короче солнечного. Жрецы иногда добавляют целый месяц, но часто пропускают срок. Кто поможет рассчитать длину года?|Back in Rome, Caesar finds the calendar in a mess. It’s time to sow, but the ground is frozen. Rome’s year is shorter than the solar year. Priests sometimes add a month but often miss the date. Who can measure the year?
+Поле/Кому рано сеять?/Поле — Земледелец./«Лопата в землю не идёт!»/Земледелец заметил ошибку.|Field/Who cannot sow yet?/Field — Farmer./“The soil is frozen!”/The farmer spots the problem.
+Наблюдения/Кто объяснит земледельцу ход Солнца?/Наблюдения — Земледелец, Астроном./«Посмотрим на длину тени»./Астроном измерил год.|Observatory/Who explains the Sun to the farmer?/Observatory — Farmer, Astronomer./“Watch the shadow.”/The astronomer measures the year.
+Сенат/Кому астроном передаст расчёты?/Сенат — Астроном, Цезарь./«Добавим день раз в четыре года»./Цезарь изменил календарь.|Senate/Who receives the calculations?/Senate — Astronomer, Caesar./“One day every four years.”/Caesar reforms the calendar.
+Порт/Эта сцена здесь лишняя.|Port/This scene does not belong here.
+Откуда взялся лишний день в феврале?|Why add a day in February?
+В 46 году до н. э. Цезарь с помощью астрономов изменил календарь. Со следующего года в нём было 365 дней. Но Земле на оборот вокруг Солнца нужно ещё около шести часов. За четыре года набегают сутки. Их решили добавлять в феврале.|In 46 BC Caesar reformed the calendar with help from astronomers. The next year had 365 days. Earth takes about six hours longer to orbit the Sun. Over four years that adds up to a day, so the Romans added one in February.
+
+133 57 291,167,244,256 41:167,256 148:256,244 26:244,291 55:2
+Власть без срока|Power for life
+Выясни, почему Брут испугался новой почести Цезаря.|Why does Caesar’s new honour frighten Brutus?
+В дни беды римляне давали одному человеку почти всю власть на несколько месяцев. Его называли диктатором. Теперь Цезарь победил соперников. Сенатор Брут ждёт, когда тот вернёт власть сенату.|In a crisis Romans gave one man nearly all power for a few months. They called him a dictator. Caesar has defeated his rivals. Senator Brutus is waiting for him to hand power back to the Senate.
+Войско/Кого приветствуют легионеры?/Войско — Легионер, Цезарь./«Победа!»/Армия встречает Цезаря.|Army/Whom do soldiers greet?/Army — Legionary, Caesar./“Victory!”/The army greets Caesar.
+Кресло/Кому сенатор вручит решение?/Кресло — Цезарь, Сенатор./«До конца твоих дней»./Срок власти Цезаря больше не ограничен.|Seat/Who receives the decree?/Seat — Caesar, Senator./“For life.”/Caesar’s term has no end.
+Форум/Кто спросит сенатора о смене власти?/Форум — Сенатор, Брут./«А кто его теперь сменит?»/Брут опасается за республику.|Forum/Who questions the senator?/Forum — Senator, Brutus./“Who can replace him?”/Brutus fears for the Republic.
+Суд/Эта сцена здесь лишняя.|Court/This scene does not belong here.
+Когда теперь Цезарь должен был уйти?|When must Caesar step down?
+В начале 44 года до н. э. Цезаря объявили пожизненным диктатором. Он мог оставаться у власти до смерти. Брут и другие сенаторы опасались, что римляне больше никогда не смогут сменить правителя. Среди недовольных созрел заговор.|Early in 44 BC Caesar became dictator for life. Brutus and other senators feared Romans would never again be able to replace their ruler. Some began to plot against him.
+
+134 61 256,238,290,291 76:290,256 149:290,256,238 26:238,291 41:2
+Венец на глазах у всех|A crown in public
+Покажи, когда толпа зааплодировала Цезарю.|When does the crowd cheer Caesar?
+В Риме праздник Луперкалии. Антоний, соратник Цезаря, приготовил царскую повязку. Цезарь и так правит пожизненно. Но римляне гордятся тем, что давно изгнали царей. За какой поступок они поддержат Цезаря?|At the Lupercalia festival Caesar’s ally Antony has a royal headband ready. Caesar rules for life, but Romans are proud of driving out their kings. What will they applaud?
+Дом/Кому Антоний собирается предложить венец?/Дом — Антоний, Цезарь./«Сегодня праздник!»/Антоний готовит повязку.|House/Who is Antony’s intended king?/House — Antony, Caesar./“Festival day!”/Antony prepares a headband.
+Трибуна/Кто наблюдает за Антонием и Цезарем?/Трибуна — Антоний, Цезарь, Горожанин./«Возьми венец!»/Цезарь отказался. Римляне ликуют.|Platform/Who watches Antony and Caesar?/Platform — Antony, Caesar, Citizen./“Take it!”/Caesar refuses to cheers.
+Площадь/Кому горожанин расскажет об отказе?/Площадь — Горожанин, Брут./«Но он всё ещё диктатор»./Брут не успокоился.|Square/Who hears the citizen’s news?/Square — Citizen, Brutus./“Still a dictator.”/Brutus remains uneasy.
+Лагерь/Эта сцена здесь лишняя.|Camp/This scene does not belong here.
+Почему отказ не убедил Брута?|Why was Brutus unconvinced?
+В феврале 44 года до н. э. Антоний дважды предложил Цезарю знак царской власти. По словам Плутарха, громче всего люди хлопали, когда Цезарь отказывался. Он так и не принял царский титул, но остался пожизненным диктатором. Заговорщики не отказались от своего плана.|In February 44 BC Antony offered Caesar a royal headband twice. Plutarch says the crowd cheered loudest when Caesar refused it. He was still dictator for life. The plot went ahead.
+
+135 63–67 290,291,292,256 80:291,292 150:292,290,256 46:291,256 149:2
+За закрытой дверью|Outside the door
+Как заговорщики оставили Цезаря без помощи Антония?|How do the plotters keep Antony from helping Caesar?
+15 марта. Цезарь идёт на заседание сената. Вместе с ним Антоний, опытный воин. Брут готовит нападение в зале. Его сообщник Требоний должен сделать так, чтобы друг Цезаря туда не вошёл.|March 15. Caesar is going to a Senate meeting with Antony, a seasoned fighter. Brutus plans an attack inside. His accomplice Trebonius must keep Caesar’s friend outside.
+Сговор/Кто разделит дело с Брутом?/Сговор — Брут, Требоний./«Ты останешься снаружи»./Требоний взял на себя Антония.|Plot/Who shares Brutus’s plan?/Plot — Brutus, Trebonius./“Stay outside.”/Trebonius will handle Antony.
+У входа/Кого Требоний задержит, пока Цезарь входит?/У входа — Требоний, Антоний, Цезарь./«Антоний, на одно слово!»/Антоний остался за дверью.|Entrance/Whom does Trebonius stop as Caesar enters?/Entrance — Trebonius, Antony, Caesar./“A word, Antony!”/Antony stays outside.
+Заседание/Кто нападёт на Цезаря в зале?/Заседание — Брут, Цезарь./«Сенаторы окружили Цезаря!»/Брут и его сообщники убили Цезаря.|Meeting/Who closes in on Caesar inside?/Meeting — Brutus, Caesar./“They surround Caesar!”/Brutus and the plotters kill Caesar.
+Праздник/Эта сцена здесь лишняя.|Festival/This scene does not belong here.
+Вернулась ли республика после убийства?|Did the Republic return?
+15 марта 44 года до н. э. заговорщики убили Цезаря на заседании сената. В «Бруте» Плутарх рассказывает, что Требоний задержал Антония разговором у входа. Убийцы надеялись вернуть власть сенату. Вместо этого началась новая борьба за Рим.|On March 15, 44 BC the conspirators killed Caesar at a Senate meeting. In his Life of Brutus, Plutarch says Trebonius kept Antony talking outside. The plotters hoped power would return to the Senate. A new struggle for Rome began.
+
+136 83 238,293,271,244 151:244,271 75:271,293 26:293,238 41:2
+Новое имя юноши|A new name
+Доставь последнюю волю Цезаря тому, кто получит его имя.|Bring Caesar’s will to the heir who will bear his name.
+После убийства Цезаря в Риме открывают его завещание. Внук его сестры, восемнадцатилетний Октавиан, учится за морем. Если он примет наследство, то получит и врагов своего родственника.|After Caesar’s murder his will is opened in Rome. His sister’s grandson Octavian is studying overseas. At eighteen he stands to inherit Caesar’s enemies too.
+Завещание/Кому сенатор доверит новость?/Завещание — Сенатор, Гонец./«Скорее к наследнику!»/Гонец узнал имя.|Will/Who carries the senator’s news?/Will — Senator, Courier./“Find the heir!”/The courier learns the name.
+Порт/Кому гонец передаст весть в порту?/Порт — Гонец, Октавиан./«Цезарь назвал тебя сыном»./Октавиан едет в Рим.|Port/Who meets the courier at the port?/Port — Courier, Octavian./“He named you his son.”/Octavian heads to Rome.
+Форум/Перед кем наследник назовётся Цезарем?/Форум — Октавиан, Горожанин./«Я принимаю его имя»./Горожанин приветствует наследника.|Forum/Who hears the heir’s new name?/Forum — Octavian, Citizen./“I accept his name.”/A citizen greets him.
+Лагерь/Эта сцена здесь лишняя.|Camp/This scene does not belong here.
+Почему к юноше потянулись ветераны?|Why did veterans back him?
+Цезарь оставил Октавиану большую часть имущества и усыновил его по завещанию. Юноша стал носить имя Гай Юлий Цезарь. Для солдат это было имя любимого командира. Многие поддержали его наследника в борьбе за власть.|Caesar left Octavian most of his property and adopted him in his will. The young man took the name Gaius Julius Caesar. Many veterans rallied to their commander’s heir.
+
+137 II.143–148 291,238,290 46:291,290 152:290,238 42:238,291 75:2
+Похороны на площади|A funeral in the square
+Покажи, как речь Антония заставила Брута покинуть Рим.|How did Antony’s speech drive Brutus from Rome?
+Вернёмся в дни, когда Октавиан ещё за морем. Брут считает, что спас Рим от тирана. Он согласился устроить Цезарю публичные похороны. Речь произнесёт друг убитого, Антоний. У него осталась одежда Цезаря.|Back in Rome, while Octavian is still overseas, Brutus believes he has saved Rome from a tyrant. He agrees to a public funeral. Caesar’s friend Antony will speak. He still has Caesar’s robe.
+Сенат/С кем Брут согласует похороны?/Сенат — Брут, Антоний./«Пусть народ простится»./Антоний сможет выступить.|Senate/Who agrees on a funeral with Brutus?/Senate — Brutus, Antony./“Let Rome say farewell.”/Antony can speak.
+Прощание/Кому Антоний покажет одежду Цезаря?/Прощание — Антоний, Горожанин./«Посмотрите на эти прорези!»/Толпа требует наказать убийц.|Funeral/Who sees the robe Antony holds up?/Funeral — Antony, Citizen./“Look at these cuts!”/The crowd demands justice.
+Ворота/Кто покинет город из-за гнева горожан?/Ворота — Горожанин, Брут./«Здесь оставаться опасно»./Брут уехал из Рима.|Gate/Who flees the angry citizens?/Gate — Citizen, Brutus./“It’s unsafe here.”/Brutus leaves Rome.
+Порт/Эта сцена здесь лишняя.|Port/This scene does not belong here.
+Что увидели люди на похоронах?|What did people see?
+В марте 44 года до н. э. на форуме показали одежду Цезаря со следами ударов кинжалом. Люди разломали скамьи и прямо на площади сложили погребальный костёр. Толпа бросилась к домам заговорщиков. Вскоре Брут и Кассий уехали из Рима.|At the funeral in March 44 BC people saw Caesar’s torn robe. They broke up benches to build a pyre on the spot. A crowd rushed to the plotters’ homes. Brutus and Cassius soon left Rome.
+
+138 IV.2–7 238,290,293,294 41:290,294 153:294,290,293 114:293,238 55:2
+Мост между врагами|A bridge between rivals
+Сведи Антония с Октавианом и добейся власти для троих.|Bring Antony and Octavian together and secure power for three.
+Друг Цезаря Антоний и его наследник Октавиан уже успели повоевать за власть. А на востоке убийцы Цезаря собрали армию. Полководец Лепид берётся помирить соперников. У него свои легионы, и Антоний ему доверяет.|Caesar’s friend Antony and his heir Octavian have fought for power. Now Caesar’s killers have raised an army in the east. General Lepidus offers to reconcile the rivals. He has legions of his own and Antony’s trust.
+Лагерь/Кто уговорит Антония встретиться с врагом?/Лагерь — Антоний, Лепид./«Я буду между вами»./Лепид устроил встречу.|Camp/Who persuades Antony to meet his rival?/Camp — Antony, Lepidus./“I’ll stand between you.”/Lepidus arranges talks.
+Остров/Кого двое ждут с другого берега?/Остров — Лепид, Антоний, Октавиан./«Сначала разберёмся с Брутом»./Трое договорились.|Island/Who comes from the far bank?/Island — Lepidus, Antony, Octavian./“Brutus first.”/The three agree.
+Собрание/Кто выступит перед горожанином под именем Цезаря?/Собрание — Октавиан, Горожанин./«Теперь у нас есть закон»./Трое получили власть.|Assembly/Which ally bears Caesar’s name and addresses a citizen?/Assembly — Octavian, Citizen./“It is law.”/The three gain power.
+Суд/Эта сцена здесь лишняя.|Court/This scene does not belong here.
+Чем был опасен союз троих?|Why was this alliance dangerous?
+В 43 году до н. э. Антоний, Октавиан и Лепид встретились на речном островке. Закон дал троим чрезвычайные полномочия на пять лет. Такой союз называют триумвиратом. Теперь союзники могли раздавать должности и расправляться с противниками.|In 43 BC Antony, Octavian and Lepidus met on a river island. A law gave the three exceptional powers for five years. This triumvirate could fill offices and eliminate opponents.
+
+139 46–49 295,290,167 46:295,290 121:290,167 154:167,295 153:2
+Цена речей Цицерона|The price of speaking out
+Проследи, как имя оратора попало из сената в приказ солдатам.|Follow an orator’s name from the Senate to a soldier’s orders.
+Оратор Цицерон призывал сенат остановить Антония. Теперь Антоний сам у власти. Он и его союзники вывешивают списки людей, за убийство которых обещана награда. Цицерон уехал на виллу у моря.|Cicero urged the Senate to stop Antony. Now Antony and his allies offer rewards for killing people on public lists. Cicero has gone to a seaside villa.
+Сенат/Против кого выступал Цицерон?/Сенат — Цицерон, Антоний./«Не отдавайте ему власть!»/Антоний запомнил обиду.|Senate/Whom did Cicero oppose?/Senate — Cicero, Antony./“Do not give him power!”/Antony remembers.
+Список/Кому Антоний поручит найти оратора?/Список — Антоний, Легионер./«Вот его имя»./Легионер получил приказ.|List/Who takes Antony’s orders?/List — Antony, Legionary./“Here is his name.”/The soldier sets out.
+Вилла/Кого легионер настигнет у моря?/Вилла — Легионер, Цицерон./«Корабль совсем близко…»/Цицерон не успел отплыть.|Villa/Who is caught near the sea?/Villa — Legionary, Cicero./“The ship is so close…”/Cicero cannot escape.
+Остров/Эта сцена здесь лишняя.|Island/This scene does not belong here.
+Почему Цицерона не спасло бегство?|Why did escape fail?
+В 43 году до н. э. союзники внесли Цицерона в список врагов. Солдаты нагнали его по пути к морю и убили. Голову и руки оратора выставили на той самой трибуне, откуда он выступал. Так остальным показали, чем грозит открытая критика власти.|In 43 BC the triumvirs listed Cicero as an enemy. Soldiers caught and killed him on his way to the sea. His head and hands were displayed on the platform where he had spoken, a warning to critics.
+
+140 IV.109–138 291,290,293,292 155:290,292 93:292,291,293 79:291,293,290 75:2
+Победа, о которой не узнали|Victory unseen
+Покажи, почему Кассий решил, что всё потеряно, хотя Брут побеждал.|Why did Cassius think all was lost while Brutus was winning?
+У города Филиппы Антоний и Октавиан настигли убийц Цезаря. Антоний идёт через болото к лагерю Кассия. На другом краю поля Брут атакует Октавиана. Из-за пыли Кассий не видит, как идёт бой у друга.|Near Philippi, Antony and Octavian have caught up with Caesar’s killers. Antony crosses a marsh towards Cassius’s camp. Across the field Brutus attacks Octavian. Dust hides his friend’s battle from Cassius.
+Болото/К чьему лагерю пробрался Антоний?/Болото — Антоний, Кассий./«Они прошли по настилу!»/Кассий потерял лагерь.|Marsh/Whose camp does Antony reach?/Marsh — Antony, Cassius./“They laid a path!”/Cassius loses his camp.
+Другой фланг/Чью победу над Октавианом не увидел Кассий?/Другой фланг — Кассий, Брут, Октавиан./«Лагерь наш!»/Брут победил. Кассий об этом не узнал.|Far wing/Whose win over Octavian did Cassius miss?/Far wing — Cassius, Brutus, Octavian./“We took it!”/Brutus wins unseen.
+Второй бой/Какие два союзника выступят против Брута?/Второй бой — Брут, Октавиан, Антоний./«Кассия с нами больше нет»./Брут остался один и проиграл.|Rematch/Which allies face Brutus?/Rematch — Brutus, Octavian, Antony./“Cassius is gone.”/Brutus loses alone.
+Гавань/Эта сцена здесь лишняя.|Harbour/This scene does not belong here.
+Как одна ошибка изменила битву?|How did a mistake change the battle?
+В 42 году до н. э. Антоний взял лагерь Кассия. В это же время Брут захватил лагерь Октавиана. Кассий не получил верных известий, счёл битву проигранной и покончил с собой. Через три недели Брут проиграл второй бой. Убийцы Цезаря потеряли свою армию.|In 42 BC Antony took Cassius’s camp while Brutus took Octavian’s. Unaware of the success, Cassius believed the battle lost and took his life. Three weeks later Brutus lost the second battle. Caesar’s killers had lost their army.
+
+141 25–27 266,271,290 80:290,271 136:271,266 156:266,290 46:2
+Царица меняет правила|The queen turns the tables
+Устрой встречу так, чтобы в гости пошёл тот, кто сам вызывал царицу.|Make the man who summoned the queen become her guest.
+После победы над Брутом Антоний ведает восточными землями Рима. Он велел Клеопатре приехать в город Тарс и объяснить, кому она помогала в войне. У царицы есть корабль с пурпурными парусами и свой план встречи.|Antony governs Rome’s eastern lands. He orders Cleopatra to Tarsus to explain whom she helped during the war. She has a ship with purple sails and a plan.
+Приказ/Кого Антоний отправит в Египет?/Приказ — Антоний, Гонец./«Пусть царица явится в Тарс»./Гонец отправился в путь.|Order/Whom does Antony send?/Order — Antony, Courier./“Bring her to Tarsus.”/The courier leaves.
+Египет/Кому гонец вручит вызов?/Египет — Гонец, Клеопатра./«Приготовьте корабль»./Клеопатра зовёт гостя к себе.|Egypt/Who receives the summons?/Egypt — Courier, Cleopatra./“Prepare my ship.”/Cleopatra sends an invitation.
+Тарс/Кто поднимется на борт к царице?/Тарс — Клеопатра, Антоний./«Сегодня я ваш гость»./Антоний принял приглашение.|Tarsus/Who boards the queen’s ship?/Tarsus — Cleopatra, Antony./“I am your guest.”/Antony accepts.
+Сенат/Эта сцена здесь лишняя.|Senate/This scene does not belong here.
+Кто у кого оказался в гостях?|Who hosted whom?
+В 41 году до н. э. Клеопатра прибыла в Тарс на роскошном корабле. По рассказу Плутарха, Антоний пригласил её к обеду, но в итоге сам пошёл к ней. Так начался их союз. Антонию нужны были деньги Египта для походов, а царице нужна была поддержка Рима.|In 41 BC Cleopatra sailed to Tarsus. Plutarch says Antony invited her to dine but ended up visiting her instead. He needed Egyptian funds for his campaigns. She needed Roman support.
+
+142 V.116–122 165,297,296,293 157:296,165 85:165,293 159:293,297,296 55:2
+Хлеб за морем|Bread across the sea
+Верни хлеб в Рим, где амбары пустеют из-за морской блокады.|End the blockade that is emptying Rome’s granaries.
+Пока Антоний ищет союзников на востоке, Октавиану надо накормить Рим. Секст Помпей, сын давнего врага Цезаря, с Сицилии перехватывает суда с зерном. Друг Октавиана Агриппа умеет командовать флотом.|While Antony seeks allies in the east, Octavian must feed Rome. From Sicily, Sextus Pompey, son of Caesar’s old enemy, intercepts grain ships. Octavian’s friend Agrippa knows how to command a fleet.
+Пролив/Кто остановит моряка с зерном?/Пролив — Секст, Моряк./«Разворачивайся!»/Секст перекрыл путь.|Strait/Who stops the sailor?/Strait — Sextus, Sailor./“Turn back!”/Sextus blocks the route.
+Амбар/Кому моряк объяснит, где зерно?/Амбар — Моряк, Октавиан./«Корабли не проходят»./Октавиану нужен флот.|Granary/Who hears the sailor’s report?/Granary — Sailor, Octavian./“We cannot get through.”/Octavian needs a fleet.
+Бой на море/Кому Октавиан поручит разбить Секста?/Бой на море — Октавиан, Агриппа, Секст./«Вперёд, Агриппа!»/Морской путь снова открыт.|Sea battle/Who fights Sextus for Octavian?/Sea battle — Octavian, Agrippa, Sextus./“Forward, Agrippa!”/The sea route reopens.
+Суд/Эта сцена здесь лишняя.|Court/This scene does not belong here.
+Почему сражение за хлеб выиграли на воде?|Why fight for bread at sea?
+Сицилия давала Риму зерно и лежала на пути других судов с продовольствием. В 36 году до н. э. Агриппа разбил флот Секста Помпея у берегов Сицилии. Блокада закончилась. Октавиан вернул контроль над важнейшим путём снабжения.|Sicily supplied grain and lay on other food routes. In 36 BC Agrippa defeated Sextus Pompey off Sicily. The blockade ended and Octavian regained a vital supply route.
+
+143 54–55 266,293,298,290 138:266,298 158:266,298,290 46:290,293 41:2
+Царства для детей|Kingdoms for children
+Покажи, как праздник в Александрии дал Октавиану повод обвинить Антония.|How does a festival give Octavian grounds to accuse Antony?
+Тем временем в Египте подрос Цезарион, сын Клеопатры. Она называет его сыном Цезаря. В Риме имя Цезаря уже носит его приёмный сын Октавиан. Теперь Антоний собирается на глазах у всех назвать будущих правителей восточных земель.|Meanwhile in Egypt Cleopatra calls her son Caesarion the son of Caesar. In Rome Caesar’s adopted son Octavian already bears his name. Antony will publicly name rulers for lands in the east.
+Покои/Какого сына царица выведет к народу?/Покои — Клеопатра, Цезарион./«Ты пойдёшь со мной»./Цезарион готов к церемонии.|Chamber/Which son joins the queen?/Chamber — Cleopatra, Caesarion./“Come with me.”/Caesarion is ready.
+Помост/Кто поддержит царицу и её сына?/Помост — Клеопатра, Цезарион, Антоний./«Перед вами сын Цезаря!»/Антоний признал Цезариона.|Dais/Who backs mother and son?/Dais — Cleopatra, Caesarion, Antony./“Caesar’s son!”/Antony recognises Caesarion.
+Сенат/Кого Октавиан обвинит в раздаче земель?/Сенат — Антоний, Октавиан./«Кто позволил ему это?»/В Риме обсуждают поступок Антония.|Senate/Whom does Octavian accuse?/Senate — Antony, Octavian./“Who gave him leave?”/Rome debates Antony’s act.
+Лагерь/Эта сцена здесь лишняя.|Camp/This scene does not belong here.
+Чем Цезарион угрожал Октавиану?|Why was Caesarion a threat?
+В 34 году до н. э. Антоний и Клеопатра объявили, какие земли получат её дети. Антоний назвал Цезариона сыном Цезаря. Теперь у Октавиана появился соперник за имя отца. Октавиан обвинил Антония в том, что тот раздаёт римские земли чужой семье.|In 34 BC Antony and Cleopatra announced lands for her children. Antony called Caesarion Caesar’s son. Octavian now had a rival claimant to his father’s legacy. He accused Antony of giving Roman lands to a foreign family.
+
+144 63–68 266,290,297,293 157:297,293 159:297,290,266 136:266,290 146:2
+Паруса уходят на юг|Sails heading south
+Выясни, почему флот Антония остался без командира посреди боя.|Why does Antony’s fleet lose its commander during battle?
+Бывшие союзники теперь воюют за власть. У мыса Акций в Греции Агриппа, командир флота Октавиана, запер в заливе корабли Антония и Клеопатры. В разгар боя открывается проход в сторону Египта.|The former allies are fighting for power. At Actium in Greece, Octavian’s admiral Agrippa has trapped Antony and Cleopatra’s ships in a gulf. In the middle of battle a passage opens towards Egypt.
+Выход/Кому Октавиан доверил выход из залива?/Выход — Агриппа, Октавиан./«На выходе корабли Агриппы!»/Путь перекрыт.|Channel/Who guards the exit for Octavian?/Channel — Agrippa, Octavian./“Agrippa blocks us!”/The way is closed.
+Акций/За кем Антоний уйдёт из боя с Агриппой?/Акций — Агриппа, Антоний, Клеопатра./«Вижу проход!»/Антоний следует за Клеопатрой.|Actium/Who leads Antony away from Agrippa?/Actium — Agrippa, Antony, Cleopatra./“A gap!”/Antony follows Cleopatra.
+Египет/Кто вместе добрался до Египта?/Египет — Клеопатра, Антоний./«Мы потеряли флот»./Антоний и Клеопатра спаслись. Флот разбит.|Egypt/Who reached Egypt together?/Egypt — Cleopatra, Antony./“The fleet is lost.”/The pair escape. Their fleet loses.
+Холмы/Эта сцена здесь лишняя.|Hills/This scene does not belong here.
+Кто остался у Акция?|Who stayed at Actium?
+В 31 году до н. э. корабли Клеопатры прорвались в открытое море. Антоний последовал за ней. Мы не знаем наверняка, был ли такой отход задуман заранее. Оставшийся флот проиграл, а вскоре и сухопутная армия Антония сдалась Октавиану.|In 31 BC Cleopatra’s ships broke into open water. Antony followed. Whether this was planned remains uncertain. The fleet left behind lost and Antony’s land army soon surrendered to Octavian.
+
+145 76–86 290,266,293 139:293,290 160:290,266 138:266,293 46:2
+Последняя просьба царицы|The queen’s last request
+Покажи, почему Клеопатра осталась один на один с победителем.|How does Cleopatra come to face the victor alone?
+Октавиан вошёл в Александрию. Армия Антония распалась. Клеопатра укрылась в своей гробнице, а Антонию сообщили, будто она уже погибла. Весть оказалась ложной.|Octavian enters Alexandria. Antony’s army falls apart. Cleopatra hides in her tomb. Antony hears she has died. The report is false.
+Александрия/Кто одолел Антония у города?/Александрия — Октавиан, Антоний./«Мои солдаты ушли»./Октавиан вошёл в город.|Alexandria/Who defeats Antony?/Alexandria — Octavian, Antony./“My men have gone.”/Octavian enters.
+Гробница/Кого Антоний напрасно считал погибшей?/Гробница — Антоний, Клеопатра./«Ты жива…»/Антоний умер рядом с царицей.|Tomb/Who is still alive when Antony arrives?/Tomb — Antony, Cleopatra./“You live…”/Antony dies beside the queen.
+Плен/Кому Клеопатра оставит просьбу?/Плен — Клеопатра, Октавиан./«Похороните меня с ним»./Октавиан получил письмо.|Captivity/Who receives her request?/Captivity — Cleopatra, Octavian./“Bury me with him.”/Octavian receives a letter.
+Сенат/Эта сцена здесь лишняя.|Senate/This scene does not belong here.
+Удалось ли Октавиану увезти царицу в Рим?|Did Octavian take her to Rome?
+В 30 году до н. э. Антоний, поверив слуху, смертельно ранил себя и умер рядом с Клеопатрой. Царица попала в плен. По Плутарху, она попросила похоронить её с Антонием. Вскоре Клеопатра покончила с собой. Как именно она умерла, точно неизвестно.|In 30 BC Antony mortally wounded himself after hearing the rumour and died beside Cleopatra. Captured, she asked to be buried with him, according to Plutarch. She soon took her own life. How she died is uncertain.
+
+146 81–82 298,165,299,293 142:293,298 138:293,299 136:299,165 46:2
+Кому достался Египет|Who gets Egypt?
+Проследи путь приказа от пустого трона до корабля с зерном.|Follow an order from the vacant throne to a grain ship.
+После гибели Клеопатры её сын Цезарион всё ещё носит царский титул. Октавиан может оставить Египту царя или поручить страну своему помощнику Галлу. В гавани уже ждёт зерно для Рима.|After Cleopatra’s death her son Caesarion still holds a royal title. Octavian can leave Egypt to a king or put his aide Gallus in charge. Grain for Rome waits at the docks.
+Трон/Чью власть прекратил Октавиан?/Трон — Октавиан, Цезарион./«Нового царя не будет»./Цезарион лишился трона.|Throne/Whose reign does Octavian end?/Throne — Octavian, Caesarion./“No more kings.”/Caesarion loses the throne.
+Назначение/Кому Октавиан поручит Египет?/Назначение — Октавиан, Галл./«Ты отвечаешь передо мной»./Галл стал наместником.|Appointment/Who will govern for Octavian?/Appointment — Octavian, Gallus./“You answer to me.”/Gallus becomes governor.
+Гавань/Кому Галл велит везти зерно?/Гавань — Галл, Моряк./«Курс на Италию!»/Корабль идёт в Рим.|Harbour/Who ships grain for Gallus?/Harbour — Gallus, Sailor./“For Italy!”/The ship heads for Rome.
+Сенат/Эта сцена здесь лишняя.|Senate/This scene does not belong here.
+Кто теперь распоряжался Египтом?|Who controlled Egypt now?
+В 30 году до н. э. по приказу Октавиана Цезариона убили. Египет стал римской провинцией. Управлять ею Октавиан назначил своего помощника Корнелия Галла. Так под его контролем оказались богатая казна и поставки зерна с берегов Нила.|In 30 BC Octavian had Caesarion killed. Egypt became a Roman province under his appointee Cornelius Gallus. Its treasury and Nile grain supplies came under Octavian’s control.
+
+147 34 167,293,238,244 26:293,238 46:293,244 41:293,167 142:2
+Правитель без короны|A ruler without a crown
+Покажи, как Октавиан вернул власть сенату и сохранил армию.|How does Octavian hand back power yet keep the army?
+Соперников у Октавиана больше нет. Римляне устали от войн, но слово «царь» им по-прежнему не нравится. Октавиан обещает вернуть старые порядки. Важно, кому после этого будут подчиняться легионы.|Octavian has no rivals left. Romans are tired of war but still dislike kings. Octavian promises the old ways. Who will command the legions?
+Форум/Кому Октавиан обещает вернуть прежние порядки?/Форум — Октавиан, Горожанин./«Рим снова ваш!»/Горожане услышали обещание.|Forum/Who hears Octavian’s promise?/Forum — Octavian, Citizen./“Rome is yours again!”/The citizens hear his pledge.
+Сенат/Кто даст Октавиану новое имя?/Сенат — Октавиан, Сенатор./«Отныне ты Август»./Сенат поручил ему военные провинции.|Senate/Who gives him a new name?/Senate — Octavian, Senator./“Augustus.”/He receives provinces with armies.
+Лагерь/Кто продолжает исполнять приказы Октавиана?/Лагерь — Октавиан, Легионер./«Приказ Августа!»/Легионы остались у него в руках.|Camp/Who still obeys Octavian?/Camp — Octavian, Legionary./“Orders from Augustus!”/He keeps the legions.
+Трон/Эта сцена здесь лишняя.|Throne/This scene does not belong here.
+Что изменилось вместе с именем?|What changed with his name?
+В 27 году до н. э. сенат дал Октавиану почётное имя Август. Он получил в управление провинции, где стояла большая часть армии. Сенат и выборы сохранились, но главная военная сила осталась у одного человека. С этого года обычно отсчитывают историю Римской империи.|In 27 BC the Senate gave Octavian the name Augustus and control of provinces holding most of the army. Elections and the Senate survived but one man held the military advantage. This usually marks the start of the Roman Empire.
+
+148 29 300,264,293,167 132:264,167 80:264,300 77:300,293 79:2
+Орлы возвращаются|The eagles return
+Верни Августу потерянные знамёна без новой битвы.|Recover the lost standards without another battle.
+Много лет назад при Каррах парфянские лучники разгромили легионы Красса. Врагу достались знамёна с золотыми орлами. Для легиона потерять орла было позором. Теперь парфянский царь Фраат готов к переговорам.|Years ago Parthian archers defeated Crassus at Carrhae. Losing an eagle standard shamed a legion. King Phraates is now willing to negotiate with Augustus.
+Карры/Кто отнял орла у легионера?/Карры — Лучник, Легионер./«Мы теряем знамя!»/Орёл достался парфянам.|Carrhae/Who took the legionary’s eagle?/Carrhae — Archer, Legionary./“The eagle!”/Parthia captures it.
+Шатёр/Кому лучник передаст добычу?/Шатёр — Лучник, Фраат./«Хранить у царя»./Знамя у Фраата.|Tent/Who takes the archer’s prize?/Tent — Archer, Phraates./“For the king.”/Phraates holds the eagle.
+Граница/Кому Фраат вернёт орла?/Граница — Фраат, Август./«Договор заключён»./Август вернул знамя.|Frontier/Who receives the eagle from Phraates?/Frontier — Phraates, Augustus./“Agreed.”/Augustus recovers it.
+Битва/Эта сцена здесь лишняя.|Battle/This scene does not belong here.
+Как Август превратил договор в победу?|How did a treaty become a victory?
+В 20 году до н. э. после переговоров с Августом Фраат вернул знамёна, потерянные римлянами в нескольких походах. Август показывал их как свидетельство победы над Парфией. Для этого ему не пришлось вести армию в новую большую войну.|In 20 BC after negotiations Phraates returned standards lost in several campaigns. Augustus displayed them as proof of victory over Parthia without another major war.
+
+149 12 293,262,303,244 47:293,244 46:244,262 149:262,303,293 132:2
+Семья на камне|A family in stone
+Найди на Алтаре мира место для Августа и его семьи.|Place Augustus and his family on the Altar of Peace.
+Август возвращается из Испании и Галлии. Сенаторы хотят отметить его возвращение. Мастеру нужно изобразить на камне торжественное шествие. Рядом с правителем пойдёт его жена Ливия.|Augustus returns from Spain and Gaul. Senators want to mark his return. A sculptor will carve a procession. Livia, the ruler’s wife, walks with him.
+Возвращение/Кого сенатор встретит на дороге?/Возвращение — Август, Сенатор./«Август вернулся!»/Рим встречает правителя.|Return/Who meets the senator on the road?/Return — Augustus, Senator./“Augustus is back!”/Rome welcomes him.
+Заказ/Кому сенатор поручит резьбу?/Заказ — Сенатор, Мастер./«Высеки шествие в камне»./Мастер берёт заказ.|Commission/Who gets the senator’s commission?/Commission — Senator, Sculptor./“Carve a procession.”/The sculptor agrees.
+Алтарь/Какую пару изобразит мастер?/Алтарь — Мастер, Ливия, Август./«Ливия, встань рядом»./Семья Августа появилась на алтаре.|Altar/Which couple will the sculptor carve?/Altar — Sculptor, Livia, Augustus./“Stand beside me.”/The family appears in stone.
+Пустыня/Эта сцена здесь лишняя.|Desert/This scene does not belong here.
+Зачем на памятнике миру показали семью?|Why show a family on a monument to peace?
+В 13 году до н. э. сенат постановил возвести Алтарь мира. Через четыре года его посвятили богине Мира. На камне рядом с жрецами и должностными лицами идут взрослые и дети из семьи Августа. Так римлянам показывали, с чьим домом связывают надежду на долгий мир.|The Senate voted for the altar in 13 BC. Four years later it was dedicated to Peace. Adults and children from the imperial family walk alongside priests and officials. The procession linked hopes of lasting peace to Augustus’s household.
+
+150 LVI.18–22 167,301,302 41:301,302 161:301,167 162:167,302 93:2
+Проводник меняет сторону|The guide switches sides
+Покажи, как союзник Вара заманил три легиона в ловушку.|How does an ally lead three legions into a trap?
+Прошло почти двадцать лет с открытия Алтаря мира. Из-за Рейна приходят вести о восстании. Римский командир Вар доверяет местному вождю Арминию. Тот хорошо знает лесные дороги. Но у узкой тропы уже ждут его воины.|Nearly twenty years after the Altar of Peace was dedicated, news of revolt comes from beyond the Rhine. The Roman commander Varus trusts Arminius, a local chief who knows the forest. His warriors wait by a narrow path.
+Лагерь/Кому Вар доверит выбор дороги?/Лагерь — Вар, Арминий./«Я знаю короткий путь»./Арминий направил Вара в лес.|Camp/Who advises Varus on the route?/Camp — Varus, Arminius./“I know a shortcut.”/Arminius points to the forest.
+Тропа/Кого Вар поведёт по узкой дороге?/Тропа — Вар, Легионер./«Идём по одному!»/Легионеры растянулись по тропе.|Trail/Who follows Varus down the path?/Trail — Varus, Legionary./“Single file!”/The column stretches out.
+Засада/Кто встретит легионера с оружием в руках?/Засада — Легионер, Арминий./«Это же наш проводник!»/Арминий напал на римлян.|Ambush/Who attacks the legionary?/Ambush — Legionary, Arminius./“It’s our guide!”/Arminius turns on Rome.
+Равнина/Эта сцена здесь лишняя.|Plain/This scene does not belong here.
+Почему римляне не смогли выстроиться для боя?|Why couldn’t the Romans form ranks?
+В 9 году н. э. в Тевтобургском лесу войско Вара растянулось по узкой дороге. Люди Арминия нападали на отдельные части колонны. Рим потерял три легиона. Позже римляне ещё ходили за Рейн, но надолго подчинить земли до Эльбы им не удалось.|In AD 9 Varus’s column stretched along a narrow road in the Teutoburg Forest. Arminius attacked isolated groups. Rome lost three legions. Later armies crossed the Rhine but failed to hold the lands up to the Elbe permanently.

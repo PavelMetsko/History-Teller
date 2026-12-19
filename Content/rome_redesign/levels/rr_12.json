@@ -1,0 +1,57 @@
+{
+ "id": "rr_12",
+ "epoch": "rome_redesign",
+ "order": 120,
+ "act": "Легенды царского Рима",
+ "panels": 3,
+ "cover": "rr_k12_s0",
+ "music": "italy_ceremony",
+ "scenes": [
+  "rr_k12_s2",
+  "rr_k12_s1",
+  "rr_k12_s3",
+  "rr_k12_s0"
+ ],
+ "characters": [
+  "rr_k12_c21",
+  "rr_k12_c22",
+  "rr_k12_c23",
+  "rr_k12_c31"
+ ],
+ "solution": [
+  {
+   "scene": "rr_k12_s0",
+   "characters": [
+    "rr_k12_c21",
+    "rr_k12_c31"
+   ]
+  },
+  {
+   "scene": "rr_k12_s1",
+   "characters": [
+    "rr_k12_c21",
+    "rr_k12_c22"
+   ]
+  },
+  {
+   "scene": "rr_k12_s2",
+   "characters": [
+    "rr_k12_c21",
+    "rr_k12_c23"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "rr_k12_c21",
+     "is": "rr_k12_done2"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "legend"
+ }
+}

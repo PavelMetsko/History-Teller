@@ -1,0 +1,714 @@
+176 LXVIII 308,336,167,337 169:308,336 148:336,337 164:337,167 75:2
+Сын с армией|A son with an army
+Подбери Нерве наследника, которого послушают солдаты.|Find Nerva an heir the troops respect.
+После гибели Домициана сенат выбрал старого Нерву. Но преторианцы, солдаты дворцовой охраны, ему не подчиняются. На Рейне служит полководец Траян. За ним пойдут целые легионы.|After Domitian’s murder the Senate chose the elderly Nerva. The palace guards, called Praetorians, defy him. On the Rhine entire legions stand behind a commander named Trajan.
+Казармы/Кто угрожает Нерве?/Казармы — Преторианец, Нерва./Кто угрожает Нерве?/Охрана не слушается.|Barracks/Who threatens Nerva?/Barracks — Praetorian, Nerva./Who threatens Nerva?/The guards rebel.
+Трон/Кого Нерва примет в семью?/Трон — Нерва, Траян./Кого Нерва примет в семью?/Траян стал наследником.|Throne/Whom will Nerva adopt?/Throne — Nerva, Trajan./Whom will Nerva adopt?/Trajan becomes heir.
+Граница/Кто поддержит Траяна?/Граница — Траян, Легионер./Кто поддержит Траяна?/Легионы за него.|Frontier/Who backs Trajan?/Frontier — Trajan, Legionary./Who backs Trajan?/The legions back him.
+Порт/Эта сцена здесь лишняя.|Port/This scene does not belong here.
+Зачем Нерве взрослый сын?|Why adopt an adult?
+В 97 году Нерва усыновил Траяна. Теперь за его наследником стояла целая армия. Когда через несколько месяцев Нерва умер, Траян получил власть без новой войны за престол.|In AD 97 Nerva adopted Trajan. His heir had an army behind him. When Nerva died months later, Trajan succeeded without a civil war.
+
+177 LXVIII 311,167,337 170:337,167 80:337,311 184:311,167 46:2
+Дорога над водой|A road over water
+Переправь легион через Дунай без лодок.|Get a legion across the Danube without boats.
+Император Траян уже воевал с царём даков Децебалом. В Дакии, за Дунаем, остались римские солдаты. Как доставить им подкрепление, даже если река выйдет из берегов? В лагере есть инженер Аполлодор.|Emperor Trajan has fought Decebalus, king of the Dacians. Roman troops are still in Dacia, across the Danube. How can help reach them even if the river floods? The engineer Apollodorus is in camp.
+Переправа/Кого Траяну нужно переправить?/Переправа — Траян, Легионер./Кого Траяну нужно переправить?/Брод слишком глубок.|Crossing/Who must cross with Trajan?/Crossing — Trajan, Legionary./Who must cross with Trajan?/The ford is too deep.
+Шатёр/Кому Траян закажет мост?/Шатёр — Траян, Аполлодор./Кому Траян закажет мост?/Аполлодор принёс план.|Tent/Who designs the crossing?/Tent — Trajan, Apollodorus./Who designs the crossing?/Apollodorus has a plan.
+Мост на Дунае/Кого инженер проведёт по мосту?/Мост на Дунае — Аполлодор, Легионер./Кого инженер проведёт по мосту?/Легион перешёл Дунай.|Danube bridge/Who crosses with the engineer?/Danube bridge — Apollodorus, Legionary./Who crosses with the engineer?/The legion crosses.
+Сенат/Эта сцена здесь лишняя.|Senate/This scene does not belong here.
+Что держало мост?|What held up the bridge?
+В 103 году между двумя войнами с даками Аполлодор начал строить мост через Дунай. На двадцать каменных опор он поставил деревянные арки. К 105 году по мосту уже могли идти солдаты и повозки с припасами.|In 103, between the two Dacian wars, Apollodorus began building a bridge over the Danube. Twenty masonry piers held up wooden arches. By 105 troops and supply wagons could cross.
+
+178 LXVIII 399,333,167 183:333,167 185:167,399 57:167,333 75:2
+Жажда за стенами|Thirst behind the walls
+Оставь крепость даков без воды.|Cut off the fortress water supply.
+Война с даками началась снова. Легионы Траяна перешли Дунай. Царь Децебал укрылся в горной столице за крепкими стенами. А вот трубы от родника идут снаружи. Как этим воспользоваться?|War with the Dacians has broken out again. Trajan’s legions cross the Danube. King Decebalus shelters behind strong walls in his mountain capital. But the pipes from the spring run outside. How can Rome use that?
+Крепость даков/Кто держит оборону против легионера?/Крепость даков — Децебал, Легионер./Кто держит оборону против легионера?/Децебал за стенами.|Dacian fort/Who resists the legionary?/Dacian fort — Decebalus, Legionary./Who resists the legionary?/Decebalus holds out.
+Водопровод/Кого легионер приведёт к трубам?/Водопровод — Легионер, Мастер./Кого легионер приведёт к трубам?/Мастер перекрыл воду.|Aqueduct/Who can help at the pipes?/Aqueduct — Legionary, Mason./Who can help at the pipes?/The mason cuts the supply.
+Осада/Кто вынудит царя бежать?/Осада — Легионер, Децебал./Кто вынудит царя бежать?/Римляне вошли в город.|Siege/Who drives the king out?/Siege — Legionary, Decebalus./Who drives the king out?/Romans enter the city.
+Порт/Эта сцена здесь лишняя.|Port/This scene does not belong here.
+Почему пала столица?|Why did the capital fall?
+В 106 году римляне взяли столицу Децебала. По одной из реконструкций, во время осады они перекрыли подачу воды. Децебал бежал и вскоре погиб. Часть Дакии стала римской провинцией.|Rome took the capital in 106. One reconstruction suggests the water supply was cut. Decebalus fled and soon died. Part of Dacia became a Roman province.
+
+179 LXVIII 167,337,395 80:337,167 188:167,395 75:337,167 46:2
+До самого залива|All the way to the Gulf
+Доведи войско Траяна до Персидского залива.|Reach the Persian Gulf with Trajan.
+Через семь лет после победы в Дакии Траян выступил на восток. Рим и Парфия спорят, кто назначит царя Армении. Траян хочет взять и столицу парфян Ктесифон. Оттуда путь к морю открыт. Кто защитит тыл?|Seven years after conquering Dacia, Trajan marches east. Rome and Parthia disagree over who can appoint the king of Armenia. Trajan aims to take the Parthian capital Ctesiphon and reach the sea. Who will guard his rear?
+Шатёр/Кто получит приказ Траяна?/Шатёр — Траян, Легионер./Кто получит приказ Траяна?/Легион идёт на восток.|Tent/Who receives orders?/Tent — Trajan, Legionary./Who receives orders?/The legion marches east.
+Ктесифон/Кто встретит римлянина у столицы?/Ктесифон — Легионер, Лучник./Кто встретит римлянина у столицы?/Парфяне отступили.|Ctesiphon/Who defends the capital?/Ctesiphon — Legionary, Archer./Who defends the capital?/The Parthians retreat.
+Порт/Кто дошёл с Траяном до моря?/Порт — Траян, Легионер./Кто дошёл с Траяном до моря?/С тыла пришла тревожная весть.|Port/Who reaches the sea with Trajan?/Port — Trajan, Legionary./Who reaches the sea with Trajan?/News of revolt arrives.
+Сенат/Эта сцена здесь лишняя.|Senate/This scene does not belong here.
+Что пошло не так после победы?|What went wrong after the victory?
+В 116 году Траян занял Ктесифон и добрался до Персидского залива. Но в городах за его спиной вспыхнули восстания. Часть армии пришлось повернуть назад. В следующем году по пути домой Траян умер.|In 116 Trajan took Ctesiphon and reached the Persian Gulf. Towns behind him rose in revolt. He had to send part of the army back. The next year he died on his way home.
+
+180 LXIX 167,338,271 188:167,271 80:271,338 170:338,167,271 182:2
+Шаг назад|A step back
+Верни легион к реке, которую легче оборонять.|Bring the legion back to a defensible river.
+Войсками на востоке командовал Адриан. После смерти Траяна он стал императором. Из далёких городов спешит гонец с плохими вестями. Где остановить войска, чтобы им хватало припасов? Ближе к Евфрату подвозить еду проще.|Hadrian commands the eastern armies. Trajan’s death makes him emperor. A messenger brings bad news from distant towns. Where can the troops get enough food? Supplies are easier to deliver near the Euphrates.
+Ктесифон/Кому солдат расскажет о нехватке еды?/Ктесифон — Легионер, Гонец./Кому солдат расскажет о нехватке еды?/Гонец спешит к императору.|Ctesiphon/Who takes the soldier’s report?/Ctesiphon — Legionary, Courier./Who takes the soldier’s report?/The courier hurries back.
+Шатёр/Кто примет доклад гонца?/Шатёр — Гонец, Адриан./Кто примет доклад гонца?/Адриан приказал отойти.|Tent/Who hears the report?/Tent — Courier, Hadrian./Who hears the report?/Hadrian orders a retreat.
+Переправа/Где гонец застанет Адриана и легионера после отхода?/Переправа — Адриан, Легионер, Гонец./Где гонец застанет Адриана и легионера после отхода?/Войско у Евфрата.|Crossing/Who meets the courier at the frontier?/Crossing — Hadrian, Legionary, Courier./Who meets the courier at the frontier?/The legion reaches the river.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+От чего отказался Адриан?|What did Hadrian give up?
+В 117 году Адриан начал выводить войска из занятых при Траяне земель за Евфратом. Рим лишился недавних приобретений, зато сократил фронт. Адриан много лет ездил по провинциям и укреплял границы.|In 117 Hadrian began leaving lands beyond the Euphrates. A shorter frontier was easier to supply. He spent years strengthening borders.
+
+181 LXIX 399,238,167,338 104:338,167 186:338,399 42:399,167,238 75:2
+Дверь в стене|A door in the wall
+Построй преграду и оставь торговцу законный путь через неё.|Build a barrier with a way through for a trader.
+На севере Британии Адриан хочет знать, кто пересекает границу. Солдаты не могут следить за каждой тропой. Мастер предлагает стену. Но как тогда пройти торговцу?|In northern Britain Hadrian cannot watch every trail. A mason proposes a wall. How will trade continue?
+Высота/С кем Адриан осмотрит границу?/Высота — Адриан, Легионер./С кем Адриан осмотрит границу?/Троп слишком много.|High ground/Who surveys with Hadrian?/High ground — Hadrian, Legionary./Who surveys with Hadrian?/Too many paths.
+Вал Адриана/Кто выполнит заказ Адриана?/Вал Адриана — Адриан, Мастер./Кто выполнит заказ Адриана?/Камни легли в ряд.|Hadrian’s wall/Who builds for Hadrian?/Hadrian’s wall — Hadrian, Mason./Who builds for Hadrian?/The wall rises.
+Ворота/Кому мастер оставит проход под охраной солдата?/Ворота — Мастер, Легионер, Торговец./Кому мастер оставит проход под охраной солдата?/Торговца пропустили.|Gate/Who passes the mason and guard?/Gate — Mason, Legionary, Trader./Who passes the mason and guard?/The trader passes.
+Порт/Эта сцена здесь лишняя.|Port/This scene does not belong here.
+Зачем в стене столько ворот?|Why so many gates?
+Около 122 года началось строительство вала Адриана. Вдоль него стояли башни и небольшие крепости с проходами. Так солдаты могли замечать набеги и проверять тех, кто пересекал границу по мирным делам.|Work began around 122. Towers and small forts with gateways let soldiers watch for raids and check travellers.
+
+182 LXIX 327,238,338,167 129:327,238 187:327,167 57:167,327,338 182:2
+Последнее убежище|The last refuge
+Покажи, как Рим лишил повстанцев возможности помогать друг другу.|Separate the rebels so they cannot help one another.
+Через десять лет после начала стройки в Британии беда пришла с другого конца империи. В Иудее Симон Бар-Кохба поднял восстание против Рима. Его люди укрылись в пещерах и крепостях. Адриан прислал легионы.|Ten years after work began on the wall in Britain, trouble breaks out at the other end of the empire. Simon Bar Kokhba leads a revolt in Judaea. His men hide in caves and forts. Hadrian sends legions.
+Деревня/Кого житель поддержит в восстании?/Деревня — Бар-Кохба, Житель./Кого житель поддержит в восстании?/Бар-Кохба собрал отряд.|Village/Whom does the local support?/Village — Bar Kokhba, Resident./Whom does the local support?/Bar Kokhba gathers followers.
+Пещеры/Кто отрежет повстанцам выход?/Пещеры — Бар-Кохба, Легионер./Кто отрежет повстанцам выход?/Отряд лишился связи.|Caves/Who blocks the rebel leader?/Caves — Bar Kokhba, Legionary./Who blocks the rebel leader?/The group is isolated.
+Осада/Против чьих войск сражается Бар-Кохба у Бетара?/Осада — Легионер, Бар-Кохба, Адриан./Против чьих войск сражается Бар-Кохба у Бетара?/Бетар пал.|Siege/Which emperor sent the troops facing Bar Kokhba?/Siege — Legionary, Bar Kokhba, Hadrian./Which emperor sent the troops facing Bar Kokhba?/Betar falls.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Чем закончилась осада?|How did the siege end?
+Восстание началось в 132 году. Римляне отрезали отряды друг от друга и от припасов. В 135 году пал опорный город Бетар. Бар-Кохба погиб. Многие жители Иудеи лишились домов, были убиты или проданы в рабство.|The revolt began in 132. Rome cut supply lines. Betar fell in 135 and Bar Kokhba died. Many people were displaced, killed or enslaved.
+
+183 LXIX 340,341,339,338 76:338,339 138:339,340 46:339,341,340 41:2
+Два внука по договору|Two grandsons by agreement
+Подбери Адриану сына, который сам согласится усыновить двоих.|Find Hadrian a son willing to adopt two more.
+Спустя три года после падения Бетара Адриан тяжело болен. Он хочет передать трон Антонину. Взамен тот должен принять в семью юного Марка и маленького Луция. На доске оба уже взрослые.|Three years after Betar fell, Hadrian is gravely ill. He wants Antoninus to succeed him on condition that he takes young Marcus and little Lucius into his family. The board shows both boys as adults.
+Вилла/Кого выбрал Адриан?/Вилла — Адриан, Антонин./Кого выбрал Адриан?/Антонин согласился.|Villa/Whom did Hadrian choose?/Villa — Hadrian, Antoninus./Whom did Hadrian choose?/Antoninus agrees.
+Покои/Кто из сыновей Антонина старше?/Покои — Антонин, Марк./Кто из сыновей Антонина старше?/Марк вошёл в семью.|Chambers/Which son is older?/Chambers — Antoninus, Marcus./Which son is older?/Marcus joins the family.
+Сенат/Кто встанет рядом с Антонином и Марком?/Сенат — Антонин, Луций, Марк./Кто встанет рядом с Антонином и Марком?/Оба наследника признаны.|Senate/Who joins Antoninus and Marcus?/Senate — Antoninus, Lucius, Marcus./Who joins Antoninus and Marcus?/Both heirs are recognised.
+Лагерь/Эта сцена здесь лишняя.|Camp/This scene does not belong here.
+Зачем Адриану два внука?|Why did Hadrian want two grandsons?
+В 138 году Адриан усыновил Антонина, а тот усыновил Марка Аврелия и Луция Вера. Так Адриан выбрал наследников сразу на два поколения. Антонин правил 23 года. К его смерти оба мальчика выросли. Кому из них достанется трон?|In 138 Hadrian adopted Antoninus, who adopted Marcus Aurelius and Lucius Verus. That settled two generations of heirs. Antoninus ruled for 23 years. By the time he died, both boys were grown men. Which would get the throne?
+
+184 LXXI 244,340,341,339 76:339,340 46:340,244 148:340,341 57:2
+Место для брата|Room for a brother
+Помоги Марку разделить власть, которую предложили ему одному.|Share the power offered to Marcus alone.
+После смерти Антонина сенаторы готовы признать Марка Аврелия императором. У него есть приёмный брат Луций Вер. Что должен сделать Марк, чтобы брат стал равным ему правителем?|After Antoninus dies the Senate favours Marcus Aurelius. How can his adoptive brother Lucius Verus gain equal rank?
+Вилла/Кому Антонин оставил дела?/Вилла — Антонин, Марк./Кому Антонин оставил дела?/Марк готов править.|Villa/Who takes over from Antoninus?/Villa — Antoninus, Marcus./Who takes over from Antoninus?/Marcus is ready.
+Сенат/Кого Марк попросит признать брата?/Сенат — Марк, Сенатор./Кого Марк попросит признать брата?/Сенат согласился.|Senate/Whose approval does Marcus seek?/Senate — Marcus, Senator./Whose approval does Marcus seek?/The Senate agrees.
+Трон/Кому Марк уступит второе место?/Трон — Марк, Луций./Кому Марк уступит второе место?/Луций стал соправителем.|Throne/Who shares the throne?/Throne — Marcus, Lucius./Who shares the throne?/Lucius shares power.
+Осада/Эта сцена здесь лишняя.|Siege/This scene does not belong here.
+Как они делили работу?|How did they share duties?
+В 161 году Марк добился для Луция императорского титула. Вскоре парфяне напали на Армению. Луций отправился руководить войной на востоке, а Марк остался управлять делами в Риме.|In 161 Marcus secured the imperial title for Lucius. Soon the Parthians invaded Armenia. Lucius went east to direct the war while Marcus stayed to govern in Rome.
+
+185 LXXI 341,167,340,318 188:341,167 189:167,318 41:167,340 182:2
+Из похода с лихорадкой|Fever on the way home
+Проследи путь болезни с востока до римского лагеря.|Trace an illness from the east to camp.
+Прошло несколько лет. Войска Луция Вера возвращаются с востока. У солдат жар и сыпь. Врач Гален наблюдает похожие случаи в Риме. А Марк Аврелий ждёт солдат для защиты границы на Дунае.|Several years pass. The armies of Lucius Verus return from the east with fever and a rash. The physician Galen sees similar cases in Rome. Marcus Aurelius needs troops to guard the Danube.
+Ктесифон/Чей солдат возвращается с востока?/Ктесифон — Луций, Легионер./Чей солдат возвращается с востока?/Поход окончен.|Ctesiphon/Whose soldier returns?/Ctesiphon — Lucius, Legionary./Whose soldier returns?/The campaign ends.
+Лазарет/Кто осмотрит легионера?/Лазарет — Легионер, Гален./Кто осмотрит легионера?/Гален заметил сыпь.|Infirmary/Who examines the soldier?/Infirmary — Legionary, Galen./Who examines the soldier?/Galen sees a rash.
+Лагерь/Кому теперь не хватает солдат?/Лагерь — Легионер, Марк./Кому теперь не хватает солдат?/Марк ищет пополнение.|Camp/Which ruler needs the soldier?/Camp — Legionary, Marcus./Which ruler needs the soldier?/Marcus needs recruits.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Почему победы на востоке оказалось мало?|Why was victory not enough?
+На рубеже 165 и 166 годов началась эпидемия. Её называют чумой Антонинов, хотя точный диагноз неизвестен. Заболели и горожане, и солдаты. Марку Аврелию всё труднее было пополнять легионы.|An epidemic began in late 165 or early 166. It is called the Antonine plague, though its exact cause is unknown. Both civilians and soldiers fell ill. Marcus Aurelius struggled to fill the legions.
+
+186 LXXI.8–10 246,167,340 164:340,167 190:167,246 41:340,167 46:2
+Спасительный ливень|Rain to the rescue
+Продержись до дождя в окружении на Дунае.|Survive the encirclement until rain comes.
+В 169 году Луций Вер умер. Теперь Марк Аврелий правит один. За Дунаем его солдат окружили квады, соседи Рима. Под палящим солнцем кончается вода. Чем её набрать, если пойдёт дождь?|Lucius Verus died in 169. Marcus Aurelius now rules alone. Beyond the Danube, Rome’s neighbours the Quadi have surrounded his soldiers. Water is running out in the blazing heat. What could catch rain?
+Граница/Кого Марк ведёт за реку?/Граница — Марк, Легионер./Кого Марк ведёт за реку?/Легион в походе.|Frontier/Who marches with Marcus?/Frontier — Marcus, Legionary./Who marches with Marcus?/The legion marches.
+Гроза/Кто окружил легионера?/Гроза — Легионер, Квад./Кто окружил легионера?/Начался ливень.|Storm/Who surrounds the soldier?/Storm — Legionary, Quadus./Who surrounds the soldier?/Rain begins.
+Лагерь/Кто вернулся к Марку с водой?/Лагерь — Марк, Легионер./Кто вернулся к Марку с водой?/Легион спасён.|Camp/Who brings water to Marcus?/Camp — Marcus, Legionary./Who brings water to Marcus?/The legion survives.
+Сенат/Эта сцена здесь лишняя.|Senate/This scene does not belong here.
+Откуда взялась вода?|Where did water come from?
+В начале 170-х годов во время боя с квадами хлынул дождь. По словам Кассия Диона, римляне ловили воду шлемами и щитами. Напившись, солдаты смогли продолжить бой. Сцену ливня до сих пор можно увидеть на колонне Марка Аврелия в Риме.|In the early 170s rain poured down during a battle against the Quadi. Cassius Dio says the Romans caught water in their helmets and shields. Once they had drunk they could fight on. The storm can still be seen on Marcus Aurelius’ column in Rome.
+
+187 LXXIII 244,335,342 148:342,244 80:342,335 182:335,342,244 75:2
+Император выходит на песок|An emperor on the sand
+Поставь императора туда, где обычно сражаются рабы и пленники.|Put the ruler where gladiators normally fight.
+В 180 году умер Марк Аврелий. Уже двенадцать лет его сын Коммод правит один. Он обожает гладиаторов. Сенатор привык смотреть на бои рядом с императором, но сегодня кресло Коммода пустует.|Marcus Aurelius died in 180. His son Commodus has ruled alone for twelve years. He loves gladiators. A senator usually watches the fights beside him, but today the emperor’s seat is empty.
+Трон/Кого сенатор ждёт рядом?/Трон — Коммод, Сенатор./Кого сенатор ждёт рядом?/Коммод покидает кресло.|Throne/Who sits beside the senator?/Throne — Commodus, Senator./Who sits beside the senator?/Commodus leaves his seat.
+Шатёр/С кем Коммод готовится к бою?/Шатёр — Коммод, Гладиатор./С кем Коммод готовится к бою?/Оружие готово.|Tent/Who trains with Commodus?/Tent — Commodus, Gladiator./Who trains with Commodus?/Weapons are ready.
+Арена/Какой бой увидит сенатор?/Арена — Гладиатор, Коммод, Сенатор./Какой бой увидит сенатор?/Император на арене!|Arena/Which fighters does the senator see?/Arena — Gladiator, Commodus, Senator./Which fighters does the senator see?/The emperor fights!
+Порт/Эта сцена здесь лишняя.|Port/This scene does not belong here.
+Почему сенаторы аплодировали из страха?|Why applaud in fear?
+В 192 году Коммод сам выступал на арене. По словам очевидца Кассия Диона, сенаторы боялись показать недовольство. Тот, кто обычно решал судьбу бойцов, теперь ждал одобрения зрителей. Под конец года Коммода убили заговорщики.|In 192 Commodus performed in the arena. Dio saw senators afraid to show disapproval. The emperor himself demanded applause. Conspirators killed him later that year.
+
+188 II 244,308,343 169:308,244 191:308,343 46:343,244 75:2
+Кто даст больше?|The highest bidder
+Узнай, как богатый римлянин купил поддержку охраны.|Find out how a wealthy man bought the guard’s backing.
+После убийства Коммода трон занял Пертинакс. Его убили преторианцы, охранники императора. Сенатор Сульпициан уже пообещал им деньги за поддержку. Сколько предложит его соперник Дидий Юлиан?|Pertinax succeeded the murdered Commodus. His own guards, the Praetorians, soon killed him. Senator Sulpicianus has offered the guards money for their support. What will his rival Didius Julianus bid?
+Казармы/Кто первым предложит охране деньги?/Казармы — Преторианец, Сульпициан./Кто первым предложит охране деньги?/Сульпициан назвал сумму.|Barracks/Who makes the opening bid?/Barracks — Praetorian, Sulpicianus./Who makes the opening bid?/Sulpicianus makes a bid.
+Торги/Кто предложит солдату больше?/Торги — Преторианец, Юлиан./Кто предложит солдату больше?/Юлиан выиграл торг.|Auction/Who offers more?/Auction — Praetorian, Julianus./Who offers more?/Julianus wins.
+Сенат/Кого признает побеждённый сенатор?/Сенат — Юлиан, Сульпициан./Кого признает побеждённый сенатор?/Юлиан получил титул.|Senate/Whom must the loser accept?/Senate — Julianus, Sulpicianus./Whom must the loser accept?/Julianus takes the title.
+Порт/Эта сцена здесь лишняя.|Port/This scene does not belong here.
+Кто признал победителя торгов?|Who recognised the highest bidder?
+В марте 193 года Дидий Юлиан пообещал каждому преторианцу больше денег, чем Сульпициан. Охранники провели его в сенат и заставили сенаторов признать его императором. Но у солдат на границе был свой кандидат.|In March 193 Didius Julianus promised each guard more money than Sulpicianus had offered. The guards took him to the Senate and forced it to accept him as emperor. The troops on the frontier had their own candidate.
+
+189 II 167,308,344 164:344,167 42:167,308 169:344,308 182:2
+Смена караула|Changing the guard
+Лиши дворцовую охрану возможности снова продать престол.|Stop the guard from selling power again.
+Юлиана привела к власти дворцовая охрана. А легионы на Дунае выбрали императором своего командира Септимия Севера. Он ведёт войско на Рим. Можно ли доверить его охрану тем, кто только что продал трон?|The palace guards put Julianus on the throne. The Danube legions chose their own commander Septimius Severus as emperor. He marches on Rome. Can he trust the guards who just sold the throne?
+Граница/Кого легионер провозгласит императором?/Граница — Север, Легионер./Кого легионер провозгласит императором?/Север идёт в Рим.|Frontier/Whom do troops acclaim?/Frontier — Severus, Legionary./Whom do troops acclaim?/Severus marches.
+Ворота/Кто потребует у охраны оружие?/Ворота — Легионер, Преторианец./Кто потребует у охраны оружие?/Преторианцы сдали мечи.|Gate/Who disarms the guards?/Gate — Legionary, Praetorian./Who disarms the guards?/The guards disarm.
+Казармы/Кого Север отправит домой?/Казармы — Север, Преторианец./Кого Север отправит домой?/Старая охрана распущена.|Barracks/Whom does Severus dismiss?/Barracks — Severus, Praetorian./Whom does Severus dismiss?/The old guard is dismissed.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Кому Север доверил дворец?|Who got the palace posts?
+Юлиан продержался два месяца. Когда войско Севера подошло к Риму, Юлиана бросили даже охранники. В июне 193 года его убили во дворце. Север разоружил и распустил прежнюю охрану. Новых преторианцев он набрал из легионов.|Julianus lasted two months. As Severus approached Rome, even the guards deserted Julianus. He was killed in the palace in June 193. Severus disarmed and dismissed the guards. He recruited new Praetorians from the legions.
+
+190 LXXVIII 230,393,345,392 76:345,392 26:392,393 151:393,392,230 41:2
+Римлянин за один день|Roman in a day
+Разберись, кому указ Каракаллы дал гражданство, а кому нет.|Who gains citizenship and who is left out?
+Почти двадцать лет спустя империей правит Каракалла, сын Септимия Севера. Его указ о гражданстве дошёл до далёкого города. Там живут пекарь и раб. Оба родились за пределами Италии, но только один из них свободен.|Nearly twenty years later Caracalla, son of Septimius Severus, rules the empire. His decree on citizenship reaches a distant town. A baker and a slave were both born outside Italy, but only one is free.
+Вилла/Кому Каракалла вручит указ?/Вилла — Каракалла, Чиновник./Кому Каракалла вручит указ?/Чиновник получил письмо.|Villa/Who takes the decree?/Villa — Caracalla, Clerk./Who takes the decree?/The clerk receives it.
+Форум/Кому чиновник сообщит о новом праве?/Форум — Чиновник, Пекарь./Кому чиновник сообщит о новом праве?/Пекарь стал гражданином.|Forum/Who hears the good news?/Forum — Clerk, Baker./Who hears the good news?/The baker gains citizenship.
+Архив/Кого чиновник сравнит при записи?/Архив — Пекарь, Чиновник, Раб./Кого чиновник сравнит при записи?/В список попал только свободный.|Archive/Whose status does the clerk compare?/Archive — Baker, Clerk, Slave./Whose status does the clerk compare?/Only the free man qualifies.
+Лагерь/Эта сцена здесь лишняя.|Camp/This scene does not belong here.
+Кто остался за чертой?|Who was excluded?
+В 212 году Каракалла распространил римское гражданство почти на всех свободных жителей империи. Пекарь мог стать гражданином, даже не видев Рима. Указ не освобождал рабов. Старое различие между римлянами и остальными свободными жителями почти исчезло.|In 212 Caracalla gave citizenship to nearly all free inhabitants. A baker could become Roman without visiting Rome. The decree did not free enslaved people.
+
+191 VI–VII 347,346,167 164:346,167 41:167,347 80:347,346 75:2
+Мир, который стоил трона|Peace costs a throne
+Покажи, как попытка договориться с врагом привела к мятежу.|Turn a peace offer into a mutiny.
+Прошло больше двадцати лет. На троне Александр, последний император из семьи Северов. На Рейне он готов заплатить врагам за мир. Солдаты хотят боя и всё чаще слушают Максимина, который обучает новобранцев.|Over twenty years later Alexander, the last Severan emperor, offers to pay for peace on the Rhine. His men want to fight. They are starting to listen to Maximinus, who trains the recruits.
+Граница/Кто расскажет солдату о переговорах?/Граница — Александр, Легионер./Кто расскажет солдату о переговорах?/Солдат возмущён.|Frontier/Who proposes talks to the soldier?/Frontier — Alexander, Legionary./Who proposes talks to the soldier?/The soldier objects.
+Лагерь/Кого выберет легионер?/Лагерь — Легионер, Максимин./Кого выберет легионер?/Назван Максимин.|Camp/Whom does the legionary choose?/Camp — Legionary, Maximinus./Whom does the legionary choose?/Maximinus is acclaimed.
+Шатёр/Кого сменил Максимин?/Шатёр — Максимин, Александр./Кого сменил Максимин?/Александр погиб.|Tent/Who loses power to Maximinus?/Tent — Maximinus, Alexander./Who loses power to Maximinus?/Alexander dies.
+Порт/Эта сцена здесь лишняя.|Port/This scene does not belong here.
+Почему армия сменила императора?|Why a mutiny?
+В 235 году недовольные переговорами солдаты провозгласили императором Максимина. Александр и его мать были убиты. С этого переворота обычно отсчитывают долгий кризис, когда армии снова и снова меняли правителей.|In 235 soldiers opposed to negotiations proclaimed Maximinus. Alexander and his mother were killed. Historians often date the third-century crisis to this coup.
+
+192 VII–VIII 347,244,167,348 57:347,167 46:167,244 148:244,348 75:2
+Шестой за год|Sixth in a year
+Выясни, кто из шести императоров пережил этот год.|Find out which of six emperors survives the year.
+Римский сенат восстал против Максимина. Два его противника, отец и сын Гордианы, уже погибли. Сенат выбрал ещё двоих. Максимин осаждает город Аквилею, а в Риме остался юный внук первого Гордиана.|The Senate has turned on Maximinus. Two rivals, the elder Gordian and his son, are dead. The Senate has chosen two more. Maximinus besieges Aquileia. The elder Gordian’s young grandson is in Rome.
+Осада/Кого легионер бросит под стенами?/Осада — Максимин, Легионер./Кого легионер бросит под стенами?/Максимин убит.|Siege/Who loses his soldier’s support?/Siege — Maximinus, Legionary./Who loses his soldier’s support?/Maximinus falls.
+Сенат/Кому солдат сообщит о гибели Максимина?/Сенат — Легионер, Сенатор./Кому солдат сообщит о гибели Максимина?/Сенат лишился врага.|Senate/Who hears the soldier’s news?/Senate — Legionary, Senator./Who hears the soldier’s news?/The Senate loses its enemy.
+Трон/Кому сенатор уступит место после новых убийств?/Трон — Сенатор, Гордиан./Кому сенатор уступит место после новых убийств?/У власти Гордиан III.|Throne/Which youth remains with the senator?/Throne — Senator, Gordian./Which youth remains with the senator?/Gordian III rules.
+Порт/Эта сцена здесь лишняя.|Port/This scene does not belong here.
+Как подросток пережил пятерых?|How did a teenager survive five rulers?
+В 238 году солдаты убили Максимина под Аквилеей. Затем преторианцы убили двух правителей сената, Пупиена и Бальбина. Из шести императоров этого года у власти остался только Гордиан III. Ему было около тринадцати лет.|In 238 soldiers killed Maximinus. Guards killed Pupienus and Balbinus, the Senate’s choices. Only Gordian III, about thirteen, remained of six emperors.
+
+193 IX 348,349,350 41:348,350 192:348,349 80:349,350 182:2
+Кто вернулся из Персии?|Who returned from Persia?
+Начни поход с одним императором и заключи мир уже с другим.|Start the war under one emperor and make peace under another.
+В 242 году Гордиан III повёл армию в Персию против царя Шапура. Поход затянулся. У императора сменился начальник охраны. Теперь это Филипп. Из двух римлян домой вернётся только один.|In 242 Gordian III led an army against King Shapur of Persia. As the war dragged on, Philip became the new commander of the imperial guard. Only one of the two Romans will come home.
+Лагерь/Кто сопровождает Гордиана?/Лагерь — Гордиан, Филипп./Кто сопровождает Гордиана?/Филипп в походе.|Camp/Who accompanies Gordian?/Camp — Gordian, Philip./Who accompanies Gordian?/Philip joins the march.
+Персия/С кем воюет Гордиан?/Персия — Гордиан, Шапур./С кем воюет Гордиан?/Из похода Гордиан не вернётся.|Persia/Whom does Gordian fight?/Persia — Gordian, Shapur./Whom does Gordian fight?/Gordian will not return.
+Шатёр/Кто теперь договорится с Шапуром?/Шатёр — Шапур, Филипп./Кто теперь договорится с Шапуром?/Филипп купил мир.|Tent/Who negotiates with Shapur now?/Tent — Shapur, Philip./Who negotiates with Shapur now?/Philip buys peace.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Как погиб Гордиан?|How did Gordian die?
+В 244 году Гордиан погиб во время похода. Шапур записал, что тот пал после сражения. Римские авторы подозревали Филиппа. Точных обстоятельств мы не знаем. Филипп стал императором и заплатил Шапуру за мир.|Gordian died in 244. Shapur linked his death to battle. Roman writers suspected Philip. The cause remains uncertain. Philip became emperor and paid Shapur for peace.
+
+194 IX 350,335,392,238 151:350,392 26:392,238 182:238,350,335 57:2
+Тысяча лет от волчицы|A thousand years since the wolf
+Устрой праздник в честь дня рождения Рима.|Stage Rome’s birthday games.
+Филипп правит уже четыре года. Рим готовится к большому празднику. Чиновник должен сосчитать, сколько лет прошло с тех пор, как Ромул, один из спасённых волчицей братьев, по легенде основал город.|Philip has ruled for four years. Rome is preparing a festival. A clerk must count the years since Romulus, one of the twins saved by the she-wolf, founded the city in legend.
+Архив/Кто посчитает годы для Филиппа?/Архив — Филипп, Чиновник./Кто посчитает годы для Филиппа?/Чиновник сверил даты.|Archive/Who counts for Philip?/Archive — Philip, Clerk./Who counts for Philip?/The clerk checks the dates.
+Форум/Кому чиновник объявит праздник?/Форум — Чиновник, Житель./Кому чиновник объявит праздник?/Горожанин идёт на игры.|Forum/Who hears the announcement?/Forum — Clerk, Resident./Who hears the announcement?/A citizen heads to the games.
+Арена/Кто выступит перед Филиппом и горожанином?/Арена — Житель, Филипп, Гладиатор./Кто выступит перед Филиппом и горожанином?/Риму тысяча лет!|Arena/Who performs for Philip and the citizen?/Arena — Resident, Philip, Gladiator./Who performs for Philip and the citizen?/The games begin!
+Осада/Эта сцена здесь лишняя.|Siege/This scene does not belong here.
+Какой день рождения отмечали?|Which birthday was it?
+В 248 году при Филиппе Рим отметил тысячелетие. Отсчёт вели от традиционной даты основания города в 753 году до н. э. Между первым годом до нашей эры и первым годом нашей эры нет нулевого года. Праздник напоминал, сколько бед уже пережил Рим.|In 248 Rome marked a thousand years from the traditional date of 753 BC. There was no year zero. The games recalled how much Rome had survived.
+
+195 IX 238,351,392 76:351,392 193:392,238 151:392,238 182:2
+Справка о жертве|Proof of sacrifice
+Покажи, как римлянин доказывал, что исполнил приказ Деция.|Show how a Roman proved compliance.
+Через год после праздника Филипп погиб в бою с войском Деция. Теперь император Деций требует, чтобы жители империи принесли жертву богам. Как потом доказать, что ты выполнил приказ?|A year after the festival Philip died fighting Decius. Now Emperor Decius orders people across the empire to make a sacrifice to the gods. How can anyone prove they obeyed?
+Вилла/Кому Деций поручит проверку?/Вилла — Деций, Чиновник./Кому Деций поручит проверку?/Чиновник получил приказ.|Villa/Who checks for Decius?/Villa — Decius, Clerk./Who checks for Decius?/An official receives orders.
+Алтарь/Кто совершит обряд при чиновнике?/Алтарь — Чиновник, Житель./Кто совершит обряд при чиновнике?/Чиновник видел жертву.|Altar/Who makes the offering?/Altar — Clerk, Resident./Who makes the offering?/The official witnesses it.
+Архив/Кому чиновник выдаст справку?/Архив — Чиновник, Житель./Кому чиновник выдаст справку?/У горожанина есть доказательство.|Archive/Who receives the certificate?/Archive — Clerk, Resident./Who receives the certificate?/The citizen has proof.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Почему бумага могла спасти человека?|Why did a paper matter?
+В 250 году по приказу Деция жители империи приносили жертвы при свидетелях. Сохранились справки с именами участников. Для многих христиан такой обряд означал отказ от веры. За неповиновение им грозили тюрьма и смерть.|In 250 officials recorded sacrifices. Some certificates survive. Many Christians could not comply without denying their faith and risked prison or death.
+
+196 IX 351,167,398 164:351,167 93:167,398 194:351,398,167 46:2
+Шаг в трясину|Into the marsh
+Заведи преследователей туда, где тяжёлые щиты станут помехой.|Lead the pursuers onto treacherous ground.
+На границе империи готы разграбили римские земли и уходят с добычей к Дунаю. Император Деций бросился в погоню. Вождь готов Книва знает, что за ровным полем скрывается болото.|The Goths have raided Roman lands and are heading back towards the Danube with their loot. Emperor Decius pursues them. Cniva, the Gothic leader, knows a marsh lies beyond the field.
+Граница/Кто поведёт легион в погоню?/Граница — Деций, Легионер./Кто поведёт легион в погоню?/Деций выступил.|Frontier/Who orders pursuit?/Frontier — Decius, Legionary./Who orders pursuit?/Decius marches.
+Равнина/За кем гонится легионер?/Равнина — Легионер, Книва./За кем гонится легионер?/Книва отступает.|Plain/Who draws the soldier on?/Plain — Legionary, Cniva./Who draws the soldier on?/Cniva retreats.
+Болото/Кто заманил Деция и солдат в топь?/Болото — Деций, Книва, Легионер./Кто заманил Деция и солдат в топь?/Римляне увязли.|Marsh/Who traps emperor and soldier?/Marsh — Decius, Cniva, Legionary./Who traps emperor and soldier?/The Romans are stuck.
+Сенат/Эта сцена здесь лишняя.|Senate/This scene does not belong here.
+Почему Деций не вернулся?|What happened to Decius?
+В 251 году у Абритта римляне увязли в болотистой местности. Готы разбили их. Погибли Деций и его сын. Новый император договорился об уходе готов с добычей и пообещал им выплаты.|In 251 the Goths defeated Rome in marshland at Abritus. Decius and his son died. His successor let the Goths leave with loot and promised payments.
+
+197 IX 353,167,349,352 76:352,353 192:352,349,167 41:353,167 182:2
+Император в плену|An emperor captured
+Узнай, кто продолжит править, когда персы захватят императора.|Who can govern when Persia captures an emperor?
+После гибели Деция за два года сменилось несколько императоров. В 253 году к власти пришли отец и сын. Теперь Валериан воюет с персидским царём Шапуром, а его сын Галлиен защищает запад и ждёт вестей.|Several emperors came and went in the two years after Decius died. In 253 a father and son came to power together. Valerian now faces King Shapur of Persia while his son Gallienus guards the west and waits for news.
+Вилла/Кого Валериан оставит на западе?/Вилла — Валериан, Галлиен./Кого Валериан оставит на западе?/Галлиен правит на западе.|Villa/Who stays in the west?/Villa — Valerian, Gallienus./Who stays in the west?/Gallienus stays behind.
+Персия/Кто пленит Валериана на глазах легионера?/Персия — Валериан, Шапур, Легионер./Кто пленит Валериана на глазах легионера?/Шапур увёл пленника.|Persia/Who captures Valerian before the legionary?/Persia — Valerian, Shapur, Legionary./Who captures Valerian before the legionary?/Shapur takes his captive.
+Лагерь/Кому теперь присягнёт легионер?/Лагерь — Галлиен, Легионер./Кому теперь присягнёт легионер?/У власти Галлиен.|Camp/Who receives the oath?/Camp — Gallienus, Legionary./Who receives the oath?/Gallienus rules.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Кто остался у власти?|Who remained in power?
+В 260 году персидский царь Шапур взял Валериана в плен. Валериан так и не вернулся домой. Галлиен остался единственным законным императором, но в провинциях уже выбирали собственных правителей.|In 260 Shapur captured Valerian. He never returned. Gallienus ruled alone while rivals rose in the provinces.
+
+198 IX 354,167,353,238 164:354,167 129:354,238 41:354,167,353 75:2
+Свой Рим на Рейне|Rome on the Rhine
+Покажи, почему легионы Галлии выбрали местного командира.|Why did Gaul choose a local commander?
+Пока Валериан в плену, его сын Галлиен не успевает защищать все границы. В Галлии грабят деревни у Рейна. Местный командир Постум догнал налётчиков и раздал добычу своим солдатам. Кому они теперь верны?|With Valerian in captivity, his son Gallienus cannot defend every frontier. Raiders plunder villages on the Rhine in Gaul. Postumus, a local commander, recovers the spoils and shares them with his men. Who has their loyalty?
+Граница/Кого наградит Постум?/Граница — Постум, Легионер./Кого наградит Постум?/Солдаты довольны.|Frontier/Who gets a reward?/Frontier — Postumus, Legionary./Who gets a reward?/The troops are pleased.
+Деревня/Кто ждёт от Постума защиты?/Деревня — Постум, Житель./Кто ждёт от Постума защиты?/Жители ищут защитника.|Village/Who needs protection?/Village — Postumus, Resident./Who needs protection?/Locals seek protection.
+Лагерь/Кого солдат предпочтёт Галлиену?/Лагерь — Постум, Легионер, Галлиен./Кого солдат предпочтёт Галлиену?/Армия выбрала Постума.|Camp/Who wins the soldier over?/Camp — Postumus, Legionary, Gallienus./Who wins the soldier over?/Postumus wins.
+Порт/Эта сцена здесь лишняя.|Port/This scene does not belong here.
+Галлия вышла из империи?|Did Gaul leave Rome?
+Около 260 года войска провозгласили Постума императором. Галлия, Британия и часть Испании стали подчиняться ему. Там по-прежнему чеканили римские монеты и назначали консулов. Просто власть теперь находилась у другого римлянина.|Around 260 troops acclaimed Postumus. Gaul, Britain and parts of Spain obeyed him while keeping Roman coinage and offices. Another Roman held power.
+
+199 IX 349,167,355 192:349,167 195:167,355 188:355,349 182:2
+Помощь из пустыни|Help from the desert
+Найди союзника, который ударит по персам после пленения Валериана.|Find an ally to strike Persia after Valerian’s capture.
+Вернёмся на восток в тот же 260 год. Шапур уводит Валериана в плен. Под угрозой дороги, по которым купцы везут товары в Пальмиру. Правителю города Оденату нужны безопасные дороги, а Риму нужны солдаты.|Back in the east in that same year, 260, Shapur takes Valerian prisoner. The trade routes into Palmyra are in danger. The city’s ruler Odaenathus needs safe roads and Rome needs soldiers.
+Персия/Кто разбил легионера?/Персия — Шапур, Легионер./Кто разбил легионера?/Шапур уходит с добычей.|Persia/Who defeats the legionary?/Persia — Shapur, Legionary./Who defeats the legionary?/Shapur takes the spoils.
+Пальмира/Кого легионер найдёт в Пальмире?/Пальмира — Легионер, Оденат./Кого легионер найдёт в Пальмире?/Оденат собирает войско.|Palmyra/Who helps the Roman?/Palmyra — Legionary, Odaenathus./Who helps the Roman?/Odaenathus raises troops.
+Ктесифон/Против кого выступит Оденат?/Ктесифон — Оденат, Шапур./Против кого выступит Оденат?/Персы потеснены.|Ctesiphon/Whom does he attack?/Ctesiphon — Odaenathus, Shapur./Whom does he attack?/The Persians retreat.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Кто выиграл от союза?|Who benefited?
+В 260-х годах войска Одената атаковали персов и вернули Риму ряд городов. Защита восточных границ всё больше зависела от Пальмиры. Позже семья Одената использовала эту силу, чтобы править самостоятельно.|In the 260s Odaenathus recovered towns for Rome. The east relied increasingly on Palmyra. His family later used that power to rule independently.
+
+200 IX 165,397,356 195:356,397 136:397,165 85:165,356 164:2
+Хозяйка зерна|Mistress of the grain
+Распространи власть Пальмиры до египетских складов.|Bring Egypt’s granaries under Palmyra’s control.
+Оденат помог Риму в войне с персами. После его гибели Пальмирой правит его вдова Зенобия от имени сына. Она нацелилась на Египет. Оттуда в Рим идут корабли с зерном.|Odaenathus helped Rome fight Persia. After his death his widow Zenobia rules Palmyra for their son. Her next target is Egypt, where ships load grain for Rome.
+Пальмира/Кого Зенобия отправит в поход?/Пальмира — Зенобия, Воин./Кого Зенобия отправит в поход?/Отряд выступил.|Palmyra/Who marches for Zenobia?/Palmyra — Zenobia, Soldier./Who marches for Zenobia?/The troops depart.
+Александрия/Кто возьмёт под контроль суда моряка?/Александрия — Воин, Моряк./Кто возьмёт под контроль суда моряка?/Гавань захвачена.|Alexandria/Who takes the sailor’s port?/Alexandria — Soldier, Sailor./Who takes the sailor’s port?/The port falls.
+Амбар/Кто теперь распоряжается грузом моряка?/Амбар — Моряк, Зенобия./Кто теперь распоряжается грузом моряка?/Зерно у Зенобии.|Granary/Who controls the cargo?/Granary — Sailor, Zenobia./Who controls the cargo?/Zenobia controls the grain.
+Граница/Эта сцена здесь лишняя.|Frontier/This scene does not belong here.
+Зачем Зенобии Египет?|Why Egypt?
+Около 270 года войска Зенобии заняли Египет. Теперь Пальмира могла собирать там налоги и распоряжаться запасами зерна. Чтобы вернуть контроль над поставками хлеба, императору Аврелиану предстояло отвоевать Египет.|Around 270 Zenobia’s troops occupied Egypt. Palmyra could collect taxes and control its grain. Emperor Aurelian would have to win Egypt back to secure Rome’s supply.
+
+201 IX 399,357,397,238 42:357,238 196:357,399 197:399,397 75:2
+Город без защиты|A city exposed
+Помоги Аврелиану защитить кварталы, выросшие за старыми стенами.|Protect districts beyond Rome’s old walls.
+Аврелиану пора идти на восток против Зенобии. Но враги уже прорвались на север Италии, а целые кварталы Рима выросли за старыми стенами. Кто защитит горожан, когда легионы уйдут?|Aurelian needs to march east against Zenobia. But invaders have reached northern Italy and whole districts of Rome lie outside the old walls. What will protect the townspeople when the legions leave?
+Ворота/Кто покажет Аврелиану беззащитный дом?/Ворота — Аврелиан, Житель./Кто покажет Аврелиану беззащитный дом?/Дома за воротами.|Gate/Who shows Aurelian the danger?/Gate — Aurelian, Resident./Who shows Aurelian the danger?/Homes lie outside.
+Стройка/Кому Аврелиан поручит стройку?/Стройка — Аврелиан, Мастер./Кому Аврелиан поручит стройку?/Мастер начал кладку.|Worksite/Who builds for Aurelian?/Worksite — Aurelian, Mason./Who builds for Aurelian?/The mason starts work.
+Стены Рима/Кто заступит на пост после мастера?/Стены Рима — Мастер, Воин./Кто заступит на пост после мастера?/Стена под охраной.|Rome’s walls/Who guards the finished work?/Rome’s walls — Mason, Soldier./Who guards the finished work?/The wall is guarded.
+Порт/Эта сцена здесь лишняя.|Port/This scene does not belong here.
+Что окружили новой стеной?|What did Rome build?
+В 271 году Аврелиан начал строить стену длиной около 19 километров. Чтобы сэкономить время, строители включали в неё уже стоявшие здания. Работы продолжались и после ухода армии на восток. Большие участки стены стоят в Риме до сих пор.|In 271 Aurelian began a wall about 19 kilometres long. Builders incorporated existing structures to save time. Work continued as the army went east. Long stretches of the wall still stand in Rome.
+
+202 IX 357,356,397 195:356,357 170:356,397 80:397,357,356 182:2
+До другого берега|The far bank
+Перехвати Зенобию, прежде чем она уйдёт за Евфрат.|Stop Zenobia before she crosses the Euphrates.
+В Риме уже строят новые стены. На востоке армия Аврелиана подошла к Пальмире. Царица Зенобия надеется на помощь персов. Для этого ей надо добраться до Евфрата раньше римлян.|With work underway on Rome’s walls, Aurelian’s army reaches Palmyra. Queen Zenobia hopes for help from Persia. She must reach the Euphrates before the Romans.
+Пальмира/Кто осаждает город Зенобии?/Пальмира — Зенобия, Аврелиан./Кто осаждает город Зенобии?/Царица покидает город.|Palmyra/Who besieges Zenobia?/Palmyra — Zenobia, Aurelian./Who besieges Zenobia?/The queen escapes the city.
+Переправа/Кто догонит царицу у воды?/Переправа — Зенобия, Воин./Кто догонит царицу у воды?/Переправа сорвалась.|Crossing/Who catches her?/Crossing — Zenobia, Soldier./Who catches her?/The crossing fails.
+Шатёр/Кому воин доставит Зенобию?/Шатёр — Воин, Аврелиан, Зенобия./Кому воин доставит Зенобию?/Царица в плену.|Tent/Who receives the captive?/Tent — Soldier, Aurelian, Zenobia./Who receives the captive?/The queen is captive.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Удалось ли уйти?|Did she get away?
+В 272 году Зенобию схватили у Евфрата и доставили к Аврелиану. Пальмира сдалась. Через год город снова восстал, и римляне его разграбили. К тому времени Рим уже вернул себе Египет.|In 272 Zenobia was caught at the Euphrates and brought before Aurelian. Palmyra surrendered. A year later it rebelled again and the Romans sacked it. By then Rome had already regained Egypt.
+
+203 IX 358,167,357 164:358,167 93:358,357,167 46:357,358 136:2
+Последний соперник|The last rival
+Верни Галлию Риму и сохрани жизнь проигравшему правителю.|Recover Gaul and spare its ruler.
+Пальмира сдалась. Осталась Галлия, где легионы ещё со времён Постума выбирают своих императоров. Теперь там правит Тетрик. К Галлии подходит войско Аврелиана.|Palmyra has surrendered. In Gaul the legions have chosen their own emperors ever since Postumus. Tetricus now rules there. Aurelian’s army is approaching.
+Граница/Кого признаёт легионер Галлии?/Граница — Тетрик, Легионер./Кого признаёт легионер Галлии?/Тетрик правит на западе.|Frontier/Who rules the Gallic legion?/Frontier — Tetricus, Legionary./Who rules the Gallic legion?/Tetricus rules the west.
+Равнина/Чей легион столкнётся с Аврелианом?/Равнина — Тетрик, Аврелиан, Легионер./Чей легион столкнётся с Аврелианом?/Армия Тетрика разбита.|Plain/Whose troops fight Aurelian?/Plain — Tetricus, Aurelian, Legionary./Whose troops fight Aurelian?/The Gallic army loses.
+Сенат/Кому Аврелиан дарует жизнь?/Сенат — Аврелиан, Тетрик./Кому Аврелиан дарует жизнь?/Тетрик помилован.|Senate/Whom does Aurelian spare?/Senate — Aurelian, Tetricus./Whom does Aurelian spare?/Tetricus is spared.
+Александрия/Эта сцена здесь лишняя.|Alexandria/This scene does not belong here.
+Что стало с Тетриком?|What became of Tetricus?
+В 274 году у Шалона Аврелиан победил армию Тетрика. Источники расходятся в том, как именно тот сдался. Аврелиан сохранил ему жизнь. Галлия и Британия снова подчинились общему правителю.|In 274 Aurelian won near Châlons. Accounts differ on how Tetricus surrendered. His life was spared and Gaul and Britain returned to imperial rule.
+
+204 IX 357,359,397 76:357,359 80:359,397 47:397,357 182:2
+Список, которого не было|A list that never existed
+Покажи, как поддельный приказ обернулся против Аврелиана.|Turn a forged order against Aurelian.
+Аврелиан снова объединил империю. Теперь опасность рядом с ним. Секретарь обманул императора и боится наказания. Что сделают офицеры, если увидят свои имена в списке приговорённых к смерти?|Aurelian has reunited the empire. Now danger is close to home. His secretary has lied to him and fears punishment. How will the officers react if their names appear on a death list?
+Вилла/Кто боится Аврелиана?/Вилла — Аврелиан, Секретарь./Кто боится Аврелиана?/Секретарю грозит кара.|Villa/Who fears punishment?/Villa — Aurelian, Secretary./Who fears punishment?/The secretary fears disgrace.
+Шатёр/Кому секретарь покажет подделку?/Шатёр — Секретарь, Офицер./Кому секретарь покажет подделку?/Офицер нашёл своё имя.|Tent/Who sees the forgery?/Tent — Secretary, Officer./Who sees the forgery?/The officer sees his name.
+Дорога/Кого офицер подстережёт в пути?/Дорога — Офицер, Аврелиан./Кого офицер подстережёт в пути?/Аврелиан убит.|Road/Whom does the officer ambush?/Road — Officer, Aurelian./Whom does the officer ambush?/Aurelian dies.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Кто составил список?|Who wrote the list?
+По рассказу Зосима, секретарь подделал список, чтобы напугать офицеров. В 275 году они убили Аврелиана по дороге на восток. Вместо похода армии пришлось решать, кому теперь отдать власть.|Zosimus says the secretary forged it to frighten officers. In 275 they killed Aurelian on the road east. The army needed another ruler.
+
+205 IX 397,392,360 47:392,397 41:397,360 80:360,392 75:2
+Кто скрывал смерть?|A concealed death
+Выясни, кого войско выбрало после загадочной смерти императора.|Find the army’s choice after a mysterious death.
+За девять лет после гибели Аврелиана сменилось несколько императоров. Теперь солдаты потеряли из виду Нумериана. Начальник охраны Апр говорит, что император болен и едет в носилках. Но внутри нашли тело.|Nine years and several rulers after Aurelian’s murder, the soldiers have lost sight of Emperor Numerian. His guard commander Aper claims he is ill inside a covered litter. The soldiers look inside and find his body.
+Дорога/У кого солдат потребует объяснений?/Дорога — Апр, Воин./У кого солдат потребует объяснений?/Апр не убедил войско.|Road/Who owes the soldier an explanation?/Road — Aper, Soldier./Who owes the soldier an explanation?/Aper fails to convince them.
+Лагерь/Кого выберет воин?/Лагерь — Воин, Диоклетиан./Кого выберет воин?/Выбран Диоклетиан.|Camp/Whom do troops acclaim?/Camp — Soldier, Diocletian./Whom do troops acclaim?/Diocletian is chosen.
+Шатёр/Кого обвинит Диоклетиан?/Шатёр — Диоклетиан, Апр./Кого обвинит Диоклетиан?/Апр погиб.|Tent/Who is accused?/Tent — Diocletian, Aper./Who is accused?/Aper dies.
+Порт/Эта сцена здесь лишняя.|Port/This scene does not belong here.
+Кому поверили солдаты?|Whom did they believe?
+В 284 году войско на востоке выбрало императором своего командира Диоклетиана. Он обвинил Апра в убийстве Нумериана и сам убил его. Как умер Нумериан, точно неизвестно. На западе у Диоклетиана остался соперник, брат Нумериана.|In 284 the eastern army chose its commander Diocletian as emperor. He accused Aper of murdering Numerian and killed him. How Numerian died remains uncertain. In the west his brother still challenged Diocletian.
+
+206 IX 363,360,362,361 148:360,361 80:360,361,362 164:361,363 182:2
+Четверо у руля|Four at the helm
+Дай каждому из двух старших правителей по младшему помощнику.|Give each senior ruler a junior partner.
+Диоклетиан победил брата Нумериана и остался один у власти. Но как защищать две границы сразу? Запад он поручает Максимиану. На востоке ему поможет Галерий. Для войск на Рейне он выбрал Констанция.|Diocletian has defeated Numerian’s brother and now rules alone. How can he defend two frontiers at once? Maximian will take charge in the west. Galerius can help in the east. Constantius is needed on the Rhine.
+Трон/Кто разделит власть с Диоклетианом?/Трон — Диоклетиан, Максимиан./Кто разделит власть с Диоклетианом?/Два старших правителя.|Throne/Who shares supreme power?/Throne — Diocletian, Maximian./Who shares supreme power?/Two senior rulers.
+Шатёр/Оба императора в шатре. Кого они назначат на Восток?/Шатёр — Диоклетиан, Максимиан, Галерий./Оба императора в шатре. Кого они назначат на Восток?/Галерий на востоке.|Tent/Who joins both rulers to help Diocletian?/Tent — Diocletian, Maximian, Galerius./Who joins both rulers to help Diocletian?/Galerius takes the east.
+Граница/Кто поможет Максимиану?/Граница — Максимиан, Констанций./Кто поможет Максимиану?/Констанций на западе.|Frontier/Who helps Maximian?/Frontier — Maximian, Constantius./Who helps Maximian?/Constantius takes the west.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Разделили ли Рим на четыре страны?|Four countries?
+В 285 году Диоклетиан взял Максимиана в помощники. Через год оба были старшими правителями. В 293 году каждый выбрал себе младшего правителя. Так появилась тетрархия, или власть четверых. Каждый мог быстрее прийти на помощь своим войскам.|In 285 Diocletian made Maximian his deputy. A year later both held senior rank. In 293 each chose a junior ruler. This system was called the tetrarchy, or rule by four. Each ruler could reach his troops more quickly.
+
+207 7 360,393,392,394 198:393,394 199:360,392,393 26:392,393,394 41:2
+Дороже нельзя|No higher price
+Проверь, поможет ли приказ императора купить хлеб дешевле.|Can a decree make bread affordable?
+301 год. Империей правят четверо, а цены всё растут. Покупательнице не хватает монет на хлеб. Диоклетиан велит чиновнику объявить самую высокую цену, которую пекарь вправе просить. Но кто заставит пекаря принести товар завтра?|It is AD 301. Four rulers share power, yet prices keep rising. A buyer is short of coins for bread. Diocletian orders a clerk to post a maximum price. Who can make the baker sell tomorrow?
+Прилавок/Кому пекарь назовёт цену?/Прилавок — Пекарь, Покупательница./Кому пекарь назовёт цену?/Денег мало.|Stall/Who hears the price?/Stall — Baker, Buyer./Who hears the price?/Not enough coins.
+Указ/Кто объявит пекарю указ в присутствии Диоклетиана?/Указ — Диоклетиан, Чиновник, Пекарь./Кто объявит пекарю указ в присутствии Диоклетиана?/Цену высекли на камне.|Edict/Who tells the baker about Diocletian’s order?/Edict — Diocletian, Clerk, Baker./Who tells the baker about Diocletian’s order?/The limit is carved.
+Форум/Кто проверит сделку пекаря с покупательницей?/Форум — Чиновник, Пекарь, Покупательница./Кто проверит сделку пекаря с покупательницей?/Сегодня хлеб по закону.|Forum/Who checks the sale?/Forum — Clerk, Baker, Buyer./Who checks the sale?/Today the price is legal.
+Лагерь/Эта сцена здесь лишняя.|Camp/This scene does not belong here.
+Можно ли приказом остановить рост цен?|Did it work?
+В 301 году правители установили предельные цены на сотни товаров и услуг. За нарушение грозило суровое наказание. По словам современника Лактанция, часть товаров исчезла с рынков. Ограничения продержались недолго.|In 301 rulers capped hundreds of prices and wages. Lactantius says some goods disappeared from sale despite harsh penalties. The limits did not last.
+
+208 12–15 367,392,397,360 76:360,392 200:392,367 41:367,397 182:2
+Книги под запретом|Books under ban
+Проследи путь приказа от дворца до христианской общины.|Follow an order from palace to church.
+Диоклетиан требует закрывать церкви и уничтожать священные книги. Чиновник ищет того, кто отвечает за книги. Христиане обращаются за помощью к епископу, главе общины.|Diocletian orders churches closed and sacred books destroyed. A clerk seeks the bishop who leads the community.
+Вилла/Кому император вручит приказ?/Вилла — Диоклетиан, Чиновник./Кому император вручит приказ?/Чиновник взял указ.|Villa/Who carries the order?/Villa — Diocletian, Clerk./Who carries the order?/The clerk takes it.
+Церковь/Кого чиновник найдёт в церкви?/Церковь — Чиновник, Епископ./Кого чиновник найдёт в церкви?/Книги потребовали сдать.|Church/Who leads the church?/Church — Clerk, Bishop./Who leads the church?/Books are demanded.
+Лагерь/Кто уведёт епископа?/Лагерь — Епископ, Воин./Кто уведёт епископа?/Епископ под стражей.|Camp/Who takes the bishop away?/Camp — Bishop, Soldier./Who takes the bishop away?/The bishop is detained.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Что называют Великим гонением?|What was the Great Persecution?
+В 303 году по приказу властей стали разрушать церкви и сжигать священные книги. Священников бросали в тюрьмы. Эти преследования христиан назвали Великим гонением. В одних провинциях оно длилось дольше, чем в других.|In 303 officials began destroying churches and burning sacred books. Priests were thrown in prison. These attacks on Christians became known as the Great Persecution. They lasted longer in some provinces than in others.
+
+209 18–19 360,362,361 148:360,361 41:360,362 166:360 182:2
+В отставку при жизни|Retiring alive
+Передай власть преемнику и оставь бывшего императора одного на берегу.|Hand power over and leave one retired ruler by the sea.
+Диоклетиан придумал, как передать власть без войны. Два старших императора уступят место младшим. Сам Диоклетиан мечтает жить у моря. Согласится ли его напарник Максимиан тоже уйти на покой?|Diocletian has a plan to avoid a fight for the throne. Both senior emperors will step down for their junior partners. Diocletian dreams of a home by the sea. Will Maximian retire too?
+Трон/Кто уйдёт вместе с Диоклетианом?/Трон — Диоклетиан, Максимиан./Кто уйдёт вместе с Диоклетианом?/Старшие уходят.|Throne/Who retires with Diocletian?/Throne — Diocletian, Maximian./Who retires with Diocletian?/Both step down.
+Лагерь/Кому Диоклетиан отдаст восток?/Лагерь — Диоклетиан, Галерий./Кому Диоклетиан отдаст восток?/Галерий получил власть.|Camp/Who takes the east?/Camp — Diocletian, Galerius./Who takes the east?/Galerius succeeds.
+У моря/Кто останется на покое один?/У моря — Диоклетиан./Кто останется на покое один?/Диоклетиан у моря.|Seaside/Who stays retired?/Seaside — Diocletian./Who stays retired?/Diocletian retires.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Кому досталась высшая власть?|Who took the senior positions?
+В 305 году Диоклетиан и Максимиан отказались от власти. Их места заняли Галерий и Констанций. Диоклетиан уехал во дворец у моря рядом с нынешним городом Сплит.|Diocletian and Maximian stepped down in 305. Galerius and Constantius took their places. Diocletian retired to a seaside palace near modern Split.
+
+210 24–25 362,363,397,364 170:363,364 41:364,397 80:364,362 75:2
+Выбор британских легионов|The British legions choose
+Помоги сыну Констанция получить признание после выбора солдат.|Get recognition for the soldiers’ choice.
+Всего через год после отставки Диоклетиана в Британии умирает император Констанций. Солдаты хотят отдать его место сыну, Константину. Но Галерий, второй старший император, не готов уступить войску.|Just a year after Diocletian retired, Emperor Constantius is dying in Britain. His soldiers want his son Constantine to take his place. Galerius, the other senior emperor, has different plans.
+Переправа/Кто рядом с Констанцием в Британии?/Переправа — Констанций, Константин./Кто рядом с Констанцием в Британии?/Сын успел к отцу.|Crossing/Who joins Constantius?/Crossing — Constantius, Constantine./Who joins Constantius?/The son arrives.
+Лагерь/Кого выберет воин?/Лагерь — Константин, Воин./Кого выберет воин?/Выбран Константин.|Camp/Who wins the soldier’s support?/Camp — Constantine, Soldier./Who wins the soldier’s support?/Constantine is acclaimed.
+Шатёр/У кого Константин просит признания?/Шатёр — Константин, Галерий./У кого Константин просит признания?/Он принят младшим.|Tent/Whose approval does he seek?/Tent — Constantine, Galerius./Whose approval does he seek?/He gains junior rank.
+Порт/Эта сцена здесь лишняя.|Port/This scene does not belong here.
+Кто уступил в споре?|Who compromised?
+В 306 году в Йорке войско провозгласило Константина императором. Галерий согласился признать его только младшим правителем. Солдаты снова вмешались в выбор преемника. В других частях империи появились новые претенденты.|In 306 troops at York proclaimed Constantine emperor. Galerius accepted him only as junior ruler. More claimants soon emerged.
+
+211 44 397,364,365 42:365,397 201:365,364,397 202:365,397 46:2
+Мост за спиной|The bridge behind them
+Покажи, как путь из Рима превратился в ловушку для защитников.|Turn the road out of Rome into a trap.
+С тех пор как солдаты в Британии выбрали Константина, прошло шесть лет. Теперь он идёт на Рим. Городом правит Максенций, сын Максимиана. Он вывел войско за Тибр. Как отступать, если позади река?|Six years after the troops in Britain chose Constantine, he marches on Rome. Maximian’s son Maxentius rules the city. He leads his army across the Tiber. How can his men retreat with the river behind them?
+Ворота/Кто выведет воина за стены?/Ворота — Максенций, Воин./Кто выведет воина за стены?/Максенций покинул Рим.|Gate/Who leads the soldier out?/Gate — Maxentius, Soldier./Who leads the soldier out?/Maxentius leaves Rome.
+Мульвиев мост/Кто ударит по Максенцию и его воину?/Мульвиев мост — Максенций, Константин, Воин./Кто ударит по Максенцию и его воину?/Войско бежит назад.|Milvian Bridge/Who attacks the defenders?/Milvian Bridge — Maxentius, Constantine, Soldier./Who attacks the defenders?/The defenders retreat.
+Обвал/Кто отступает с воином к реке?/Обвал — Максенций, Воин./Кто отступает с воином к реке?/Максенций утонул.|Collapse/Who retreats with the soldier?/Collapse — Maxentius, Soldier./Who retreats with the soldier?/Maxentius drowns.
+Сенат/Эта сцена здесь лишняя.|Senate/This scene does not belong here.
+Кто вошёл в Рим?|Who entered Rome?
+В 312 году у Мульвийского моста армия Константина обратила противника в бегство. При отступлении Максенций утонул в Тибре. Константин вошёл в Рим и стал главным правителем на западе. На востоке у него ещё оставались соперники.|In 312 Constantine won at the Milvian Bridge. Maxentius drowned during the retreat. Constantine gained Rome and the west but still faced rivals in the east.
+
+212 48 392,364,367,366 76:364,366 46:366,392 200:392,367 182:2
+Верните общине дом|Give the church back
+Добейся возвращения церкви, которую отобрали во время гонений.|Restore a confiscated meeting place.
+На следующий год после победы у моста Константин встречается с Лицинием в Милане. Ещё в 311 году Галерий разрешил христианам собираться. Но где им молиться, если во время гонений у них отобрали церкви?|The year after the battle at the bridge, Constantine meets Licinius in Milan. Galerius had already allowed Christians to gather in 311. But where can they pray if their churches were taken away?
+Вилла/Кто договаривается с Константином?/Вилла — Константин, Лициний./Кто договаривается с Константином?/Союзники согласны.|Villa/Who meets Constantine?/Villa — Constantine, Licinius./Who meets Constantine?/They agree.
+Сенат/Кому Лициний передаст распоряжение?/Сенат — Лициний, Чиновник./Кому Лициний передаст распоряжение?/Чиновник получил письмо.|Senate/Who receives the order?/Senate — Licinius, Clerk./Who receives the order?/The clerk receives it.
+Церковь/Кому чиновник вернёт здание?/Церковь — Чиновник, Епископ./Кому чиновник вернёт здание?/Община вернулась.|Church/Who gets the building?/Church — Clerk, Bishop./Who gets the building?/The community returns.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Что изменилось в 313 году?|What changed in 313?
+В 313 году Константин и Лициний договорились, что каждый волен выбирать веру. Лициний разослал чиновникам на востоке приказ. Христианские общины должны были бесплатно получить назад здания и землю, которые у них отобрали.|In 313 Constantine and Licinius agreed that everyone should be free to choose a religion. Licinius sent orders to officials in the east. Christian communities were to recover their buildings and land free of charge.
+
+213 I 366,364,165 148:364,366 204:366,165 93:366,364 182:2
+Один вместо двух|One instead of two
+Заставь правителя востока отступить за пролив.|Drive the eastern ruler across the strait.
+Прошло одиннадцать лет после встречи в Милане. Бывшие союзники снова воюют. Константин правит западом, Лициний — востоком. Лициний надеется, что его флот помешает Константину переправиться из Европы в Азию.|Eleven years after the meeting in Milan the former allies are at war again. Constantine rules the west and Licinius the east. Licinius hopes his fleet can keep Constantine from crossing from Europe into Asia.
+Трон/Какие союзники стали врагами?/Трон — Константин, Лициний./Какие союзники стали врагами?/Власть не поделили.|Throne/Which allies fall out?/Throne — Constantine, Licinius./Which allies fall out?/They split.
+Пролив/Кто ждёт помощи от моряка?/Пролив — Лициний, Моряк./Кто ждёт помощи от моряка?/Флот Лициния разбит.|Strait/Who needs the sailor?/Strait — Licinius, Sailor./Who needs the sailor?/His fleet loses.
+Равнина/Кому сдастся Лициний?/Равнина — Лициний, Константин./Кому сдастся Лициний?/Константин правит один.|Plain/Who accepts surrender?/Plain — Licinius, Constantine./Who accepts surrender?/Constantine rules alone.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Чем закончился их союз?|How did the alliance end?
+В 324 году флот сына Константина разбил корабли Лициния в проливе Геллеспонт. Константин переправился в Азию и победил при Хрисополе. Лициний сдался. Вся империя снова оказалась под властью одного человека.|In 324 Constantine’s son defeated Licinius’s fleet in the Hellespont. Constantine crossed to Asia and won at Chrysopolis. Licinius surrendered. One man now ruled the empire.
+
+214 I 367,318,364,392 200:367,318 203:367,318,364 151:364,392 41:2
+О чём спорили в Никее?|The dispute at Nicaea
+Собери противников за одним столом и запиши решение.|Bring the opponents together and record the decision.
+У всей империи теперь один правитель. А христиане спорят. Священник Арий учит, что Сын Божий существовал не всегда. Епископ Александр с ним не согласен. Константин зовёт епископов в город Никею.|The empire now has one ruler, but Christians are divided. Arius, a priest, says the Son of God has not always existed. Bishop Alexander disagrees. Constantine summons the bishops to Nicaea.
+Церковь/С кем спорит Александр?/Церковь — Александр, Арий./С кем спорит Александр?/Арий настаивает на своём.|Church/Who disputes with Alexander?/Church — Alexander, Arius./Who disputes with Alexander?/Arius stands firm.
+Собор/Кто созвал обоих на собор?/Собор — Александр, Арий, Константин./Кто созвал обоих на собор?/Епископы приняли текст.|Council/Who summons both sides?/Council — Alexander, Arius, Constantine./Who summons both sides?/The bishops agree on a text.
+Архив/Кому император поручит сохранить решение?/Архив — Константин, Чиновник./Кому император поручит сохранить решение?/Решение записано.|Archive/Who records the decision?/Archive — Constantine, Clerk./Who records the decision?/The record is made.
+Лагерь/Эта сцена здесь лишняя.|Camp/This scene does not belong here.
+Помог ли общий текст?|Did agreement last?
+В 325 году собор в Никее отверг учение Ария. В принятом тексте говорилось, что Сын имеет ту же божественную природу, что и Отец. Этот текст называют Символом веры. Спор продолжался ещё десятилетия.|In 325 the council rejected Arius’s teaching. Its creed said the Son shares the Father’s divine nature. Debate continued for decades.
+
+215 I 399,364,392,165 204:364,165 196:364,399 205:364,392 182:2
+Второй Рим|A second Rome
+Построй для Константина столицу на пути между Европой и Азией.|Build Constantine a capital between Europe and Asia.
+Ещё до собора в Никее Константин выбрал место для новой столицы. Из Рима далеко до восточных границ. А город Византий стоит прямо у пролива Босфор, на пути кораблей из Чёрного моря. Что понадобится для переезда двора?|Even before the council at Nicaea, Constantine chose a site for a new capital. Rome lies far from the eastern frontiers. Byzantium overlooks the Bosporus and the ships leaving the Black Sea. What will his court need to move there?
+Босфор/Кто покажет Константину путь кораблей?/Босфор — Константин, Моряк./Кто покажет Константину путь кораблей?/Выбран Босфор.|Bosporus/Who shows the sea route?/Bosporus — Constantine, Sailor./Who shows the sea route?/The Bosporus is chosen.
+Стройка/Кто возведёт стены для императора?/Стройка — Константин, Мастер./Кто возведёт стены для императора?/Работа началась.|Worksite/Who builds the walls?/Worksite — Constantine, Mason./Who builds the walls?/Work begins.
+Дворец/Кто переедет с Константином во дворец?/Дворец — Константин, Чиновник./Кто переедет с Константином во дворец?/Чиновники на месте.|Palace/Who moves with Constantine?/Palace — Constantine, Clerk./Who moves with Constantine?/Officials arrive.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Куда переехал двор?|Where did the court go?
+Константин основал новую столицу в 324 году. Шесть лет шла стройка. В 330 году он торжественно открыл Константинополь. У города появились свои дворцы и сенат. Отсюда стали управлять восточной половиной империи.|Constantine founded his new capital in 324. After six years of building he formally opened Constantinople in 330. With its own palaces and senate, the city became the centre of government in the east.
+
+216 I 364,397,392,368 205:364,392 204:392,368 164:392,397 182:2
+Три сына, одна империя|Three sons, one empire
+Доставь приказы сыну Константина на Востоке и солдатам на Рейне.|Sort the orders for the East and the Rhine after Constantine dies.
+Семь лет назад Константин открыл новую столицу. Пока он жив, чиновник скрепляет приказы его печатью. Но у императора три сына. Один из них, Констанций II, уже командовал на Востоке. Кому передать дела после смерти отца?|Seven years ago Constantine opened his new capital. While he lives, a clerk seals orders in his name. The emperor has three sons. One, Constantius II, has already commanded in the East. Who gets the papers when their father dies?
+Дворец/Кто вёл дела отца во дворце?/Дворец — Константин, Чиновник./Кто вёл дела отца во дворце?/Осталась печать отца.|Palace/Who kept the father's records?/Palace — Constantine, Clerk./Who kept the father's records?/The father's seal remains.
+Босфор/Кому чиновник вручит дела Востока?/Босфор — Чиновник, Констанций II./Кому чиновник вручит дела Востока?/Восток у Констанция.|Bosporus/Who gets the eastern papers?/Bosporus — Clerk, Constantius II./Who gets the eastern papers?/Constantius takes the East.
+Граница/Кто примет письмо чиновника на западе?/Граница — Чиновник, Воин./Кто примет письмо чиновника на западе?/На Рейне другие командиры.|Frontier/Who receives the western letter?/Frontier — Clerk, Soldier./Who receives the western letter?/Other rulers on the Rhine.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Кто получил Рим?|Who got Rome?
+В 337 году братья поделили империю. Констант получил Италию с Римом, Константин II — Галлию и Британию, Констанций II — Восток. Константин II погиб в войне с Константом. Позже мятежники убили и Константа. В 353 году Констанций разбил их и остался у власти один.|In 337 the brothers divided the empire. Constans took Italy and Rome, Constantine II got Gaul and Britain, and Constantius II ruled the East. Constantine II died fighting Constans. Rebels later killed Constans. In 353 Constantius defeated them and became sole ruler.
+
+217 XXIV–XXV 369,395,397 188:369,397 47:369,397 192:369,395,397 46:2
+Обратно пешком|On foot
+Выясни, как войско Юлиана осталось без кораблей и командира.|Find out how Julian’s army lost its ships and its commander.
+В 361 году Констанций II умер. Власть перешла к его двоюродному брату Юлиану. Через два года Юлиан повёл армию в Персию. Флот везёт припасы по реке. Столицу персов взять не удалось. Как идти дальше вдали от воды?|Constantius II died in 361. His cousin Julian succeeded him. Two years later Julian led his army into Persia. Ships carry supplies upriver. The Persian capital still stands. How can the army march away from the river?
+Ктесифон/Кто дошёл с Юлианом до столицы?/Ктесифон — Юлиан, Воин./Кто дошёл с Юлианом до столицы?/Город устоял.|Ctesiphon/Who reaches the city with Julian?/Ctesiphon — Julian, Soldier./Who reaches the city with Julian?/The city holds.
+Дорога/Кто с императором уходит от реки?/Дорога — Юлиан, Воин./Кто с императором уходит от реки?/Корабли горят за спиной.|Road/Who marches inland with him?/Road — Julian, Soldier./Who marches inland with him?/Ships burn behind them.
+Персия/Кто настиг Юлиана и солдат?/Персия — Юлиан, Лучник, Воин./Кто настиг Юлиана и солдат?/Юлиан ранен в бою.|Persia/Who catches up with the Romans?/Persia — Julian, Archer, Soldier./Who catches up with the Romans?/Julian is wounded.
+Сенат/Эта сцена здесь лишняя.|Senate/This scene does not belong here.
+Кто вывел солдат домой?|Who led the army home?
+В 363 году Юлиан приказал сжечь большую часть флота. На обратном пути его смертельно ранили в бою. Кто нанёс удар, неизвестно. Новый император Иовиан уступил Персии несколько крепостей в обмен на мир.|In 363 Julian burned most of his fleet. He suffered a fatal wound on the retreat. No one knows who struck him. His successor Jovian surrendered several forts for peace.
+
+218 XXXI.4–5 370,371,397,396 207:371,396 205:371,370 170:371,396,397 182:2
+Пустите нас за реку|Let us cross
+Получи для готских семей разрешение перейти Дунай под защиту Рима.|Win permission for Gothic families to cross the Danube.
+Иовиан правил меньше года. Новый император Валентиниан поручил Восток брату Валенту. Теперь, в 376 году, к Дунаю вышли тысячи готов с детьми. Они бегут от гуннов. Их вождь Фритигерн просит Валента пустить их в империю.|Jovian ruled for less than a year. His successor Valentinian put his brother Valens in charge of the East. Now, in 376, thousands of Goths fleeing the Huns reach the Danube with their children. Their leader Fritigern asks Valens to let them in.
+Повозки/Кого Фритигерн привёл к Дунаю?/Повозки — Фритигерн, Беженка./Кого Фритигерн привёл к Дунаю?/Семьи ждут у реки.|Wagons/Whom does Fritigern lead?/Wagons — Fritigern, Refugee./Whom does Fritigern lead?/Families wait.
+Дворец/Чьё согласие нужно вождю?/Дворец — Фритигерн, Валент./Чьё согласие нужно вождю?/Валент согласен.|Palace/Whose consent does he need?/Palace — Fritigern, Valens./Whose consent does he need?/Valens agrees.
+Переправа/Кто пропустит вождя и семью через границу?/Переправа — Фритигерн, Беженка, Воин./Кто пропустит вождя и семью через границу?/Готы в империи.|Crossing/Who lets them cross?/Crossing — Fritigern, Refugee, Soldier./Who lets them cross?/The Goths enter.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Почему беженцы взялись за оружие?|Why did refugees take up arms?
+В 376 году Валент разрешил части готов перейти Дунай. Римские чиновники наживались на продаже еды голодным семьям. Родители отдавали детей в рабство за еду. Когда римляне попытались расправиться с вождями, началось восстание.|In 376 Valens admitted some Goths. Roman officials profited from famine. Parents sold children for food. A Roman attempt to kill the leaders sparked revolt.
+
+219 XXXI.12–13 397,398,370,371 41:370,397 207:397,371 208:397,370,398 75:2
+Не дождался подмоги|Too soon
+Покажи, как Валент попал в ловушку у готских повозок.|Trap Valens near the Gothic wagons.
+Два года назад Валент пустил готов за Дунай. Чиновники наживались на их голоде, и готы восстали. С Запада идёт помощь, но Валент уже видит лагерь Фритигерна и решил атаковать. Где же готские всадники?|Two years ago Valens let the Goths cross the Danube. Officials profited from their hunger and the Goths rebelled. Help is coming from the West, but Valens sees Fritigern’s camp and decides to attack. Where are the Gothic horsemen?
+Лагерь/Кто выйдет с Валентом без подкрепления?/Лагерь — Валент, Воин./Кто выйдет с Валентом без подкрепления?/Войско вышло одно.|Camp/Who marches with Valens?/Camp — Valens, Soldier./Who marches with Valens?/They march alone.
+Повозки/Чьи повозки увидит римский воин?/Повозки — Воин, Фритигерн./Чьи повозки увидит римский воин?/Сбоку скачут всадники.|Wagons/Whose wagons does he see?/Wagons — Soldier, Fritigern./Whose wagons does he see?/Riders hit the flank.
+Поле боя/Кто окружил Валента и его воина?/Поле боя — Воин, Валент, Гот./Кто окружил Валента и его воина?/Валент не вышел из боя.|Battlefield/Who surrounds the Romans?/Battlefield — Soldier, Valens, Goth./Who surrounds the Romans?/Valens falls.
+Порт/Эта сцена здесь лишняя.|Port/This scene does not belong here.
+Кто вернулся в разгар боя?|Who returned during battle?
+В 378 году под Адрианополем готские всадники вернулись и ударили по римлянам сбоку. Пехота оказалась в окружении. Валент погиб. Его преемнику Феодосию пришлось заново собирать войска и договариваться с готами.|At Adrianople in 378 Gothic horsemen returned and struck the Roman flank. The infantry was trapped and Valens died. Theodosius had to rebuild the army and negotiate.
+
+220 V 238,372,392,367 200:367,238 205:367,372 26:372,392,238 182:2
+Чья вера станет законом?|A creed by law
+Выясни, какую сторону в споре христиан поддержал Феодосий.|Find out which side Theodosius took.
+После гибели Валента Востоком правит Феодосий. В церквях всё ещё спорят, как полвека назад в Никее. Равен ли Сын Божий Отцу? Епископ Рима отвечает «да». Теперь слово за императором.|After Valens dies, Theodosius takes charge in the East. Churches still debate a question from Nicaea fifty years earlier. Is the Son of God equal to the Father? Rome’s bishop says yes. Now the emperor must decide.
+Церковь/Кто объяснит горожанину веру Рима?/Церковь — Епископ, Житель./Кто объяснит горожанину веру Рима?/Епископ за равенство.|Church/Who explains Rome's creed?/Church — Bishop, Resident./Who explains Rome's creed?/The bishop affirms equality.
+Дворец/Кто из правителей поддержит епископа?/Дворец — Епископ, Феодосий./Кто из правителей поддержит епископа?/Феодосий выбрал сторону.|Palace/Which ruler backs him?/Palace — Bishop, Theodosius./Which ruler backs him?/Theodosius takes a side.
+Форум/Кто прочтёт горожанину указ Феодосия?/Форум — Феодосий, Чиновник, Житель./Кто прочтёт горожанину указ Феодосия?/Вера записана в законе.|Forum/Who reads the decree in public?/Forum — Theodosius, Clerk, Resident./Who reads the decree in public?/The creed becomes law.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Что изменил указ?|What changed?
+В 380 году Феодосий и его соправители объявили веру епископов Рима и Александрии образцом для христиан империи. Вскоре в Константинополе сторонники этой веры получили главные церкви. Споры продолжались.|In 380 Theodosius and his co-rulers endorsed the faith of the bishops of Rome and Alexandria. Its followers soon gained the main churches of Constantinople. Debate continued.
+
+221 V 373,392,374,372 148:372,373,374 204:373,392 76:392,374 182:2
+Два адреса для одного приказа|Two addresses
+Развези бумаги сыновьям Феодосия так, чтобы у каждого был свой двор.|Deliver papers to both sons at separate courts.
+В 382 году Рим заключил мир с готами. Многие поступили в римскую армию. Теперь Феодосий правит и Востоком, и Западом. Он дал обоим сыновьям титул императора. Аркадий живёт в Константинополе, Гонорий в Италии.|Rome made peace with the Goths in 382. Many joined the Roman army. Theodosius now rules both East and West. He has made both sons emperors. Arcadius lives in Constantinople and Honorius in Italy.
+Трон/Кого отец успел сделать императорами?/Трон — Феодосий, Аркадий, Гонорий./Кого отец успел сделать императорами?/Оба сына у власти.|Throne/Whom did the father crown?/Throne — Theodosius, Arcadius, Honorius./Whom did the father crown?/Both sons rule.
+Босфор/Кому чиновник отдаст бумаги на Босфоре?/Босфор — Аркадий, Чиновник./Кому чиновник отдаст бумаги на Босфоре?/Аркадий на Востоке.|Bosporus/Who gets the eastern papers?/Bosporus — Arcadius, Clerk./Who gets the eastern papers?/Arcadius rules the East.
+Вилла/Кого чиновник найдёт в Италии?/Вилла — Чиновник, Гонорий./Кого чиновник найдёт в Италии?/Гонорий на Западе.|Villa/Who is in Italy?/Villa — Clerk, Honorius./Who is in Italy?/Honorius rules the West.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Рим распался в один день?|Did Rome split overnight?
+В 395 году Феодосий умер. Аркадий стал управлять Востоком, Гонорий — Западом. Римляне по-прежнему считали империю единой. Но у каждого брата были свои советники, казна и армия. С тех пор два двора правили порознь.|Theodosius died in 395. Arcadius governed the East and Honorius the West. Romans still saw one empire. Each brother had his own advisers, treasury and army. The two courts would continue to rule separately.
+
+222 V 376,375,397,374 76:374,375 41:375,397 93:375,376 46:2
+Кто защитит Италию?|Who protects Italy?
+Останови готов Алариха, пока юный Гонорий остаётся при дворе.|Stop Alaric while young Honorius stays at court.
+После смерти Феодосия часть готов пошла за вождём Аларихом. Он добивается от Рима припасов и службы для своих воинов. Теперь его армия перешла Альпы. Юный Гонорий в Милане ждёт помощи от своего опекуна Стилихона.|After Theodosius died, some Goths rallied behind Alaric. He seeks supplies and a place for his warriors in Roman service. His army has crossed the Alps. In Milan young Honorius awaits help from his guardian Stilicho.
+Вилла/Кому Гонорий поручит оборону?/Вилла — Гонорий, Стилихон./Кому Гонорий поручит оборону?/Опекун берётся за дело.|Villa/Who gets command?/Villa — Honorius, Stilicho./Who gets command?/The guardian accepts.
+Лагерь/Кого Стилихон соберёт под знамя?/Лагерь — Стилихон, Воин./Кого Стилихон соберёт под знамя?/Отряды в сборе.|Camp/Who joins Stilicho?/Camp — Stilicho, Soldier./Who joins Stilicho?/Troops assemble.
+Равнина/С кем встретится опекун в бою?/Равнина — Стилихон, Аларих./С кем встретится опекун в бою?/Аларих отходит.|Plain/Who fights the guardian?/Plain — Stilicho, Alaric./Who fights the guardian?/Alaric withdraws.
+Сенат/Эта сцена здесь лишняя.|Senate/This scene does not belong here.
+Аларих отступил навсегда?|Gone for good?
+Стилихон собрал войско и в 402 году дал Алариху бой у Полленции. Готы в конце концов покинули Италию, но сохранили армию. Вскоре оборонять полуостров пришлось снова.|Stilicho fought Alaric at Pollentia in 402. The Goths eventually left Italy with an army still capable of returning.
+
+223 V 374,397,165 42:374,397 75:397,165 209:165,374 46:2
+Двор за болотами|Beyond the marshes
+Найди Гонорию город, который трудно осадить и легко снабжать.|Find Honorius a city hard to besiege and easy to supply.
+После похода Алариха стало ясно, как быстро враг добирается до Милана. На берегу Адриатики есть Равенна. Подступы к ней заболочены. А как доставить еду, если сухопутные дороги перекроют?|Alaric came close to Milan. Ravenna has marshes. How can supplies arrive if roads are cut?
+Ворота/Кто доложит Гонорию об угрозе у ворот?/Ворота — Гонорий, Воин./Кто доложит Гонорию об угрозе у ворот?/В Милане опасно.|Gate/Who warns Honorius?/Gate — Honorius, Soldier./Who warns Honorius?/Milan is exposed.
+Порт/Кто покажет воину морской путь?/Порт — Воин, Моряк./Кто покажет воину морской путь?/Есть путь по воде.|Port/Who shows the sea route?/Port — Soldier, Sailor./Who shows the sea route?/A sea route is open.
+Равенна/Куда моряк доставит императора?/Равенна — Моряк, Гонорий./Куда моряк доставит императора?/Двор в Равенне.|Ravenna/Where does the sailor land him?/Ravenna — Sailor, Honorius./Where does the sailor land him?/The court moves.
+Сенат/Эта сцена здесь лишняя.|Senate/This scene does not belong here.
+Почему двор покинул Милан?|Why leave Milan?
+В начале V века Гонорий перенёс двор в Равенну. Болота мешали осаждающим, а через порт можно было получать припасы и помощь с Востока. Рим остался знаменитым городом, но император жил далеко от него.|Honorius moved his court to Ravenna in the early fifth century. Marshes slowed attackers while the port brought supplies and eastern help. The emperor lived far from Rome.
+
+224 V 238,397,374,398 210:398,397 129:398,238 209:238,374 182:2
+Весть с Рейна|News from the Rhine
+Доставь во дворец рассказ жителя Галлии о прорыве границы.|Get a villager's report to court.
+Пока Гонорий укрепляется в Равенне, далеко на севере к Рейну подходят вандалы, аланы и свевы. На другом берегу начинается римская Галлия. Между пришельцами и ближайшими деревнями стоит римский дозор.|While Honorius settles into Ravenna, far to the north the Vandals, Alans and Sueves approach the Rhine. Roman Gaul lies across the river. A Roman patrol stands between the newcomers and the nearest villages.
+Рейн зимой/Кого встретит на реке римский воин?/Рейн зимой — Вандал, Воин./Кого встретит на реке римский воин?/Дозор не удержал берег.|Winter Rhine/Who meets the Roman guard?/Winter Rhine — Vandal, Soldier./Who meets the Roman guard?/The guard gives way.
+Деревня/Кто увидит вандала у своего дома?/Деревня — Вандал, Житель./Кто увидит вандала у своего дома?/Житель бежит.|Village/Who sees the Vandal at home?/Village — Vandal, Resident./Who sees the Vandal at home?/The villager flees.
+Равенна/Кому доложит житель в Равенне?/Равенна — Житель, Гонорий./Кому доложит житель в Равенне?/Весть дошла до Гонория.|Ravenna/Who hears the report?/Ravenna — Resident, Honorius./Who hears the report?/Honorius hears.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Удалось вернуть границу?|Was the frontier restored?
+Переход через Рейн обычно датируют концом 406 года. Вандалы, аланы и свевы двинулись вглубь Галлии. Даже за рекой, которая веками служила границей империи, жители больше не могли рассчитывать на защиту Рима.|The crossing of the Rhine is usually dated to the end of 406. The Vandals, Alans and Sueves pushed deep into Gaul. Even behind the river that had guarded the frontier for centuries, villagers could no longer count on Rome to protect them.
+
+225 V 392,375,374,397 209:374,392 200:392,375 169:375,397 182:2
+Защитника объявили изменником|The defender accused
+Проследи, как приказ Гонория лишил Италию полководца.|Trace the order that cost Italy its general.
+Стилихон уже спас Италию от готов Алариха. Теперь при дворе в Равенне полководца обвиняют в том, что он хочет посадить на трон своего сына. Император Гонорий поверил слухам. Стилихон ищет убежище в церкви.|Stilicho once saved Italy from Alaric’s Goths. Now courtiers in Ravenna claim the general wants his own son on the throne. Emperor Honorius believes them. Stilicho seeks sanctuary in a church.
+Равенна/Кому Гонорий даст приказ?/Равенна — Гонорий, Чиновник./Кому Гонорий даст приказ?/Приказ подписан.|Ravenna/Who carries the order?/Ravenna — Honorius, Clerk./Who carries the order?/Orders signed.
+Церковь/Кого чиновник найдёт в убежище?/Церковь — Чиновник, Стилихон./Кого чиновник найдёт в убежище?/Стилихон выходит.|Church/Who seeks sanctuary?/Church — Clerk, Stilicho./Who seeks sanctuary?/Stilicho comes out.
+Казармы/Кто исполнит приговор Стилихону?/Казармы — Стилихон, Воин./Кто исполнит приговор Стилихону?/Полководец погиб.|Barracks/Who executes the sentence?/Barracks — Stilicho, Soldier./Who executes the sentence?/The general dies.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Кому помогла казнь?|Who benefited?
+В 408 году Стилихона казнили в Равенне. Следом начались расправы над семьями солдат чужеземного происхождения. Многие солдаты ушли к Алариху. Вскоре он уже стоял под стенами Рима.|Stilicho was executed in Ravenna in 408. Attacks on the families of foreign soldiers drove many men to Alaric as he marched on Rome.
+
+226 V 396,397,376,398 42:376,397 211:376,398 212:398,396 209:2
+Ночь открытых ворот|Open gates at night
+Проведи Алариха в Рим и покажи, кто оказался на пути его людей.|Bring Alaric into Rome and show who faced his men.
+За два года Аларих уже в третий раз осадил Рим. Он требует у Гонория земли и продовольствия для готов. Переговоры снова сорвались. Пока император в безопасности в Равенне, в Риме кончается хлеб.|Alaric is besieging Rome for the third time in two years. He wants land and food for the Goths. Talks with Honorius have broken down again. The emperor is safe in Ravenna while Rome runs out of bread.
+Ворота/Кто преграждает Алариху путь днём?/Ворота — Аларих, Воин./Кто преграждает Алариху путь днём?/Путь закрыт.|Gate/Who bars Alaric by day?/Gate — Alaric, Soldier./Who bars Alaric by day?/No way in.
+Ночные ворота/Кто войдёт ночью с Аларихом?/Ночные ворота — Аларих, Гот./Кто войдёт ночью с Аларихом?/Ворота открыты.|Night gate/Who enters with Alaric?/Night gate — Alaric, Goth./Who enters with Alaric?/The gate opens.
+Улицы Рима/Кто спасает ребёнка от гота?/Улицы Рима — Гот, Беженка./Кто спасает ребёнка от гота?/Семья бежит из дома.|Roman streets/Who flees the Goth with a child?/Roman streets — Goth, Refugee./Who flees the Goth with a child?/A family flees.
+Равенна/Эта сцена здесь лишняя.|Ravenna/This scene does not belong here.
+Это уже конец Рима?|Was Rome finished?
+В августе 410 года готы вошли через Соляные ворота. Как их открыли, точно неизвестно. Три дня люди Алариха грабили город. Потрясение было огромным, но западные императоры правили ещё 66 лет.|In August 410 the Goths entered through the Salarian Gate. How it opened is uncertain. They looted Rome for three days. Western emperors ruled for another 66 years.
+
+227 V 376,378,377 212:376,377 41:377,378 213:377,378 182:2
+Свадьба после плена|Marriage after captivity
+Найди в готском войске будущего мужа сестры Гонория.|Find the future husband of Honorius' sister among the Goths.
+Из разграбленного Рима готы уводят особую пленницу. Это Галла Плацидия, сестра императора Гонория. Вскоре Аларих умирает. Теперь его людей ведёт в Галлию новый король Атаульф.|The Goths leave Rome with a remarkable captive. Galla Placidia is the sister of Emperor Honorius. Alaric dies soon afterwards. A new king, Athaulf, leads his people to Gaul.
+Улицы Рима/Кого Аларих уведёт из Рима?/Улицы Рима — Аларих, Галла./Кого Аларих уведёт из Рима?/Галла в плену.|Roman streets/Who leaves Rome with Alaric?/Roman streets — Alaric, Galla./Who leaves Rome with Alaric?/Galla is captive.
+Лагерь/С кем Галла продолжит путь после смерти Алариха?/Лагерь — Галла, Атаульф./С кем Галла продолжит путь после смерти Алариха?/У готов новый король.|Camp/Who leads Galla onward?/Camp — Galla, Ataulf./Who leads Galla onward?/A new king leads.
+Виноградник/Кто сыграет свадьбу в Галлии?/Виноградник — Галла, Атаульф./Кто сыграет свадьбу в Галлии?/Пленница стала королевой.|Vineyard/Who marries in Gaul?/Vineyard — Galla, Ataulf./Who marries in Gaul?/The captive is queen.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Вернулась ли Галла домой?|Did Galla return?
+В 414 году в Нарбонне Галла вышла за Атаульфа. Их сын умер младенцем, а в следующем году убили и короля. Готам не хватало еды. В обмен на зерно они вернули Галлу брату и согласились воевать за Рим в Испании.|Galla married Athaulf at Narbonne in 414. Their baby son died and the king was murdered the following year. The Goths were short of food. In exchange for grain they returned Galla to her brother and agreed to fight for Rome in Spain.
+
+228 V 374,392,238,398 209:374,392 41:392,398 213:398,238 182:2
+Земля за службу|A home for service
+Посели вчерашних врагов там, где Риму нужны союзники.|Settle former enemies where Rome needs allies.
+В Испании готы разбили часть вандалов и аланов, которые перешли Рейн и добрались до этих земель. Теперь Гонорий предлагает готам поселиться на юго-западе Галлии. Но кто там уже живёт?|In Spain the Goths defeated some of the Vandals and Alans who had crossed the Rhine and made their way south. Now Honorius offers the Goths a home in southwestern Gaul. But who already lives there?
+Равенна/Кому Гонорий доверит договор?/Равенна — Гонорий, Чиновник./Кому Гонорий доверит договор?/Равенна согласна.|Ravenna/Who takes the agreement?/Ravenna — Honorius, Clerk./Who takes the agreement?/Ravenna agrees.
+Лагерь/Кому чиновник предложит службу?/Лагерь — Чиновник, Гот./Кому чиновник предложит службу?/Готы приняли условия.|Camp/Who gets the offer?/Camp — Clerk, Goth./Who gets the offer?/The Goths agree.
+Виноградник/Кто встретит гота у виноградника?/Виноградник — Гот, Житель./Кто встретит гота у виноградника?/Появились соседи.|Vineyard/Who meets the Goth?/Vineyard — Goth, Resident./Who meets the Goth?/New neighbours.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Что выросло из соглашения?|What grew from the deal?
+Около 418 года вестготы поселились в Аквитании. Как именно они делили землю или доходы с местными жителями, историки спорят. Центром их будущего королевства стала Тулуза.|Around 418 Visigoths settled in Aquitaine. Historians debate how land or revenues were shared. Toulouse became the centre of their kingdom.
+
+229 V 238,165,379,398 75:379,165 96:379,398 129:398,238 46:2
+Через пролив в Африку|Across the strait
+Переправь народ Гейзериха из Испании на другой берег.|Take Geiseric's people from Spain to Africa.
+В 409 году вандалы и аланы пришли в Испанию. Здесь их едва не разбили готы. Теперь, в 429 году, король Гейзерих хочет увести свой народ в богатую римскую Африку. Как перевезти семьи через пролив?|The Vandals and Alans reached Spain in 409. Some survived the fighting with the Goths. Twenty years after their arrival their king Gaiseric plans to move to wealthy Roman Africa. How can whole families cross the strait?
+Порт/Кто подготовит суда Гейзериху?/Порт — Гейзерих, Моряк./Кто подготовит суда Гейзериху?/Корабли готовы.|Port/Who prepares the ships?/Port — Geiseric, Sailor./Who prepares the ships?/Ships ready.
+Море/Кто переплывёт с королём?/Море — Гейзерих, Вандал./Кто переплывёт с королём?/Пролив позади.|Sea/Who sails with the king?/Sea — Geiseric, Vandal./Who sails with the king?/The strait is crossed.
+Деревня/Кого вандал встретит в Африке?/Деревня — Вандал, Житель./Кого вандал встретит в Африке?/Вандалы у поселений.|Village/Who meets the Vandal?/Village — Vandal, Resident./Who meets the Vandal?/The Vandals land.
+Сенат/Эта сцена здесь лишняя.|Senate/This scene does not belong here.
+Дошли ли они до Карфагена?|Did they reach Carthage?
+В 429 году люди Гейзериха переправились в Африку. На завоевание побережья ушли годы. Сначала Рим признал за ними часть земель. Главный порт, Карфаген, ещё оставался у римлян.|They crossed in 429. Conquest took years. Rome first recognised their hold on part of the coast while keeping Carthage.
+
+230 V 379,165,392 85:392,165 214:165,379 209:165,392 182:2
+Куда пропал хлеб?|Where is the grain?
+Выясни, почему чиновнику в Равенне надо пересчитать доходы из Африки.|Find why Ravenna must recalculate African revenues.
+Прошло десять лет с высадки Гейзериха в Африке. Из Карфагена в Италию всё ещё везут зерно. На налоги из Африки Рим содержит армию. Но однажды моряк привозит весть о смене хозяина порта.|Ten years have passed since Gaiseric landed in Africa. Ships still carry grain from Carthage to Italy. Taxes from Africa pay Roman troops. Then a sailor brings word that the port has changed hands.
+Амбар/Кому чиновник выдаёт зерно для рейса?/Амбар — Чиновник, Моряк./Кому чиновник выдаёт зерно для рейса?/Груз учтён.|Granary/Who takes grain aboard?/Granary — Clerk, Sailor./Who takes grain aboard?/Cargo recorded.
+Карфаген/Кто теперь хозяин порта моряка?/Карфаген — Моряк, Гейзерих./Кто теперь хозяин порта моряка?/Карфаген у Гейзериха.|Carthage/Who controls the harbour?/Carthage — Sailor, Geiseric./Who controls the harbour?/Geiseric holds Carthage.
+Равенна/Кому моряк объяснит нехватку доходов?/Равенна — Моряк, Чиновник./Кому моряк объяснит нехватку доходов?/В казне недостача.|Ravenna/Who hears the report?/Ravenna — Sailor, Clerk./Who hears the report?/Revenues shrink.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Почему одной гавани так не хватало?|Why did one port matter?
+В 439 году Гейзерих захватил Карфаген. Вандалы получили богатые земли и удобную базу для флота. Зерно ещё можно было купить, зато налоги теперь получал король вандалов. Западу стало труднее содержать армию.|Geiseric seized Carthage in 439. The Vandals gained farmland and a naval base. Rome could still buy grain but lost taxes it needed for troops.
+
+231 V 238,380,382,381 129:381,238 47:238,380 213:380,382 182:2
+Союз с давним врагом|An old enemy as ally
+Убеди короля вестготов выступить вместе с Римом против гуннов.|Bring the Visigoth king to Rome's side against the Huns.
+В 451 году гунны Аттилы вторглись в Галлию. После потери Карфагена Риму не хватает денег на солдат. Полководец Аэций ищет союзника. Под ударом и земли, где Рим поселил вестготов. Их король Теодорих прежде воевал с Аэцием.|In 451 Attila’s Huns invaded Gaul. Since losing Carthage, Rome has struggled to pay troops. The Roman general Aetius needs an ally. The lands where Rome settled the Visigoths are in danger too. Their king Theodoric once fought Aetius.
+Деревня/Кто увидит Аттилу у своего дома?/Деревня — Аттила, Житель./Кто увидит Аттилу у своего дома?/Гунны в Галлии.|Village/Who sees Attila arrive?/Village — Attila, Resident./Who sees Attila arrive?/Huns in Gaul.
+Дорога/Кому житель передаст весть в пути?/Дорога — Житель, Аэций./Кому житель передаст весть в пути?/Аэций ищет помощь.|Road/Who gets the warning?/Road — Resident, Aetius./Who gets the warning?/Aetius seeks help.
+Виноградник/С кем Аэций заключит союз?/Виноградник — Аэций, Теодорих./С кем Аэций заключит союз?/Старые враги заодно.|Vineyard/Who joins Aetius?/Vineyard — Aetius, Theodoric./Who joins Aetius?/Former foes unite.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Кто пришёл на помощь?|Who came?
+В 451 году Аэций и Теодорих I выступили вместе. С ними шли аланы, франки и другие союзники. Армия, которая встретила Аттилу, состояла из народов, недавно воевавших друг с другом.|In 451 Aetius and Theodoric I joined forces with Alans, Franks and others. Recent enemies now faced Attila together.
+
+232 V 380,381,382 41:380,382 215:382,381 93:381,380 182:2
+Победа без короля|Victory without a king
+Останови поход Аттилы ценой жизни одного из союзников.|Halt Attila at the cost of an allied king.
+Римляне Аэция и вестготы Теодориха встретили войско Аттилы на Каталаунских полях в Галлии. Один из двух союзных командиров не вернётся в лагерь. Его сыну придётся принять корону.|Aetius and Theodoric face Attila on the Catalaunian Plains in Gaul. One allied leader will leave his crown to his son.
+Лагерь/Какие командиры выступят вместе?/Лагерь — Аэций, Теодорих./Какие командиры выступят вместе?/Союзники готовы.|Camp/Which leaders set out together?/Camp — Aetius, Theodoric./Which leaders set out together?/Allies ready.
+Каталаунские поля/Кто из союзников погибнет в бою с Аттилой?/Каталаунские поля — Теодорих, Аттила./Кто из союзников погибнет в бою с Аттилой?/Теодорих погиб.|Catalaunian Plains/Which ally falls against Attila?/Catalaunian Plains — Theodoric, Attila./Which ally falls against Attila?/Theodoric falls.
+Равнина/Кто останется против Аттилы после гибели короля?/Равнина — Аттила, Аэций./Кто останется против Аттилы после гибели короля?/Гунны уходят.|Plain/Who still faces Attila?/Plain — Attila, Aetius./Who still faces Attila?/The Huns withdraw.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Аттила был разбит окончательно?|Was Attila finished?
+В 451 году на Каталаунских полях погиб король Теодорих. Вестготы провозгласили королём его сына Торисмунда. Аттила отступил из Галлии, но увёл с собой армию. Теперь между гуннами и Италией стояли Альпы.|King Theodoric died on the Catalaunian Plains in 451. The Visigoths acclaimed his son Thorismund as king. Attila withdrew from Gaul with his army still intact. The Alps lay between the Huns and Italy.
+
+233 V 381,383,397 42:381,397 76:397,383 170:383,381 182:2
+Посольство к Аттиле|An embassy to Attila
+Приведи к вождю гуннов посла в церковном облачении.|Send a churchman to meet the Hun leader.
+Через год Аттила перешёл Альпы. Западом правит Валентиниан III. Когда он был ребёнком, за него правила мать Галла Плацидия, бывшая пленница готов. Теперь он сам шлёт к Аттиле послов. Среди них Лев, епископ Рима.|A year later Attila crossed the Alps. Valentinian III rules the West. When he was a child his mother Galla Placidia, once a captive of the Goths, ruled for him. Now he sends envoys to Attila. Among them is Leo, bishop of Rome.
+Ворота/Кто защищает город от Аттилы?/Ворота — Аттила, Воин./Кто защищает город от Аттилы?/Города под угрозой.|Gate/Who faces Attila at the gate?/Gate — Attila, Soldier./Who faces Attila at the gate?/Cities threatened.
+Вилла/Кому воин передаст поручение Валентиниана?/Вилла — Воин, Лев./Кому воин передаст поручение Валентиниана?/Лев в пути.|Villa/Who receives orders from the soldier?/Villa — Soldier, Leo./Who receives orders from the soldier?/Leo sets out.
+Переправа/С кем Лев встретится у реки?/Переправа — Лев, Аттила./С кем Лев встретится у реки?/Гунны повернули назад.|Crossing/Who meets Leo?/Crossing — Leo, Attila./Who meets Leo?/The Huns turn back.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Одними словами остановил армию?|Did words alone stop him?
+В 452 году после встречи с послами Аттила ушёл из Италии. Мы не знаем, что именно сказал Лев. Вероятно, гуннам также мешали голод, болезни и угроза удара с Востока.|Attila withdrew after the meeting in 452. Leo's words are unknown. Hunger, disease and eastern pressure probably mattered too.
+
+234 V 380,392,397,384 215:380,397 167:380,392 217:380,384 182:2
+Враг в тронном зале|An enemy in the throne room
+Выясни, почему Аэцию было опаснее во дворце, чем в бою.|Find out why the palace was more dangerous for Aetius than the battlefield.
+Вспомним битву в Галлии. Тогда солдаты Аэция остановили гуннов. Прошло три года. Аттила умер, а Валентиниан III теперь боится самого Аэция. Что, если преданные полководцу солдаты захотят видеть на троне его?|Think back to the battle in Gaul. The soldiers of Aetius helped stop the Huns. Three years have passed. Attila is dead and Valentinian III now fears Aetius himself. What if his loyal soldiers want their general on the throne?
+Каталаунские поля/С кем Аэций воевал в Галлии на одной стороне?/Каталаунские поля — Аэций, Воин./С кем Аэций воевал в Галлии на одной стороне?/Солдаты помнят победу.|Catalaunian Plains/Who fought beside Aetius?/Catalaunian Plains — Aetius, Soldier./Who fought beside Aetius?/Troops remember.
+Коридор/Кто передаст Аэцию бумаги по пути на приём?/Коридор — Аэций, Чиновник./Кто передаст Аэцию бумаги по пути на приём?/Отчёт готов.|Corridor/Who hands over the report?/Corridor — Aetius, Clerk./Who hands over the report?/Report ready.
+Тронный зал/Кто напал на Аэция во время доклада?/Тронный зал — Аэций, Валентиниан./Кто напал на Аэция во время доклада?/Аэций погиб.|Throne room/Who attacks during the report?/Throne room — Aetius, Valentinian./Who attacks during the report?/Aetius dies.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Что потерял Валентиниан?|What did Valentinian lose?
+В 454 году на аудиенции Валентиниан сам напал на Аэция и убил его с помощью придворных. Через полгода бывшие люди Аэция убили императора. На Западе снова началась борьба за трон.|In 454 Valentinian attacked Aetius at court and killed him with courtiers' help. Six months later men formerly loyal to Aetius killed the emperor.
+
+235 V 396,383,379,165 214:379,165 42:379,383 75:379,396,165 182:2
+Корабли с пленниками|Ships full of captives
+Проследи путь флота из Африки в Рим и узнай, кого увозят обратно.|Follow the fleet to Rome and find who sails back.
+В Риме убит Валентиниан III. Король вандалов Гейзерих выходит в море. Навстречу ему идёт папа Лев. Когда-то после встречи с ним отступил Аттила.|Valentinian is dead. Geiseric sails. Pope Leo goes out to meet him as he once met Attila.
+Карфаген/Кто выведет флот Гейзериха из Африки?/Карфаген — Гейзерих, Моряк./Кто выведет флот Гейзериха из Африки?/Флот идёт в Италию.|Carthage/Who sails with Geiseric?/Carthage — Geiseric, Sailor./Who sails with Geiseric?/Fleet bound for Italy.
+Ворота/Кто попросит короля пощадить Рим?/Ворота — Гейзерих, Лев./Кто попросит короля пощадить Рим?/Король входит в город.|Gate/Who pleads for Rome?/Gate — Geiseric, Leo./Who pleads for Rome?/The king enters.
+Порт/Кого король и моряк увозят из Италии?/Порт — Гейзерих, Беженка, Моряк./Кого король и моряк увозят из Италии?/Пленники на борту.|Port/Who is carried off?/Port — Geiseric, Refugee, Sailor./Who is carried off?/Captives aboard.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Получилось ли во второй раз?|Did it work again?
+В 455 году вандалы две недели грабили Рим. По рассказу современника Проспера, Лев убедил Гейзериха пощадить город от пожаров и убийств. Но в Карфаген увезли множество пленников, в том числе семью императора.|Vandals looted Rome for two weeks in 455. Prosper credits Leo with limiting fires and killings. Many captives including the imperial family went to Carthage.
+
+236 V 385,379,397,165 41:385,397 75:385,165 216:165,379 182:2
+Поход без отплытия|A voyage cut short
+Сорви попытку Майориана вернуть Африку ещё до выхода в море.|Stop Majorian before he sails for Africa.
+Вандалы пришли грабить Рим из Карфагена. Теперь западный император Майориан хочет отвоевать этот порт. Флот собирается в Испании. У короля вандалов Гейзериха ещё есть время сорвать поход.|The Vandals sailed from Carthage to sack Rome. Western emperor Majorian wants that port back. His fleet is gathering in Spain. The Vandal king Geiseric still has time to stop it.
+Лагерь/Кого Майориан поведёт в поход?/Лагерь — Майориан, Воин./Кого Майориан поведёт в поход?/Войско готово.|Camp/Who marches with Majorian?/Camp — Majorian, Soldier./Who marches with Majorian?/Army ready.
+Порт/Кто покажет императору корабли?/Порт — Майориан, Моряк./Кто покажет императору корабли?/Суда у причала.|Port/Who shows the fleet?/Port — Majorian, Sailor./Who shows the fleet?/Ships at anchor.
+Атака на флот/Кто застанет моряка врасплох?/Атака на флот — Моряк, Гейзерих./Кто застанет моряка врасплох?/Часть судов захвачена.|Fleet attack/Who surprises the sailor?/Fleet attack — Sailor, Geiseric./Who surprises the sailor?/Ships seized.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Чем обернулась потеря флота?|What did the fleet cost him?
+В 460 году вандалы захватили часть кораблей у берегов Испании. Майориан отменил поход и заключил мир. На следующий год полководец Рицимер сверг императора. Вскоре Майориана казнили.|In 460 the Vandals captured ships off Spain. Majorian abandoned the expedition and made peace. The following year his general Ricimer deposed him. Majorian was soon executed.
+
+237 V 386,379,165 204:386,165 214:386,379 216:379,165 182:2
+Передышка у мыса Бон|A pause at Cape Bon
+Выиграй для Гейзериха время, чтобы поджечь вражеский флот.|Buy Geiseric time to burn the enemy fleet.
+Восемь лет назад вандалы сорвали поход Майориана. Теперь Запад и Восток вместе пытаются вернуть Карфаген. Флот с Востока под началом Василиска уже близко. Вандалы просят отсрочку. Ветер дует в сторону римских кораблей.|Eight years ago the Vandals stopped Majorian’s expedition. Now East and West are trying together to recover Carthage. The eastern fleet under Basiliscus is close. The Vandals ask for time. The wind blows towards the Roman ships.
+Босфор/Кто ведёт моряка с Босфора?/Босфор — Василиск, Моряк./Кто ведёт моряка с Босфора?/Восточный флот вышел.|Bosporus/Who commands the sailor?/Bosporus — Basiliscus, Sailor./Who commands the sailor?/Eastern fleet departs.
+Карфаген/Кто просит Василиска подождать?/Карфаген — Василиск, Гейзерих./Кто просит Василиска подождать?/Василиск ждёт.|Carthage/Who asks for time?/Carthage — Basiliscus, Geiseric./Who asks for time?/Basiliscus waits.
+Атака на флот/Кто направит огонь на моряка?/Атака на флот — Гейзерих, Моряк./Кто направит огонь на моряка?/Флот охвачен огнём.|Fleet attack/Who sends fire at the sailor?/Fleet attack — Geiseric, Sailor./Who sends fire at the sailor?/The fleet burns.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Как ветер решил исход похода?|How did wind decide it?
+В 468 году у мыса Бон вандалы пустили по ветру горящие суда. Тесно стоявшие римские корабли вспыхнули. Дорогой поход обеих половин империи провалился. Запад так и не вернул себе налоги Карфагена.|In 468 the Vandals sent burning ships downwind at Cape Bon. The crowded Roman fleet caught fire. The costly joint expedition failed. The West never recovered the tax revenues of Carthage.
+
+238 V 397,387,388 217:387,388 41:388,397 75:397,387 182:2
+Император за морем|Emperor overseas
+Отдай армию Оресту и оставь Непоту только путь к морю.|Give Orestes the army and leave Nepos a sea escape.
+После провала похода на Карфаген в Италии один за другим меняются императоры. Теперь на троне Юлий Непот. Он доверил армию Оресту, а тот повёл солдат на Равенну, где живёт сам Непот.|Since the failed attack on Carthage, Italy has seen one emperor after another. Julius Nepos now holds the throne. He trusts Orestes with his army. Orestes marches it on Ravenna, where Nepos lives.
+Тронный зал/Кому Непот доверит армию?/Тронный зал — Непот, Орест./Кому Непот доверит армию?/Орест назначен.|Throne room/Who gets command?/Throne room — Nepos, Orestes./Who gets command?/Orestes appointed.
+Лагерь/Кто пойдёт за Орестом к Равенне?/Лагерь — Орест, Воин./Кто пойдёт за Орестом к Равенне?/Войско за Ореста.|Camp/Who follows Orestes?/Camp — Orestes, Soldier./Who follows Orestes?/Troops back Orestes.
+Порт/Кого воин вытеснит к кораблям?/Порт — Воин, Непот./Кого воин вытеснит к кораблям?/Непот отплывает.|Port/Who flees the soldier?/Port — Soldier, Nepos./Who flees the soldier?/Nepos sails.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Непот лишился титула?|Did he lose his title?
+В 475 году Юлий Непот бежал из Равенны в Далмацию, на другой берег Адриатики. В Константинополе его по-прежнему считали законным императором Запада. Но в Италии армия слушалась Ореста. Теперь он мог решать, кого посадить на трон.|In 475 Julius Nepos fled Ravenna for Dalmatia across the Adriatic. Constantinople still regarded him as the rightful western emperor. In Italy, though, the army obeyed Orestes. He could now choose who would sit on the throne.
+
+239 V 397,388,389 41:388,397 167:388,389 217:388,389 182:2
+Трон для сына|A throne for a son
+Оставь армию отцу, а императорский титул отдай сыну.|Give the father the army and the son the title.
+Орест выгнал из Италии императора Непота. Все ждут, что полководец сам займёт трон. Но во дворце есть ещё один кандидат — его юный сын Ромул.|Orestes has driven Nepos from Italy. Everyone expects him to take the throne. His young son Romulus is waiting nearby.
+Лагерь/Кто поддерживает Ореста в войске?/Лагерь — Орест, Воин./Кто поддерживает Ореста в войске?/Отец командует.|Camp/Who supports Orestes?/Camp — Orestes, Soldier./Who supports Orestes?/Father commands.
+Коридор/Кому Орест принесёт пурпурный плащ?/Коридор — Орест, Ромул./Кому Орест принесёт пурпурный плащ?/Сын готов к выходу.|Corridor/Who receives the purple cloak?/Corridor — Orestes, Romulus./Who receives the purple cloak?/The boy is ready.
+Тронный зал/Кто возведёт мальчика на трон?/Тронный зал — Орест, Ромул./Кто возведёт мальчика на трон?/Ромул стал императором.|Throne room/Who installs the boy?/Throne room — Orestes, Romulus./Who installs the boy?/Romulus is emperor.
+Арена/Эта сцена здесь лишняя.|Arena/This scene does not belong here.
+Почему его прозвали Августулом?|Why Augustulus?
+В 475 году Орест возвёл сына на престол, а сам сохранил реальную власть. Мальчик носил имя Ромул Август. Августул значит «маленький Август». В Константинополе его императором так и не признали.|In 475 Orestes installed his son while keeping power. The boy was called Romulus Augustus. Augustulus means little Augustus. Constantinople never recognised him.
+
+240 V 397,390,389,391 41:390,397 217:390,389,397 205:397,391 218:2
+Последний Ромул|The last Romulus
+Свергни Ромула. Кому достанутся знаки власти?|Remove Romulus and find a new home overseas for the imperial insignia.
+По легенде, первым царём Рима был Ромул. Через двенадцать веков на троне мальчик с тем же именем. Его отец отказался дать солдатам землю. Они подняли мятеж во главе с Одоакром. На Востоке правит император Зенон.|Rome's legendary first king was Romulus. Twelve centuries later a boy of that name rules in Ravenna. His father refused soldiers land. They chose Odoacer as leader. Zeno still rules in Constantinople.
+Лагерь/Кого воин выберет вождём?/Лагерь — Одоакр, Воин./Кого воин выберет вождём?/Войско за Одоакра.|Camp/Who leads the soldier?/Camp — Odoacer, Soldier./Who leads the soldier?/Odoacer leads.
+Тронный зал/Кого Одоакр и его воин заставят отречься?/Тронный зал — Одоакр, Ромул, Воин./Кого Одоакр и его воин заставят отречься?/Ромул снял знаки власти.|Throne room/Whom does Odoacer depose before the soldier?/Throne room — Odoacer, Romulus, Soldier./Whom does Odoacer depose before the soldier?/Romulus gives up power.
+Дворец/Кому воин доставит знаки власти на Восток?/Дворец — Воин, Зенон./Кому воин доставит знаки власти на Восток?/Знаки власти у Зенона.|Palace/Who receives the insignia in the East?/Palace — Soldier, Zeno./Who receives the insignia in the East?/Zeno has the insignia.
+Неаполь/Эта сцена здесь лишняя.|Naples/This scene does not belong here.
+Что закончилось в 476 году?|What ended in 476?
+В 476 году Одоакр сверг Ромула, но сохранил ему жизнь. В Италии нового императора не выбрали. Знаки власти отправили Зенону в Константинополь. В Далмации Непот носил титул до гибели в 480 году. На Востоке Римская империя просуществовала ещё почти тысячу лет.|In 476 Odoacer deposed Romulus but spared his life. Italy chose no new emperor. The imperial insignia went to Zeno in Constantinople. In Dalmatia Nepos kept his title until his death in 480. In the East the Roman Empire survived for nearly another thousand years.

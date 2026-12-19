@@ -1,0 +1,56 @@
+{
+ "id": "vr_21x2",
+ "epoch": "vietnam_redesign",
+ "order": 520,
+ "act": "Акт III · Первые династии",
+ "panels": 3,
+ "cover": "vr_21x2_s0",
+ "music": "vietnam_tension",
+ "scenes": [
+  "vr_21x2_s2",
+  "vr_21x2_s1",
+  "vr_21x2_s0",
+  "vr_21x2_s3"
+ ],
+ "characters": [
+  "vr_21x2_c0",
+  "vr_21x2_c1",
+  "vr_21x2_c2"
+ ],
+ "solution": [
+  {
+   "scene": "vr_21x2_s0",
+   "characters": [
+    "vr_21x2_c1",
+    "vr_21x2_c2"
+   ]
+  },
+  {
+   "scene": "vr_21x2_s1",
+   "characters": [
+    "vr_21x2_c0",
+    "vr_21x2_c1"
+   ]
+  },
+  {
+   "scene": "vr_21x2_s2",
+   "characters": [
+    "vr_21x2_c1",
+    "vr_21x2_c2"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "vr_21x2_c1",
+     "is": "vr_21x2_done2"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

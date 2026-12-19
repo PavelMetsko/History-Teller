@@ -1,0 +1,56 @@
+{
+ "id": "rr_3",
+ "epoch": "rome_redesign",
+ "order": 30,
+ "act": "Легенды царского Рима",
+ "panels": 3,
+ "cover": "rr_ref_gate",
+ "music": "italy_tension",
+ "scenes": [
+  "rr_ref_market",
+  "rr_ref_gate",
+  "rr_ref_hall",
+  "rr_ref_grove"
+ ],
+ "characters": [
+  "rr_ref_r",
+  "rr_ref_v",
+  "rr_ref_p"
+ ],
+ "solution": [
+  {
+   "scene": "rr_ref_gate",
+   "characters": [
+    "rr_ref_v",
+    "rr_ref_p"
+   ]
+  },
+  {
+   "scene": "rr_ref_grove",
+   "characters": [
+    "rr_ref_r",
+    "rr_ref_p"
+   ]
+  },
+  {
+   "scene": "rr_ref_hall",
+   "characters": [
+    "rr_ref_r",
+    "rr_ref_v"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "rr_ref_r",
+     "is": "senate"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "legend"
+ }
+}

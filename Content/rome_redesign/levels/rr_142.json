@@ -1,0 +1,58 @@
+{
+ "id": "rr_142",
+ "epoch": "rome_redesign",
+ "order": 1420,
+ "act": "Октавиан и Август",
+ "panels": 3,
+ "cover": "rr_k142_s0",
+ "music": "italy_battle",
+ "scenes": [
+  "rr_k142_s2",
+  "rr_k142_s1",
+  "rr_k142_s0",
+  "rr_k142_s3"
+ ],
+ "characters": [
+  "rr_k142_c165",
+  "rr_k142_c297",
+  "rr_k142_c296",
+  "rr_k142_c293"
+ ],
+ "solution": [
+  {
+   "scene": "rr_k142_s0",
+   "characters": [
+    "rr_k142_c296",
+    "rr_k142_c165"
+   ]
+  },
+  {
+   "scene": "rr_k142_s1",
+   "characters": [
+    "rr_k142_c165",
+    "rr_k142_c293"
+   ]
+  },
+  {
+   "scene": "rr_k142_s2",
+   "characters": [
+    "rr_k142_c293",
+    "rr_k142_c297",
+    "rr_k142_c296"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "rr_k142_c293",
+     "is": "rr_k142_done2"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

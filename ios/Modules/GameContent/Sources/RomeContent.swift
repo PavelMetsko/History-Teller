@@ -7,6 +7,7 @@ public enum RomeContent {
     public struct Pack {
         public let db: ContentDb
         public let levels: [LevelDef]
+        public let demo: LevelDef?
 
         /// Уровни одной главы-эпохи, отсортированные по хронологии.
         public func levels(epoch: String) -> [LevelDef] {
@@ -192,8 +193,16 @@ public enum RomeContent {
             guard let raw = try? json("content/levels/\(id).json", bundled: id) else { continue }
             levels.append(try ContentDb.loadLevel(raw))
         }
+        // The onboarding puzzle may be in core without being a playable campaign level.
+        let playableCount = levels.count
+        if let id = sync.demoLevelId, !sync.isLevelDisabled(id),
+           !levels.contains(where: { $0.id == id }),
+           let raw = sync.text("content/levels/\(id).json") {
+            levels.append(try ContentDb.loadLevel(raw))
+        }
         localize(db, &levels)
-        return Pack(db: db, levels: levels.sorted { $0.order < $1.order })
+        let demo = levels.first { $0.id == sync.demoLevelId }
+        return Pack(db: db, levels: levels.prefix(playableCount).sorted { $0.order < $1.order }, demo: demo)
     }
 
     /// Накладывает тексты из каталога на имена, сцены и уровни (движок сравнивает по id —

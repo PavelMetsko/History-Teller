@@ -1,0 +1,58 @@
+{
+ "id": "rr_116",
+ "epoch": "rome_redesign",
+ "order": 1160,
+ "act": "От Спартака до мартовских ид",
+ "panels": 3,
+ "cover": "rr_k116_s0",
+ "music": "italy_tension",
+ "scenes": [
+  "rr_k116_s1",
+  "rr_k116_s3",
+  "rr_k116_s0",
+  "rr_k116_s2"
+ ],
+ "characters": [
+  "rr_k116_c255",
+  "rr_k116_c244",
+  "rr_k116_c254",
+  "rr_k116_c256"
+ ],
+ "solution": [
+  {
+   "scene": "rr_k116_s0",
+   "characters": [
+    "rr_k116_c255",
+    "rr_k116_c244"
+   ]
+  },
+  {
+   "scene": "rr_k116_s1",
+   "characters": [
+    "rr_k116_c255",
+    "rr_k116_c256"
+   ]
+  },
+  {
+   "scene": "rr_k116_s2",
+   "characters": [
+    "rr_k116_c256",
+    "rr_k116_c254",
+    "rr_k116_c255"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "rr_k116_c256",
+     "is": "rr_k116_done2"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

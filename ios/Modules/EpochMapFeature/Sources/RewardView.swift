@@ -8,6 +8,7 @@ import GameProgress
 /// часть цикла — здесь: игрок видит, что каждый эпизод двигает его вперёд.
 public struct RewardView: View {
     let reward: Meta.SolveReward
+    let actor: String?
     let levelTitle: String
     let coverSceneId: String?
     let chapterTitle: String
@@ -26,11 +27,12 @@ public struct RewardView: View {
     @State private var flameBump = false
     @State private var showExtras = false
 
-    public init(reward: Meta.SolveReward, levelTitle: String, coverSceneId: String?,
+    public init(reward: Meta.SolveReward, levelTitle: String, coverSceneId: String?, actor: String? = nil,
                 chapterTitle: String, chapterDone: Int, chapterTotal: Int, hasNext: Bool,
                 onNext: @escaping () -> Void, onMap: @escaping () -> Void) {
         self.reward = reward
         self.levelTitle = levelTitle
+        self.actor = actor
         self.coverSceneId = coverSceneId
         self.chapterTitle = chapterTitle
         self.chapterDone = chapterDone
@@ -84,6 +86,11 @@ public struct RewardView: View {
                     }
                 }
                 .frame(width: 190, height: 140).clipped()
+                if let actor {
+                    Image.character(actor).resizable().scaledToFit()
+                        .frame(height: 128).padding(.bottom, 15)
+                        .rotationEffect(.degrees(cardFlip * -0.22), anchor: .bottom)
+                }
                 Text(levelTitle)
                     .font(.dsSerif(13)).foregroundStyle(DS.Palette.paper)
                     .lineLimit(2).multilineTextAlignment(.center)
@@ -132,6 +139,10 @@ public struct RewardView: View {
                     .foregroundStyle(DS.Palette.gold)
                     .shadow(color: .black.opacity(0.2), radius: 1, y: 1)
                     .contentTransition(.numericText())
+                if reward.checkpointXP > 0 {
+                    Label("+\(reward.checkpointXP)", systemImage: "flag.fill")
+                        .font(.dsCaption(14)).foregroundStyle(DS.Palette.ribbon)
+                }
                 if reward.noHint {
                     Image(systemName: "lightbulb.slash.fill").font(.system(size: 14)).foregroundStyle(DS.Palette.success)
                 }
@@ -208,8 +219,7 @@ public struct RewardView: View {
                     .font(.dsBody())
                     .foregroundStyle(DS.Palette.paper)
                     .padding(.horizontal, 22).padding(.vertical, 11)
-                    .background(Capsule().fill(DS.Palette.maroon))
-                    .overlay(Capsule().strokeBorder(DS.Palette.gold.opacity(0.7), lineWidth: 2))
+                    .background(TheatreRibbon().fill(DS.Palette.ribbon))
                 }
                 .buttonStyle(.plain)
             }

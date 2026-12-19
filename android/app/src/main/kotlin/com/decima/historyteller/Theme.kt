@@ -47,20 +47,20 @@ object Fonts {
 fun BookPage(modifier: Modifier = Modifier, content: @Composable BoxScope.() -> Unit) {
     Box(
         modifier
-            .shadow(14.dp, RoundedCornerShape(22.dp))
-            .clip(RoundedCornerShape(22.dp))
+            .shadow(4.dp, RoundedCornerShape(5.dp))
+            .clip(RoundedCornerShape(5.dp))
             .drawBehind {
-                drawRoundRect(Palette.paper, cornerRadius = androidx.compose.ui.geometry.CornerRadius(22.dp.toPx()))
+                drawRoundRect(Palette.paper, cornerRadius = androidx.compose.ui.geometry.CornerRadius(5.dp.toPx()))
                 drawRoundRect(
-                    Palette.paperEdge, cornerRadius = androidx.compose.ui.geometry.CornerRadius(22.dp.toPx()),
+                    Palette.paperEdge, cornerRadius = androidx.compose.ui.geometry.CornerRadius(5.dp.toPx()),
                     style = Stroke(width = 6.dp.toPx())
                 )
                 drawRoundRect(
-                    Palette.ink.copy(alpha = 0.45f),
-                    cornerRadius = androidx.compose.ui.geometry.CornerRadius(22.dp.toPx()),
+                    Palette.ink.copy(alpha = 0.8f),
+                    cornerRadius = androidx.compose.ui.geometry.CornerRadius(5.dp.toPx()),
                     style = Stroke(width = 2.dp.toPx())
                 )
-                goldCorners(inset = 10.dp.toPx(), length = 16.dp.toPx(), thickness = 5.dp.toPx())
+
             },
         content = content
     )
@@ -95,6 +95,21 @@ object RibbonShape : Shape {
             lineTo(size.width, size.height)
             lineTo(size.width / 2f, size.height - notch)
             lineTo(0f, size.height)
+            close()
+        })
+    }
+}
+
+internal object TheatreRibbon : Shape {
+    override fun createOutline(size: Size, layoutDirection: LayoutDirection, density: Density): Outline {
+        val n = minOf(size.width * .08f, size.height * .18f)
+        return Outline.Generic(Path().apply {
+            moveTo(0f, 0f)
+            lineTo(size.width, 0f)
+            lineTo(size.width - n, size.height / 2)
+            lineTo(size.width, size.height)
+            lineTo(0f, size.height)
+            lineTo(n, size.height / 2)
             close()
         })
     }

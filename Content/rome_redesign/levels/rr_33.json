@@ -1,0 +1,57 @@
+{
+ "id": "rr_33",
+ "epoch": "rome_redesign",
+ "order": 330,
+ "act": "Ранняя республика",
+ "panels": 3,
+ "cover": "rr_k33_s0",
+ "music": "italy_battle",
+ "scenes": [
+  "rr_k33_s3",
+  "rr_k33_s0",
+  "rr_k33_s2",
+  "rr_k33_s1"
+ ],
+ "characters": [
+  "rr_k33_c86",
+  "rr_k33_c84",
+  "rr_k33_c85",
+  "rr_k33_c97"
+ ],
+ "solution": [
+  {
+   "scene": "rr_k33_s0",
+   "characters": [
+    "rr_k33_c84",
+    "rr_k33_c97"
+   ]
+  },
+  {
+   "scene": "rr_k33_s1",
+   "characters": [
+    "rr_k33_c84",
+    "rr_k33_c85"
+   ]
+  },
+  {
+   "scene": "rr_k33_s2",
+   "characters": [
+    "rr_k33_c84",
+    "rr_k33_c86"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "rr_k33_c84",
+     "is": "rr_k33_done2"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "legend"
+ }
+}

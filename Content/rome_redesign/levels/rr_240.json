@@ -1,0 +1,58 @@
+{
+ "id": "rr_240",
+ "epoch": "rome_redesign",
+ "order": 2400,
+ "act": "Последние десятилетия Западной империи",
+ "panels": 3,
+ "cover": "rr_k240_s2",
+ "music": "italy_tension",
+ "scenes": [
+  "rr_k240_s2",
+  "rr_k240_s1",
+  "rr_k240_s3",
+  "rr_k240_s0"
+ ],
+ "characters": [
+  "rr_k240_c397",
+  "rr_k240_c390",
+  "rr_k240_c389",
+  "rr_k240_c391"
+ ],
+ "solution": [
+  {
+   "scene": "rr_k240_s0",
+   "characters": [
+    "rr_k240_c390",
+    "rr_k240_c397"
+   ]
+  },
+  {
+   "scene": "rr_k240_s1",
+   "characters": [
+    "rr_k240_c390",
+    "rr_k240_c389",
+    "rr_k240_c397"
+   ]
+  },
+  {
+   "scene": "rr_k240_s2",
+   "characters": [
+    "rr_k240_c397",
+    "rr_k240_c391"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "rr_k240_c397",
+     "is": "rr_k240_done2"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "id": "rr_53",
+ "epoch": "rome_redesign",
+ "order": 530,
+ "act": "Борьба за Италию",
+ "panels": 3,
+ "cover": "rr_k53_s0",
+ "music": "italy_battle",
+ "scenes": [
+  "rr_k53_s2",
+  "rr_k53_s3",
+  "rr_k53_s1",
+  "rr_k53_s0"
+ ],
+ "characters": [
+  "rr_k53_c145",
+  "rr_k53_c131",
+  "rr_k53_c144",
+  "rr_k53_c146"
+ ],
+ "solution": [
+  {
+   "scene": "rr_k53_s0",
+   "characters": [
+    "rr_k53_c144",
+    "rr_k53_c145"
+   ]
+  },
+  {
+   "scene": "rr_k53_s1",
+   "characters": [
+    "rr_k53_c145",
+    "rr_k53_c146"
+   ]
+  },
+  {
+   "scene": "rr_k53_s2",
+   "characters": [
+    "rr_k53_c144",
+    "rr_k53_c146"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "rr_k53_c144",
+     "is": "rr_k53_done2"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

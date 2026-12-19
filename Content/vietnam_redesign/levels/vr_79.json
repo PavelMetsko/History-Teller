@@ -1,0 +1,55 @@
+{
+ "id": "vr_79",
+ "epoch": "vietnam_redesign",
+ "order": 1920,
+ "act": "Акт X · Империя Нгуен",
+ "panels": 3,
+ "cover": "vr_79_s0",
+ "music": "vietnam_tension",
+ "scenes": [
+  "vr_79_s3",
+  "vr_79_s2",
+  "vr_79_s1",
+  "vr_79_s0"
+ ],
+ "characters": [
+  "vr_79_c0",
+  "vr_79_c2",
+  "vr_79_c1"
+ ],
+ "solution": [
+  {
+   "scene": "vr_79_s0",
+   "characters": [
+    "vr_79_c1",
+    "vr_79_c0"
+   ]
+  },
+  {
+   "scene": "vr_79_s1",
+   "characters": [
+    "vr_79_c0"
+   ]
+  },
+  {
+   "scene": "vr_79_s2",
+   "characters": [
+    "vr_79_c2",
+    "vr_79_c0"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "vr_79_c2",
+     "is": "vr_79_done2"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

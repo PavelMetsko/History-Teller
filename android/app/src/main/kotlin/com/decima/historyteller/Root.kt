@@ -77,10 +77,12 @@ fun Root(startLevel: String? = null) {
     val settings = remember { Settings(ctx) }
     var tick by remember { mutableIntStateOf(0) }
     var showSettings by remember { mutableStateOf(false) }
+    var requestedLanguage by remember { mutableStateOf<String?>(null) }
     /** Глава, для которой открыто окно «Без рекламы» (поглавная покупка). */
     var premiumEpoch by remember { mutableStateOf<String?>(null) }
     var showGift by remember { mutableStateOf(false) }
     /** Эпизод дня из чужой, ещё не скачанной главы: после загрузки её описаний — сразу в уровень. */
+    var dailyEntry by remember { mutableStateOf<String?>(null) }
     var levelAfterIndex by remember { mutableStateOf<String?>(null) }
     var screen by remember { mutableStateOf<Screen>(if (startLevel != null) Screen.Level(startLevel) else Screen.Menu) }
     // Первый запуск: выбор языка → онбординг (пропускаем при deep-link на уровень).
@@ -89,6 +91,7 @@ fun Root(startLevel: String? = null) {
     var showLangPicker by remember { mutableStateOf(false) }
     var showOnboarding by remember { mutableStateOf(false) }
     var loadingEpoch by remember { mutableStateOf<String?>(null) }
+    val mapAnchors = remember { mutableMapOf<String, String>() }
     var loadingLevel by remember { mutableStateOf<String?>(null) }
 
     // Системная кнопка «назад» повторяет навигацию лент; на Меню — выход из app (не перехватываем).
@@ -131,10 +134,9 @@ fun Root(startLevel: String? = null) {
         if (ContentSync.isLevelReady(id)) screen = Screen.Level(id) else loadingLevel = id
     }
 
-    // Подарок дня — при открытии меню, если сегодня ещё не забирали. Не поверх выбора языка
-    // и онбординга: новичок увидит его сразу после них.
+    // The first puzzle comes before the first gift popup.
     LaunchedEffect(booted, screen, showLangPicker, showOnboarding) {
-        if (booted && screen == Screen.Menu && !showLangPicker && !showOnboarding && Meta.giftAvailable) showGift = true
+        if (booted && screen == Screen.Menu && !showLangPicker && !showOnboarding && Meta.xp > 0 && Meta.giftAvailable) showGift = true
     }
 
     // Отступы под системные панели и вырез — один раз на всё приложение, после фона: подложка
@@ -162,13 +164,30 @@ fun Root(startLevel: String? = null) {
             Box(Modifier.width(maxWidth).height(stageH).align(Alignment.Center)) {
                 key(tick) {
                     when (val s = screen) {
-                        Screen.Menu -> MenuScreen(
+                        Screen.Menu -> {
+                        val target = storyTarget(
+                            ContentSync.availableChapters().map { it.id to it.levels },
+                            Meta.prefString("ht.meta.storyChapter"), Meta.lastLevel, L10n.lang,
+                            progress::isCompleted, ContentSync::isLevelDisabled)
+                        MenuScreen(
+                            target = target,
+                            onChapters = { screen = Screen.Chapters },
                             progress = progress,
-                            onPlay = { screen = Screen.Chapters },
+                            onPlay = {
+                                if (target == null) screen = Screen.Chapters
+                                else {
+                                    dailyEntry = null
+                                    Telemetry.track(if (target.resume) "story_resume" else "story_begin", target.id, target.chapter)
+                                    if (ContentSync.isChapterIndexReady(target.chapter) && GameContent.level(target.id) != null)
+                                        openLevel(target.id)
+                                    else { levelAfterIndex = target.id; loadingEpoch = target.chapter }
+                                }
+                            },
                             onAlbum = { screen = Screen.Album },
                             onSettings = { showSettings = true },
                             onReset = { progress.reset(); Meta.reset(); Daily.invalidate(); tick++ },
                             onDaily = { ch, id ->
+                                dailyEntry = id
                                 Telemetry.track("daily_open", id, ch)
                                 // Эпизод дня обходит линейный замок главы: открываем его напрямую.
                                 if (GameContent.level(id) != null && ContentSync.isChapterIndexReady(ch)) openLevel(id)
@@ -176,6 +195,7 @@ fun Root(startLevel: String? = null) {
                             },
                             onRestoreStreak = { restoreStreak() },
                             onStreak = { screen = Screen.Streak })
+                        }
                         Screen.Streak -> StreakRoadScreen(onRestore = { restoreStreak() }, onBack = { screen = Screen.Menu })
                         Screen.Album -> AlbumScreen(progress = progress, onBack = { screen = Screen.Menu })
                         Screen.Chapters -> ChaptersScreen(
@@ -191,17 +211,30 @@ fun Root(startLevel: String? = null) {
                                     ids.firstOrNull { progress.isUnlocked(it, ids) && !progress.isCompleted(it) })
                             }
                             MapScreen(
-                                epoch = s.epoch, progress = progress,
+                                anchor = mapAnchors[s.epoch], epoch = s.epoch, progress = progress,
                                 onNoAds = { premiumEpoch = s.epoch },
                                 // С 4.0 все главы бесплатны: замок — только линейный, внутри главы.
                                 // Обычно фон успевает раньше игрока и экран загрузки не нужен;
                                 // если нет — ждём здесь, а не перед входом в главу.
-                                onSelect = { id -> openLevel(id) },
+                                onSelect = { id -> dailyEntry = null; openLevel(id) },
                                 onBack = { ContentSync.cancelPrefetch(); screen = Screen.Chapters })
                         }
                         is Screen.Level -> {
                           val epoch = GameContent.level(s.id)?.epoch ?: "rome"
+                          // A preview jump must not grant XP or unlock the following level.
+                          val reviewing = remember(s.id) {
+                              ContentSync.isReviewBuild && isStoryChapter(epoch, s.id) &&
+                                  !progress.isUnlocked(s.id, GameContent.levels(epoch).map { it.id })
+                          }
                           LaunchedEffect(s.id) {
+                              mapAnchors[epoch] = s.id
+                              if (isStoryChapter(epoch, s.id)) ContentSync.prefetchChapter(ctx, epoch, s.id)
+                              if (reviewing) return@LaunchedEffect
+                              if (dailyEntry != s.id && !progress.isCompleted(s.id)) {
+                                  Meta.putPrefString("ht.meta.storyChapter", epoch)
+                              } else if (Meta.prefString("ht.meta.storyChapter") == null) {
+                                  Meta.putPrefString("ht.meta.storyChapter", "")
+                              }
                               Meta.lastLevel = s.id
                               Telemetry.track("level_start", s.id, epoch)
                           }
@@ -221,11 +254,14 @@ fun Root(startLevel: String? = null) {
                           BoardScreen(
                             levelId = s.id,
                             nextLevelId = nextId,
-                            onSolved = {
+                            onSolved = solve@{
+                                if (reviewing) return@solve null
                                 val first = !progress.isCompleted(s.id)
                                 // Эпизод дня — до отметки «пройден»: пул дня пройденные исключает.
                                 val daily = Daily.isDaily(progress, s.id)
-                                val r = Meta.recordSolve(s.id, firstSolve = first, isDaily = daily)
+                                val checkpoint = ContentSync.manifest?.checkpoint(s.id) { it == s.id || progress.isCompleted(it) }
+                                val bonus = checkpoint?.takeIf { it.marks.all { mark -> mark } }?.bonus ?: 0
+                                val r = Meta.recordSolve(s.id, firstSolve = first, isDaily = daily, checkpointXP = bonus)
                                 progress.markCompleted(s.id)
                                 Meta.noteLevelFinished()
                                 Telemetry.track("level_complete", s.id, epoch)
@@ -235,6 +271,7 @@ fun Root(startLevel: String? = null) {
                                 if (first) r else null
                             },
                             onExit = { toMap() },
+                            onContinue = { nextId?.let { openLevel(it) } ?: toMap() },
                             onRewardDone = { goNext ->
                                 val activity = ctx as? android.app.Activity
                                 AdService.showInterstitialIfDue(activity, progress.solvedCount(allLevelIds()), s.id, epoch) {
@@ -251,13 +288,10 @@ fun Root(startLevel: String? = null) {
             }
         }
 
-        if (showSettings) SettingsScreen(
+        if (showSettings) key(tick) { SettingsScreen(
             settings = settings,
-            onLangChange = { code ->
-                GameContent.load(ctx.assets, langOverride = code.ifEmpty { null })
-                tick++   // перерисовать экраны под новым языком
-            },
-            onClose = { showSettings = false })
+            onLangChange = { code -> requestedLanguage = code },
+            onClose = { showSettings = false }) }
 
         if (showGift && screen == Screen.Menu && !showLangPicker && !showOnboarding) GiftPopup(onClaimed = { showGift = false })
 
@@ -275,8 +309,10 @@ fun Root(startLevel: String? = null) {
                     loadingEpoch = null
                     // Пришли из эпизода дня — сразу в уровень, мимо карты и её линейного замка.
                     val target = levelAfterIndex; levelAfterIndex = null
-                    if (target != null && GameContent.level(target) != null) openLevel(target)
-                    else screen = Screen.Map(ep)
+                    if (target != null) {
+                        if (ContentSync.isChapterIndexReady(ep) && GameContent.level(target) != null &&
+                            !ContentSync.isLevelDisabled(target)) openLevel(target)
+                    } else if (ContentSync.isChapterIndexReady(ep)) screen = Screen.Map(ep)
                     tick++
                 })
         }
@@ -293,12 +329,26 @@ fun Root(startLevel: String? = null) {
         }
 
         // Первый запуск: выбор языка → онбординг.
-        if (showLangPicker) LanguagePickerScreen(onSelect = { code ->
-            settings.lang = code
-            GameContent.load(ctx.assets, code)
-            tick++
-            showLangPicker = false; showOnboarding = true
-        })
+        if (showLangPicker) LanguagePickerScreen(onSelect = { code -> requestedLanguage = code })
+        requestedLanguage?.let { code ->
+            androidx.compose.ui.window.Dialog(onDismissRequest = { requestedLanguage = null }) {
+                androidx.compose.material3.CircularProgressIndicator(color = Palette.gold)
+            }
+            LaunchedEffect(code) {
+                if (ContentSync.ensureLanguage(code)) {
+                    GameContent.load(ctx.assets, code)
+                    settings.lang = code
+                    tick++
+                    if (showLangPicker) {
+                        showLangPicker = false
+                        showOnboarding = true
+                    }
+                } else {
+                    android.widget.Toast.makeText(ctx, L10n.s("ui.load_fail"), android.widget.Toast.LENGTH_LONG).show()
+                }
+                requestedLanguage = null
+            }
+        }
         if (showOnboarding) OnboardingScreen(onFinish = {
             settings.onboarded = true; showOnboarding = false
             (ctx as? android.app.Activity)?.let { ConsentService.start(it) }
@@ -396,7 +446,7 @@ private fun ChapterCard(ch: Chapter, progress: Progress, onTap: () -> Unit) {
 // ---- Карта уровней (акты + адаптивная сетка) ----
 @OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
 @Composable
-private fun MapScreen(epoch: String, progress: Progress, onNoAds: () -> Unit, onSelect: (String) -> Unit, onBack: () -> Unit) {
+private fun MapScreen(anchor: String?, epoch: String, progress: Progress, onNoAds: () -> Unit, onSelect: (String) -> Unit, onBack: () -> Unit) {
     val levels = GameContent.levels(epoch)
     val orderedIds = levels.map { it.id }
     val sections = remember(levels) {
@@ -416,6 +466,18 @@ private fun MapScreen(epoch: String, progress: Progress, onNoAds: () -> Unit, on
                     color = Palette.inkSoft, fontSize = 12.sp, fontFamily = Fonts.rounded,
                     modifier = Modifier.align(Alignment.CenterHorizontally))
                 // «Глава без рекламы» — только пока не куплена и цена приехала из Play.
+                val next = orderedIds.firstOrNull { !progress.isCompleted(it) && !ContentSync.isLevelDisabled(it) }
+                next?.let { ContentSync.manifest?.checkpoint(it, progress::isCompleted) }?.let { block ->
+                    Row(Modifier.align(Alignment.CenterHorizontally), verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                        block.marks.forEach { done ->
+                            Box(Modifier.size(12.dp).clip(CircleShape)
+                                .background(if (done) Palette.success else Palette.panel)
+                                .border(1.dp, Palette.ink, CircleShape))
+                        }
+                        Text("+${block.bonus} XP", color = Palette.ribbon, fontSize = 13.sp, fontWeight = FontWeight.Bold)
+                    }
+                }
                 val price = Billing.chapterPrice(epoch)
                 if (!Premium.adsFree(epoch) && price.isNotEmpty()) {
                     Row(Modifier.align(Alignment.CenterHorizontally).padding(top = 4.dp)
@@ -428,28 +490,33 @@ private fun MapScreen(epoch: String, progress: Progress, onNoAds: () -> Unit, on
                     }
                 }
                 Spacer(Modifier.height(10.dp))
-                // автоскролл к секции с текущим (открытым, но не пройденным) эпизодом — в т.ч. после «Дальше»
-                val listState = rememberLazyListState()
-                val targetSection = run {
-                    val targetId = orderedIds.firstOrNull { progress.isUnlocked(it, orderedIds) && !progress.isCompleted(it) }
-                    if (targetId == null) 0
-                    else sections.indexOfFirst { (_, e) -> e.any { it.second.id == targetId } }.coerceAtLeast(0)
-                }
-                LaunchedEffect(Unit) { if (targetSection > 0) listState.animateScrollToItem(targetSection) }
-                LazyColumn(state = listState, verticalArrangement = Arrangement.spacedBy(14.dp)) {
-                    items(sections) { (act, entries) ->
-                        Column {
-                            if (act != null) ActHeader(act)
-                            androidx.compose.foundation.layout.FlowRow(
-                                horizontalArrangement = Arrangement.spacedBy(16.dp),
-                                verticalArrangement = Arrangement.spacedBy(16.dp)
-                            ) {
-                                for ((idx, lv) in entries) {
-                                    LevelCard(
-                                        number = idx + 1, level = lv,
-                                        completed = progress.isCompleted(lv.id),
-                                        unlocked = progress.isUnlocked(lv.id, orderedIds),
-                                        onTap = { onSelect(lv.id) })
+                // Each lazy item is a row. A section can be much taller than the viewport.
+                BoxWithConstraints(Modifier.fillMaxSize()) {
+                    val columns = ((maxWidth + 16.dp) / 246.dp).toInt().coerceAtLeast(1)
+                    val rows = remember(sections, columns) {
+                        sections.flatMap { (act, entries) ->
+                            entries.chunked(columns).mapIndexed { index, row ->
+                                (if (index == 0) act else null) to row
+                            }
+                        }
+                    }
+                    val target = anchor?.takeIf { it in orderedIds }
+                        ?: orderedIds.firstOrNull { progress.isUnlocked(it, orderedIds) && !progress.isCompleted(it) }
+                    val initialRow = rows.indexOfFirst { (_, row) -> row.any { it.second.id == target } }.coerceAtLeast(0)
+                    val listState = rememberLazyListState(initialFirstVisibleItemIndex = initialRow)
+                    LazyColumn(state = listState, verticalArrangement = Arrangement.spacedBy(16.dp)) {
+                        items(rows) { (act, entries) ->
+                            Column {
+                                if (act != null) ActHeader(act)
+                                Row(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
+                                    for ((idx, lv) in entries) {
+                                        LevelCard(
+                                            number = idx + 1, level = lv,
+                                            completed = progress.isCompleted(lv.id),
+                                            unlocked = (ContentSync.isReviewBuild && isStoryChapter(epoch, lv.id)) ||
+                                                progress.isUnlocked(lv.id, orderedIds),
+                                            onTap = { onSelect(lv.id) })
+                                    }
                                 }
                             }
                         }
@@ -511,4 +578,24 @@ internal fun BackButton(modifier: Modifier, onBack: () -> Unit) {
         Icon(Icons.Filled.KeyboardArrowLeft, null, tint = Color.White,
             modifier = Modifier.size(22.dp).offset(y = (-4).dp))
     }
+}
+
+// STORY_TARGET
+data class StoryTarget(val chapter: String, val id: String, val number: Int, val resume: Boolean)
+
+internal fun storyTarget(chapters: List<Pair<String,List<String>>>, bookmark: String?, last: String?,
+                         lang: String, solved: (String) -> Boolean, disabled: (String) -> Boolean): StoryTarget? {
+    val preferred = bookmark ?: chapters.firstOrNull { last in it.second }?.first
+    val starter = if (lang == "vi") "vietnam" else "rome"
+    // The manifest order is canonical, including inserted episodes. Never skip a gap
+    // because a later episode happened to be the daily challenge.
+    val candidates = chapters.mapNotNull { (ch, ids) ->
+        val active = ids.filterNot(disabled)
+        val index = active.indexOfFirst { !solved(it) }
+        if (index < 0) null else StoryTarget(ch, active[index], index + 1, index > 0 || preferred == ch)
+    }
+    return candidates.firstOrNull { it.chapter == preferred }
+        ?: candidates.firstOrNull { it.resume }
+        ?: candidates.firstOrNull { it.chapter == starter }
+        ?: candidates.firstOrNull()
 }

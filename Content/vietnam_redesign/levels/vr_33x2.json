@@ -1,0 +1,55 @@
+{
+ "id": "vr_33x2",
+ "epoch": "vietnam_redesign",
+ "order": 810,
+ "act": "Акт V · Династия Чан",
+ "panels": 3,
+ "cover": "vr_33x2_s1",
+ "music": "vietnam_tension",
+ "scenes": [
+  "vr_33x2_s3",
+  "vr_33x2_s1",
+  "vr_33x2_s2",
+  "vr_33x2_s0"
+ ],
+ "characters": [
+  "vr_33x2_c2",
+  "vr_33x2_c1",
+  "vr_33x2_c0"
+ ],
+ "solution": [
+  {
+   "scene": "vr_33x2_s0",
+   "characters": [
+    "vr_33x2_c0",
+    "vr_33x2_c1"
+   ]
+  },
+  {
+   "scene": "vr_33x2_s1",
+   "characters": [
+    "vr_33x2_c1",
+    "vr_33x2_c2"
+   ]
+  },
+  {
+   "scene": "vr_33x2_s2",
+   "characters": [
+    "vr_33x2_c2"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "vr_33x2_c2",
+     "is": "vr_33x2_done2"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "id": "vr_6",
+ "epoch": "vietnam_redesign",
+ "order": 1160,
+ "act": "Акт VI · Мин и Лам Сон",
+ "panels": 3,
+ "cover": "vr_6_s0",
+ "music": "vietnam_ceremony",
+ "scenes": [
+  "vr_6_s1",
+  "vr_6_s3",
+  "vr_6_s0",
+  "vr_6_s2"
+ ],
+ "characters": [
+  "vr_6_c2",
+  "vr_6_c1",
+  "vr_6_c0"
+ ],
+ "solution": [
+  {
+   "scene": "vr_6_s0",
+   "characters": [
+    "vr_6_c1"
+   ]
+  },
+  {
+   "scene": "vr_6_s1",
+   "characters": [
+    "vr_6_c1",
+    "vr_6_c0"
+   ]
+  },
+  {
+   "scene": "vr_6_s2",
+   "characters": [
+    "vr_6_c2",
+    "vr_6_c0"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "vr_6_c2",
+     "is": "vr_6_done2"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "legend"
+ }
+}

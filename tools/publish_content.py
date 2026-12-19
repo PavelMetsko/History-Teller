@@ -67,6 +67,15 @@ def art(name: str) -> str | None:
 def chapter_files(level: dict) -> set[str]:
     """Всё, без чего уровень не отрисуется."""
     files = {f"content/levels/{level['id']}.json"}
+    if level.get("epoch") in ("rome_redesign", "rome") and level["id"] in {"rr_1", "rr_2", "rr_6", "rr_15", "rr_20", "rr_24", "rr_30", "rr_38", "rr_43", "rr_50", "rr_56", "rr_60", "rr_66", "rr_72", "rr_78", "rr_82", "rr_88", "rr_90", "rr_96", "rr_103", "rr_109", "rr_112", "rr_118", "rr_123", "rr_128", "rr_135", "rr_140", "rr_144", "rr_150", "rr_157", "rr_163", "rr_171", "rr_178", "rr_186", "rr_193", "rr_201", "rr_207", "rr_211", "rr_219", "rr_226", "rr_232", "rr_240"}:
+        files.add(f"films/{level['id']}.mp4")
+    if (level.get("epoch") == "vietnam_redesign" or level["id"].startswith(("vr_", "us_", "gb_", "pl_", "fr_", "ru_", "it_", "bz_"))) and (CONTENT / f"films/{level['id']}.mp4").is_file():
+        files.add(f"films/{level['id']}.mp4")
+    timeline = f"films/{level['id']}.json"
+    if (CONTENT / timeline).exists():
+        files.add(timeline)
+        clips = json.loads((CONTENT / timeline).read_text(encoding="utf-8"))
+        files.update(f"art/{pose[0]}.webp" for clip in clips.values() for frame in clip for pose in frame[0])
     for sid in list(level.get("scenes", [])) + [level.get("cover")]:
         if sid and (a := art(f"scene_{sid}")):
             files.add(a)
@@ -74,6 +83,9 @@ def chapter_files(level: dict) -> set[str]:
         for name in [f"char_{cid}"] + [f"char_{cid}_{p}" for p in POSES]:
             if a := art(name):
                 files.add(a)
+    if "rr_alba_shepherd" in level.get("characters", []):
+        for frame in range(9):
+            files.add(f"art/char_rr_alba_shepherd_rescue{frame}.webp")
     if music := level.get("music"):
         if (CONTENT / "audio" / f"{music}.m4a").exists():
             files.add(f"audio/{music}.m4a")
@@ -144,21 +156,47 @@ def load_disabled() -> list:
     return json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
 
 
-def build(out: Path, version: int) -> dict:
+def build(out: Path, version: int, theatre: bool = False, *, preview_chapter: str | None = None, link_objects: bool = False, minimum: str = "1.0") -> dict:
+    stage = CONTENT / "theatre"
+    actors = {p.stem[5:] for p in stage.glob("char_*.webp")} if theatre else set()
+    if theatre and not actors:
+        sys.exit("Empty theatre cast")
+    # Keep logical paths stable. Never mix a new puppet with the previous pose set.
+    omitted = {f"art/char_{cid}_{pose}.webp" for cid in actors for pose in POSES}
+    def staged(files):
+        return files - omitted
+
     chapters_meta = json.loads((CONTENT / "chapters.json").read_text(encoding="utf-8"))
+    if link_objects and (out.resolve() == (ROOT / 'dist/content').resolve() or out.exists()):
+        raise ValueError('Linked staging requires a new isolated folder')
+    LEVEL_PATHS.clear()
     levels = load_levels()
+    demo_path = CONTENT / "demo.json"
+    demo_meta = json.loads(demo_path.read_text()) if demo_path.exists() else {}
+    standalone_demo = demo_meta.get("level") if demo_meta.get("demoOnly") else None
+    if preview_chapter:
+        if out.resolve() == (ROOT / 'dist/content').resolve():
+            raise ValueError('A single chapter preview requires an isolated folder')
+        chapters_meta = [c for c in chapters_meta if c['id'] == preview_chapter]
+        if len(chapters_meta) != 1:
+            raise ValueError(preview_chapter)
     disabled = load_disabled()
 
     per_chapter: dict[str, set[str]] = {}
     level_ids: dict[str, list[str]] = {}
     per_level: dict[str, list[str]] = {}
     for lv in levels:
+        if lv["id"] == standalone_demo:
+            continue
         epoch = lv["epoch"]
-        per_chapter.setdefault(epoch, set()).update(chapter_files(lv))
+        if preview_chapter and epoch != preview_chapter:
+            continue
+        assets = staged(chapter_files(lv))
+        per_chapter.setdefault(epoch, set()).update(assets)
         level_ids.setdefault(epoch, []).append(lv["id"])
-        per_level[lv["id"]] = sorted(chapter_files(lv))
+        per_level[lv["id"]] = sorted(assets)
 
-    core = core_files(chapters_meta, levels)
+    core = staged(core_files(chapters_meta, levels))
     known = {c["id"] for c in chapters_meta}
     if orphans := set(per_chapter) - known:
         sys.exit(f"уровни ссылаются на главы, которых нет в chapters.json: {sorted(orphans)}")
@@ -172,13 +210,18 @@ def build(out: Path, version: int) -> dict:
     fdir.mkdir(parents=True, exist_ok=True)
     for logical in sorted(all_logical):
         src = source_of(logical)
+        if theatre and logical.startswith("art/") and (stage / src.name).is_file():
+            src = stage / src.name
         if not src.exists():
             sys.exit(f"нет исходника для {logical} (искал {src})")
         h = sha256(src)
         files[logical] = {"h": h, "s": src.stat().st_size}
         dst = fdir / h
         if not dst.exists():
-            shutil.copy(src, dst)
+            if link_objects:
+                dst.symlink_to(src.resolve(strict=True))
+            else:
+                shutil.copy(src, dst)
 
     by_id = {l["id"]: l for l in levels}
     ads_file = CONTENT / "ads.json"
@@ -186,9 +229,25 @@ def build(out: Path, version: int) -> dict:
 
     ordered = {ch: sorted(ids, key=lambda i: by_id[i]["order"]) for ch, ids in level_ids.items()}
 
+    # One request for the map. Retain individual objects for older clients and incremental updates.
+    for chapter in ordered:
+        if chapter not in ("rome_redesign", "vietnam_redesign") and not ordered[chapter][0].startswith(("rr_", "vr_", "us_", "gb_", "pl_", "fr_", "ru_", "it_", "bz_")):
+            continue
+        keys = [f"content/levels/{level}.json" for level in ordered[chapter]]
+        entries = {key: (fdir / files[key]["h"]).read_bytes().decode("utf-8") for key in keys}
+        packed = json.dumps(entries, ensure_ascii=False, separators=(",", ":")).encode()
+        digest = hashlib.sha256(packed).hexdigest()
+        (fdir / digest).write_bytes(packed)
+        files[f"content/index/{chapter}.json"] = {"h": digest, "s": len(packed)}
+
+    bonus = 0
+    if theatre:
+        bonus = json.loads((CONTENT / "theatre.json").read_text())["checkpointXP"]
+        if type(bonus) is not int or not 0 <= bonus <= 1000:
+            sys.exit("checkpointXP must be an integer from 0 to 1000")
     manifest = {
         "version": version,
-        "minAppVersion": "1.0",
+        "minAppVersion": minimum,
         "chapters": [
             {**c, "levels": ordered[c["id"]]}
             for c in sorted(chapters_meta, key=lambda c: c["number"])
@@ -196,6 +255,7 @@ def build(out: Path, version: int) -> dict:
         ],
         "disabled": disabled,
         "demo": load_demo(),
+        **({"paperActors": sorted(actors), "checkpointXP": bonus} if theatre else {}),
         # Настройки рекламы (`Content/ads.json`): частота интерстишела и т.п. Меняются без релиза.
         **({"ads": ads} if ads else {}),
         "core": sorted(core),
@@ -227,7 +287,12 @@ def report(manifest: dict, out: Path):
           f"{len(files)} логических файлов → {objects} объектов")
     print(f"дедуп: {total/1e6:.1f} МБ логически → {on_disk/1e6:.1f} МБ в облаке "
           f"(минус {(total-on_disk)/1e6:.1f} МБ)")
-    print(f"core (первый запуск): {core/1e6:.2f} МБ")
+    print(f"core со всеми языками: {core/1e6:.2f} МБ")
+    if manifest.get("minAppVersion") == "5.0.0":
+        for lang in sorted(Path(k).stem for k in manifest["core"] if k.startswith("content/i18n/")):
+            needed = {files[k]["h"]:files[k]["s"] for k in manifest["core"]
+                      if not k.startswith("content/i18n/") or Path(k).stem in {"ru","en",lang}}
+            print(f"  {lang} · стартовые объекты без манифеста: {sum(needed.values())/1e6:.2f} МБ")
     if manifest["disabled"]:
         print(f"выключено: {', '.join(manifest['disabled'])}")
     print("глава: [вход на карту] + [обложки фоном] / глава целиком; в скобках — вес уровня")
@@ -266,11 +331,16 @@ def serve(out: Path, port: int):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--out", default="dist/content")
+    ap.add_argument("--out")
+    ap.add_argument("--theatre", action="store_true", help="Use Content/theatre overlays in a separate preview bundle")
     ap.add_argument("--version", type=int, default=1)
     ap.add_argument("--serve", nargs="?", type=int, const=8787)
     ap.add_argument("--allow-holes", action="store_true")
     a = ap.parse_args()
+    if not a.out:
+        a.out = "dist/theatre" if a.theatre else "dist/content"
+    if a.theatre and Path(a.out).resolve() == (ROOT / "dist/content").resolve():
+        sys.exit("Use a separate directory for the theatre preview")
     out = (ROOT / a.out) if not Path(a.out).is_absolute() else Path(a.out)
     # Страховка: каталог с дырами уезжать не должен — приложение подставляет русский вместо
     # недостающего ключа, и игрок видит смесь языков. Сначала tools/i18n/translate.py --missing.
@@ -286,6 +356,6 @@ if __name__ == "__main__":
         for lang, miss in holes.items():
             print(f"!! {lang}: нет {len(miss)} ключей, напр. {miss[:5]}")
         sys.exit("публикация остановлена: сначала python3 tools/i18n/translate.py --missing")
-    report(build(out, a.version), out)
+    report(build(out, a.version, a.theatre), out)
     if a.serve:
         serve(out, a.serve)

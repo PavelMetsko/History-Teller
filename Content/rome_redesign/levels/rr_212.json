@@ -1,0 +1,57 @@
+{
+ "id": "rr_212",
+ "epoch": "rome_redesign",
+ "order": 2120,
+ "act": "Четыре правителя и две столицы",
+ "panels": 3,
+ "cover": "rr_k212_s0",
+ "music": "italy_tension",
+ "scenes": [
+  "rr_k212_s1",
+  "rr_k212_s0",
+  "rr_k212_s2",
+  "rr_k212_s3"
+ ],
+ "characters": [
+  "rr_k212_c392",
+  "rr_k212_c364",
+  "rr_k212_c367",
+  "rr_k212_c366"
+ ],
+ "solution": [
+  {
+   "scene": "rr_k212_s0",
+   "characters": [
+    "rr_k212_c364",
+    "rr_k212_c366"
+   ]
+  },
+  {
+   "scene": "rr_k212_s1",
+   "characters": [
+    "rr_k212_c366",
+    "rr_k212_c392"
+   ]
+  },
+  {
+   "scene": "rr_k212_s2",
+   "characters": [
+    "rr_k212_c392",
+    "rr_k212_c367"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "rr_k212_c392",
+     "is": "rr_k212_done2"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

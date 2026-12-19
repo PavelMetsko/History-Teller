@@ -1,0 +1,56 @@
+{
+ "id": "vr_63x2",
+ "epoch": "vietnam_redesign",
+ "order": 1530,
+ "act": "Акт VIII · Чинь и Нгуен",
+ "panels": 3,
+ "cover": "vr_63x2_s0",
+ "music": "vietnam_tension",
+ "scenes": [
+  "vr_63x2_s2",
+  "vr_63x2_s0",
+  "vr_63x2_s3",
+  "vr_63x2_s1"
+ ],
+ "characters": [
+  "vr_63x2_c1",
+  "vr_63x2_c2",
+  "vr_63x2_c0"
+ ],
+ "solution": [
+  {
+   "scene": "vr_63x2_s0",
+   "characters": [
+    "vr_63x2_c0",
+    "vr_63x2_c1"
+   ]
+  },
+  {
+   "scene": "vr_63x2_s1",
+   "characters": [
+    "vr_63x2_c1",
+    "vr_63x2_c2"
+   ]
+  },
+  {
+   "scene": "vr_63x2_s2",
+   "characters": [
+    "vr_63x2_c1",
+    "vr_63x2_c2"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "vr_63x2_c1",
+     "is": "vr_63x2_done2"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

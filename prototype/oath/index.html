@@ -1,0 +1,42 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
+<title>History Teller · Цена слова</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#332018;background:#311f2b;display:grid;min-height:100dvh;place-items:center;font:clamp(12px,2.4vmin,22px) Georgia,serif}
+main{width:min(100vw,194dvh);background:linear-gradient(125deg,#fff4d9,#efdbb3);padding:2vh 2vw;border-block:.55vmin solid #c9a24b}
+header,nav,footer,.line,section,.row{display:flex;align-items:center;gap:1.2vmin;justify-content:center}
+header{margin-bottom:1.7vh}h1{font-size:1.45em;margin:.2em 0;line-height:1.05}small,b{font:700 .74em system-ui;letter-spacing:.1em;color:#8b343b}
+header div{flex:1;text-align:center}button{cursor:pointer;color:inherit;font:inherit;font-weight:bold;border:0;background:none;padding:.38em .6em;touch-action:manipulation}button:disabled{opacity:.35}button:hover{color:#982f34}
+.red{background:#952c34;color:#fff4d9;padding:.65em 1.35em;clip-path:polygon(0 0,100% 0,95% 50%,100% 100%,0 100%,5% 50%)}.red:hover{background:#711d29;color:white}
+section{align-items:stretch}article{width:min(31vw,49vh);border:.34vmin solid #452720;border-radius:1vmin;background:#fff6e2;box-shadow:0 .55vmin #ac835e;flex-shrink:1;overflow:hidden;position:relative}
+canvas{display:block;width:100%;touch-action:manipulation;cursor:pointer;aspect-ratio:1}
+article span{display:block;color:#ffefcd;background:#452720;font:600 .85em system-ui;text-align:center;padding:.5em .1em;min-height:2.45em}
+article button{position:absolute;background:#fff5da;right:.4em;top:.4em;border-radius:50%;font:700 .9em system-ui;width:2em;height:2em;padding:0}
+article i{position:absolute;top:0;left:.5em;background:#982f34;color:white;padding:.3em .55em .75em;clip-path:polygon(0 0,100% 0,100% 100%,50% 80%,0 100%);pointer-events:none}
+footer{margin-top:2.5vh;gap:2vw}footer button{padding:.2em;border-radius:6px;touch-action:none;width:min(11vw,15vh);font-size:.92em;white-space:nowrap;position:relative}
+footer canvas{height:13vh;width:100%;border-radius:5px;margin-bottom:3px;touch-action:none;cursor:grab}
+.selected,article.over{outline:3px solid #bd481e;background:#fff7e2}
+aside{height:13vh;border-right:1px solid #bca27b}
+.line{min-height:5vh;font:500 .84em system-ui;color:#783535;text-align:center;margin-top:1vh}
+dialog{max-width:min(91vw,31em);background:#fff1d2;color:inherit;border:3px solid #542c28;box-shadow:0 6px #b58b51;padding:1.45em;text-align:center;border-radius:8px;line-height:1.4}
+dialog::backdrop{background:#200f24bf}h2{font-size:1.7em;margin:.3em}dialog p{margin:.65em 0}
+#ghost{position:fixed;pointer-events:none;width:14vmin;height:14vmin;z-index:10;transform:translate(-50%,-70%) rotate(-7deg);filter:drop-shadow(0 6px 6px #301b2590)}
+@media(orientation:portrait){main{width:100%;padding:1vh 2vw}header{flex-wrap:wrap}header div{order:-1;flex-basis:100%}section{flex-wrap:wrap}article{width:45vw}article canvas{max-height:23vh}footer{flex-wrap:wrap;gap:1vh}footer button{width:20vw}footer canvas{height:9vh}aside{width:100%;height:0}.line{font-size:1em}}
+
+article[data-status=good] :is(i,span){background:#28623e;color:#fff9dc}
+article[data-status=error]{border-color:#ae261d;box-shadow:0 0 0 .38vmin #ffbc54,0 .6vmin #93351c}
+article[data-status=error] :is(i,span){background:#a0241c;color:white}
+article[data-status=pending] span{background:#72615d}
+article[data-status=waiting] i{background:#905116}
+article span{cursor:pointer;min-height:3em;display:grid;align-items:center}
+article i{font-weight:bold;font-style:normal}
+.line.alert{background:#90261e;color:#fff9e6;border-radius:6px;padding:.3em .6em;font-weight:650}
+#switch{font:600 .85em system-ui;color:#892239}
+@media(max-height:500px) and (orientation:landscape){main{padding-block:1vh}article{width:44vh}footer canvas{height:11vh}header h1{font-size:1.13em}footer{margin-top:2vh}}
+</style>
+<main><header><button id="switch" hidden>Другой исход</button><button id="restart">↺ Заново</button><button id="back">↶ Назад</button><div><small id="step"></small><h1 id="goal"></h1></div><button id="audio">Звук ✓</button><button class="red" id="help">Подсказка</button></header>
+<section id="frames"></section><footer><nav id="places"></nav><aside></aside><nav id="people"></nav></footer>
+<div class="line" id="tip" aria-live="polite">Загрузка…</div></main>
+<dialog id="card"></dialog><script>
+const files=/*ASSETS*/;
+/*GAME*/
+</script></html>

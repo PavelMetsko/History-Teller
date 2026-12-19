@@ -282,7 +282,7 @@ private fun OnbFactCard(level: LevelDef) {
  * который на первом запуске падал: уровни Рима приезжают только вместе с главой.
  */
 private fun demoLevel(): LevelDef? {
-    ContentSync.demoLevelId()?.let { id -> GameContent.level(id)?.let { return it } }
+    GameContent.demo?.let { return it }
     return GameContent.levels("rome").firstOrNull { it.panels == 3 && it.solution != null }
         ?: GameContent.levels("rome").firstOrNull()
 }

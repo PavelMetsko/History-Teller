@@ -1,0 +1,56 @@
+{
+ "id": "rr_189",
+ "epoch": "rome_redesign",
+ "order": 1890,
+ "act": "От Нервы до Северов",
+ "panels": 3,
+ "cover": "rr_k189_s0",
+ "music": "italy_battle",
+ "scenes": [
+  "rr_k189_s1",
+  "rr_k189_s2",
+  "rr_k189_s3",
+  "rr_k189_s0"
+ ],
+ "characters": [
+  "rr_k189_c167",
+  "rr_k189_c308",
+  "rr_k189_c344"
+ ],
+ "solution": [
+  {
+   "scene": "rr_k189_s0",
+   "characters": [
+    "rr_k189_c344",
+    "rr_k189_c167"
+   ]
+  },
+  {
+   "scene": "rr_k189_s1",
+   "characters": [
+    "rr_k189_c167",
+    "rr_k189_c308"
+   ]
+  },
+  {
+   "scene": "rr_k189_s2",
+   "characters": [
+    "rr_k189_c344",
+    "rr_k189_c308"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "rr_k189_c344",
+     "is": "rr_k189_done2"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

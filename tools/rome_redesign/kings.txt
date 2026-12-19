@@ -1,0 +1,175 @@
+5 11 0,1 0:01 1:0 2:01 ref_market:2
+Цена ключа|The price of a key
+Что Тарпея получила вместо золота?|What did Tarpeia get instead of gold?
+Царь сабинян Таций привёл войско к Риму за похищенными дочерьми. У родника он встречает Тарпею, дочь командира римской крепости. У неё ключ от ворот. На левой руке Тация блестят золотые браслеты.|The Sabine king Tatius comes to Rome to bring the kidnapped daughters home. At a spring he meets Tarpeia, the daughter of the Roman commander. She has the key to the citadel. Gold bracelets gleam on his left arm.
+Родник/Где встретились враги?/За водой пришла дочь командира. С кем она торгуется?/«Отдайте мне то, что носите слева»./«Договорились!»|Spring/Where did the enemies meet?/The commander’s daughter came for water. Who made the deal?/“Give me what you wear on your left.”/“Agreed!”
+Ворота/Где пригодится ключ?/Ключ был у Тарпеи. Таций ждёт снаружи./«Пока стража не видит…»/Тарпея открыла проход.|Gate/Where will a key help?/Tarpeia has the key. Tatius waits outside./“While the guards look away…”/Tarpeia opens the gate.
+Крепость/Где потребуют плату?/За стенами встретятся оба участника сделки./«А теперь мои браслеты!»/Сабиняне завалили её щитами.|Citadel/Where will payment fall due?/Bring both parties to the deal inside./“Now for my bracelets!”/The Sabines bury her under shields.
+Рынок/Золото здесь купят. А кто откроет ворота?|Market/Gold buys goods here. Who will open the gate?
+Что ещё было у воинов на левой руке?|What else did the soldiers carry on the left?
+Тарпея открыла ворота в обмен на то, что воины носили на левой руке. Она ждала золотых браслетов. Но в левой руке воины держали и щиты. По легенде, они завалили Тарпею щитами. Она погибла, а враги захватили крепость.|In one telling, Tarpeia let the Sabines into the citadel for their gold bracelets. But the men carried shields on their left arms too. They threw those on her, killing her. The Sabines now looked down on Rome from its own stronghold.
+
+6 12–13 r,s,1 3:r1 4:rs1 5:r1 sab_camp:2
+Между двух армий|Between two armies
+Кто остановит бой двух царей?|Who made two kings lower their swords?
+Таций захватил крепость. В долине его войско встречает Ромул с римлянами. У девушки, которую похитили на скачках, уже родился ребёнок. За Тация сражается её отец, за Ромула — отец малыша.|Tatius has taken the citadel. Romulus leads the Romans against him in the valley. The woman taken at the races now has a baby. Her father fights for Tatius. Her baby’s father fights for Romulus.
+Битва/Кто ведёт римлян и сабинян?/У каждой армии свой царь./«За наших дочерей!»/Ромул и Таций скрестили мечи.|Battle/Who led the armies?/Each army has a king./“For our daughters!”/Romulus and Tatius cross swords.
+Долина/Кто встанет между ними?/Оба царя должны услышать сабинянку./«Отец! Муж! Вы убьёте друг друга!»/Обе стороны опустили оружие.|Valley/Who steps between them?/Both kings must hear the Sabine woman./“Our fathers! Our husbands! Stop!”/Both sides lower their weapons.
+Два трона/Как поделить власть?/Места хватит обоим царям./«Кому теперь править?»/Ромул и Таций правят вместе.|Two thrones/Who will share power?/There is room for both kings./“Who will rule now?”/Romulus and Tatius rule together.
+Лагерь/Пока идут переговоры в лагере, в долине гибнут люди.|Camp/While they talk in camp, the fighting continues.
+Почему у Рима стало два царя?|Why did Rome have two kings?
+По легенде, сабинянки встали между двумя войсками. С одной стороны были их отцы и братья, с другой — мужья. Воины опустили оружие. Римляне и сабиняне объединились, а Ромул и Таций стали править вместе.|The Sabine women ran between the armies. Their fathers and brothers faced their husbands. Either victory could leave them orphans or widows. The fighting stopped. Legend says the two peoples united and their kings shared power in Rome.
+
+7 14–21 2,3 ref_hall:2 sab_camp:32 6:2 3:2
+Двери Януса|The doors of Janus
+Когда можно закрыть двери храма?|When can the temple be closed?
+Два царя правили Римом недолго. Сначала погиб Таций, а спустя годы исчез Ромул. Новый царь Нума хочет мира с соседями. Пока римские воины в походе, двери храма Януса должны стоять открытыми.|The two kings did not rule together for long. Tatius died, and years later Romulus vanished. The new king, Numa, wants peace. As long as Roman troops are away at war, the doors of the temple of Janus must stay open.
+Совет/Кому доверят Рим?/Совет выбрал Нуму. Воин пока в походе./«Хватит ли нам войн?»/Нума принял власть.|Council/Who will lead Rome?/Numa was chosen. The soldier is still away./“Have we had enough war?”/Numa becomes king.
+Лагерь/Кто отдаст приказ возвращаться домой?/В лагере Нума встретится с воином./«Война окончена!»/Последний воин сдал меч.|Camp/Who calls the soldiers home?/Numa meets the soldier in camp./“The war is over!”/The last soldier hands in his sword.
+Храм/Как город узнает о мире?/Двери закроет сам царь./«Все вернулись?»/Нума закрыл двери Януса.|Temple/How will Rome hear of peace?/The king closes the doors himself./“Is everyone back?”/Numa closes the temple.
+Битва/Пока воин сражается, двери храма остаются открыты.|Battle/The temple stays open while a soldier fights.
+Как узнать, воюет ли Рим?|Why did the doors matter?
+По преданию, Нума договорился о мире со всеми соседями. Воины вернулись домой, и двери храма закрылись. Теперь каждый прохожий знал, что Рим ни с кем не воюет. После смерти Нумы царём стал Тулл. Он мечтал о военной славе.|Legend says Numa made peace with all his neighbours. The soldiers came home and the temple doors closed. Anyone passing by knew that Rome was at peace. When Numa died, Tullus became king. He wanted glory in battle.
+
+8 22–25 4,5 11:45 7:4 3:45 sab_camp:2
+Один против троих|One against three
+Как Горацию спасти Рим от власти Альбы?|How can Horatius keep Rome from falling under Alba’s rule?
+При царе Тулле римляне и жители соседней Альбы угоняли друг у друга скот. Началась война. Чтобы не губить обе армии, города выставили по три брата. За Рим бьются Горации, за Альбу — Куриации. Проигравший город подчинится победителю.|Tullus now rules Rome. Romans and their neighbours in Alba have been stealing each other’s cattle. The raids lead to war. To spare their armies, each city sends three brothers. The Horatii fight for Rome, the Curiatii for Alba. The losing city must obey the winner.
+Поединок/Кто сражается за Рим, а кто за Альбу?/Выведи Горация против братьев Куриациев./«Я остался один!»/Два римлянина погибли. Все трое врагов ранены.|Duel/Who fights for Rome and who fights for Alba?/Bring Horatius and the Curiatii together./“I’m the last one left!”/Two Romans fall. All three foes are wounded.
+Дорога/Кто сможет бежать быстрее раненых?/Пусть Гораций побежит первым./«Вы меня не догоните!»/Один враг нагнал Горация. Двое отстали.|Road/Who can outrun the wounded men?/Let Horatius run first./“You won’t catch me!”/One man catches up. Two fall behind.
+Разворот/Кто первым догнал Горация?/Поставь Горация и Куриациев. Братья подбегут по одному./«Теперь один на один!»/Гораций победил братьев по очереди.|Turn/Who caught up with Horatius first?/Bring back Horatius and the Curiatii. They arrive one at a time./“Just the two of us now!”/Horatius beats the brothers one by one.
+Лагерь/В лагере можно спрятаться. Как заставить врагов растянуться?|Camp/He can hide here. How can he split his pursuers?
+Зачем Гораций побежал от врагов?|Why did Horatius run away?
+По легенде, двое из трёх римлян погибли в начале боя. Гораций остался один против троих. Он заметил, что один враг едва идёт, а другой ещё может бежать. Гораций бросился прочь, разделил братьев и убил их по одному. Теперь Альба должна была воевать на стороне Рима.|In the legend two Romans died early in the fight. Horatius was alone against three men. One could barely walk while another could still run. Horatius fled to draw them apart, then killed them one by one. Alba now had to fight on Rome’s side.
+
+9 26 6,5,4,7 9:65 found_gate:64 10:74 ref_hall:2
+Знакомый плащ|A familiar cloak
+Почему сестра заплакала, когда брат вернулся с победой?|Why did his sister weep at his victory?
+Рим празднует победу над Альбой. У городских ворот сестра Горация ждёт вестей о женихе. Он был одним из трёх братьев Куриациев. Перед боем она соткала для него плащ.|Rome celebrates victory over Alba. At the gate Horatius’ sister waits for news of her fiancé. He was one of the three Curiatii. Before the fight she wove him a cloak.
+Ткацкая/Кому девушка подарила плащ до боя?/Сестра Горация дарит плащ жениху./«Узнаешь мою звезду?»/Жених надел её подарок.|Loom/Who received the cloak before the fight?/Horatius’ sister gives it to her fiancé./“See my star?”/Her fiancé puts it on.
+Ворота/Кто принёс плащ обратно?/У ворот встретятся брат и сестра./«Это же его плащ…»/Гораций убил сестру за её скорбь.|Gate/Who brought it back?/Brother and sister meet at the gate./“That was his cloak…”/Horatius kills his grieving sister.
+Суд/Кто заступится за сына?/Отец просит народ пощадить Горация./«Я уже потерял троих детей!»/Народ оправдал Горация.|Trial/Who defends his son?/The father asks the people to spare Horatius./“I’ve lost three children already!”/The people acquit Horatius.
+Совет/Судьбу Горация решит народ на суде.|Council/The people decide his fate at trial.
+Как Гораций оказался на суде?|How did a victor end up on trial?
+Гораций принёс домой плащ убитого жениха. Сестра узнала свою работу и заплакала. В гневе Гораций убил её за то, что она плакала о враге. Суд приговорил его к смерти, но отец попросил народ пощадить сына. Римляне оправдали Горация.|She recognised her own weaving and knew her fiancé was dead. Horatius killed her for mourning an enemy. Sentenced to death, he appealed to the people. His father spoke and the people acquitted him. Livy tells this as an early example of appeal. The star is a detail invented for the game.
+
+10 27–30 16,17,18 ref_hall:16,17 11:16,17 8:16,18 sab_ferry:2
+Исчезнувший город|The vanished city
+Почему жителям Альбы пришлось уйти в Рим?|Why did Alba’s people move to Rome?
+После победы Горация Альба обязана помогать Риму в бою. Когда против Рима выступили два соседних города, царь Тулл позвал на помощь Меттия. Он командует войском Альбы и хочет сперва посмотреть, кто победит.|After Horatius won, Alba had to fight alongside Rome. When two neighbouring towns took up arms against Rome, King Tullus called on Mettius, leader of Alba’s army. Mettius wants to see who is winning before he chooses a side.
+Договор/Кто дал слово царю?/Союз заключат Тулл и Меттий./«Прикрывай наш фланг»./Меттий обещал помощь.|Treaty/Who gave the king his word?/Tullus and Mettius agree to fight together./“Guard our flank.”/Mettius promises help.
+Сражение/Где проверят обещание?/Пусть оба полководца выведут войска./«Где альбанцы?»/Меттий увёл войско на холм.|Battle/Where will the promise be tested?/Bring both commanders to battle./“Where are the Albans?”/Mettius withdraws to a hill.
+Альба/Кто поплатится за измену?/Приказ царя услышат жители Альбы./«Берите только то, что унесёте»./Альбанцы уходят в Рим.|Alba/Who pays for the betrayal?/Alba’s people hear the king’s order./“Take what you can carry.”/The Albans leave for Rome.
+Переправа/Река не заставит людей покинуть дома. Что случилось с городом?|Ferry/The river won’t drive them away. What happened to their city?
+Почему Тулл уничтожил союзный город?|Why destroy an allied city?
+Тулл победил и без войска Альбы. По преданию, он казнил Меттия за измену, а Альбу велел разрушить. Её жителей переселили в Рим. Римская армия получила новых солдат, а главы знатных семей из Альбы вошли в сенат.|Tullus won without Alba’s troops. In the story he had Mettius executed for betrayal and ordered Alba destroyed. Its people had to move to Rome. The Roman army gained new soldiers and leading Alban families gained seats in the Senate.
+
+11 33 19,20 sab_ferry:19,20 12:20 13:20,19 found_wall:2
+На другом берегу|Across the Tiber
+Соедини берега Тибра и узнай, что римляне добывали у моря.|How can Rome link the two banks?
+После смерти Тулла римляне выбрали царём Анка. Он занял холм Яникул за Тибром. Как быстро перебросить туда защитников, если в лодке так мало места? Царь зовёт мастера.|After Tullus died, the Romans chose Ancus as king. He took the Janiculum hill across the Tiber. How can he get soldiers there quickly when a boat holds so few? He calls a builder.
+Берег/Где лодки уже не хватает?/Пусть царь покажет мастеру другой берег./«Нужен путь на Яникул»./Анк поручил мастеру построить мост.|Bank/Where is a boat too slow?/The king can show the builder the far bank./“We need a way to the hill.”/Ancus orders a bridge.
+Сваи/Кто забьёт сваи?/Молот у мастера. Царь здесь лишний./«Ещё удар!»/Деревянный мост готов.|Piles/Who drives the piles?/Only the builder needs to swing a hammer./“One more blow!”/A wooden bridge spans the river.
+Солеварни/Где морская вода оставляет соль?/Покажи царю и мастеру, что добывают у моря./«Вода высохла. Смотри!»/На дне осталась соль.|Salt pans/What else did the Tiber offer?/Show the king and builder what comes from the sea./“The water’s gone. Look!”/Salt remains in the pans.
+Стена/Стена остановит врага. Как попасть на другой берег?|Wall/A wall stops an enemy. How can people cross?
+Чем Риму помогли мост и солеварни?|What did Rome gain from the bridge and salt pans?
+По преданию, при Анке через Тибр построили первый деревянный мост. Теперь защитники Яникула могли быстро добраться до холма. А у моря по приказу Анка добывали соль. На солнце вода испарялась, а соль оставалась на дне.|Tradition credits Ancus with Rome’s first wooden bridge over the Tiber. Troops could reach the Janiculum without waiting for boats. At the coast, workers let the sun dry seawater in shallow pools to collect salt.
+
+12 34–35 21,22,23,31 14:21,31 7:21,22 ref_hall:21,23 ref_market:2
+Шапка с неба|A hat from the sky
+Почему Танаквиль обрадовалась краже?|Why was Tanaquil glad about a theft?
+Пока в Риме правит Анк, из соседней Этрурии туда едут Тарквиний и его жена Танаквиль. На холме над головой Тарквиния что-то мелькнуло. Танаквиль верит, что так боги подают знаки.|While Ancus rules Rome, Tarquin and his wife Tanaquil set out for the city from nearby Etruria. Something swoops above Tarquin’s head. Tanaquil believes the gods send signs this way.
+Холм/Кто схватил шапку?/Нужны хозяин шапки и крылатый вор./«Эй! Моя шапка!»/Орёл унёс шапку Тарквиния.|Hill/Who snatched the hat?/Bring the owner and the winged thief./“Hey! My hat!”/The eagle takes Tarquin’s hat.
+Дорога/Кто объяснит знамение?/Пусть муж и жена увидят возвращение птицы./«Он вернул её мне!»/«Так и власть достанется тебе».|Road/Who can read the omen?/The couple must see the bird return./“He put it back!”/“You will wear a crown one day.”
+Выборы/Кто получит власть?/Тарквинию вручит жезл представитель римлян./Спустя годы, после смерти Анка…/Римляне избрали Тарквиния.|Election/Who gets the crown?/A Roman elder hands Tarquin the sceptre./Years later, after Ancus dies…/Rome elects Tarquin.
+Рынок/Здесь купят новую шапку. Но что сделала птица?|Market/You can buy a hat. What did the bird do?
+Как чужеземец стал царём Рима?|How did a newcomer become king?
+Орёл снял с Тарквиния шапку и тут же надел обратно. Танаквиль решила, что мужу суждено стать царём. Тарквиний заслужил доверие Анка. После смерти Анка римляне избрали Тарквиния. Позже его прозвали Древним.|An eagle lifted Tarquin’s hat and put it back. Tanaquil took this as a promise of royal power. Tarquin won the trust of Ancus. When Ancus died, the Romans elected Tarquin. He became known as Tarquin the Elder.
+
+13 40–41 21,24,25,22,26 17:24,25 15:21,24,25 ref_hall:21,22,26 16:2
+Царь ещё жив?|Is the king still alive?
+Кто будет править, пока город ждёт выздоровления царя?|Who ruled after the axe fell?
+Сыновья Анка считают, что после смерти отца править должны были они. Двое наёмников получили от них приказ убить Тарквиния. У царицы Танаквиль остался верный союзник во дворце. Это Сервий, муж её дочери.|The sons of Ancus believe the throne should have been theirs. They hire two men to kill Tarquin. Queen Tanaquil can still count on one ally at the palace. Servius is married to her daughter.
+Площадь/Кто затеет ссору?/Поставь вместе обоих наёмников./«Он украл мою овцу!»/На шум вышла стража.|Square/Who stages a quarrel?/Bring the two hired men together./“He stole my sheep!”/The noise draws the guards.
+Дворец/Кто рассудит спорщиков?/Царь должен выслушать обоих наёмников./Пока один говорил, другой поднял топор./Тарквиний смертельно ранен.|Palace/Who will hear the dispute?/The king needs to hear both men./While one spoke, the other raised his axe./Tarquin is mortally wounded.
+Совет/Кого царица позовёт к раненому царю?/Нужны раненый царь, его жена и Сервий./«Царь поправится. Пока судит Сервий»./Танаквиль передала власть Сервию.|Council/Who hides the king’s death?/Bring the wounded king, his wife and Servius./“He will recover. Servius will act for him.”/Tanaquil gives Servius power.
+Арсенал/Убийцы уже вооружены. Им нужен предлог попасть к царю.|Armoury/They already have weapons. They need a way in.
+Как Сервий получил власть?|Why did the plot fail?
+Танаквиль скрыла смерть мужа. Она сказала, что Тарквиний скоро поправится, а пока за него будет править Сервий. Люди привыкли обращаться к Сервию за решением споров. Когда правда открылась, он уже правил Римом. Сыновьям Анка пришлось бежать.|Tanaquil claimed the wound was slight and Tarquin had appointed Servius Tullius to act for him. While Rome waited, Servius heard cases and secured a guard. By the time the death became public he held power. The sons of Ancus fled.
+
+14 42–44 26,27,28 17:26,27,28 16:26,28 3:26,27 ref_market:2
+Кто платит за щит?|Who pays for the shield?
+Кто наденет броню, а кто будет метать камни?|Who gets armour and who gets a sling?
+Царь Сервий собирает войско. Каждый сам платит за оружие. Один может купить бронзовый панцирь. Другому хватает лишь на пращу, ремень для метания камней.|Servius needs an army. Romans buy their own weapons. One can afford a bronze breastplate. Another can barely pay for a sling.
+Перепись/Как узнать, кто сколько может потратить?/Царь должен записать имущество обоих жителей./«Сколько у каждого земли и скота?»/Сервий составил списки.|Census/How to compare their means?/The king must record both households./“How much land and livestock?”/Servius draws up the lists.
+Арсенал/Кто купит панцирь?/К царю за тяжёлым вооружением придёт богач./«За бронзу заплачу сам»./Богач служит в тяжёлой пехоте.|Armoury/Who can buy armour?/The wealthy man can afford heavy equipment./“I’ll pay for the bronze.”/The rich man joins the heavy infantry.
+Поле/Кто метнёт камень?/Пусть Сервий найдёт место земледельцу./«Я и отсюда попаду!»/Земледелец стал пращником.|Field/Who slings a stone?/Servius still needs a role for the farmer./“I can hit it from here!”/The farmer becomes a slinger.
+Рынок/Цены известны. Царю нужно узнать достаток каждой семьи.|Market/The king needs household wealth, not market prices.
+При чём здесь право голоса?|What did this mean for voting?
+По преданию, Сервий велел узнать, чем владеет каждый гражданин. От богатства зависело, с каким оружием человек шёл на войну. Оно же давало преимущество на выборах. Богатые голосовали первыми и часто успевали решить всё ещё до очереди бедных.|Roman tradition credits Servius with a census of property. Wealth determined what equipment citizens owed for military service. It also shaped voting. Each group, called a century, cast one vote. The wealthy had enough groups to decide an issue before the poor were even called.
+
+15 46–48 32,33,34 18:33,34 19:32,33,34 15:33,34 10:2
+Дочь против отца|A daughter against her father
+Как Туллия помогла мужу захватить трон?|How did Tullia make her husband king?
+Сервий состарился. Его дочь Туллия хочет посадить на трон своего мужа. Его тоже зовут Тарквиний, как прежнего царя. Позже его прозовут Гордым. А пока Сервий и не думает уходить.|Servius is growing old. His daughter Tullia wants her husband to take the throne. He shares the former king’s name, Tarquin. He will be called Tarquin the Proud. Servius has no plans to step down.
+Сад/Где поговорить без свидетелей?/Туллия подговорит мужа, пока отец далеко./«Ты собираешься ждать вечно?»/Тарквиний решился на переворот.|Garden/Where can they plot in private?/Tullia needs her husband alone./“Will you wait forever?”/Tarquin decides to seize power.
+Сенат/Где стоит царское кресло?/Сведи старого царя и обоих заговорщиков./«Это моё место!»/Тарквиний столкнул Сервия со ступеней.|Senate/Who loses his seat?/Bring the king and both plotters together./“That seat is mine!”/Tarquin throws Servius down the steps.
+Дворец/Кто поздравит нового царя?/Туллия встречает мужа уже без отца./Слуги Тарквиния убили Сервия./Туллия приветствует мужа как царя.|Palace/Who greets the new king?/Tullia greets her husband without her father./Tarquin’s men kill Servius./Tullia hails her husband as king.
+Суд/Судьи могут выслушать спор. Тарквиний выбрал силу.|Trial/The judges can hear a dispute. Tarquin chose force.
+Как к власти пришёл последний царь?|Why call him the Proud?
+По рассказу Ливия, Туллия убедила мужа захватить власть. Тарквиний сел в царское кресло в сенате. Сервий попытался его остановить, и Тарквиний сбросил его со ступеней. По дороге домой Сервия убили. Тарквиний Гордый стал последним царём Рима.|Livy says Tarquin took the royal seat in the senate. When Servius challenged him, Tarquin threw him down the steps. Servius was murdered on his way home. The new ruler even refused him burial. Rome’s last reign had begun.
+
+16 55–56 33,35 14:33,35 21:35 22:33,35 12:2
+Над крышами Рима|Above the rooftops
+Почему горожанам пришлось строить храм за царя?|Whose promise did the people pay for?
+Когда-то царь Тарквиний Древний пообещал построить храм Юпитеру, главному богу римлян. Теперь правит другой царь, Тарквиний Гордый. Он решил исполнить старое обещание.|Years ago Tarquin the Elder promised Jupiter a temple for victory. A different Tarquin now rules. He wants to finish what his predecessor began.
+Холм/Где царь укажет место?/Пусть царь приведёт строителя на вершину./«Храм будет виден отовсюду!»/Царь созвал мастеров.|Hill/Where will the king choose a site?/Take the builder and king uphill./“Everyone will see it!”/The king summons craftsmen.
+Стройка/Кто поднимет камни?/За канат тянет мастер, а не царь./«Навались!»/Стены поднялись над городом.|Works/Who lifts the stones?/The builder pulls the rope alone./“Heave!”/Walls rise above Rome.
+Капитолий/Кто осмотрит работу?/Царь и мастер смотрят на храм Юпитера./«А кто заплатит за наш труд?»/Храм возведён силами римлян.|Capitol/Who inspects the work?/Show the temple to the king and builder./“Who will pay for our labour?”/The Romans have built a temple.
+Мост/Мост соединяет берега. Храм должен возвышаться над городом.|Bridge/A bridge joins banks. This building belongs on a hill.
+Кто построил храм Юпитера?|Who built Jupiter’s temple?
+Тарквиний Гордый позвал мастеров из соседней Этрурии. А тяжёлую работу заставил делать жителей Рима. Храм Юпитера на Капитолии стал главным храмом города. По преданию, его открыли уже после изгнания царей.|Tarquin the Proud brought craftsmen from Etruria. Ordinary Romans were forced to work alongside them. The temple became Rome’s chief sanctuary. Tradition says it was dedicated only after the kings were gone.
+
+17 19 36,33 15:36,33 24:36 23:36,33 ref_market:2
+Цена девяти книг|The price of nine books
+Зачем продавщица сжигала свои книги?|Why burn the books she wanted to sell?
+У последнего царя Рима, Тарквиния Гордого, необычная гостья. Старуха Сивилла принесла девять книг с предсказаниями. Услышав цену, царь смеётся. Он уверен, что стоит отказаться, и Сивилла уступит.|Rome’s last king, Tarquin the Proud, receives a strange visitor. An old woman called the Sibyl offers him nine books of prophecies. He laughs at the price. Surely if he refuses, she will ask for less.
+Дворец/Кому предложат книги?/Встреть прорицательницу с Тарквинием./«Девять книг за такую сумму?»/Царь отказался платить.|Palace/Who gets the offer?/Bring the prophetess to Tarquin./“That much for nine books?”/The king refuses.
+Жаровня/Где можно сжечь книги?/Сивилла сама бросит свитки в огонь./Сгорели три книги. Цена прежняя./Снова отказ. Сгорели ещё три.|Brazier/Who reduces the supply?/The Sibyl burns her own scrolls./Three burn. The price stays the same./Another refusal. Three more burn.
+Хранилище/Кто спасёт последние свитки?/Покупатель должен вернуться к Сивилле./«Стой! Я заплачу!»/Три книги по цене девяти.|Archive/Who saves the last scrolls?/Bring the buyer back to the Sibyl./“Stop! I’ll pay!”/Three books for the price of nine.
+Рынок/Здесь торгуются. Сивилла не сбросит ни монеты.|Market/People bargain here. The Sibyl won’t budge.
+Зачем Риму понадобились пророчества?|Why keep the prophecies?
+После каждого отказа Сивилла сжигала три книги, а цену не меняла. Царь понял, что вот-вот потеряет всё. За три книги он заплатил столько, сколько сначала просили за девять. Позже в дни бедствий римские жрецы искали в этих книгах советы богов.|Each time the king refused, the Sibyl burned three books and asked the same price. Tarquin realised another refusal would leave him with nothing. He paid the full price for the last three. In a crisis Roman priests consulted these books for guidance.
+
+18 56 37,38,39 25:37,38,39 7:37,38 14:37 15:2
+Кого поцеловать первым?|Who gets the first kiss?
+Как Бруту опередить царевичей вдали от дома?|How can Brutus beat the princes so far from home?
+Царь отправил двух сыновей в Дельфы за предсказанием. С ними поехал его племянник Брут. «Кто будет править Римом после нашего отца?» — спросили царевичи. «Кто первым поцелует мать», — ответила жрица.|The king sends two sons to Delphi to consult a priestess. His nephew Brutus goes with them. “Who will rule Rome after our father?” the princes ask. “The first to kiss his mother,” she replies.
+Дельфы/Кто услышал пророчество?/Жрица отвечает царевичам в присутствии Брута./«Кому достанется власть?»/«Тому, кто первым поцелует мать».|Delphi/Who heard the prophecy?/The priestess speaks to the princes and Brutus./“Who will rule?”/“The first to kiss his mother.”
+Дорога/Кто торопится домой?/Спутники вышли из храма вместе. Жрица осталась./«Скорее к матери!»/Брут притворился, что споткнулся.|Road/Who rushes home?/The travellers leave together without the priestess./“Hurry to Mother!”/Brutus pretends to trip.
+Земля/Кто понял ответ иначе?/Царевичи спешат дальше. Оставь Брута одного./«Мать у всех одна…»/Брут поцеловал землю.|Earth/Who heard another meaning?/The princes hurry on. Leave Brutus alone./“One mother to us all…”/Brutus kisses the earth.
+Дворец/До дворца далеко. Что уже под ногами?|Palace/Home is far away. What’s under their feet?
+Кого Брут считал общей матерью?|Whom did Brutus see as everyone’s mother?
+Царевичи спешили домой к матери. Брут сделал вид, что споткнулся, и поцеловал землю, общую мать людей. По легенде, предсказание сбылось. Позже Брут стал одним из первых двух правителей Рима после изгнания царей.|The princes rushed home to their mother. Brutus pretended to stumble and kissed the earth, the mother of all people. In the legend the prophecy came true. Brutus became one of the first two men to lead Rome after the kings were driven out.
+
+19 57–59 40,41,37 9:40 sab_home:40,41 20:37,41 15:2
+Слово Лукреции|Lucretia speaks
+Что поклялись сделать близкие Лукреции?|What oath united the Romans?
+У царя есть ещё один сын, Секст. Он напал на Лукрецию. Она зовёт мужа Коллатина и отца, чтобы рассказать, что случилось. Вместе с ними приходит Брут, тот самый, что ездил в Дельфы.|The king has another son, Sextus. He has assaulted Lucretia. She sends for her husband Collatinus and her father to tell them what happened. They bring Brutus, the man who went to Delphi.
+Ткацкая/Кто позвал родных?/Лукреция ждёт близких дома./«Пусть муж и отец придут с друзьями»./Лукреция отправила вестника.|Loom/Who called for family?/Lucretia waits for her family./“Tell my husband and father to bring friends.”/Lucretia sends a messenger.
+Дом/Кто услышит её рассказ?/Муж Лукреции — Коллатин./«Это сделал сын царя»./Коллатин поверил жене.|Home/Who hears her account?/Collatinus is Lucretia’s husband./“It was the king’s son.”/Collatinus believes her.
+Улица/Кто позовёт горожан изгнать царскую семью?/Брут и Коллатин выступят вместе./«Мы не позволим им править!»/Они поклялись изгнать царский дом.|Street/Who takes the oath outside?/Brutus and Collatinus stand together./“We won’t let them rule!”/They swear to expel the royal house.
+Дворец/Лукреция позвала близких, а не царский суд.|Palace/Lucretia called her family, not the royal court.
+Как семейная трагедия стала восстанием?|How did a tragedy become a revolt?
+По рассказу Ливия, Секст изнасиловал Лукрецию. Она назвала виновного и попросила наказать его. Родные заверили её, что вины на ней нет. Лукреция покончила с собой. Брут и его друзья поклялись изгнать из Рима всю царскую семью.|Livy says Sextus Tarquinius raped Lucretia. She named him and asked those close to her to seek justice. They assured her she bore no blame. She died by suicide. Brutus urged them to expel the royal family. Collatinus and the other witnesses joined him.
+
+20 59–60 37,33,41 26:37 ref_gate:37,33 19:37,41 15:2
+Город без царя|A city without a king
+Кто будет править Римом вместо царя?|Who rules when the gates close on the king?
+После гибели Лукреции Брут и её муж Коллатин поклялись изгнать царскую семью. Пока Тарквиний с войском осаждает другой город, Брут собирает римлян на площади. Как помешать царю вернуться?|After Lucretia’s death, Brutus and her husband Collatinus swore to drive out the royal family. While Tarquin besieges another town, Brutus gathers the Romans. How can they keep the king out?
+Форум/Кто обратится к народу?/Брут первым выступит на форуме./«Вспомните Лукрецию!»/Римляне лишили царя власти.|Forum/Who addresses the people?/Brutus speaks first./“Remember Lucretia!”/Rome strips the king of power.
+Ворота/Чьи пути разошлись?/Брут уходит к войску. Тарквиний спешит в Рим./Брут уже на пути в лагерь./Царя не пустили в город.|Gate/Whose paths diverge?/Brutus heads to camp as Tarquin heads to Rome./Brutus is on his way to the army./The gates stay shut against the king.
+Выборы/Кто разделит власть?/Вспомни двух людей, давших клятву./«Двое. Всего на год»./Брут и Коллатин избраны консулами.|Election/Who will share power?/Remember the two who took the oath./“Two men. Just one year.”/Brutus and Collatinus become consuls.
+Дворец/Занять трон — значит стать следующим царём.|Palace/Take the throne and you have another king.
+Что изменилось после изгнания царя?|What replaced the king?
+По преданию, в 509 году до н. э. римляне изгнали Тарквиния Гордого. Теперь они каждый год выбирали двух правителей, консулов. Если один принимал опасное решение, другой мог его остановить. Так в Риме началась республика.|Roman tradition dates Tarquin’s expulsion to 509 BC. Instead of one ruler for life, Rome elected two consuls for a year. Each could block the other. That was how Romans explained the Republic’s beginning. Who could hold office and whose votes mattered would be fought over for generations.

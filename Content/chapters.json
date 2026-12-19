@@ -7,5 +7,14 @@
   {"id": "revolution", "number": 6, "cover": "guillotine", "icon": "flame.fill", "free": false, "minAppVersion": "1.0"},
   {"id": "empire", "number": 7, "cover": "sobor", "icon": "seal.fill", "free": false, "minAppVersion": "1.0"},
   {"id": "borgia", "number": 8, "cover": "curia", "icon": "flame.fill", "free": false, "minAppVersion": "1.0"},
-  {"id": "byzantium", "number": 9, "cover": "hagia", "icon": "cross.fill", "free": false, "minAppVersion": "1.0"}
+  {"id": "byzantium", "number": 9, "cover": "hagia", "icon": "cross.fill", "free": false, "minAppVersion": "1.0"},
+ {
+  "id": "rome_redesign",
+  "number": 10,
+  "cover": "rr_hill",
+  "icon": "building.columns.fill",
+  "free": true,
+  "minAppVersion": "4.0.4"
+ },
+ {"id": "vietnam_redesign", "number": 11, "cover": "vr_1_s0", "icon": "leaf.fill", "free": false, "minAppVersion": "5.0.0"}
 ]

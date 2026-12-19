@@ -1,0 +1,57 @@
+{
+ "id": "rr_203",
+ "epoch": "rome_redesign",
+ "order": 2030,
+ "act": "Кризис III века",
+ "panels": 3,
+ "cover": "rr_k203_s0",
+ "music": "italy_tension",
+ "scenes": [
+  "rr_k203_s2",
+  "rr_k203_s1",
+  "rr_k203_s3",
+  "rr_k203_s0"
+ ],
+ "characters": [
+  "rr_k203_c358",
+  "rr_k203_c167",
+  "rr_k203_c357"
+ ],
+ "solution": [
+  {
+   "scene": "rr_k203_s0",
+   "characters": [
+    "rr_k203_c358",
+    "rr_k203_c167"
+   ]
+  },
+  {
+   "scene": "rr_k203_s1",
+   "characters": [
+    "rr_k203_c358",
+    "rr_k203_c357",
+    "rr_k203_c167"
+   ]
+  },
+  {
+   "scene": "rr_k203_s2",
+   "characters": [
+    "rr_k203_c357",
+    "rr_k203_c358"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "rr_k203_c357",
+     "is": "rr_k203_done2"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

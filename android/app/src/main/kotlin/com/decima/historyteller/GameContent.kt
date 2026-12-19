@@ -24,7 +24,7 @@ object L10n {
         fallback = if (lang == "en" || lang == "ru") emptyMap() else read("en")
     }
 
-    private fun resolve(override: String?): String {
+    internal fun resolve(override: String?): String {
         if (!override.isNullOrEmpty() && override in available) return override
         val dev = Locale.getDefault().language.lowercase()
         return if (dev in available) dev else "en"
@@ -36,6 +36,8 @@ object L10n {
      * ключ показывался игроку голым. Правило: добавил ключ в код — продублируй его здесь.
      */
     private val builtin: Map<String, Map<String, String>> = mapOf(
+        "ui.resume" to mapOf("ru" to "Продолжить", "en" to "Continue", "vi" to "Tiếp tục", "de" to "Weiter", "es" to "Continuar", "fr" to "Continuer", "it" to "Continua", "nl" to "Verder", "pl" to "Kontynuuj", "pt" to "Continuar"),
+        "ui.chapters" to mapOf("ru" to "Главы", "en" to "Chapters", "vi" to "Các chương", "de" to "Kapitel", "es" to "Capítulos", "fr" to "Chapitres", "it" to "Capitoli", "nl" to "Hoofdstukken", "pl" to "Rozdziały", "pt" to "Capítulos"),
         "ui.terms" to mapOf(
             "ru" to "Условия использования",
             "en" to "Terms of Use",
@@ -227,12 +229,12 @@ object L10n {
      */
     fun keys(prefix: String): List<String> = base.keys.filter { it.startsWith(prefix) }.sorted()
 
+    @OptIn(kotlinx.serialization.ExperimentalSerializationApi::class)
     private fun read(code: String): Map<String, String> = try {
-        // Скачанный каталог перекрывает вшитый — правки переводов приезжают без релиза.
-        val txt = ContentSync.text("content/i18n/$code.json")
-            ?: assets!!.open("i18n/$code.json").bufferedReader().use { it.readText() }
-        // Каталоги общие с iOS: `%@` (ObjC) → `%s` для Java String.format.
-        Json.parseToJsonElement(txt).jsonObject.mapValues { it.value.jsonPrimitive.content.replace("%@", "%s") }
+        val input = ContentSync.fileFor("content/i18n/$code.json")?.inputStream()
+            ?: assets!!.open("i18n/$code.json")
+        val entries = input.use { Json.decodeFromStream<Map<String, String>>(it) }
+        entries.mapValues { it.value.replace("%@", "%s") }
     } catch (e: Exception) { emptyMap() }
 }
 
@@ -243,24 +245,53 @@ object GameContent {
     var levels: List<LevelDef> = emptyList()
         private set
 
-    fun load(assets: AssetManager, langOverride: String?) {
-        // Скачанное перекрывает вшитое: в бандле лишь стартовый набор, актуальный контент — из облака.
-        fun read(logical: String, bundled: String = logical) =
-            ContentSync.text(logical) ?: assets.open(bundled).bufferedReader().use { it.readText() }
+    // A standalone onboarding puzzle belongs to core, never to the chapter map or progress.
+    var demo: LevelDef? = null
+        private set
 
-        L10n.load(assets, langOverride)
-        db = ContentDb.fromJson(read("content/characters.json"), read("content/scenes.json"), read("content/rules.json"))
+    @OptIn(kotlinx.serialization.ExperimentalSerializationApi::class)
+    private fun <T> readArray(assets: AssetManager, name: String, parse: (JsonObject) -> T): List<T> {
+        val path = "content/$name.json"
+        val input = ContentSync.fileFor(path)?.inputStream() ?: assets.open(path)
+        return input.use { Json.decodeToSequence<JsonObject>(it).map(parse).toList() }
+    }
+
+    private var loadedManifest: ContentManifest? = null
+    private var loadedLanguage: String? = null
+
+    fun load(assets: AssetManager, langOverride: String?) {
+        val current = ContentSync.manifest
+        // Opening a new map only adds levels. Do not parse the complete rulebook or
+        // all language tables again for every map, or keep a JSON tree for every rule.
+        if (current == null || current !== loadedManifest || loadedLanguage != L10n.resolve(langOverride)) {
+            L10n.load(assets, langOverride)
+            db = ContentDb(
+                readArray(assets, "characters", Parse::character).associateByTo(mutableMapOf()) { it.id },
+                readArray(assets, "scenes", Parse::scene).associateByTo(mutableMapOf()) { it.id },
+                readArray(assets, "rules", Parse::rule).sortedByDescending { it.priority }
+            )
+            loadedManifest = current
+            loadedLanguage = L10n.lang
+        }
+
+        fun read(logical: String) =
+            ContentSync.text(logical) ?: assets.open(logical).bufferedReader().use { it.readText() }
 
         // Состав уровней задаёт манифест — иначе добавленный в облаке уровень не появился бы,
         // а выключенный продолжал бы показываться. Без манифеста работаем на вшитом наборе.
         val ids = ContentSync.levelIds()
         val loaded = if (ids != null) {
-            ids.mapNotNull { id -> runCatching { ContentDb.loadLevel(read("content/levels/$id.json")) }.getOrNull() }
+            ids.mapNotNull { id -> ContentSync.text("content/levels/$id.json")?.let { ContentDb.loadLevel(it) } }
         } else {
             val files = assets.list("content/levels")?.filter { it.endsWith(".json") } ?: emptyList()
             files.map { ContentDb.loadLevel(read("content/levels/$it")) }.filter { it.id != "rivals" }
         }
-        levels = localize(loaded).sortedBy { it.order }
+        val demoId = ContentSync.demoLevelId()
+        val standalone = demoId?.takeIf { ids != null && it !in ids && !ContentSync.isLevelDisabled(it) }
+            ?.let { ContentSync.text("content/levels/$it.json") }?.let { ContentDb.loadLevel(it) }
+        val localized = localize(if (standalone == null) loaded else loaded + standalone)
+        demo = localized.firstOrNull { it.id == demoId }
+        levels = (if (standalone == null) localized else localized.dropLast(1)).sortedBy { it.order }
     }
 
     fun levels(epoch: String): List<LevelDef> = levels.filter { it.epoch == epoch }.sortedBy { it.order }

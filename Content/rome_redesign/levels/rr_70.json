@@ -1,0 +1,55 @@
+{
+ "id": "rr_70",
+ "epoch": "rome_redesign",
+ "order": 700,
+ "act": "Рим и Карфаген",
+ "panels": 3,
+ "cover": "rr_k70_s0",
+ "music": "italy_tension",
+ "scenes": [
+  "rr_k70_s3",
+  "rr_k70_s2",
+  "rr_k70_s1",
+  "rr_k70_s0"
+ ],
+ "characters": [
+  "rr_k70_c165",
+  "rr_k70_c176",
+  "rr_k70_c164"
+ ],
+ "solution": [
+  {
+   "scene": "rr_k70_s0",
+   "characters": [
+    "rr_k70_c164",
+    "rr_k70_c176"
+   ]
+  },
+  {
+   "scene": "rr_k70_s1",
+   "characters": [
+    "rr_k70_c176",
+    "rr_k70_c165"
+   ]
+  },
+  {
+   "scene": "rr_k70_s2",
+   "characters": [
+    "rr_k70_c165"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "rr_k70_c165",
+     "is": "rr_k70_done2"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

@@ -62,6 +62,15 @@ public struct EpochMapView: View {
             Text(L10n.s("ui.progress", levels.filter { progress.isCompleted($0.id) }.count, levels.count))
                 .font(.dsCaption(12))
                 .foregroundStyle(DS.Palette.inkSoft)
+            if let nextLevelId, let block = ContentSync.shared.manifest?.checkpoint(nextLevelId, completed: progress.isCompleted) {
+                HStack(spacing: 6) {
+                    ForEach(block.marks.indices, id: \.self) { i in
+                        Circle().fill(block.marks[i] ? DS.Palette.success : DS.Palette.panel)
+                            .overlay(Circle().stroke(DS.Palette.ink)).frame(width: 12, height: 12)
+                    }
+                    Text("+\(block.bonus) XP").font(.dsCaption(13)).foregroundStyle(DS.Palette.ribbon)
+                }
+            }
             if let noAdsTitle {
                 Button(action: onNoAds) {
                     HStack(spacing: 5) {

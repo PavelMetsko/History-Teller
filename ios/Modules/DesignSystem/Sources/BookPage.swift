@@ -33,19 +33,19 @@ public struct BookPage<Content: View>: View {
     public var body: some View {
         content
             .background(
-                RoundedRectangle(cornerRadius: 22, style: .continuous)
+                RoundedRectangle(cornerRadius: 5, style: .continuous)
                     .fill(DS.Palette.paper)
                     .overlay(
-                        RoundedRectangle(cornerRadius: 22, style: .continuous)
+                        RoundedRectangle(cornerRadius: 5, style: .continuous)
                             .strokeBorder(DS.Palette.paperEdge, lineWidth: 6)
                     )
             )
             .overlay(
-                RoundedRectangle(cornerRadius: 22, style: .continuous)
-                    .strokeBorder(DS.Palette.ink.opacity(0.45), lineWidth: 2)
+                RoundedRectangle(cornerRadius: 5, style: .continuous)
+                    .strokeBorder(DS.Palette.ink.opacity(0.8), lineWidth: 2)
             )
-            .overlay(GoldCorners(inset: 4, length: 16).padding(6))
-            .shadow(color: .black.opacity(0.45), radius: 14, x: 0, y: 8)
+
+            .shadow(color: .black.opacity(0.45), radius: 1, x: 3, y: 5)
     }
 }
 
@@ -85,6 +85,23 @@ public struct RibbonShape: Shape {
         p.addLine(to: CGPoint(x: r.maxX, y: r.maxY))
         p.addLine(to: CGPoint(x: r.midX, y: r.maxY - notch))
         p.addLine(to: CGPoint(x: r.minX, y: r.maxY))
+        p.closeSubpath()
+        return p
+    }
+}
+
+/// Double-notched title strip cut from a sheet of red paper.
+public struct TheatreRibbon: Shape {
+    public init() {}
+    public func path(in r: CGRect) -> Path {
+        let n = min(r.width * 0.08, r.height * 0.18)
+        var p = Path()
+        p.move(to: CGPoint(x: r.minX, y: r.minY))
+        p.addLine(to: CGPoint(x: r.maxX, y: r.minY))
+        p.addLine(to: CGPoint(x: r.maxX - n, y: r.midY))
+        p.addLine(to: CGPoint(x: r.maxX, y: r.maxY))
+        p.addLine(to: CGPoint(x: r.minX, y: r.maxY))
+        p.addLine(to: CGPoint(x: r.minX + n, y: r.midY))
         p.closeSubpath()
         return p
     }

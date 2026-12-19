@@ -111,7 +111,7 @@ fun RewardScreen(level: LevelDef, reward: Meta.SolveReward, hasNext: Boolean,
                 Row(Modifier.fillMaxWidth().weight(1f), verticalAlignment = Alignment.CenterVertically) {
                     // ---- слева: опыт, звание, серия, бонусы ----
                     Column(Modifier.weight(1.15f).padding(end = 14.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                        XpCounter(gained.value.toInt())
+                        XpCounter(gained.value.toInt(), reward.checkpointXP)
                         RankBar(shownXp.value)
                         if (rankBurst) RankUpBurst(reward.levelAfter, reward.rankHints)
                         if (phase >= 3) StreakLine(reward)
@@ -178,8 +178,10 @@ private fun PopIn(content: @Composable () -> Unit) {
 }
 
 @Composable
-private fun XpCounter(value: Int) {
+private fun XpCounter(value: Int, checkpoint: Int) {
     Row(verticalAlignment = Alignment.Bottom) {
+        if (checkpoint > 0) Text("⚑ +$checkpoint  ", color = Palette.ribbon, fontSize = 15.sp,
+            fontWeight = FontWeight.Bold, modifier = Modifier.padding(bottom = 8.dp))
         Text("+$value", color = Palette.maroon, fontSize = 46.sp, fontWeight = FontWeight.Bold,
             fontFamily = Fonts.serif, lineHeight = 48.sp)
         Text(" XP", color = Palette.gold, fontSize = 24.sp, fontWeight = FontWeight.Bold,
@@ -324,6 +326,11 @@ fun EpisodeCard(level: LevelDef, rotation: Float, width: Dp) {
                 Box(Modifier.fillMaxWidth().weight(1f).clip(RoundedCornerShape(8.dp)).background(Palette.paper)) {
                     val painter = cover?.let { artPainter("scene_$it") }
                     if (painter != null) Image(painter, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
+                    level.characters.firstOrNull()?.let { actor ->
+                        ArtImage("char_$actor", Modifier.align(Alignment.BottomCenter).fillMaxHeight().graphicsLayer {
+                            rotationZ = rotation * -0.22f
+                        })
+                    }
                 }
                 Text(level.title, color = Palette.ink, fontSize = 12.sp, fontWeight = FontWeight.Bold,
                     fontFamily = Fonts.serif, textAlign = TextAlign.Center, maxLines = 2, lineHeight = 14.sp,
@@ -369,9 +376,7 @@ private fun NextEpisodeButton(enabled: Boolean, onClick: () -> Unit) {
     val t = rememberInfiniteTransition(label = "next")
     val pulse by t.animateFloat(1f, 1.05f, infiniteRepeatable(tween(800), RepeatMode.Reverse), label = "pulse")
     Box(Modifier.graphicsLayer { scaleX = pulse; scaleY = pulse }
-        .shadow(8.dp, RoundedCornerShape(30.dp), ambientColor = Palette.gold, spotColor = Palette.gold)
-        .clip(RoundedCornerShape(30.dp)).background(Palette.maroon)
-        .border(2.dp, Palette.gold.copy(0.8f), RoundedCornerShape(30.dp))
+        .clip(TheatreRibbon).background(Palette.ribbon)
         .clickable(enabled = enabled) { onClick() }.padding(horizontal = 28.dp, vertical = 10.dp)) {
         Text(L10n.s("ui.next_episode") + "  ▶", color = Palette.paper, fontSize = 16.sp,
             fontWeight = FontWeight.Bold, fontFamily = Fonts.serif)

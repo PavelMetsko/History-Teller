@@ -49,6 +49,10 @@ public struct MenuMeta {
 /// справа — эпизод дня.
 public struct MenuView: View {
     private let meta: MenuMeta
+    private let storyHeading: String?
+    private let storyTitle: String?
+    private let resume: Bool
+    private let onChapters: () -> Void
     private let onPlay: () -> Void
     private let onReset: () -> Void
     private let onAlbum: () -> Void
@@ -60,6 +64,8 @@ public struct MenuView: View {
     @State private var dailyPulse = false
 
     public init(meta: MenuMeta,
+                storyHeading: String? = nil, storyTitle: String? = nil, resume: Bool = false,
+                onChapters: @escaping () -> Void = {},
                 onPlay: @escaping () -> Void,
                 onReset: @escaping () -> Void,
                 onAlbum: @escaping () -> Void,
@@ -67,6 +73,10 @@ public struct MenuView: View {
                 onStreak: @escaping () -> Void,
                 onRestoreStreak: @escaping () -> Void) {
         self.meta = meta
+        self.storyHeading = storyHeading
+        self.storyTitle = storyTitle
+        self.resume = resume
+        self.onChapters = onChapters
         self.onPlay = onPlay
         self.onReset = onReset
         self.onAlbum = onAlbum
@@ -156,6 +166,21 @@ public struct MenuView: View {
                 .frame(width: 120, height: 3)
                 .padding(.top, 8)
 
+            if let storyHeading {
+                Text(storyHeading)
+                    .font(.dsBody(13)).bold().foregroundStyle(DS.Palette.maroon)
+                    .lineLimit(1).minimumScaleFactor(0.75).padding(.top, 6)
+                Text(storyTitle ?? "")
+                    .font(.dsSerif(16)).foregroundStyle(DS.Palette.ink)
+                    .lineLimit(2).minimumScaleFactor(0.8)
+            } else if ContentSync.shared.manifest?.paperActors?.contains("caesar") == true {
+                HStack(spacing: -8) {
+                    Image.character("caesar").resizable().scaledToFit()
+                    Image.character("cleopatra").resizable().scaledToFit().scaleEffect(x: -1, y: 1)
+                }
+                .frame(height: 74).padding(.top, -10)
+                .accessibilityHidden(true)
+            } else {
             Text(L10n.s("ui.menu_sub"))
                 .font(.dsBody(14))
                 .foregroundStyle(DS.Palette.inkSoft)
@@ -163,6 +188,7 @@ public struct MenuView: View {
                 .minimumScaleFactor(0.8)
                 .padding(.top, 10)
 
+            }
             // Кнопки не ужимаются: текст на них не должен уходить в многоточие ни на одном языке.
             HStack(spacing: 10) {
                 playButton
@@ -171,14 +197,21 @@ public struct MenuView: View {
             .fixedSize()
             .padding(.top, 16)
 
-            Button {
-                withAnimation(.easeIn(duration: 0.2)) { showResetConfirm = true }
-            } label: {
-                Text(L10n.s("ui.reset"))
-                    .font(.dsCaption())
-                    .foregroundStyle(DS.Palette.inkSoft)
-            }
-            .padding(.top, 14)
+            HStack(spacing: 16) {
+                if storyHeading != nil {
+                    Button(action: onChapters) {
+                        Text(L10n.s("ui.chapters")).font(.dsBody(16)).bold()
+                            .foregroundStyle(DS.Palette.maroon).padding(.vertical, 10)
+                    }
+                }
+                Button {
+                    withAnimation(.easeIn(duration: 0.2)) { showResetConfirm = true }
+                } label: {
+                    Text(L10n.s("ui.reset"))
+                        .font(.dsCaption()).foregroundStyle(DS.Palette.inkSoft)
+                        .padding(.vertical, 10)
+                }
+            }.buttonStyle(.plain)
 
             Spacer(minLength: 0)
         }
@@ -188,14 +221,13 @@ public struct MenuView: View {
         Button(action: onPlay) {
             HStack(spacing: 10) {
                 Image(systemName: "play.fill")
-                Text(L10n.s("ui.play"))
+                Text(L10n.s(storyHeading == nil ? "ui.chapters" : (resume ? "ui.resume" : "ui.start")))
             }
-            .font(.dsSerif(20))
+            .font(.dsSerif(18))
             .lineLimit(1)
             .foregroundStyle(DS.Palette.paper)
-            .padding(.horizontal, 26).padding(.vertical, 12)
-            .background(Capsule().fill(DS.Palette.maroon))
-            .overlay(Capsule().strokeBorder(DS.Palette.ink, lineWidth: 3))
+            .padding(.horizontal, 16).padding(.vertical, 12)
+            .background(TheatreRibbon().fill(DS.Palette.ribbon))
             .shadow(color: .black.opacity(0.25), radius: 5, y: 3)
         }
         .buttonStyle(.plain)

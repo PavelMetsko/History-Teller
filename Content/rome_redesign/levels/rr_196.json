@@ -1,0 +1,57 @@
+{
+ "id": "rr_196",
+ "epoch": "rome_redesign",
+ "order": 1960,
+ "act": "Кризис III века",
+ "panels": 3,
+ "cover": "rr_k196_s0",
+ "music": "italy_battle",
+ "scenes": [
+  "rr_k196_s2",
+  "rr_k196_s1",
+  "rr_k196_s3",
+  "rr_k196_s0"
+ ],
+ "characters": [
+  "rr_k196_c351",
+  "rr_k196_c167",
+  "rr_k196_c398"
+ ],
+ "solution": [
+  {
+   "scene": "rr_k196_s0",
+   "characters": [
+    "rr_k196_c351",
+    "rr_k196_c167"
+   ]
+  },
+  {
+   "scene": "rr_k196_s1",
+   "characters": [
+    "rr_k196_c167",
+    "rr_k196_c398"
+   ]
+  },
+  {
+   "scene": "rr_k196_s2",
+   "characters": [
+    "rr_k196_c351",
+    "rr_k196_c398",
+    "rr_k196_c167"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "rr_k196_c351",
+     "is": "rr_k196_done2"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

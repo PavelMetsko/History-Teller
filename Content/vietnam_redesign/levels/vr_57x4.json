@@ -1,0 +1,55 @@
+{
+ "id": "vr_57x4",
+ "epoch": "vietnam_redesign",
+ "order": 1410,
+ "act": "Акт VII · Поздние Ле и раскол",
+ "panels": 3,
+ "cover": "vr_57x4_s0",
+ "music": "vietnam_tension",
+ "scenes": [
+  "vr_57x4_s3",
+  "vr_57x4_s2",
+  "vr_57x4_s1",
+  "vr_57x4_s0"
+ ],
+ "characters": [
+  "vr_57x4_c1",
+  "vr_57x4_c0",
+  "vr_57x4_c2"
+ ],
+ "solution": [
+  {
+   "scene": "vr_57x4_s0",
+   "characters": [
+    "vr_57x4_c0",
+    "vr_57x4_c1"
+   ]
+  },
+  {
+   "scene": "vr_57x4_s1",
+   "characters": [
+    "vr_57x4_c0"
+   ]
+  },
+  {
+   "scene": "vr_57x4_s2",
+   "characters": [
+    "vr_57x4_c0",
+    "vr_57x4_c2"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "vr_57x4_c0",
+     "is": "vr_57x4_done2"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

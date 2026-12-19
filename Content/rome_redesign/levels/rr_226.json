@@ -1,0 +1,57 @@
+{
+ "id": "rr_226",
+ "epoch": "rome_redesign",
+ "order": 2260,
+ "act": "Последние десятилетия Западной империи",
+ "panels": 3,
+ "cover": "rr_k226_s0",
+ "music": "italy_battle",
+ "scenes": [
+  "rr_k226_s1",
+  "rr_k226_s2",
+  "rr_k226_s0",
+  "rr_k226_s3"
+ ],
+ "characters": [
+  "rr_k226_c396",
+  "rr_k226_c397",
+  "rr_k226_c376",
+  "rr_k226_c398"
+ ],
+ "solution": [
+  {
+   "scene": "rr_k226_s0",
+   "characters": [
+    "rr_k226_c376",
+    "rr_k226_c397"
+   ]
+  },
+  {
+   "scene": "rr_k226_s1",
+   "characters": [
+    "rr_k226_c376",
+    "rr_k226_c398"
+   ]
+  },
+  {
+   "scene": "rr_k226_s2",
+   "characters": [
+    "rr_k226_c398",
+    "rr_k226_c396"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "rr_k226_c398",
+     "is": "rr_k226_done2"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

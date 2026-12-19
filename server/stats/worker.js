@@ -13,7 +13,7 @@
 
 const TYPES = new Set(["session", "level_start", "level_complete", "ad_unlock",
   // 4.0: реклама и мета
-  "hint_use", "hint_ad", "inter_show", "daily_open", "daily_done", "gift_claim",
+  "hint_use", "hint_ad", "inter_show", "daily_open", "daily_done", "story_begin", "story_resume", "gift_claim",
   "streak_restore", "rank_up", "premium_open", "purchase"]);
 const DAY = 86_400_000;
 const ID = /^[A-Za-z0-9_\-.]{1,64}$/;

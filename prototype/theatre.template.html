@@ -1,0 +1,85 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>History Teller · Легенды Рима</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#34222e;color:#2b2419;font:clamp(13px,2.4vmin,25px) Georgia,serif;display:grid;place-items:center;min-height:100dvh}
+main{width:min(100vw,185dvh);background:#f1e4c7;padding:2vmin 3vmin;position:relative;overflow:hidden}
+header,nav,section,.row,.cast,footer{display:flex;align-items:center;justify-content:center;gap:1.6vmin}
+button{color:inherit;font:inherit;font-weight:bold;background:none;cursor:pointer;border:none;padding:.6em;touch-action:manipulation}
+button:hover{color:#982f34}button:disabled{opacity:.42;cursor:default}
+.primary{background:#982f34;color:#fff4d8;clip-path:polygon(0 0,100% 0,95% 50%,100% 100%,0 100%,5% 50%);padding:.65em 1.7em;font-size:1.28em}
+.primary:hover{color:white;background:#8a3b4a}
+h1,h2,p{margin:.4em 0}h1{font-size:clamp(38px,11vmin,120px);line-height:.9;letter-spacing:-.05em}
+header h2{flex:1;text-align:center;font-size:1.25em}
+section{min-height:76dvh;gap:5vmin}
+.stage{display:flex;align-items:end;background:center/cover;width:46%;height:62vmin;border:3px solid;overflow:hidden;justify-content:center}
+.stage img{width:53%;max-height:100%;object-fit:contain;transform-origin:bottom;animation:sway 3s ease-in-out infinite alternate}
+.stage img+img{scale:-1 1;animation-delay:-2s}
+nav{margin:1vh 0}.frame{width:33%;height:48dvh;position:relative;background:#f7efdc center/cover;border:.35vmin solid;display:flex;align-items:end;justify-content:center;cursor:pointer;overflow:hidden}
+.frame>span{position:absolute;top:3%;left:3%;background:#f7efdc;padding:.3em .6em;font-weight:bold}
+.frame em{position:absolute;top:35%;font-size:3em;opacity:.38}
+.cast{gap:0;align-items:end;width:100%;height:91%;pointer-events:none}
+.cast img{min-width:0;max-height:100%;width:51%;object-fit:contain;object-position:bottom;transform-origin:bottom}
+.cast img:last-child:not(:first-child){scale:-1 1}
+.pop{animation:land .45s ease-out}.dead{rotate:72deg;filter:grayscale(1);opacity:.78}
+.frame strong{position:absolute;right:4%;top:12%;color:#982f34;font-size:2em;background:#f7efdc;border-radius:50%;padding:.05em .25em}
+footer{align-items:stretch}footer button{width:12%;padding:.25em;font-size:.81em;line-height:1.05;border:2px solid transparent;touch-action:none}
+footer img{display:block;width:100%;height:15dvh;object-fit:contain;margin-bottom:.3em}
+footer .scene img{object-fit:cover;border:2px solid}footer .sel{background:#f7efdc;border-color:#982f34;translate:0 -.5em}
+small{display:block;text-align:center;font-style:italic;min-height:2.6em;padding-top:.45em;color:#8a3b4a}
+.chip{background:#f7efdc;border:2px solid;border-radius:50%;width:2.5em;height:2.5em}
+.win{background:#34222e;color:#f1e4c7;padding:4vmin;animation:land .4s}
+.win .stage{rotate:-4deg}.win article{width:48%}.win h2{font-size:2.1em}.win p{line-height:1.35}
+.book{display:grid;grid-template-columns:repeat(5,1fr);gap:1em;margin:4em auto}
+.book button{background:#f7efdc;border:2px solid;position:relative}.book img{height:36dvh;width:100%;object-fit:contain}
+@keyframes land{0%{transform:translateY(-15%) rotate(-7deg);opacity:.3}65%{transform:translateY(2%) rotate(3deg)}}
+@keyframes sway{to{transform:rotate(3deg)}}
+@media(orientation:portrait){section{flex-direction:column}main{width:100%}.stage,.win article{width:95%}.frame{height:27vh}.row,footer{flex-wrap:wrap}footer button{width:22%}footer img{height:10vh}.book{grid-template-columns:repeat(2,1fr)}.book img{height:16vh}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<main id="app"></main><script>
+/*ENGINE*/
+const host=document.getElementById('app'), db=buildContent(game.characters,game.scenes,game.rules), levels=game.levels;
+let n=0,panels,sel,historyStack,locked=false,points=0,done=[],hinted=false,serial=0;
+try{let state=JSON.parse(localStorage.getItem('ht.paper.preview.1'));if(state){done=state.done;points=state.points}}catch{}
+const img=(id,c='')=>'<img draggable="false" class="'+c+'" src="'+game.art[id]+'">';
+const bg=id=>'style="background-image:url('+game.art['scene_'+id]+')"';
+const homeButton='<button onclick="home()">← Меню</button>';
+function home(){
+ serial++;locked=false;let k=levels.findIndex((l,i)=>!done[i]);if(k<0)k=0;
+ host.innerHTML='<section><article>ДРЕВНИЙ РИМ　 ·　 '+points+' XP<h1>History<br>Teller</h1><button class="primary" onclick="start('+k+')">'+(done.length?'Продолжить':'Играть')+' →</button><p><button onclick="book()">Альбом</button> '+done.filter(Boolean).length+' / 5</p></article><div class="stage" '+bg('citadel_gate_t')+'>'+img('char_tarpeia')+img('char_tatius')+'</div></section><div class="row">'+levels.map((l,i)=>'<button class="chip" '+(i&&!done[i-1]?'disabled':'')+' onclick="start('+i+')">'+(done[i]?'✓':i+1)+'</button>').join('')+'　⚑ +'+game.bonus+' XP</div>'}
+function book(){
+ host.innerHTML=homeButton+'<h2>Легенды Рима</h2><div class="book">'+levels.map((l,i)=>'<button '+(done[i]?'onclick="reward('+i+',0,true)"':'disabled')+'>'+(done[i]?img('char_'+l.characters[0])+l.text_title:'?')+'</button>').join('')+'</div>'}
+function start(i){serial++;n=i;locked=false;hinted=false;historyStack=[];sel=null;panels=Array.from({length:3},()=>({sceneId:null,characters:[]}));draw()}
+function pick(k){if(locked)return;sel=sel===k?null:k;draw()}
+function undo(){if(locked)return;if(historyStack.length)panels=historyStack.pop();sel=null;draw()}
+function apply(i){
+ if(locked)return;
+ const p=panels[i],before=structuredClone(panels);
+ if(!sel){if(p.characters.length)p.characters.pop();else p.sceneId=null}
+ else if(sel.startsWith('scene_')){p.sceneId=sel.slice(6);p.characters=p.characters.slice(0,db.scenes[p.sceneId].slots||2)}
+ else{if(!p.sceneId)return;let id=sel.slice(5);if(p.characters.includes(id))p.characters=p.characters.filter(x=>x!==id);else if(p.characters.length<(db.scenes[p.sceneId].slots||2))p.characters.push(id);else return}
+ historyStack.push(before);sel=null;draw(i)}
+function hint(){
+ if(locked)return;let sol=levels[n].solution;
+ let i=sol.findIndex((p,j)=>p.scene!==panels[j].sceneId||p.characters.join()!=panels[j].characters.join());
+ if(i<0)return;historyStack.push(structuredClone(panels));hinted=true;sel=null;
+ panels[i]={sceneId:sol[i].scene,characters:sol[i].characters.slice()};draw(i)}
+function draw(changed=-1){
+ const l=levels[n],snap=[],log=[],world=simulate(panels,db,log,snap,initialWorld(l));
+ function token(id,title){return '<button data-key="'+id+'" class="'+(id.startsWith('scene_')?'scene ':'')+(sel===id?'sel':'')+'">'+img(id)+title+'</button>'}
+ host.innerHTML='<header>'+homeButton+'<h2>'+l.text_goal+'</h2><button onclick="undo()">↶</button><button onclick="hint()">Подсказка</button></header><nav>'+panels.map((p,i)=>'<div class="frame" data-slot="'+i+'" onclick="apply('+i+')" '+(p.sceneId?bg(p.sceneId):'')+'><span>'+(i+1)+'</span>'+(p.sceneId?'':'<em>+</em>')+'<div class="cast">'+p.characters.map(id=>img('char_'+id,(changed===i?'pop ':'')+(!isAlive(snap[i],id)?'dead':''))).join('')+'</div>'+(log.some(x=>x.startsWith('panel '+(i+1)+':'))?'<strong class="pop">'+(p.characters.some(c=>!isAlive(snap[i],c))?'×':'✓')+'</strong>':'')+'</div>').join('')+'</nav><footer>'+l.scenes.map(x=>token('scene_'+x,db.scenes[x].name)).join('')+l.characters.map(x=>token('char_'+x,db.characters[x].name)).join('')+'</footer><small>'+(sel?'Выбери кадр': 'Перетащи сцену в кадр, затем добавь героев. Нажми на кадр, чтобы убрать последнюю фигурку.')+'</small>';
+ if(goalMet(l.goal,world)&&!locked){locked=true;const ticket=serial;let xp=0;
+ if(!done[n]){done[n]=true;xp=(hinted?100:150)+(done.filter(Boolean).length===5?game.bonus:0);points+=xp;try{localStorage.setItem('ht.paper.preview.1',JSON.stringify({done,points}))}catch{}}
+ host.querySelector('small').textContent='Разгадано!';setTimeout(()=>{if(ticket===serial)reward(n,xp,false)},850)}
+}
+host.addEventListener('pointerdown',e=>{
+ let token=e.target.closest('[data-key]');if(!token||locked)return;
+ const key=token.dataset.key;token.setPointerCapture(e.pointerId);
+ token.onpointermove=v=>{token.style.transform='translate('+(v.clientX-e.clientX)+'px,'+(v.clientY-e.clientY)+'px)';token.style.pointerEvents='none';token.style.zIndex=5};
+ token.onpointerup=v=>{token.style.pointerEvents='none';const f=document.elementFromPoint(v.clientX,v.clientY)?.closest('[data-slot]');token.removeAttribute('style');if(f){sel=key;apply(+f.dataset.slot)}else pick(key)};
+ token.onpointercancel=()=>token.removeAttribute('style')})
+host.addEventListener('click',e=>{if(e.detail===0&&e.target.dataset.key)pick(e.target.dataset.key)})
+function reward(i,xp,album){
+ const l=levels[i];host.innerHTML='<section class="win"><div class="stage" '+bg(l.cover)+'>'+img('char_'+l.characters[0])+'</div><article>'+(album?'Альбом':xp?'+'+xp+' XP':'✓')+' · '+done.filter(Boolean).length+' / 5<h2>'+l.text_title+'</h2><p>'+l.text_fact+'</p>'+(album?'<button class="primary" onclick="book()">В альбом</button>':i===4?'<button class="primary" onclick="book()">Смотреть коллекцию</button>':'<button class="primary" onclick="start('+(i+1)+')">Дальше →</button><p>'+levels[i+1].text_title+'</p>')+homeButton+'</article></section>'}
+home()
+</script></html>

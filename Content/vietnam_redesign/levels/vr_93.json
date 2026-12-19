@@ -1,0 +1,59 @@
+{
+ "id": "vr_93",
+ "epoch": "vietnam_redesign",
+ "order": 2250,
+ "act": "Акт XII · Новый век",
+ "panels": 3,
+ "cover": "vr_93_s0",
+ "music": "vietnam_tension",
+ "scenes": [
+  "vr_93_s3",
+  "vr_93_s0",
+  "vr_93_s1",
+  "vr_93_s2"
+ ],
+ "characters": [
+  "vr_93_c2",
+  "vr_93_c0",
+  "vr_93_c4",
+  "vr_93_c3",
+  "vr_93_c1"
+ ],
+ "solution": [
+  {
+   "scene": "vr_93_s0",
+   "characters": [
+    "vr_93_c0",
+    "vr_93_c1"
+   ]
+  },
+  {
+   "scene": "vr_93_s1",
+   "characters": [
+    "vr_93_c1",
+    "vr_93_c3"
+   ]
+  },
+  {
+   "scene": "vr_93_s2",
+   "characters": [
+    "vr_93_c1",
+    "vr_93_c3",
+    "vr_93_c2"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "vr_93_c1",
+     "is": "vr_93_done2"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

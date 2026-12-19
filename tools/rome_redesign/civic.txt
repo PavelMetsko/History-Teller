@@ -1,0 +1,164 @@
+31 II.34–35 80,69,97,48 45:48,69 46:80,97,69 26:69,80 40:2
+Сколько стоит хлеб?|The price of bread
+Почему требование Кориолана возмутило голодных римлян?|How did a grain shipment cost Coriolanus his home?
+Плебеи недавно получили право выбирать народных трибунов. Теперь в Риме голод. Прибыл корабль с зерном, но полководец Кориолан предлагает снизить цену, только если плебеи откажутся от трибунов.|The plebeians have only just won the right to elect their protectors, the tribunes. Now Rome is hungry. A grain ship has arrived, but the commander Coriolanus proposes a lower price only if the plebeians give up their tribunes.
+Пристань/Кто встретит корабль от имени плебеев?/Трибун встречает посла с зерном./«Хлеб привезли!»/Трибун требует снизить цену.|Dock/Who speaks for the plebs at the dock?/The tribune meets the envoy./“The grain is here!”/The tribune wants cheaper bread.
+Сенат/Где решают цену?/Трибун услышит условие Кориолана в разговоре с сенатором./«Пусть откажутся от трибунов!»/Слух о сделке дошёл до площади.|Senate/Who sets the price?/The tribune hears Coriolanus speak to a senator./“Let them give up their tribunes!”/News reaches the square.
+Форум/Кто выступит против сделки на площади?/Трибун призовёт Кориолана к ответу./«Ты торгуешь нашими правами!»/Кориолан отправился в изгнание.|Forum/Whose office is at stake?/The tribune calls Coriolanus to account./“Our rights are not for sale!”/Coriolanus goes into exile.
+Подвал/Зерно уже в порту. Спор идёт о цене.|Cellar/The grain is here. The dispute is over the price.
+Куда ушёл изгнанник?|Where did the exile go?
+Кориолан предложил людям выбирать между дешёвым хлебом и правом на защиту. Трибуны вызвали его на суд. Он не пришёл, и суд вынес приговор без него. Кориолан ушёл к вольскам. Ещё недавно он воевал против них, а теперь мог провести их войско прямо к Риму.|Livy says the tribunes summoned Coriolanus. He stayed away and was convicted in his absence. His former enemies, the Volsci, took him in. Now he could show them the way to Rome.
+
+32 II.39–40 81,82,80,48 47:80,82 48:80,81 ref_gate:81,80 46:2
+Мать у ворот|A mother at the gates
+Кого послушает полководец, который прогнал послов?|Who can turn an army back without giving an order?
+Прошло несколько лет. Изгнанный из Рима Кориолан теперь ведёт на родной город войско вольсков. Римских послов он уже прогнал. Из ворот выходит его мать Ветурия.|Years after his exile, Coriolanus leads the Volsci against his own city. He has turned away Rome’s envoys. Now his mother Veturia steps outside the gates.
+Дорога/С кем вернулся изгнанник?/Соедини Кориолана с вольском./«Я покажу дорогу»./Враги разбили лагерь у города.|Road/Who came with the exile?/Pair Coriolanus with the Volscian./“I know the way.”/The enemy camps near Rome.
+Лагерь/Кто осмелится войти в лагерь?/Ветурия ищет сына среди врагов./«Передо мной сын или враг?»/Кориолан остановился.|Camp/Who dares enter the camp?/Veturia seeks her son./“Is this my son or my enemy?”/Coriolanus stops.
+Ворота/Перед кем он склонит голову?/Оставь мать и сына у стен Рима./«Здесь ты вырос»./Сын обнял мать и отвёл войско.|Gate/Before whom will he kneel?/Leave mother and son at Rome’s walls./“You grew up here.”/He embraces her and withdraws.
+Сенат/Приказы сената за стенами уже не действуют.|Senate/Senate orders have no force outside the walls.
+Кто спас город?|Who saved Rome?
+По преданию, к Кориолану пришли мать, жена и дети. Если бы он напал на родной город, пострадали бы и они. Кориолан выслушал родных и увёл войско. Позже римляне связывали с этим спасением храм Женской Фортуны.|Roman tradition says his wife, children and other women accompanied Veturia. The family won the retreat that envoys could not negotiate. Romans linked the story to a roadside temple of Fortuna Muliebris.
+
+33 II.48–50 86,84,85,97 46:84,97 49:84,85 50:84,86 42:2
+Слишком лёгкая добыча|Too easy a prize
+Вымани отряд Фабиев из лагеря.|How do you lure a whole clan into a trap?
+Вольски ушли, но к северу от Рима идёт война с этрусками из города Вейи. Фабий и его родные берутся охранять границу. Этруски знают, как Фабии любят угонять скот. Что, если оставить стадо без пастухов?|The Volscians have gone. North of Rome, war rages against the Etruscan town of Veii. Fabius and his family offer to guard the border. The Etruscans know the Fabii raid cattle. What if a herd had no guards?
+Сенат/Кто попросит доверить ему границу?/Фабий даёт обещание сенатору./«Мы справимся сами!»/Сенат отпустил Фабиев.|Senate/Who asks to guard the border?/Fabius makes a promise to a senator./“We can do it alone!”/The Senate agrees.
+Пастбище/Куда командир поведёт свой отряд?/Фабий ведёт свой отряд за стадом./«Да их никто не охраняет!»/За стадом Фабии ушли далеко от лагеря.|Pasture/Who goes after the herd?/Fabius calls his kinsmen./“No guards!”/The chase takes them far from camp.
+Овраг/Кто ждал за поворотом?/Поставь этруска на пути Фабия./«Обходят сзади!»/Отряд оказался в окружении.|Ravine/Who waits around the bend?/Put the Etruscan in Fabius’s path./“Behind us!”/The party is surrounded.
+Ворота/В городе стада нет. Ищи приманку за рекой.|Gate/The bait is across the river.
+Зачем враги оставили стадо без охраны?|Why leave the cattle unguarded?
+Стадо оказалось приманкой. Воины из Вей окружили Фабиев вдали от лагеря. По преданию, в засаде погибли 306 человек из одного рода. Этруски добрались до Яникула, холма за Тибром напротив Рима.|The herd was bait. Warriors from Veii surrounded the Fabii far from camp. Tradition says 306 members of one family died in the ambush. The Etruscans reached the Janiculum, just across the Tiber from Rome.
+
+34 III.26–29 90,89,88,94 51:88,89 41:88,94 52:88,90 46:2
+Генерал за плугом|A general at the plough
+Спаси римлян, запертых в горах.|Who can surround the besiegers?
+Прошло почти двадцать лет. Теперь Рим воюет с эквами, соседями с востока. Они окружили консула с войском. Сенат решил на время отдать командование одному человеку, диктатору. Послы нашли Цинцинната за плугом.|Nearly twenty years later, Rome is at war with its eastern neighbours, the Aequi. They have trapped a consul and his army. The Senate wants one man to take emergency command as dictator. The envoys find Cincinnatus at his plough.
+Пашня/Кого посол найдёт за плугом?/Посол ищет Цинцинната за плугом./«Рим зовёт тебя»./Цинциннат принял командование.|Field/Who needs a toga?/The envoy seeks Cincinnatus at his plough./“Rome needs you.”/Cincinnatus takes command.
+Сбор/Кто понесёт колья?/Цинциннат собирает солдат./«Каждый возьмёт по двенадцать кольев!»/Войско выступило ночью.|Muster/Who carries the stakes?/Cincinnatus musters the soldiers./“Twelve stakes each!”/The army marches at night.
+Кольцо/Кого вызволят из окружения?/Соедини Цинцинната с запертым консулом./«Ставьте частокол вокруг врага!»/Консул услышал крики своих.|Ring/Who needs rescuing?/Bring Cincinnatus to the trapped consul./“Fence the enemy in!”/The consul hears friendly voices.
+Сенат/Приказ отдан. Известить осталось самого диктатора.|Senate/The decision is made. Someone must tell the dictator.
+Для чего понадобились колья?|Why carry stakes?
+За ночь солдаты Цинцинната поставили вокруг врага ограду из острых кольев. Войско консула услышало крики своих и ударило изнутри. Теперь уже враги оказались в кольце и попросили выпустить их.|At Mount Algidus the relief force built a fence around the enemy camp overnight. Livy says the trapped Romans heard the shouts and attacked from within. Now the Aequi had to ask for a way out.
+
+35 III.29 97,88,94 53:88,94 46:88,97 51:88 52:2
+Шестнадцатый день|Day sixteen
+Зачем Цинциннат вернулся к плугу так рано?|How can a dictatorship end early?
+Цинциннат спас войско. По закону он может ещё почти полгода править один. В Риме его ждут с победой. А дома так и стоит брошенный плуг.|Cincinnatus has won. He still has nearly six months of emergency powers. Rome awaits its victor. A plough lies idle at home.
+Триумф/Кто вернётся с победой вместе с солдатами?/Проведи Цинцинната с солдатами./«Дорогу победителям!»/Войско вернулось домой.|Triumph/Who enters with the victor?/March Cincinnatus in with his troops./“Make way!”/The army comes home.
+Сенат/Кому вернуть власть?/Цинциннат объявит сенатору о решении./«Опасность миновала»./Диктатор сложил полномочия.|Senate/Who hears his decision?/Cincinnatus addresses the senator./“The danger has passed.”/The dictator resigns.
+Пашня/Кто закончит борозду?/Фермеру Цинциннату свита не нужна./«Где я остановился?»/Он вернулся к плугу.|Field/Who finishes the furrow?/Cincinnatus needs no escort here./“Where was I?”/He returns to his plough.
+Осада/Новая война только продлит командование.|Siege/Another war would prolong his command.
+Сколько дней Цинциннат правил Римом?|Why count the days?
+По рассказу Ливия, Цинциннат мог править шесть месяцев, но отдал власть на шестнадцатый день. Его выбрали диктатором, чтобы спасти армию. Сделав это, он вернулся на своё поле.|Livy says Cincinnatus could serve for six months but resigned on day sixteen. The Republic had given him extraordinary powers for a particular task. Once it was done, he willingly became a private citizen again.
+
+36 III.31–33 98,69,96,97 26:69,97 46:97,96 28:96,98 55:2
+Десять вместо двух|Ten instead of two
+Сделай так, чтобы любой римлянин мог проверить слова судьи.|How can citizens check a judge’s ruling?
+После победы Цинцинната прошло несколько лет. В Риме опять правят два консула. Плебеи жалуются, что судья ссылается на закон, а прочитать его негде. Трибуны требуют записать правила. Аппий готов взяться за дело.|Several years after Cincinnatus’ victory, two consuls govern Rome again. Plebeians complain that judges cite laws nobody can read. The tribunes demand written rules. Appius offers to help.
+Спор/Кто говорит от имени плебеев?/Трибун требует ответа у сенатора./«Покажи мне этот закон!»/Сенат согласился записать законы.|Dispute/Who speaks for the plebs?/The tribune challenges a senator./“Show me that law!”/The Senate agrees to a written code.
+Сенат/Кого сенат попросит записать законы?/Сенатор передаёт власть Аппию и его коллегам./«На год выберем десятерых»./Аппий стал одним из десяти.|Senate/Who takes the job?/The senator entrusts Appius with power./“Ten men for one year.”/Appius joins the ten.
+Запись/Кто составит текст?/Аппий работает с остальными децемвирами./«Сверим каждое слово»./Первый текст готов.|Draft/Who drafts the code?/Appius works with the other decemvirs./“Check every word.”/The first draft is ready.
+Суд/Пока закон не записан, судья по-прежнему толкует обычай сам.|Court/The judge still interprets custom until the law is written.
+Кто правил, пока писали законы?|Where did the tribunes go?
+Римляне выбрали десять человек, чтобы записать законы. Их называли децемвирами. На этот год им доверили и управление городом. Консулов и трибунов не выбрали. Если бы один из десяти обидел человека, даже позвать трибуна на помощь было бы нельзя.|The ten elected men were called decemvirs. They governed Rome while writing its laws. No consuls or tribunes were elected for that term. Where could a citizen turn if a lawgiver himself did wrong?
+
+37 III.34–38 66,98,96 54:98 26:98,66 28:98,96 40:2
+Две недостающие таблицы|Two missing tables
+Как десять таблиц с законами превратились в двенадцать?|How did ten tables become twelve?
+Десять римлян записали законы на таблицах. Теперь горожане хотят прочесть их и сказать, чего не хватает. Кто выслушает замечания?|The first draft is ready. Romans want to read the rules before voting. The authors say something is still missing.
+Таблицы/Кто выставит текст на всеобщее обозрение?/Поставь децемвиров у таблиц./«Читайте!»/На площади выставили десять таблиц.|Tables/Who displays the draft?/Place the decemvirs by the tablets./“Read it!”/Ten tables go on display.
+Форум/Кто задаст авторам вопрос?/Земледелец обсуждает текст с децемвирами./«А если сосед сдвинет межу?»/Горожане предложили поправки.|Forum/Who questions the authors?/The farmer talks to the decemvirs./“What if my neighbour moves the boundary?”/Citizens suggest changes.
+Запись/Кто запишет ещё две таблицы?/Аппий снова в коллегии децемвиров./«Нам нужен ещё год»./Таблиц стало двенадцать.|Draft/Who adds two more?/Appius joins the decemvirs again./“We need another year.”/There are now twelve tables.
+Подвал/Там таблички никто не прочтёт.|Cellar/Nobody will read the tablets down there.
+Зачем римлянам понадобились таблицы?|Why put the law in the square?
+На площади каждый мог сверить слова судьи с законом. В первый год римляне приняли десять таблиц. На следующий год вновь избрали десятерых, и Аппий опять был среди них. Они добавили ещё две таблицы. Год закончился, но на этот раз правители отказались уходить.|Anyone in the square could check a judge’s ruling against the law. Rome adopted ten tables in the first year. A second group of ten, including Appius again, added two more the next year. When their term ended, they refused to step down.
+
+38 III.44–50 101,102,100,96 20:100,102 55:96,102,100 26:101,100 56:2
+Судья и его сообщник|The judge and his accomplice
+Почему суд не защитил Вергинию?|Why did the court fail to protect Verginia?
+Аппий, один из десяти правителей, хочет забрать себе свободную девушку Вергинию. По его приказу незнакомец объявляет её своей рабыней. Отец Вергинии спешит на помощь. Кто будет судить этот спор?|Appius, one of the ten rulers, wants Verginia for himself. Though she was born free, he orders a man to claim her as a slave. Her father rushes to help. Who will hear the case?
+Улица/Кто преградит Вергинии дорогу?/Истец хватает Вергинию на улице./«Она моя!»/Прохожие потребовали суда.|Street/Who blocks her path?/The claimant seizes Verginia./“She belongs to me!”/Bystanders demand a hearing.
+Суд/Кто придумал обвинение и сам же судит?/Сведи истца и Вергинию с самим Аппием./«Передать её истцу»./Заговорщик сам вынес решение.|Court/Who benefits from the verdict?/Bring the claimant and Verginia before Appius./“Hand her over.”/The plotter gives judgment.
+Форум/Кто попросит проститься?/Оставь Вергинию с её отцом Вергинием./«Дайте мне поговорить с дочерью»./Отец убил Вергинию. Площадь взбунтовалась.|Forum/Who asks to say goodbye?/Leave Verginia with her father Verginius./“Let me speak to my daughter.”/Her father kills Verginia. The crowd erupts.
+Свадьба/Свадьбу придётся отложить. На кону свобода Вергинии.|Wedding/The wedding must wait. Her freedom is at stake.
+Почему вспыхнул мятеж?|Why did revolt break out?
+По рассказу Ливия, Аппий сам придумал обвинение и сам вынес приговор. Позвать трибуна на помощь было нельзя. Отец убил Вергинию, чтобы не отдавать её Аппию. Когда солдаты услышали его рассказ, они восстали против десяти правителей.|In Livy’s account Verginius killed his daughter rather than surrender her to Appius. Appius had arranged a false claim and judged it himself. There was no tribune to appeal to. Verginius told the soldiers in camp what had happened, and they rose against the ten.
+
+39 III.50–55 94,69,101,96 41:101,94 46:94,96 26:94,69 55:2
+Верните нам защитников|Give us back our defenders
+Как вернуть защитников, если выборов больше нет?|How can tribunes return when elections have stopped?
+Десять составителей законов по-прежнему правят Римом. Пока они у власти, у плебеев нет трибунов. Солдаты только что узнали от отца Вергинии, к чему это привело.|Soldiers have heard Verginia’s father. The ten still rule. The plebs remember how they once made Rome listen.
+Лагерь/Кто принесёт весть о суде?/Вергиний обращается к солдатам./«Кто ответит за мою дочь?»/Солдаты отказались подчиняться.|Camp/Who brings news of the trial?/Verginius addresses the soldiers./“Who will answer for my daughter?”/The soldiers refuse orders.
+Отставка/Кого заставят уйти?/Солдаты требуют отставки Аппия./«Сложите власть!»/Децемвиры уступили.|Resignation/Who must resign?/Soldiers demand that Appius step down./“Give up your power!”/The ten give in.
+Выборы/Кого выберут солдаты как граждане?/Солдаты возвращают народного трибуна./«Снова есть к кому обратиться»./Трибуны вернулись.|Election/Who gets the soldiers’ votes?/The soldiers elect a tribune./“We have someone to turn to again.”/The tribunes are back.
+Суд/Аппий не станет судить самого себя.|Court/Appius will not put himself on trial.
+Что стало с таблицами?|What happened to the tables?
+Плебеи снова ушли из города на Священную гору. Десять правителей сложили власть. Римляне опять смогли выбирать консулов и народных трибунов. А законы на двенадцати таблицах продолжали действовать ещё много веков.|The plebs again withdrew to the Sacred Mount. The ten resigned and Rome elected tribunes and consuls once more. The Twelve Tables outlived their authors. Romans cited them for centuries.
+
+40 IV.1–6 105,97,106,104 54:105,97,106 46:104,97,105 56:105,106 55:2
+Закон между женихом и невестой|A law between two lovers
+Как пожениться, если закон против?|How can you hold a wedding the law forbids?
+На одной из двенадцати таблиц записан запрет на браки между патрициями и плебеями. Невеста из знатной семьи патрициев, жених — плебей. Родные согласны на свадьбу. Народный трибун Канулей предлагает изменить закон.|One of the Twelve Tables bans marriage between patricians and plebeians. The bride is a patrician, the groom a plebeian. Both families want the wedding. The tribune Canuleius proposes changing the law.
+Запрет/Кто укажет на запрет?/Сенатор встанет между женихом и невестой./«Прочтите таблицу!»/Государство не признает брак.|Ban/Who points out the law?/Put the senator between bride and groom./“Read the table!”/Rome will not recognise the marriage.
+Сенат/Кто пойдёт с невестой к сенаторам?/Невеста слушает спор Канулея с сенатором./«Почему вы выбираете за них?»/Римляне отменили запрет.|Senate/Who challenges the ban?/The bride hears Canuleius debate the senator./“Why should you choose for them?”/Rome lifts the ban.
+Свадьба/Кому теперь не нужен посредник?/Оставь вдвоём жениха и невесту./«Теперь можно!»/Их брак законен.|Wedding/Who no longer needs help?/Leave bride and groom together./“At last!”/The marriage is lawful.
+Суд/Судья связан действующим законом. Кто его изменит?|Court/The judge must apply the law. Who can change it?
+Что изменилось в 445 году до н. э.?|What changed in 445 BC?
+В 445 году до н. э. Канулей добился отмены запрета. Теперь патриции и плебеи могли вступать в законный брак. Жениха и невесту мы придумали, а закон был настоящим. Другой спор, может ли плебей стать консулом, затянулся на десятки лет.|In 445 BC the law of Canuleius allowed patricians and plebeians to marry. Our couple is fictional, but the law was real. Another dispute lasted for decades. Could a plebeian become consul?
+
+41 V.19–22 109,94,108 57:108,94 58:94,109 42:108,109 46:2
+Под стенами Вей|Beneath Veii
+Попади в крепость, не открывая ворот.|How do you enter a fortress with its gates shut?
+С тех пор прошли десятки лет. Помнишь этрусков, которые заманили Фабиев в засаду? Теперь римляне осаждают их город Вейи. Стены стоят на скале. Зачем полководцу Камиллу понадобились кирки?|Decades have passed. Remember the Etruscans who lured the Fabii into an ambush? Now Rome is besieging their city, Veii. The walls stand on a cliff. Why is the Roman commander Camillus asking for picks?
+Осада/Кто отдаст приказ землекопам?/Камилл показывает солдатам, где копать./«Начинайте у скалы»./Под стеной растёт ход.|Siege/Who directs the diggers?/Camillus shows the soldiers where to dig./“Start at the cliff.”/A tunnel takes shape.
+Подкоп/Кого застанут врасплох?/Солдаты появятся под ногами стража./«Они уже внутри!»/Страж опоздал.|Tunnel/Who is caught off guard?/Bring the soldiers up under the guard./“They’re inside!”/The guard is too late.
+Ворота/Кому сдастся страж?/Страж отдаст ключ Камиллу./«Открывайте!»/Вейи пали.|Gate/Who accepts the surrender?/The guard hands Camillus the key./“Open up!”/Veii falls.
+Сенат/Сенат далеко от осады. Найди слабое место стены.|Senate/The Senate is far away. Find a way under the wall.
+Как римляне попали за стены?|How did the Romans get inside?
+По преданию, римляне прорыли ход под стеной и открыли ворота изнутри. В 396 году до н. э. Рим захватил Вейи. Часть земли отдали римлянам. Скоро им пригодятся и дома этого города.|In the story the Romans tunnelled under the wall and opened the gates from inside. Tradition dates the capture of Veii to 396 BC. Romans received plots of conquered land. Soon they would consider moving into the city itself.
+
+42 V.37–39 111,110,63 47:111,110 59:110,63 35:63 57:2
+Бегство с Аллии|Flight from the Allia
+Как галлы открыли себе дорогу на Рим?|Why was the road to Rome left open?
+Через несколько лет после взятия Вей в опасности сам Рим. С севера идут галлы во главе с Бренном. Римляне преградили им путь у реки Аллии. Слева от римского войска течёт Тибр.|A few years after the capture of Veii, Rome itself is in danger. Brennus leads the Gauls south. The Romans block their path at the river Allia. The Tiber runs along the Roman left.
+Поход/Кто ведёт войско галлов?/Бренн отдаёт приказ галлу./«Бейте по холму!»/Галлы пошли в атаку.|March/Who leads the Gauls?/Brennus commands a Gaul./“Strike the hill!”/The Gauls attack.
+Аллия/Кто первым увидит врага?/Поставь дозорного напротив галла./«Обходят нас!»/Римский строй рассыпался.|Allia/Who sees the charge?/Put the lookout facing the Gaul./“They’re outflanking us!”/The Roman line breaks.
+Брод/Кто бежал через Тибр?/Дозорный спасается без товарищей./«К Вейям!»/Уцелевшие разбежались.|Ford/Who flees across the Tiber?/The lookout escapes alone./“To Veii!”/The survivors scatter.
+Осада/Осада Вей уже закончилась. Сейчас нужно защитить сам Рим.|Siege/Veii has fallen. Rome itself is in danger.
+Кто остался в городе?|Who was left in Rome?
+Галлы разбили римлян. Многие солдаты переплыли Тибр и бежали в недавно взятый город Вейи. В Риме уцелевшие защитники поднялись на Капитолий, холм с крепостью. Галлы заняли город внизу.|Many survivors reached recently captured Veii. In Rome the defenders gathered on the Capitol, a steep hill with a citadel and temples. The Gauls occupied the city below. They needed a way up.
+
+43 V.47 112,114,113,110 60:110,114 44:110,113,112 14:112,110 41:2
+Кто разбудит Манлия?|Who will wake Manlius?
+Спаси крепость, пока часовой спит.|Save the Capitol while the sentry sleeps.
+Галлы нашли тропу на Капитолий. Один из них ночью подобрался к храму так тихо, что собаки его не услышали. Рядом спит римский воин Манлий.|The Gauls found a way up. One climbed so quietly even the dogs missed him. A soldier named Marcus Manlius sleeps near Juno’s temple.
+Скала/Мимо кого пройдёт галл?/Встреть галла спящим часовым./«Тише…»/Часовой не проснулся.|Cliff/Who lets the Gaul slip by?/The Gaul passes the sleeping sentry./“Quiet…”/The sentry sleeps on.
+Ночлег/Кто поднимет тревогу?/Помести гуся между галлом и Манлием./«Га-га-га!»/Манлий схватил щит.|Quarters/Who sounds the alarm?/Put the goose between the Gaul and Manlius./“Honk! Honk!”/Manlius grabs his shield.
+Вершина/Кто сбросит врага со склона?/Манлий встретит галла на краю./«Назад!»/Галл сорвался и сбил товарищей.|Summit/Who can repel the climber?/Manlius meets the Gaul on the edge./“Back!”/The Gaul falls into the men behind him.
+Сбор/Звать всё войско поздно. Нужен кто-то рядом с храмом.|Muster/No time to muster an army. Look near the temple.
+Кто разбудил Манлия?|Why spare the geese during a siege?
+По легенде, гуси у храма закричали и разбудили Манлия. Он сбросил галла со скалы и помог отбить нападение. Утром каждый солдат отдал Манлию немного муки и вина. В голодной крепости это была щедрая награда.|Legend says the hungry defenders spared the geese sacred to Juno. Their cries saved the citadel. Next morning each soldier gave Manlius some flour and wine from his meagre ration. The siege continued.
+
+44 V.48–49 115,111,63 61:63,111 28:111,115 26:63,111,115 59:2
+Сколько весит меч?|The weight of a sword
+Как Бренн попытался получить больше золота?|How did Brennus try to raise the ransom?
+Галлы так и не взяли крепость, но у защитников кончается еда. Бренн, вождь галлов, обещает уйти за тысячу фунтов золота. Римляне принесли мешки. А кто принёс весы и гири?|The Gauls have failed to take the citadel, but its defenders are running out of food. Brennus offers to leave for a thousand pounds of gold. Rome brings the bags. Who brings the scales and weights?
+Выкуп/Кому передадут золото?/Дозорный отдаёт Бренну мешок./«Вот сколько вы просили»./Бренн требует взвесить золото.|Ransom/Who takes the gold?/The lookout gives Brennus the bag./“Here is what you asked for.”/Brennus wants it weighed.
+Взвешивание/Кто подложит тяжёлые гири?/Оставь Бренна с весами./«Маловато!»/Гири оказались тяжелее положенного.|Weighing/Who supplies heavy weights?/Leave Brennus with the scales./“Not enough!”/The weights are too heavy.
+Протест/Кто заметит обман у весов?/Дозорный застаёт Бренна у весов./«Горе побеждённым!»/Бренн добавил на чашу свой меч.|Protest/What lands on the pan?/Bring the lookout to Brennus and the scales./“Woe to the vanquished!”/Brennus adds his sword.
+Аллия/Сражение уже проиграно. Теперь спорят о цене ухода.|Allia/The battle is over. Now they bargain.
+Зачем на весах меч?|Why put a sword on the scales?
+Галлы взяли слишком тяжёлые гири. Чтобы уравновесить их, пришлось бы добавить золота. Когда римляне возмутились, Бренн бросил на чашу с гирями ещё и свой меч. О том, заплатил ли Рим выкуп, древние авторы рассказывали по-разному.|Heavier weights on one pan demanded more gold on the other. In Livy’s story Brennus answered a complaint about false weights by adding his sword. Ancient accounts disagree over whether Rome actually paid.
+
+45 V.49–55 108,107,66 62:107,66 26:108,66 42:108,66 57:2
+Зачем отстраивать Рим?|Why rebuild Rome?
+Убеди жителей остаться в сгоревшем Риме.|How can you keep people in a city without homes?
+Галлы ушли. В Риме кругом пепел, а в соседних Вейях стоят готовые дома. Земледелец собирает вещи. Камилл, который когда-то взял Вейи, хочет убедить римлян остаться.|The Gauls are gone. Rome lies in ashes. Nearby Veii has walls and roofs. A farmer packs to leave. Camillus, the commander who captured Veii, wants the Romans to stay.
+Руины/Кто собирается уезжать?/Земледелец собирает вещи с горожанами./«В Вейях есть где жить»./Семьи готовы уйти.|Ruins/Who is leaving?/The farmer packs up with the townspeople./“Veii has houses.”/Families prepare to leave.
+Форум/Кто убедит их остаться?/Камилл поговорит с земледельцем./«А храмы и могилы предков тоже перенесём?»/Земледелец отложил узел.|Forum/Who can persuade them?/Camillus talks to the farmer./“Can we move our temples and tombs too?”/The farmer puts his bundle down.
+Стройка/Кто положит первый кирпич?/Пусть Камилл и земледелец строят вместе./«Начнём с этих ворот»./Римляне остались.|Rebuilding/Who lays the first brick?/Have Camillus and the farmer build together./“Start with this gate.”/The Romans stay.
+Вейи/Крыши целы, но кто тогда восстановит Рим?|Veii/The roofs are sound. Who will rebuild Rome?
+Откуда взялись кривые улицы?|Why the crooked streets?
+Римляне остались. По рассказу Ливия, им бесплатно давали черепицу и разрешали брать камень и лес, если они достроят дома за год. В спешке дома ставили где придётся. Так Ливий объяснял, почему улицы петляли, а старые водостоки оказались под домами.|The Romans stayed. Livy says they were given free roof tiles and could take stone and timber if they finished their homes within a year. In the rush they built wherever they could. That was his explanation for winding streets and old drains running under houses.

@@ -1,0 +1,58 @@
+{
+ "id": "vr_80",
+ "epoch": "vietnam_redesign",
+ "order": 1930,
+ "act": "Акт XI · Французское завоевание",
+ "panels": 3,
+ "cover": "vr_80_s0",
+ "music": "vietnam_battle",
+ "scenes": [
+  "vr_80_s1",
+  "vr_80_s2",
+  "vr_80_s0",
+  "vr_80_s3"
+ ],
+ "characters": [
+  "vr_80_c1",
+  "vr_80_c4",
+  "vr_80_c0",
+  "vr_80_c3",
+  "vr_80_c2"
+ ],
+ "solution": [
+  {
+   "scene": "vr_80_s0",
+   "characters": [
+    "vr_80_c3",
+    "vr_80_c4",
+    "vr_80_c0"
+   ]
+  },
+  {
+   "scene": "vr_80_s1",
+   "characters": [
+    "vr_80_c4"
+   ]
+  },
+  {
+   "scene": "vr_80_s2",
+   "characters": [
+    "vr_80_c2",
+    "vr_80_c4"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "vr_80_c2",
+     "is": "vr_80_done2"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

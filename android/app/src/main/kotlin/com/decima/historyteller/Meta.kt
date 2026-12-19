@@ -195,6 +195,7 @@ object Meta {
 
     data class SolveReward(
         var xpGained: Int = 0,
+        var checkpointXP: Int = 0,
         var xpBefore: Int = 0,
         var xpAfter: Int = 0,
         var levelBefore: Int = 1,
@@ -217,7 +218,7 @@ object Meta {
     }
 
     /** Первое решение уровня: опыт, звание, серия, эпизод дня. Повторное — только серия дня. */
-    fun recordSolve(levelId: String, firstSolve: Boolean, isDaily: Boolean): SolveReward {
+    fun recordSolve(levelId: String, firstSolve: Boolean, isDaily: Boolean, checkpointXP: Int = 0): SolveReward {
         val r = SolveReward()
         r.streakBefore = currentStreak
         r.tierBefore = flameTier(r.streakBefore)
@@ -245,6 +246,8 @@ object Meta {
             }
             r.flameBonus = flameBonus(streak)
             gain += gain * r.flameBonus / 100
+            r.checkpointXP = checkpointXP
+            gain += checkpointXP
             r.xpGained = gain
             xp = put(K.XP, xp + gain)
         }
@@ -286,6 +289,8 @@ object Meta {
 
     /** Сброс прогресса из меню: мета обнуляется вместе с пройденными уровнями, подсказки остаются. */
     fun reset() {
+        lastLevel = null
+        putPrefString("ht.meta.storyChapter", null)
         xp = put(K.XP, 0)
         streak = put(K.STREAK, 0)
         streakDay = put(K.STREAK_DAY, 0)
@@ -345,7 +350,10 @@ object Daily {
     fun pick(progress: Progress, day: Int = Meta.today): Pair<String, String>? {
         val today = Meta.today
         if (day == today) {
-            Meta.prefString(KEY)?.split("|")?.takeIf { it.size == 3 && it[0] == "$today" }?.let { return it[1] to it[2] }
+            Meta.prefString(KEY)?.split("|")?.takeIf { pick ->
+                pick.size == 3 && pick[0] == "$today" && !ContentSync.isLevelDisabled(pick[2]) &&
+                    chapters().any { (chapter, ids) -> chapter == pick[1] && pick[2] in ids }
+            }?.let { return it[1] to it[2] }
         }
         val p = Meta.dailyLevel(day, chapters(), progress::isCompleted, ContentSync::isLevelDisabled) ?: return null
         if (day == today) Meta.putPrefString(KEY, "$today|${p.first}|${p.second}")

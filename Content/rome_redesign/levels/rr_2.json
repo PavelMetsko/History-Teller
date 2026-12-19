@@ -1,0 +1,54 @@
+{
+ "id": "rr_2",
+ "epoch": "rome_redesign",
+ "order": 20,
+ "act": "Легенды царского Рима",
+ "panels": 3,
+ "cover": "rr_found_hill",
+ "music": "italy_tension",
+ "scenes": [
+  "rr_found_hill",
+  "rr_found_gate",
+  "rr_found_build",
+  "rr_found_wall"
+ ],
+ "characters": [
+  "rr_found_r",
+  "rr_found_e"
+ ],
+ "solution": [
+  {
+   "scene": "rr_found_hill",
+   "characters": [
+    "rr_found_r",
+    "rr_found_e"
+   ]
+  },
+  {
+   "scene": "rr_found_build",
+   "characters": [
+    "rr_found_r"
+   ]
+  },
+  {
+   "scene": "rr_found_wall",
+   "characters": [
+    "rr_found_r",
+    "rr_found_e"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "rr_found_r",
+     "is": "sole"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "legend"
+ }
+}

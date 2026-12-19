@@ -1,0 +1,56 @@
+{
+ "id": "vr_85x3",
+ "epoch": "vietnam_redesign",
+ "order": 2080,
+ "act": "Акт XI · Французское завоевание",
+ "panels": 3,
+ "cover": "vr_85x3_s0",
+ "music": "vietnam_tension",
+ "scenes": [
+  "vr_85x3_s1",
+  "vr_85x3_s0",
+  "vr_85x3_s3",
+  "vr_85x3_s2"
+ ],
+ "characters": [
+  "vr_85x3_c1",
+  "vr_85x3_c0",
+  "vr_85x3_c2"
+ ],
+ "solution": [
+  {
+   "scene": "vr_85x3_s0",
+   "characters": [
+    "vr_85x3_c0",
+    "vr_85x3_c2"
+   ]
+  },
+  {
+   "scene": "vr_85x3_s1",
+   "characters": [
+    "vr_85x3_c1",
+    "vr_85x3_c2"
+   ]
+  },
+  {
+   "scene": "vr_85x3_s2",
+   "characters": [
+    "vr_85x3_c0",
+    "vr_85x3_c2"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "vr_85x3_c0",
+     "is": "vr_85x3_done2"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "simplification"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "id": "rr_138",
+ "epoch": "rome_redesign",
+ "order": 1380,
+ "act": "Октавиан и Август",
+ "panels": 3,
+ "cover": "rr_k138_s0",
+ "music": "italy_tension",
+ "scenes": [
+  "rr_k138_s2",
+  "rr_k138_s3",
+  "rr_k138_s1",
+  "rr_k138_s0"
+ ],
+ "characters": [
+  "rr_k138_c238",
+  "rr_k138_c290",
+  "rr_k138_c293",
+  "rr_k138_c294"
+ ],
+ "solution": [
+  {
+   "scene": "rr_k138_s0",
+   "characters": [
+    "rr_k138_c290",
+    "rr_k138_c294"
+   ]
+  },
+  {
+   "scene": "rr_k138_s1",
+   "characters": [
+    "rr_k138_c294",
+    "rr_k138_c290",
+    "rr_k138_c293"
+   ]
+  },
+  {
+   "scene": "rr_k138_s2",
+   "characters": [
+    "rr_k138_c293",
+    "rr_k138_c238"
+   ]
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "flag": {
+     "char": "rr_k138_c293",
+     "is": "rr_k138_done2"
+    }
+   }
+  ]
+ },
+ "factCard": {
+  "accuracy": "fact"
+ }
+}

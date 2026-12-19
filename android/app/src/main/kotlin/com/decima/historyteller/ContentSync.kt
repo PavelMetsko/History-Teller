@@ -16,6 +16,8 @@ import kotlinx.serialization.json.Json
 import java.io.File
 import java.net.HttpURLConnection
 import java.net.URL
+import java.nio.file.Files
+import java.nio.file.StandardCopyOption.ATOMIC_MOVE
 import java.security.MessageDigest
 import java.util.UUID
 
@@ -28,6 +30,8 @@ data class ContentManifest(
     val disabled: List<String>,
     /** Показательный уровень: на нём построены онбординг и экран загрузки главы. Лежит в core. */
     val demo: String? = null,
+    val paperActors: Set<String> = emptySet(),
+    val checkpointXP: Int = 0,
     val core: List<String>,
     /** Описания уровней главы — всё, что нужно, чтобы открыть её карту. Килобайты. */
     val chapterIndex: Map<String, List<String>> = emptyMap(),
@@ -108,9 +112,26 @@ object ContentSync {
     private lateinit var root: File
     private lateinit var objects: File
 
+    // Only the USB build contains a local snapshot. Keep the CDN cache and ETag intact.
+    private const val ROME_STAGE = "https://cdn.historyteller.app/preview/rome-redesign"
+    private const val VIETNAM_STAGE = "https://cdn.historyteller.app/preview/vietnam-redesign"
+    val isReviewBuild: Boolean get() = preview != null || baseUrl == ROME_STAGE || baseUrl == VIETNAM_STAGE
+    private val syncPrefsName get() = when (baseUrl) {
+        ROME_STAGE -> "ht.stage.sync"
+        VIETNAM_STAGE -> "ht.vn.stage.sync"
+        else -> "ht.sync"
+    }
+    private var preview: android.content.res.AssetManager? = null
     private fun ensureDirs(ctx: Context) {
         if (::objects.isInitialized) return
-        root = File(ctx.filesDir, "content")
+        preview = ctx.assets.takeIf { it.list("ht-preview")?.contains("manifest.json") == true }
+        if (baseUrl != VIETNAM_STAGE && ctx.assets.list("")?.contains("ht-rome-stage") == true) baseUrl = ROME_STAGE
+        root = File(ctx.filesDir, when {
+            baseUrl == VIETNAM_STAGE -> "ht-vietnam-stage"
+            baseUrl == ROME_STAGE -> "ht-rome-stage"
+            preview != null -> "ht-preview"
+            else -> "content"
+        })
         objects = File(root, "objects").apply { mkdirs() }
         manifest = runCatching { json.decodeFromString<ContentManifest>(File(root, "manifest.json").readText()) }
             .getOrNull()
@@ -184,41 +205,62 @@ object ContentSync {
 
     // ---- Синхронизация ----
 
+    // Russian act titles are the stable lookup keys, English is the fallback language.
+    private fun requiredCore(m: ContentManifest, language: String) = m.core.filter {
+        !it.startsWith("content/i18n/") || it == "content/i18n/ru.json" ||
+            it == "content/i18n/en.json" || it == "content/i18n/$language.json"
+    }
+
+    private fun hasCore(language: String = "en") =
+        manifest?.let { m -> requiredCore(m, language).all { fileFor(it) != null } } == true
+
+    suspend fun ensureLanguage(code: String): Boolean = withContext(Dispatchers.IO) {
+        val path = "content/i18n/${L10n.resolve(code)}.json"
+        val ref = manifest?.files?.get(path) ?: return@withContext false
+        fileFor(path) != null || runCatching { fetchObject(ref, path) }.isSuccess
+    }
+
     /** Обновить манифест и докачать core — после этого работают меню, список глав и локализация. */
     suspend fun syncCore(ctx: Context) = withContext(Dispatchers.IO) {
         ensureDirs(ctx)
         cancelPrefetch()     // манифест меняется под ногами, а в конце ещё и чистятся сироты
         phase = Phase.Syncing(0f)
         try {
-            val fresh = fetchManifest(ctx)
+            val language = L10n.resolve(Settings(ctx).lang)
+            val fresh = fetchManifest(ctx, language)
             if (fresh == null) {
                 phase = Phase.Ready      // контент не менялся — всё нужное уже на диске
                 return@withContext
             }
             if (!supports(fresh.minAppVersion)) {
                 // Контент новее приложения целиком — работаем на том, что уже скачано.
-                phase = if (manifest == null) Phase.Failed("Требуется обновление приложения") else Phase.Ready
+                phase = if (hasCore()) Phase.Ready else Phase.Failed("Требуется обновление приложения")
                 return@withContext
             }
             // Что уже лежало на диске — считаем по ПРЕЖНЕМУ манифесту, пока он ещё актуален.
             // По новому это не определить: правка, задевшая файл, меняет его хеш, и он
             // выглядел бы никогда не скачанным.
             val installed = downloadedPaths(manifest)
-            manifest = fresh
-            download(fresh.core, fresh)
+            download(requiredCore(fresh, language), fresh)
             // Догружаем изменившееся среди уже скачанного: иначе правка уровня выкинула бы его
             // с карты — файл сменил хеш, а в кеше лежит прежний. Обновляем ровно то, что было,
             // а не главу целиком: с поуровневой загрузкой глава почти всегда скачана частично.
-            download(installed.filter { fresh.files.containsKey(it) }, fresh)
+            download(installed.filter { !it.startsWith("content/i18n/") && fresh.files.containsKey(it) }, fresh)
             // Манифест фиксируем только когда всё реально на диске.
-            File(root, "manifest.json").writeText(json.encodeToString(ContentManifest.serializer(), fresh))
+            val tmp = File(root, "manifest.json.part")
+            tmp.writeText(json.encodeToString(ContentManifest.serializer(), fresh))
+            Files.move(tmp.toPath(), File(root, "manifest.json").toPath(), ATOMIC_MOVE)
+            manifest = fresh
+            if (preview == null) ctx.getSharedPreferences(
+                syncPrefsName, Context.MODE_PRIVATE
+            ).edit().putString(ETAG, pendingETag).apply()
             pruneOrphans(fresh)
             generation++
             Audio.reloadSfx(ctx)
             phase = Phase.Ready
         } catch (e: Exception) {
             // Офлайн — не беда, если прошлый манифест и его файлы уже лежат.
-            phase = if (manifest != null) Phase.Ready else Phase.Failed(e.message ?: "Нет связи с сервером контента")
+            phase = if (hasCore()) Phase.Ready else Phase.Failed(e.message ?: "Нет связи с сервером контента")
         }
     }
 
@@ -235,7 +277,17 @@ object ContentSync {
         if (isChapterIndexReady(id)) { phase = Phase.Ready; return@withContext }
         phase = Phase.Syncing(0f)
         try {
-            download(files, m)
+            val packed = m.files["content/index/$id.json"]
+            if (packed != null && files.count { fileFor(it) == null } > 1) {
+                val data = objectBytes(packed)
+                verifyBytes(packed, "index/$id", data)
+                val entries = json.decodeFromString<Map<String, String>>(String(data, Charsets.UTF_8))
+                for (path in files) {
+                    if (fileFor(path) != null) continue
+                    val bytes = entries.getValue(path).toByteArray(Charsets.UTF_8)
+                    storeObject(m.files.getValue(path), path, bytes)
+                }
+            } else download(files, m)
             generation++
             phase = Phase.Ready
         } catch (e: Exception) {
@@ -278,9 +330,10 @@ object ContentSync {
         // От текущего эпизода вперёд, потом по кругу к началу: чем ближе уровень к игроку,
         // тем раньше он приезжает. Сам текущий идёт первым, до обложек, — по нему кликнут
         // с наибольшей вероятностью, и кликнут скорее, чем долистают карту.
-        val order = ids.drop(start) + ids.take(start)
+        val order = if (isStoryChapter(id, ids.firstOrNull())) ids.drop(start).take(3)
+                    else ids.drop(start) + ids.take(start)
         val queue = order.take(1).flatMap { levelFiles(it) } + m.chapterCovers[id].orEmpty() +
-            order.flatMap { levelFiles(it) }
+            order.drop(1).flatMap { levelFiles(it) }
 
         prefetch = scope.launch {
             for (path in queue) {
@@ -323,9 +376,9 @@ object ContentSync {
     /** Качает недостающие объекты. Прогресс — по байтам, чтобы полоска не скакала на мелких JSON. */
     private fun download(logical: List<String>, m: ContentManifest) {
         val missing = logical.mapNotNull { path ->
-            val ref = m.files[path] ?: return@mapNotNull null
+            val ref = m.files[path] ?: error("Нет файла в манифесте: $path")
             if (File(objects, ref.h).exists()) null else path to ref
-        }
+        }.distinctBy { it.second.h }
         if (missing.isEmpty()) return
 
         val total = missing.sumOf { it.second.s }.coerceAtLeast(1)
@@ -339,21 +392,33 @@ object ContentSync {
     }
 
     /** Скачать один объект и положить его в кеш под именем-хешем. */
+    private fun objectBytes(ref: ContentManifest.FileRef): ByteArray =
+        preview?.let { assets ->
+            try { assets.open("ht-preview/f/${ref.h}").use { it.readBytes() } }
+            catch (_: java.io.FileNotFoundException) { null }
+        } ?: get("f/${ref.h}")
+
     private fun fetchObject(ref: ContentManifest.FileRef, path: String) {
-        val bytes = get("f/${ref.h}")
+        storeObject(ref, path, objectBytes(ref))
+    }
+
+    private fun verifyBytes(ref: ContentManifest.FileRef, path: String, bytes: ByteArray) {
         val actual = MessageDigest.getInstance("SHA-256").digest(bytes)
             .joinToString("") { "%02x".format(it) }
         if (actual != ref.h) throw IllegalStateException("Файл повреждён при загрузке: $path")
+    }
+
+    private fun storeObject(ref: ContentManifest.FileRef, path: String, bytes: ByteArray) {
+        verifyBytes(ref, path, bytes)
         // Пишем во временный файл и переименовываем: оборванная закачка не оставит битый объект,
         // который потом будет считаться готовым. Имя уникальное — фоновая докачка и загрузка
         // уровня могут одновременно тянуть один объект, и общий `.part` они бы затёрли друг другу.
         val tmp = File(objects, "${ref.h}.${UUID.randomUUID()}.part")
-        tmp.writeBytes(bytes)
-        val dst = File(objects, ref.h)
-        dst.delete()
-        if (!tmp.renameTo(dst)) {
+        try {
+            tmp.writeBytes(bytes)
+            Files.move(tmp.toPath(), File(objects, ref.h).toPath(), ATOMIC_MOVE)
+        } finally {
             tmp.delete()
-            throw IllegalStateException("Не удалось сохранить $path")
         }
     }
 
@@ -364,12 +429,17 @@ object ContentSync {
      * по хешу и второй раз не качается. Но весит он ~100 КБ, поэтому спрашиваем условно,
      * по ETag — когда контент не менялся, ответ пустой, пара сотен байт заголовков.
      */
-    private fun fetchManifest(ctx: Context): ContentManifest? {
-        val prefs = ctx.getSharedPreferences("ht.sync", Context.MODE_PRIVATE)
+    private fun fetchManifest(ctx: Context, language: String): ContentManifest? {
+        preview?.let { assets ->
+            return assets.open("ht-preview/manifest.json").bufferedReader().use {
+                json.decodeFromString<ContentManifest>(it.readText())
+            }
+        }
+        val prefs = ctx.getSharedPreferences(syncPrefsName, Context.MODE_PRIVATE)
         val conn = (URL("${baseUrl.trimEnd('/')}/manifest.json").openConnection() as HttpURLConnection).apply {
             connectTimeout = 15_000
             readTimeout = 30_000
-            if (manifest != null) prefs.getString(ETAG, null)?.let { setRequestProperty("If-None-Match", it) }
+            if (hasCore(language)) prefs.getString(ETAG, null)?.let { setRequestProperty("If-None-Match", it) }
         }
         try {
             if (conn.responseCode == 304) return null
@@ -378,14 +448,15 @@ object ContentSync {
             }
             val body = conn.inputStream.use { it.readBytes() }
             val fresh = json.decodeFromString<ContentManifest>(String(body))
-            // ETag запоминаем ПОСЛЕ разбора: на битом ответе он бы навсегда заглушил обновления.
-            conn.getHeaderField("ETag")?.let { prefs.edit().putString(ETAG, it).apply() }
+            // Commit the validator only once all required objects are on disk.
+            pendingETag = conn.getHeaderField("ETag")
             return fresh
         } finally {
             conn.disconnect()
         }
     }
 
+    private var pendingETag: String? = null
     private const val ETAG = "manifest.etag"
 
     private fun get(path: String): ByteArray {
@@ -417,4 +488,13 @@ object ContentSync {
         }
         return true
     }
+}
+
+internal data class Checkpoint(val marks: List<Boolean>, val bonus: Int)
+
+internal fun ContentManifest.checkpoint(id: String, completed: (String) -> Boolean): Checkpoint? {
+    if (checkpointXP !in 1..1000 || id in disabled) return null
+    val ids = chapters.firstOrNull { id in it.levels }?.levels ?: return null
+    val block = ids.drop(ids.indexOf(id) / 5 * 5).take(5).filterNot { it in disabled }
+    return Checkpoint(block.map(completed), checkpointXP)
 }
